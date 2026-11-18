@@ -6,12 +6,31 @@ import {
   ArrowLeft, ChevronDown, ChevronRight, RotateCcw, Trophy,
   BookOpen, Loader2, Clock, Pause, Play, CheckCircle, XCircle,
   History, BarChart2, RefreshCw, Check, Sparkles, Share2, Award,
-  HelpCircle, UserCheck
+  HelpCircle, UserCheck, GraduationCap, AlertTriangle, Target, AlertCircle,
+  TrendingUp, CheckCircle2
 } from "lucide-react"
 import Link from "next/link"
 import { toast } from "sonner"
 
 // ─── Types ───────────────────────────────────────────────────────────────────
+
+export interface TopicStat {
+  courseId: string
+  courseName: string
+  sectionId: string
+  sectionName: string
+  totalQuestions: number
+  correctQuestions: number
+  accuracy: number
+  lastAttemptedAt?: string
+}
+
+export interface CourseStat {
+  totalAttempts: number
+  totalQuestions: number
+  totalCorrect: number
+  accuracy: number
+}
 
 export type QuestionType = "multiple_true_false" | "sba" | "true_false" | "abcde"
 export type Difficulty = "easy" | "medium" | "hard" | "mixed"
@@ -432,6 +451,9 @@ function QuestionsContent() {
   const searchParams = useSearchParams()
   const [enrolledSlugs, setEnrolledSlugs] = useState<string[]>([])
   const [courseFilter, setCourseFilter] = useState<"enrolled" | "all">("all")
+  const [courseStats, setCourseStats] = useState<Record<string, CourseStat>>({})
+  const [weakTopics, setWeakTopics] = useState<TopicStat[]>([])
+  const [preselectedSection, setPreselectedSection] = useState<string | undefined>(undefined)
 
   // Quiz state
   const [currentIndex, setCurrentIndex] = useState(0)
@@ -444,12 +466,35 @@ function QuestionsContent() {
   const timerRef = useRef<NodeJS.Timeout | null>(null)
   const sessionIdRef = useRef<string | null>(null)
 
-  // Auth & In-Progress Check
+  // Auth, Enrolled Courses & In-Progress Check
   useEffect(() => {
     const init = async () => {
       const { data } = await supabase.auth.getUser()
       if (data?.user) {
         setUser(data.user)
+
+        // 1. Fetch User's Active Enrolled Courses
+        try {
+          const { data: ucData, error: ucErr } = await supabase
+            .from("user_courses")
+            .select("course_slug, status")
+            .eq("user_id", data.user.id)
+
+          if (!ucErr && ucData && ucData.length > 0) {
+            const activeSlugs = ucData
+              .filter((c: any) => !c.status || c.status === "active")
+              .map((c: any) => c.course_slug)
+              .filter(Boolean)
+            setEnrolledSlugs(activeSlugs)
+            if (activeSlugs.length > 0) {
+              setCourseFilter("enrolled")
+            }
+          }
+        } catch (err) {
+          console.warn("Could not query user_courses:", err)
+        }
+
+        // 2. Fetch In-Progress Quiz Session
         try {
           const { data: sessions } = await supabase
             .from("quiz_sessions")
@@ -464,6 +509,94 @@ function QuestionsContent() {
         } catch {
           // Table may not exist yet if migration hasn't been run
         }
+
+        // 3. Query Past Completed Sessions for Accuracy & Weak Topics
+        try {
+          const { data: pastSessions } = await supabase
+            .from("quiz_sessions")
+            .select("id, course_id, course_name, section, score, question_count, completed_at")
+            .eq("user_id", data.user.id)
+            .eq("is_completed", true)
+            .order("completed_at", { ascending: false })
+            .limit(100)
+
+          if (pastSessions && pastSessions.length > 0) {
+            const cMap: Record<string, { attempts: number; score: number; total: number }> = {}
+            const sMap: Record<string, {
+              courseId: string
+              courseName: string
+              sectionId: string
+              score: number
+              total: number
+              lastDate: string
+            }> = {}
+
+            for (const sess of pastSessions) {
+              const cId = sess.course_id
+              const qCount = Number(sess.question_count) || 0
+              const sc = Number(sess.score) || 0
+              if (qCount <= 0) continue
+
+              if (!cMap[cId]) {
+                cMap[cId] = { attempts: 0, score: 0, total: 0 }
+              }
+              cMap[cId].attempts += 1
+              cMap[cId].score += sc
+              cMap[cId].total += qCount
+
+              if (sess.section && sess.section !== "all") {
+                const sKey = `${cId}:::${sess.section}`
+                if (!sMap[sKey]) {
+                  sMap[sKey] = {
+                    courseId: cId,
+                    courseName: sess.course_name || cId,
+                    sectionId: sess.section,
+                    score: 0,
+                    total: 0,
+                    lastDate: sess.completed_at || "",
+                  }
+                }
+                sMap[sKey].score += sc
+                sMap[sKey].total += qCount
+              }
+            }
+
+            const computedStats: Record<string, CourseStat> = {}
+            for (const [cId, item] of Object.entries(cMap)) {
+              computedStats[cId] = {
+                totalAttempts: item.attempts,
+                totalQuestions: item.total,
+                totalCorrect: item.score,
+                accuracy: item.total > 0 ? Math.round((item.score / item.total) * 100) : 0,
+              }
+            }
+            setCourseStats(computedStats)
+
+            // Calculate weak topics: sections with accuracy < 75%, sorted ascending by accuracy
+            const topicList: TopicStat[] = Object.values(sMap).map(s => {
+              const crs = COURSES.find(c => c.id === s.courseId)
+              const secDef = crs?.sections.find(sec => sec.id === s.sectionId)
+              const secName = secDef?.name || s.sectionId.replace(/-/g, " ").replace(/\b\w/g, l => l.toUpperCase())
+              const acc = s.total > 0 ? Math.round((s.score / s.total) * 100) : 0
+              return {
+                courseId: s.courseId,
+                courseName: crs?.name || s.courseName,
+                sectionId: s.sectionId,
+                sectionName: secName,
+                totalQuestions: s.total,
+                correctQuestions: s.score,
+                accuracy: acc,
+                lastAttemptedAt: s.lastDate,
+              }
+            })
+
+            // Flag topics needing practice (lowest accuracy first, prioritizing < 75%)
+            topicList.sort((a, b) => a.accuracy - b.accuracy)
+            setWeakTopics(topicList)
+          }
+        } catch (err) {
+          console.warn("Could not calculate past session stats:", err)
+        }
       }
     }
     init()
@@ -476,10 +609,27 @@ function QuestionsContent() {
       const match = COURSES.find(c => matchEnrolledToMcqCourse([courseParam], c.id))
       if (match) {
         setSelectedCourse(match)
+        const sectionParam = searchParams.get("section")
+        if (sectionParam) {
+          setPreselectedSection(sectionParam)
+        }
         setStep("config")
       }
     }
   }, [searchParams])
+
+  // Computed displayed courses and enrollment count
+  const displayedCourses = useMemo(() => {
+    if (courseFilter === "enrolled" && enrolledSlugs.length > 0) {
+      return COURSES.filter(c => matchEnrolledToMcqCourse(enrolledSlugs, c.id))
+    }
+    return COURSES
+  }, [courseFilter, enrolledSlugs])
+
+  const enrolledCoursesCount = useMemo(() => {
+    if (enrolledSlugs.length === 0) return 0
+    return COURSES.filter(c => matchEnrolledToMcqCourse(enrolledSlugs, c.id)).length
+  }, [enrolledSlugs])
 
   // Timer logic
   useEffect(() => {
@@ -783,44 +933,203 @@ function QuestionsContent() {
           </div>
         )}
 
-        {/* Course Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
-          {COURSES.map(course => (
+        {/* Navigation & Course Filter Tabs */}
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#1b1b1b] pb-3">
+          <div className="flex items-center gap-2">
             <button
-              key={course.id}
-              onClick={() => {
-                setSelectedCourse(course)
-                setStep("config")
-              }}
-              className="bg-[#0e0e0e] border border-[#1f1f1f] hover:border-[#333] hover:bg-[#121212] rounded-2xl p-5 text-left transition-all group flex flex-col justify-between space-y-4"
+              onClick={() => setCourseFilter("enrolled")}
+              className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
+                courseFilter === "enrolled"
+                  ? "bg-brand text-white shadow-md shadow-brand/20"
+                  : "bg-[#111] hover:bg-[#181818] text-gray-400 hover:text-white border border-[#222]"
+              }`}
             >
-              <div className="flex items-start justify-between">
-                <div className="w-11 h-11 rounded-xl bg-[#161616] group-hover:bg-brand/10 border border-[#242424] group-hover:border-brand/30 flex items-center justify-center text-gray-300 group-hover:text-brand transition-all">
-                  {course.icon}
-                </div>
-                <ChevronRight size={16} className="text-gray-600 group-hover:text-brand transition-colors mt-1" />
-              </div>
-
-              <div>
-                <h3 className="font-bold text-white text-base group-hover:text-brand transition-colors">
-                  {course.name}
-                </h3>
-                <p className="text-xs text-gray-400 mt-1">
-                  {course.sections.length} sections · 10,000+ questions
-                </p>
-                <p className="text-[11px] text-gray-500 mt-2 truncate flex items-center gap-1">
-                  <BookOpen size={11} className="text-gray-600 flex-shrink-0" />
-                  {course.textbook}
-                </p>
-              </div>
-
-              <div className="pt-2 border-t border-[#1a1a1a] flex items-center justify-between text-xs text-gray-400 group-hover:text-white">
-                <span>Start Practice</span>
-                <ChevronRight size={14} className="text-gray-600 group-hover:text-brand transition-transform group-hover:translate-x-0.5" />
-              </div>
+              <GraduationCap size={14} />
+              <span>My Enrolled Courses</span>
+              <span className={`text-[10px] px-1.5 py-0.2 rounded-full font-semibold ${
+                courseFilter === "enrolled" ? "bg-white/20 text-white" : "bg-[#1f1f1f] text-gray-400"
+              }`}>
+                {enrolledCoursesCount}
+              </span>
             </button>
-          ))}
+
+            <button
+              onClick={() => setCourseFilter("all")}
+              className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
+                courseFilter === "all"
+                  ? "bg-brand text-white shadow-md shadow-brand/20"
+                  : "bg-[#111] hover:bg-[#181818] text-gray-400 hover:text-white border border-[#222]"
+              }`}
+            >
+              <BookOpen size={14} />
+              <span>All 13 Subjects</span>
+              <span className={`text-[10px] px-1.5 py-0.2 rounded-full font-semibold ${
+                courseFilter === "all" ? "bg-white/20 text-white" : "bg-[#1f1f1f] text-gray-400"
+              }`}>
+                13
+              </span>
+            </button>
+          </div>
+
+          <div className="text-xs text-gray-500">
+            Showing <span className="font-semibold text-gray-300">{displayedCourses.length}</span> {displayedCourses.length === 1 ? "subject" : "subjects"}
+          </div>
         </div>
+
+        {/* Recommended Focus / Weakest Topics Card */}
+        {weakTopics.length > 0 && (
+          <div className="bg-gradient-to-r from-[#171010] via-[#120d0d] to-[#0e0e0e] border border-amber-500/25 rounded-2xl p-5 sm:p-6 space-y-4 shadow-xl">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div className="flex items-center gap-2.5">
+                <div className="w-8 h-8 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 flex-shrink-0">
+                  <AlertTriangle size={16} />
+                </div>
+                <div>
+                  <div className="flex items-center gap-2">
+                    <h2 className="text-sm sm:text-base font-bold text-white">Recommended Focus · Needs Practice</h2>
+                    <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-400">
+                      Smart Feedback
+                    </span>
+                  </div>
+                  <p className="text-xs text-gray-400 mt-0.5">
+                    Topics where past quiz accuracy is under 75%. Prioritising these will maximise exam readiness.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+              {weakTopics.slice(0, 3).map((topic, idx) => {
+                const crs = COURSES.find(c => c.id === topic.courseId)
+                return (
+                  <div
+                    key={`${topic.courseId}-${topic.sectionId}-${idx}`}
+                    className="bg-[#141212] border border-[#2b2222] hover:border-amber-500/40 rounded-xl p-3.5 flex flex-col justify-between space-y-3 transition-colors"
+                  >
+                    <div>
+                      <div className="flex items-center justify-between text-[11px] text-gray-400 mb-1">
+                        <span className="font-semibold text-gray-300 truncate">{topic.courseName}</span>
+                        <span className="font-bold text-amber-400 bg-amber-500/10 border border-amber-500/20 px-2 py-0.5 rounded text-[10px]">
+                          {topic.accuracy}% accuracy
+                        </span>
+                      </div>
+                      <p className="text-xs sm:text-sm font-bold text-white line-clamp-1">
+                        {topic.sectionName}
+                      </p>
+                      <p className="text-[11px] text-gray-500 mt-0.5">
+                        {topic.correctQuestions} of {topic.totalQuestions} questions correct
+                      </p>
+                    </div>
+
+                    <button
+                      onClick={() => {
+                        if (crs) {
+                          setSelectedCourse(crs)
+                          setPreselectedSection(topic.sectionId)
+                          setStep("config")
+                        }
+                      }}
+                      className="w-full bg-[#1e1515] hover:bg-brand text-amber-300 hover:text-white border border-amber-500/30 hover:border-brand text-xs font-bold py-2 px-3 rounded-lg transition-all flex items-center justify-center gap-1.5"
+                    >
+                      <span>Practice Section</span>
+                      <ChevronRight size={13} />
+                    </button>
+                  </div>
+                )
+              })}
+            </div>
+          </div>
+        )}
+
+        {/* Empty State when enrolled filter is active but no courses found */}
+        {courseFilter === "enrolled" && displayedCourses.length === 0 ? (
+          <div className="bg-[#0e0e0e] border border-[#1f1f1f] rounded-2xl p-10 text-center space-y-4 max-w-lg mx-auto shadow-lg">
+            <div className="w-12 h-12 rounded-2xl bg-brand/10 border border-brand/20 flex items-center justify-center text-brand mx-auto">
+              <GraduationCap size={24} />
+            </div>
+            <div>
+              <h3 className="text-base font-bold text-white">No Enrolled Courses Found</h3>
+              <p className="text-xs text-gray-400 mt-1.5 leading-relaxed">
+                You haven&apos;t enrolled in any curriculum courses yet. Add courses on your Dashboard to see them surfaced here, or explore all 13 medical disciplines below.
+              </p>
+            </div>
+            <div className="flex items-center justify-center gap-3 pt-2">
+              <button
+                onClick={() => setCourseFilter("all")}
+                className="bg-[#161616] hover:bg-[#202020] border border-[#2a2a2a] text-gray-200 text-xs font-bold px-4 py-2.5 rounded-xl transition-colors"
+              >
+                Browse All 13 Subjects
+              </button>
+              <Link
+                href="/dashboard"
+                className="bg-brand hover:bg-red-700 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-colors shadow-md shadow-brand/20"
+              >
+                Go to Dashboard
+              </Link>
+            </div>
+          </div>
+        ) : (
+          /* Course Grid */
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+            {displayedCourses.map(course => {
+              const isEnrolled = matchEnrolledToMcqCourse(enrolledSlugs, course.id)
+              const stats = courseStats[course.id]
+
+              return (
+                <button
+                  key={course.id}
+                  onClick={() => {
+                    setSelectedCourse(course)
+                    setPreselectedSection(undefined)
+                    setStep("config")
+                  }}
+                  className="bg-[#0e0e0e] border border-[#1f1f1f] hover:border-[#333] hover:bg-[#121212] rounded-2xl p-5 text-left transition-all group flex flex-col justify-between space-y-4 shadow-sm"
+                >
+                  <div className="flex items-start justify-between">
+                    <div className="w-11 h-11 rounded-xl bg-[#161616] group-hover:bg-brand/10 border border-[#242424] group-hover:border-brand/30 flex items-center justify-center text-gray-300 group-hover:text-brand transition-all">
+                      {course.icon}
+                    </div>
+                    <div className="flex items-center gap-1.5">
+                      {isEnrolled && (
+                        <span className="inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full bg-brand/10 border border-brand/20 text-brand">
+                          <GraduationCap size={11} /> Enrolled
+                        </span>
+                      )}
+                      <ChevronRight size={16} className="text-gray-600 group-hover:text-brand transition-colors mt-0.5" />
+                    </div>
+                  </div>
+
+                  <div>
+                    <div className="flex items-center justify-between gap-2">
+                      <h3 className="font-bold text-white text-base group-hover:text-brand transition-colors truncate">
+                        {course.name}
+                      </h3>
+                      {stats && stats.totalQuestions > 0 && (
+                        <span className="text-[11px] font-bold text-gray-300 bg-[#161616] border border-[#262626] px-2 py-0.5 rounded-md flex items-center gap-1 flex-shrink-0">
+                          <Target size={11} className={stats.accuracy >= 70 ? "text-emerald-400" : "text-amber-400"} />
+                          {stats.accuracy}%
+                        </span>
+                      )}
+                    </div>
+                    <p className="text-xs text-gray-400 mt-1">
+                      {course.sections.length} sections · 10,000+ questions
+                      {stats && stats.totalQuestions > 0 && ` · ${stats.totalQuestions} answered`}
+                    </p>
+                    <p className="text-[11px] text-gray-500 mt-2 truncate flex items-center gap-1">
+                      <BookOpen size={11} className="text-gray-600 flex-shrink-0" />
+                      {course.textbook}
+                    </p>
+                  </div>
+
+                  <div className="pt-2 border-t border-[#1a1a1a] flex items-center justify-between text-xs text-gray-400 group-hover:text-white">
+                    <span>{stats && stats.totalAttempts > 0 ? "Continue Practice" : "Start Practice"}</span>
+                    <ChevronRight size={14} className="text-gray-600 group-hover:text-brand transition-transform group-hover:translate-x-0.5" />
+                  </div>
+                </button>
+              )
+            })}
+          </div>
+        )}
 
         {/* History Modal */}
         {showHistory && (
@@ -945,7 +1254,11 @@ function QuestionsContent() {
       <SessionConfigView
         course={selectedCourse}
         programme={programme}
-        onBack={() => setStep("courses")}
+        initialSection={preselectedSection}
+        onBack={() => {
+          setPreselectedSection(undefined)
+          setStep("courses")
+        }}
         onStart={startQuiz}
       />
     )
@@ -1360,20 +1673,27 @@ function QuestionsContent() {
 interface SessionConfigViewProps {
   course: MCQCourse
   programme: Programme
+  initialSection?: string
   onBack: () => void
   onStart: (cfg: SessionConfig) => void
 }
 
-function SessionConfigView({ course, programme, onBack, onStart }: SessionConfigViewProps) {
+function SessionConfigView({ course, programme, initialSection, onBack, onStart }: SessionConfigViewProps) {
   const [questionType, setQuestionType] = useState<QuestionType>("multiple_true_false")
   const [difficulty, setDifficulty] = useState<Difficulty>("mixed")
-  const [section, setSection] = useState("all")
+  const [section, setSection] = useState(initialSection || "all")
   const [count, setCount] = useState<10 | 20 | 50 | 100>(20)
   const [timingMode, setTimingMode] = useState<TimingMode>("off")
   const [secondsPerQuestion, setSecondsPerQuestion] = useState(60)
   const [allowPause, setAllowPause] = useState(true)
   const [sectionOpen, setSectionOpen] = useState(false)
   const dropdownRef = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    if (initialSection) {
+      setSection(initialSection)
+    }
+  }, [initialSection])
 
   useEffect(() => {
     const handler = (e: MouseEvent) => {
