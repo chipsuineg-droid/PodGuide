@@ -1022,7 +1022,7 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
             {isAdmin && (
               <button
                 onClick={openNewProductModal}
-                className="px-4 py-2.5 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-xs transition-all flex items-center gap-2 shadow-lg shadow-brand/20"
+                className="px-4 py-2.5 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-xs transition-all flex items-center gap-2"
               >
                 <Plus size={14} /> Add Product
               </button>
@@ -1102,7 +1102,7 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
                 }}
                 className={`px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap transition-all flex items-center gap-2 flex-shrink-0 cursor-pointer ${
                   isSelected
-                    ? "bg-brand text-white shadow-md shadow-brand/25 scale-[1.02]"
+                    ? "bg-brand text-white scale-[1.02]"
                     : "bg-[#0f0f0f] border border-[#1f1f1f] text-gray-400 hover:text-white hover:border-[#333]"
                 }`}
               >
@@ -1180,7 +1180,7 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
               setSelectedCollection("all")
               setSelectedColorFilter("all")
             }}
-            className="px-5 py-2.5 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-xs transition-all shadow-md shadow-brand/20"
+            className="px-5 py-2.5 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-xs transition-all"
           >
             Clear All Filters
           </button>
@@ -1323,7 +1323,7 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
                       e.stopPropagation()
                       openProductModal(product)
                     }}
-                    className="px-2.5 sm:px-3.5 py-1.5 sm:py-2 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-[11px] sm:text-xs transition-all shadow-md shadow-brand/20 flex items-center gap-1"
+                    className="px-2.5 sm:px-3.5 py-1.5 sm:py-2 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-[11px] sm:text-xs transition-all flex items-center gap-1"
                   >
                     <span>Select</span>
                     <ArrowRight size={11} />
@@ -1541,7 +1541,7 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
                           type="button"
                           onClick={() => setActiveModalImageIdx(i)}
                           className={`w-12 h-12 rounded-xl overflow-hidden border transition-all flex items-center justify-center bg-[#141414] flex-shrink-0 ${
-                            activeModalImageIdx === i ? "border-brand scale-105 shadow-md shadow-brand/40 ring-1 ring-brand" : "border-white/10 opacity-60 hover:opacity-100"
+                            activeModalImageIdx === i ? "border-brand scale-105 ring-1 ring-brand" : "border-white/10 opacity-60 hover:opacity-100"
                           }`}
                         >
                           <img
@@ -1690,7 +1690,7 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
                             onClick={() => setModalSize(size)}
                             className={`min-w-[42px] px-2 py-1.5 rounded-xl border text-xs font-bold transition-all ${
                               modalSize === size
-                                ? "bg-brand text-white border-brand shadow-sm shadow-brand/20 scale-105"
+                                ? "bg-brand text-white border-brand scale-105"
                                 : "bg-[#111] border-[#222] text-gray-400 hover:text-white hover:border-[#333]"
                             }`}
                           >
@@ -1735,7 +1735,7 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
               <div className="pt-4 border-t border-[#1f1f1f] space-y-2">
                 <button
                   onClick={() => addToCart(activeModalProduct)}
-                  className="w-full py-3.5 bg-brand hover:bg-red-700 text-white font-black rounded-xl text-xs uppercase tracking-wider transition-all shadow-lg shadow-brand/25 flex items-center justify-center gap-2 cursor-pointer"
+                  className="w-full py-3.5 bg-brand hover:bg-red-700 text-white font-black rounded-xl text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <ShoppingBag size={15} /> Add to Cart &bull; {formatPrice(activeModalProduct.priceZAR, activeModalProduct.priceUSD)}
                 </button>
@@ -1915,7 +1915,7 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
                     type="button"
                     onClick={() => fileInputRef.current?.click()}
                     disabled={uploadingImage}
-                    className="px-3 py-1.5 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-xs transition-all flex items-center gap-1.5 shadow-md shadow-brand/20 disabled:opacity-50"
+                    className="px-3 py-1.5 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-xs transition-all flex items-center gap-1.5 disabled:opacity-50"
                   >
                     {uploadingImage ? <Loader2 size={13} className="animate-spin" /> : <Upload size={13} />}
                     Upload from Device
@@ -1947,7 +1947,7 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
                       <div
                         key={idx}
                         className={`relative rounded-xl overflow-hidden bg-[#141414] border flex flex-col group ${
-                          idx === 0 ? "border-brand/60 shadow-lg shadow-brand/10" : "border-[#242424]"
+                          idx === 0 ? "border-brand/60" : "border-[#242424]"
                         }`}
                       >
                         <div className="relative aspect-video w-full bg-black/40 overflow-hidden">
@@ -2071,7 +2071,7 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
                 <button
                   type="submit"
                   disabled={savingProduct}
-                  className="flex-1 py-3 bg-brand hover:bg-red-700 text-white font-black rounded-xl text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-lg shadow-brand/25 disabled:opacity-50"
+                  className="flex-1 py-3 bg-brand hover:bg-red-700 text-white font-black rounded-xl text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2 disabled:opacity-50"
                 >
                   {savingProduct ? <Loader2 size={14} className="animate-spin" /> : <Check size={14} />}
                   {editingProductId ? "Save Product Changes" : "Publish to MedStore"}
@@ -2138,7 +2138,7 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
                   </div>
                   <button
                     onClick={() => setShowCartDrawer(false)}
-                    className="px-5 py-2.5 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-xs transition-all shadow-md shadow-brand/20"
+                    className="px-5 py-2.5 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-xs transition-all"
                   >
                     Browse Catalog
                   </button>

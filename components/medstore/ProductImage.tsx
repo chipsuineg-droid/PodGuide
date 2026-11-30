@@ -13,7 +13,7 @@ interface ProductImageProps {
 export function ProductImage({
   src,
   alt,
-  fallbackIcon = "🛍️",
+  fallbackIcon = "",
   className = "w-full h-full object-contain p-2.5 transition-transform duration-500 group-hover:scale-105",
   containerClassName = "relative w-full aspect-square bg-gradient-to-b from-[#141414] to-[#0a0a0a] flex items-center justify-center overflow-hidden"
 }: ProductImageProps) {

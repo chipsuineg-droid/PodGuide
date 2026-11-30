@@ -1202,7 +1202,7 @@ ${sourcesSummary ? `ATTACHED SOURCE MATERIALS & EXTRACTED TEXT:\n${sourcesSummar
                 <button
                   onClick={() => fileInputRef.current?.click()}
                   disabled={uploading}
-                  className="w-full flex items-center justify-center gap-2 px-3 py-2.5 bg-brand hover:bg-red-700 text-white rounded-xl text-xs font-bold transition-all shadow-md shadow-brand/10 disabled:opacity-60"
+                  className="w-full flex items-center justify-center gap-2 px-3 py-2.5 bg-brand hover:bg-red-700 text-white rounded-xl text-xs font-bold transition-all disabled:opacity-60"
                 >
                   {uploading ? <Loader2 size={13} className="animate-spin" /> : <Upload size={13} />}
                   Upload from PC / Phone

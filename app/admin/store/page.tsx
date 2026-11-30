@@ -30,7 +30,7 @@ export default function AdminMedStoreSupervisor() {
   const [prodBadge, setProdBadge] = useState("")
   const [prodTech, setProdTech] = useState("")
   const [prodDesc, setProdDesc] = useState("")
-  const [prodIcon, setProdIcon] = useState("🥼")
+  const [prodIcon, setProdIcon] = useState("")
   const [prodImages, setProdImages] = useState<string[]>([])
   const [prodColors, setProdColors] = useState<ProductColor[]>([
     { name: "Deep Navy", hex: "#1e3a8a" },
@@ -70,7 +70,7 @@ export default function AdminMedStoreSupervisor() {
           fabricTech: p.fabric_tech || undefined,
           imageUrl: p.image_url || undefined,
           imageUrls: Array.isArray(p.image_urls) ? p.image_urls : (p.image_url ? [p.image_url] : []),
-          imageIcon: p.image_icon || "🛍️",
+          imageIcon: p.image_icon || "",
           description: p.description || "",
           colors: Array.isArray(p.colors) ? p.colors : [],
           sizes: Array.isArray(p.sizes) ? p.sizes : ["S", "M", "L", "XL"],
@@ -102,7 +102,7 @@ export default function AdminMedStoreSupervisor() {
     setProdBadge("New Arrival")
     setProdTech("TANC-Tech™ Heavy-Duty Twill")
     setProdDesc("Premium medical wear crafted for durability, daily clinical rounds, and high-temperature autoclave washing.")
-    setProdIcon("🥼")
+    setProdIcon("")
     setProdImages([])
     setProdColors([
       { name: "Deep Navy", hex: "#1e3a8a" },
@@ -127,7 +127,7 @@ export default function AdminMedStoreSupervisor() {
     setProdBadge(p.badge || "")
     setProdTech(p.fabricTech || "")
     setProdDesc(p.description)
-    setProdIcon(p.imageIcon || "🥼")
+    setProdIcon(p.imageIcon || "")
     setProdImages(p.imageUrls && p.imageUrls.length > 0 ? p.imageUrls : (p.imageUrl ? [p.imageUrl] : []))
     setProdColors(p.colors && p.colors.length > 0 ? p.colors : [{ name: "Standard", hex: "#111827" }])
     setProdSizes(p.sizes && p.sizes.length > 0 ? p.sizes : ["S", "M", "L", "XL"])
@@ -257,7 +257,7 @@ export default function AdminMedStoreSupervisor() {
       badge: prodBadge.trim() || null,
       fabric_tech: prodTech.trim() || null,
       description: prodDesc.trim(),
-      image_icon: prodIcon || "🥼",
+      image_icon: prodIcon || "",
       image_url: prodImages[0] || null,
       image_urls: prodImages,
       colors: prodColors,
@@ -323,7 +323,7 @@ export default function AdminMedStoreSupervisor() {
         <div className="flex items-center gap-3">
           <button
             onClick={handleOpenAddModal}
-            className="px-4 py-2.5 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-xs transition-all flex items-center gap-2 shadow-lg shadow-brand/20 active:scale-95"
+            className="px-4 py-2.5 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-xs transition-all flex items-center gap-2 active:scale-95"
           >
             <Plus size={16} /> Add New Item
           </button>
@@ -366,7 +366,7 @@ export default function AdminMedStoreSupervisor() {
               onClick={() => setSelectedCollection(c.id)}
               className={`px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition-all border ${
                 selectedCollection === c.id
-                  ? "bg-brand text-white border-brand shadow-sm shadow-brand/20"
+                  ? "bg-brand text-white border-brand"
                   : "bg-[#141414] text-gray-400 border-[#242424] hover:text-white"
               }`}
             >
@@ -403,7 +403,7 @@ export default function AdminMedStoreSupervisor() {
                     <ProductImage
                       src={prod.imageUrl || prod.imageUrls?.[0]}
                       alt={prod.name}
-                      fallbackIcon={prod.imageIcon || "🥼"}
+                      fallbackIcon={prod.imageIcon || ""}
                       className="w-full h-full object-cover"
                     />
 
@@ -751,7 +751,7 @@ export default function AdminMedStoreSupervisor() {
                 <button
                   type="submit"
                   disabled={saving}
-                  className="px-6 py-2.5 bg-brand hover:bg-red-700 text-white rounded-xl text-xs font-bold transition flex items-center gap-2 shadow-lg shadow-brand/20"
+                  className="px-6 py-2.5 bg-brand hover:bg-red-700 text-white rounded-xl text-xs font-bold transition flex items-center gap-2"
                 >
                   {saving ? <Loader2 size={14} className="animate-spin" /> : <Check size={14} />}
                   <span>{editingProductId ? "Save Changes" : "Publish to MedStore"}</span>

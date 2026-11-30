@@ -69,7 +69,7 @@ export default function NewNotebookPage() {
       <button
         onClick={handleQuickCreate}
         disabled={loading}
-        className="w-full flex items-center justify-center gap-2 py-3.5 bg-brand hover:bg-red-700 text-white font-black rounded-2xl text-sm transition-all shadow-lg shadow-brand/20 disabled:opacity-60"
+        className="w-full flex items-center justify-center gap-2 py-3.5 bg-brand hover:bg-red-700 text-white font-black rounded-2xl text-sm transition-all disabled:opacity-60"
       >
         {loading ? <Loader2 size={16} className="animate-spin" /> : <Plus size={16} />}
         Open blank notebook

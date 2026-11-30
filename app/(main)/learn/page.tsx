@@ -223,7 +223,7 @@ export default function LearnPage() {
 
             <Link
               href="/learn/notebooks/new"
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-brand hover:bg-red-700 text-white rounded-xl text-xs font-bold transition-all shadow-md shadow-brand/20 flex-shrink-0"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-brand hover:bg-red-700 text-white rounded-xl text-xs font-bold transition-all flex-shrink-0"
             >
               <Plus size={13} /> <span className="hidden sm:inline">New Notebook</span><span className="sm:hidden">New</span>
             </Link>
@@ -237,7 +237,7 @@ export default function LearnPage() {
         ) : (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <Link href="/learn/notebooks/new"
-              className="bg-[#111] border border-dashed border-[#333] hover:border-brand p-5 rounded-2xl flex flex-col items-center justify-center gap-3 transition-all group h-44 shadow-sm hover:shadow-brand/5">
+              className="bg-[#111] border border-dashed border-[#333] hover:border-brand p-5 rounded-2xl flex flex-col items-center justify-center gap-3 transition-all group h-44 shadow-sm hover:">
               <div className="w-10 h-10 rounded-full bg-[#1a1a1a] group-hover:bg-brand/20 flex items-center justify-center text-gray-400 group-hover:text-brand transition-colors">
                 <Plus size={20} />
               </div>
@@ -474,7 +474,7 @@ export default function LearnPage() {
 
               <Link
                 href={`/learn/notebooks/${viewingNotebook.id}`}
-                className="inline-flex items-center justify-center gap-1.5 px-4 py-2 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-xs transition-all shadow-md shadow-brand/20 w-full sm:w-auto text-center"
+                className="inline-flex items-center justify-center gap-1.5 px-4 py-2 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-xs transition-all w-full sm:w-auto text-center"
               >
                 <span className="inline-flex items-center gap-1.5"><span>Open Workspace</span><ArrowUpRight size={13} strokeWidth={1.75} /></span>
               </Link>
@@ -492,7 +492,7 @@ export default function LearnPage() {
             </h2>
             <Link
               href="/library"
-              className="inline-flex items-center gap-1.5 px-3 py-1 bg-brand hover:bg-red-700 text-white rounded-xl text-xs font-bold transition-all shadow-md shadow-brand/20"
+              className="inline-flex items-center gap-1.5 px-3 py-1 bg-brand hover:bg-red-700 text-white rounded-xl text-xs font-bold transition-all"
             >
               <FolderOpen size={13} /> Main Library ↗
             </Link>
@@ -541,7 +541,7 @@ export default function LearnPage() {
             <div className="flex items-center justify-center gap-3 pt-2 flex-wrap">
               <Link
                 href="/library"
-                className="inline-flex items-center gap-2 px-4 py-2.5 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-xs transition-all shadow-md shadow-brand/20"
+                className="inline-flex items-center gap-2 px-4 py-2.5 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-xs transition-all"
               >
                 <FolderOpen size={14} /> Open Main Library ↗
               </Link>

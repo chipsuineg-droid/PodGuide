@@ -118,7 +118,7 @@ export function IntegratedAdminDashboard({
   const [wardCode, setWardCode] = useState("")
   const [wardTitle, setWardTitle] = useState("")
   const [wardDesc, setWardDesc] = useState("")
-  const [wardIcon, setWardIcon] = useState("🏥")
+  const [wardIcon, setWardIcon] = useState("")
   const [wardProgram, setWardProgram] = useState("medicine")
   const [wardLevel, setWardLevel] = useState("Year 4")
   const [wardCredits, setWardCredits] = useState(15)
@@ -151,7 +151,7 @@ export function IntegratedAdminDashboard({
   const [merchBadge, setMerchBadge] = useState("")
   const [merchFabricTech, setMerchFabricTech] = useState("")
   const [merchDesc, setMerchDesc] = useState("")
-  const [merchIcon, setMerchIcon] = useState("👕")
+  const [merchIcon, setMerchIcon] = useState("")
   const [merchImages, setMerchImages] = useState<string[]>([])
   const [merchColors, setMerchColors] = useState<ProductColor[]>([
     { name: "Navy Blue", hex: "#1e3a8a" },
@@ -193,7 +193,7 @@ export function IntegratedAdminDashboard({
             fabricTech: p.fabric_tech || undefined,
             imageUrl: p.image_url || undefined,
             imageUrls: Array.isArray(p.image_urls) ? p.image_urls : (p.image_url ? [p.image_url] : []),
-            imageIcon: p.image_icon || "🛍️",
+            imageIcon: p.image_icon || "",
             description: p.description || "",
             colors: Array.isArray(p.colors) ? p.colors : [],
             sizes: Array.isArray(p.sizes) ? p.sizes : ["S", "M", "L", "XL"],
@@ -219,7 +219,7 @@ export function IntegratedAdminDashboard({
     setMerchBadge("")
     setMerchFabricTech("LABx™ 4-Way Stretch")
     setMerchDesc("")
-    setMerchIcon("👕")
+    setMerchIcon("")
     setMerchImages([])
     setMerchColors([
       { name: "Navy Blue", hex: "#1e3a8a" },
@@ -240,7 +240,7 @@ export function IntegratedAdminDashboard({
     setMerchBadge(prod.badge || "")
     setMerchFabricTech(prod.fabricTech || "")
     setMerchDesc(prod.description)
-    setMerchIcon(prod.imageIcon || "🛍️")
+    setMerchIcon(prod.imageIcon || "")
     setMerchImages(prod.imageUrls && prod.imageUrls.length > 0 ? prod.imageUrls : (prod.imageUrl ? [prod.imageUrl] : []))
     setMerchColors(prod.colors && prod.colors.length > 0 ? prod.colors : [{ name: "Standard", hex: "#111827" }])
     setMerchSizes(prod.sizes && prod.sizes.length > 0 ? prod.sizes : ["S", "M", "L", "XL"])
@@ -379,7 +379,7 @@ export function IntegratedAdminDashboard({
       fabric_tech: merchFabricTech.trim() || null,
       image_url: merchImages[0] || null,
       image_urls: merchImages,
-      image_icon: merchIcon || "🛍️",
+      image_icon: merchIcon || "",
       description: merchDesc.trim() || "",
       colors: merchColors,
       sizes: merchSizes,
@@ -763,19 +763,19 @@ export function IntegratedAdminDashboard({
                   onClick: () => { setTab("wards"); setShowWardModal(true) },
                   title: "Add Clinical Ward",
                   sub: "Publish a new hospital rotation to the curriculum engine.",
-                  icon: "🏥"
+                  icon: ""
                 },
                 {
                   onClick: () => { setTab("quizzes"); setShowQuizModal(true) },
                   title: "Add MCQ Question",
                   sub: "Insert a multiple-choice question into the student practice bank.",
-                  icon: "🧠"
+                  icon: ""
                 },
                 {
                   onClick: () => setTab("store"),
                   title: "Manage MedStore",
                   sub: "Add, remove, or configure TANC merchandise and scrub collections.",
-                  icon: "🛍️"
+                  icon: ""
                 },
               ].map(action => (
                 <button
@@ -971,7 +971,7 @@ export function IntegratedAdminDashboard({
               >
                 <div className="space-y-3">
                   <div className="flex items-start justify-between gap-2">
-                    <span className="text-2xl">{mod.icon || "🏥"}</span>
+                    <span className="text-2xl">{mod.icon || ""}</span>
                     <button
                       onClick={() => handleDeleteWard(mod.id, mod.code)}
                       className="p-1.5 rounded-lg text-gray-700 hover:text-brand transition-colors"
@@ -1089,7 +1089,7 @@ export function IntegratedAdminDashboard({
             <div className="flex items-center gap-2 flex-wrap">
               <button
                 onClick={openNewMerchModal}
-                className="px-4 py-2.5 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-xs transition-all flex items-center gap-1.5 shadow-lg shadow-brand/20"
+                className="px-4 py-2.5 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-xs transition-all flex items-center gap-1.5"
               >
                 <Plus size={14} /> Add Merchandise
               </button>
@@ -1131,7 +1131,7 @@ export function IntegratedAdminDashboard({
                   onClick={() => setMerchCollectionFilter(c.id)}
                   className={`px-3 py-1.5 rounded-xl text-[11px] font-bold whitespace-nowrap transition-all border ${
                     merchCollectionFilter === c.id
-                      ? "bg-brand text-white border-brand shadow-sm shadow-brand/20"
+                      ? "bg-brand text-white border-brand"
                       : "bg-[#111] text-gray-400 border-[#222] hover:text-white"
                   }`}
                 >
@@ -1255,7 +1255,7 @@ export function IntegratedAdminDashboard({
           {products.length === 0 && (
             <div className="text-center py-16 bg-[#0a0a0a] border border-[#1a1a1a] rounded-2xl space-y-3">
               <div className="w-12 h-12 rounded-xl bg-[#141414] border border-[#222] flex items-center justify-center mx-auto text-2xl">
-                🛍️
+                
               </div>
               <h3 className="text-sm font-bold text-white">No Merchandise Found</h3>
               <p className="text-xs text-gray-500 max-w-sm mx-auto">
@@ -1286,7 +1286,7 @@ export function IntegratedAdminDashboard({
 
           <div className="bg-[#0a0a0a] border border-[#1a1a1a] rounded-2xl p-8 text-center space-y-4">
             <div className="w-14 h-14 rounded-2xl bg-[#111] border border-[#1f1f1f] flex items-center justify-center mx-auto text-2xl">
-              📁
+              
             </div>
             <div>
               <h3 className="text-sm font-bold text-white">Google Drive Integration Active</h3>
@@ -1689,7 +1689,7 @@ export function IntegratedAdminDashboard({
                     type="button"
                     onClick={() => fileInputRef.current?.click()}
                     disabled={uploadingMerchImage}
-                    className="px-3 py-1.5 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-xs transition-all flex items-center gap-1.5 shadow-md shadow-brand/20 disabled:opacity-50"
+                    className="px-3 py-1.5 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-xs transition-all flex items-center gap-1.5 disabled:opacity-50"
                   >
                     {uploadingMerchImage ? (
                       <Loader2 size={13} className="animate-spin" />
@@ -1725,7 +1725,7 @@ export function IntegratedAdminDashboard({
                       <div
                         key={idx}
                         className={`relative rounded-xl overflow-hidden bg-[#141414] border flex flex-col group ${
-                          idx === 0 ? "border-brand/60 shadow-lg shadow-brand/10" : "border-[#242424]"
+                          idx === 0 ? "border-brand/60" : "border-[#242424]"
                         }`}
                       >
                         <div className="relative aspect-video w-full bg-gradient-to-b from-[#141414] to-[#0a0a0a] overflow-hidden flex items-center justify-center">
@@ -1913,7 +1913,7 @@ export function IntegratedAdminDashboard({
                           onClick={() => handleToggleSize(sz)}
                           className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all border ${
                             active
-                              ? "bg-brand text-white border-brand shadow-sm shadow-brand/20"
+                              ? "bg-brand text-white border-brand"
                               : "bg-[#141414] text-gray-500 border-[#222] hover:text-white"
                           }`}
                         >
@@ -1971,7 +1971,7 @@ export function IntegratedAdminDashboard({
                 <button
                   type="submit"
                   disabled={savingMerch}
-                  className="flex-1 py-3 bg-brand hover:bg-red-700 text-white font-black rounded-xl text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-lg shadow-brand/25 disabled:opacity-50"
+                  className="flex-1 py-3 bg-brand hover:bg-red-700 text-white font-black rounded-xl text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2 disabled:opacity-50"
                 >
                   {savingMerch ? <Loader2 size={14} className="animate-spin" /> : <Check size={14} />}
                   {editingMerchId ? "Save Product Changes" : "Publish to MedStore"}

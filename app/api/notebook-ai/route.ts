@@ -97,7 +97,7 @@ ${textbooks.map(b => `     * ${b}`).join("\n")}
    - Use bold font for critical diagnostic criteria, drug names, and thresholds.
    - Highlight high-yield takeaways in blockquotes (> **Clinical Pearl:** ...).
    - Use numbered lists for management steps or diagnostic sequences.
-   - Conclude comprehensive explanations with a concise "## 📚 Evidence-Based References" section.`
+   - Conclude comprehensive explanations with a concise "## Evidence-Based References" section.`
 
     let taskPrompt = baseSystemPrompt
 
@@ -136,7 +136,7 @@ ${textbooks.map(b => `     * ${b}`).join("\n")}
 ### [Sub-branch 5.2: Maintenance / Long-Term]
 - Guideline-directed treatment
 
-## 📚 Evidence-Based References
+## Evidence-Based References
 - Sources from student notes & standard textbooks: ${textbooks.slice(0, 2).join(", ")}`
     } else if (mode === "flashcards") {
       taskPrompt += `\n\nTASK: Generate 10 high-yield clinical flashcards directly testing the contents of the student's uploaded materials and notebook context. Format EXACTLY:
@@ -162,7 +162,7 @@ A: [Answer]
 **C.** [Option C]
 **D.** [Option D]
 
-✅ **Correct Answer: [Letter]** — [Detailed explanation breaking down why the correct choice is right, why the distractors are incorrect, referencing the uploaded materials and authoritative guidelines]
+**Correct Answer: [Letter]** — [Detailed explanation breaking down why the correct choice is right, why the distractors are incorrect, referencing the uploaded materials and authoritative guidelines]
 
 ---
 **Question 2**
@@ -295,9 +295,9 @@ A: [Answer]
 
     let diagnosticNote = ""
     if (!hasGeminiKey && !hasOpenAIKey) {
-      diagnosticNote = "\n\n> ⚠️ **Configuration Issue:** No AI API key was found in the server environment. Please add `GOOGLE_GENERATIVE_AI_API_KEY` to your Vercel Environment Variables (Settings → Environment Variables) and redeploy."
+      diagnosticNote = "\n\n> **Configuration Issue:** No AI API key was found in the server environment. Please add `GOOGLE_GENERATIVE_AI_API_KEY` to your Vercel Environment Variables (Settings → Environment Variables) and redeploy."
     } else if (hasGeminiKey) {
-      diagnosticNote = "\n\n> ⚠️ **Service Issue:** The Gemini API key is configured but all model requests failed (likely due to high demand or timeout). Please try again in a moment."
+      diagnosticNote = "\n\n> **Service Issue:** The Gemini API key is configured but all model requests failed (likely due to high demand or timeout). Please try again in a moment."
     }
 
     const topicHeading = lastUserMessage.length > 5 && lastUserMessage.length < 60
@@ -306,7 +306,7 @@ A: [Answer]
 
     // Return a helpful response that acknowledges the issue
     return NextResponse.json({
-      text: `## ⚠️ AI Service Temporarily Unavailable
+      text: `## AI Service Temporarily Unavailable
 
 **Your question:** "${lastUserMessage}"
 
@@ -325,7 +325,7 @@ ${diagnosticNote}
 > **Tip:** Try asking your question again — the AI service may recover shortly.
 
 ---
-📚 Referenced textbooks: ${textbooks.slice(0, 3).join(", ")}`
+Referenced textbooks: ${textbooks.slice(0, 3).join(", ")}`
     })
   } catch (error) {
     console.error("notebook-ai error:", error)

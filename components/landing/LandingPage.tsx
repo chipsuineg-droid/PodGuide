@@ -1149,8 +1149,8 @@ export function LandingPage({ isLoggedIn }: LandingPageProps) {
               </div>
             </div>
             <div className="flex items-center gap-2">
-              <span className={`w-2 h-2 rounded-full ${isUserInteracting ? "bg-emerald-400" : "bg-emerald-500 animate-pulse"}`} />
-              <span className={`text-[10px] font-mono px-2 py-0.5 rounded border transition-colors ${isUserInteracting ? "text-emerald-400 bg-emerald-950/40 border-emerald-500/30" : "text-gray-400 bg-[#141414] border-[#222]"}`}>
+              <span className={`w-2 h-2 rounded-full ${isUserInteracting ? "bg-brand" : "bg-brand animate-pulse"}`} />
+              <span className={`text-[10px] font-mono px-2 py-0.5 rounded border transition-colors ${isUserInteracting ? "text-white bg-white/[0.04] border-white/[0.12]" : "text-gray-400 bg-[#141414] border-[#222]"}`}>
                 {isUserInteracting ? "Manual Control" : "Live Tour"}
               </span>
             </div>
@@ -1168,7 +1168,7 @@ export function LandingPage({ isLoggedIn }: LandingPageProps) {
                   onClick={() => handleSelectTab(tabKey)}
                   className={`px-3 py-1.5 rounded-xl text-xs font-semibold capitalize whitespace-nowrap flex items-center gap-1.5 shrink-0 transition-all active:scale-95 ${
                     activeTab === tabKey
-                      ? "bg-red-600 text-white shadow-md shadow-red-600/30"
+                      ? "bg-red-600 text-white"
                       : "bg-[#141414] text-gray-400 hover:text-white border border-[#222]"
                   }`}
                 >
@@ -1193,7 +1193,7 @@ export function LandingPage({ isLoggedIn }: LandingPageProps) {
                     <p className="text-[10px] text-gray-400">Workspace</p>
                   </div>
                 </div>
-                <div className="w-2 h-2 rounded-full bg-emerald-500" />
+                <div className="w-2 h-2 rounded-full bg-brand" />
               </div>
 
               {/* Navigation Items */}

@@ -217,7 +217,7 @@ export default function OnboardingPage() {
             <button
               type="submit"
               disabled={loading || !isValid}
-              className="w-full bg-brand hover:bg-red-700 text-white font-bold py-3.5 rounded-xl transition-all shadow-lg shadow-brand/20 flex items-center justify-center gap-2 disabled:opacity-50 text-sm mt-4"
+              className="w-full bg-brand hover:bg-red-700 text-white font-bold py-3.5 rounded-xl transition-all flex items-center justify-center gap-2 disabled:opacity-50 text-sm mt-4"
             >
               {loading ? <Loader2 className="animate-spin" size={18} /> : "Complete Setup & Enter Dashboard"}
             </button>

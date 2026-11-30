@@ -82,7 +82,7 @@ export async function POST(req: NextRequest) {
             code: code.trim().toUpperCase(),
             title: title.trim(),
             description: description?.trim() || "",
-            icon: icon || "🏥",
+            icon: icon || "",
             credits: credits || 15
           })
           .select()
@@ -218,7 +218,7 @@ export async function POST(req: NextRequest) {
             programme: programme || "All",
             level: level || "All",
             category: category || "General",
-            icon: icon || "📁",
+            icon: icon || "",
             color: color || "brand",
             item_count: Number(item_count) || 0,
             created_by: user.id
@@ -267,7 +267,7 @@ export async function POST(req: NextRequest) {
             fabric_tech: fabric_tech?.trim() || null,
             image_url: image_url || null,
             image_urls: image_urls || (image_url ? [image_url] : []),
-            image_icon: image_icon || "🛍️",
+            image_icon: image_icon || "",
             description: description?.trim() || "",
             colors: colors || [],
             sizes: sizes || ["S", "M", "L", "XL"],

@@ -304,7 +304,7 @@ export default function QuizArenaPage() {
             <div className="flex gap-3 max-w-sm mx-auto pt-2">
               <button
                 onClick={() => startChallenge(activeChallenge)}
-                className="flex-1 bg-brand hover:bg-red-700 text-white font-bold py-3 rounded-xl text-xs transition-all shadow-md shadow-brand/20 flex items-center justify-center gap-2"
+                className="flex-1 bg-brand hover:bg-red-700 text-white font-bold py-3 rounded-xl text-xs transition-all flex items-center justify-center gap-2"
               >
                 <RotateCcw size={14} /> Play Again
               </button>
@@ -397,7 +397,7 @@ export default function QuizArenaPage() {
             {revealed && (
               <button
                 onClick={handleNext}
-                className="w-full bg-brand hover:bg-red-700 text-white font-bold py-3.5 rounded-xl text-xs sm:text-sm transition-all shadow-md shadow-brand/20 flex items-center justify-center gap-2"
+                className="w-full bg-brand hover:bg-red-700 text-white font-bold py-3.5 rounded-xl text-xs sm:text-sm transition-all flex items-center justify-center gap-2"
               >
                 {currentIndex + 1 >= questions.length ? "View Battle Results" : "Next Question"}
                 <ChevronRight size={15} />
@@ -475,7 +475,7 @@ export default function QuizArenaPage() {
                   </div>
                   <button
                     onClick={() => startChallenge(challenge)}
-                    className="bg-brand hover:bg-red-700 text-white font-bold px-5 py-2.5 rounded-xl text-xs transition-all shadow-md shadow-brand/20 flex items-center gap-1.5"
+                    className="bg-brand hover:bg-red-700 text-white font-bold px-5 py-2.5 rounded-xl text-xs transition-all flex items-center gap-1.5"
                   >
                     Enter Battle <ChevronRight size={14} />
                   </button>

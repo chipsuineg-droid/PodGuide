@@ -101,7 +101,7 @@ export function UpgradePlansModal({ variant = "hero" }: { variant?: "hero" | "si
         /* ── HERO UPGRADE BUTTON ── */
         <button
           onClick={() => setOpen(true)}
-          className="flex items-center gap-2 px-3.5 py-2 bg-brand hover:bg-red-700 text-white rounded-xl text-xs font-bold transition-all shadow-md shadow-brand/20 active:scale-95 group"
+          className="flex items-center gap-2 px-3.5 py-2 bg-brand hover:bg-red-700 text-white rounded-xl text-xs font-bold transition-all active:scale-95 group"
         >
           <Sparkles size={14} className="text-white group-hover:rotate-12 transition-transform" />
           <span>Upgrade</span>
@@ -158,7 +158,7 @@ export function UpgradePlansModal({ variant = "hero" }: { variant?: "hero" | "si
                     key={plan.id}
                     className={`rounded-2xl p-5 flex flex-col justify-between transition-all relative ${
                       isPro
-                        ? "bg-[#0e0e0e] border-2 border-brand shadow-lg shadow-brand/10"
+                        ? "bg-[#0e0e0e] border-2 border-brand"
                         : "bg-[#0c0c0c] border border-[#1a1a1a] hover:border-[#2b2b2b]"
                     }`}
                   >

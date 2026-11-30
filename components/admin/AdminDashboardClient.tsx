@@ -41,7 +41,7 @@ export function AdminDashboardClient({
 
           <button
             onClick={() => setViewMode("admin")}
-            className="px-4 py-2 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-xs transition-all flex items-center gap-1.5 shadow-lg shadow-brand/20 flex-shrink-0"
+            className="px-4 py-2 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-xs transition-all flex items-center gap-1.5 flex-shrink-0"
           >
             <ArrowLeft size={13} /> Return to Admin Dashboard
           </button>

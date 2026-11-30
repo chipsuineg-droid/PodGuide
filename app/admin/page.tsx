@@ -163,7 +163,7 @@ export default function AdminOverview() {
           <div className="flex items-center gap-3 pt-2">
             <Link
               href="/admin/store"
-              className="px-4 py-2.5 bg-brand hover:bg-red-700 text-white rounded-xl text-xs font-bold transition flex items-center gap-1.5 shadow-md shadow-brand/20"
+              className="px-4 py-2.5 bg-brand hover:bg-red-700 text-white rounded-xl text-xs font-bold transition flex items-center gap-1.5"
             >
               <span>Open MedStore Supervisor</span>
               <ArrowRight size={13} />

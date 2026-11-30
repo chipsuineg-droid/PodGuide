@@ -136,12 +136,12 @@ export const mockPosts = [
 ]
 
 export const mockGroups = [
-  { id: "g1", name: "MBChB Part V 2026", members: 142, type: "programme", icon: "🎓", description: "Official group for all Part V MBChB students." },
-  { id: "g2", name: "Pharmacology", members: 318, type: "subject", icon: "💊", description: "Discussion, questions and resources for Pharmacology across all parts." },
-  { id: "g3", name: "Medical AI", members: 87, type: "interest", icon: "⚡", description: "Exploring AI tools for medical students." },
-  { id: "g4", name: "Finals 2027", members: 230, type: "study", icon: "📚", description: "Study group for students preparing for finals in 2027." },
-  { id: "g5", name: "Cardiology Interest Group", members: 55, type: "interest", icon: "❤️", description: "For students passionate about cardiology and cardiac surgery." },
-  { id: "g6", name: "Research Circle", members: 41, type: "research", icon: "🔬", description: "Student research network — sharing papers, methods and opportunities." },
+  { id: "g1", name: "MBChB Part V 2026", members: 142, type: "programme", icon: "", description: "Official group for all Part V MBChB students." },
+  { id: "g2", name: "Pharmacology", members: 318, type: "subject", icon: "", description: "Discussion, questions and resources for Pharmacology across all parts." },
+  { id: "g3", name: "Medical AI", members: 87, type: "interest", icon: "", description: "Exploring AI tools for medical students." },
+  { id: "g4", name: "Finals 2027", members: 230, type: "study", icon: "", description: "Study group for students preparing for finals in 2027." },
+  { id: "g5", name: "Cardiology Interest Group", members: 55, type: "interest", icon: "", description: "For students passionate about cardiology and cardiac surgery." },
+  { id: "g6", name: "Research Circle", members: 41, type: "research", icon: "", description: "Student research network — sharing papers, methods and opportunities." },
 ]
 
 export const mockMentors = [

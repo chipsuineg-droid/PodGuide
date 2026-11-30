@@ -463,7 +463,7 @@ export default function OSCEPractisePage() {
         {/* Start Station Action Button */}
         <button
           onClick={handleStartStation}
-          className="w-full bg-brand hover:bg-red-700 text-white font-bold py-4 rounded-xl text-sm transition-all shadow-xl shadow-brand/25 flex items-center justify-center gap-2"
+          className="w-full bg-brand hover:bg-red-700 text-white font-bold py-4 rounded-xl text-sm transition-all flex items-center justify-center gap-2"
         >
           <Play size={15} fill="currentColor" /> Begin OSCE Station
         </button>
@@ -510,10 +510,10 @@ export default function OSCEPractisePage() {
         <div className="bg-[#0e0e0e] border border-[#1f1f1f] rounded-2xl p-6 sm:p-8 space-y-6 shadow-2xl">
           {/* Status Pills */}
           <div className="flex items-center justify-between text-[11px] font-bold uppercase tracking-wider">
-            <span className="flex items-center gap-2 text-emerald-400 bg-emerald-950/40 border border-emerald-800/50 px-2.5 py-1 rounded-full">
+            <span className="flex items-center gap-2 text-white bg-emerald-950/40 border border-emerald-800/50 px-2.5 py-1 rounded-full">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" /> LIVE SESSION
             </span>
-            <span className="text-purple-400 bg-purple-950/40 border border-purple-800/50 px-2.5 py-1 rounded-full">
+            <span className="text-zinc-300 bg-purple-950/40 border border-purple-800/50 px-2.5 py-1 rounded-full">
               CONSULTATION ROOM
             </span>
           </div>
@@ -580,7 +580,7 @@ export default function OSCEPractisePage() {
             <span className="font-bold text-sm tracking-wide flex items-center gap-2">
               <Play size={14} fill="currentColor" /> Begin Assessment Questions
             </span>
-            <span className="text-[11px] text-emerald-300 font-normal">
+            <span className="text-[11px] text-zinc-200 font-normal">
               {activeCase.questions.length} examiner questions incl. consultant-level viva
             </span>
           </button>
@@ -912,7 +912,7 @@ export default function OSCEPractisePage() {
 
             <button
               onClick={() => setView("results")}
-              className="w-full bg-brand hover:bg-red-700 text-white font-bold py-3.5 rounded-xl text-xs sm:text-sm transition-all shadow-md shadow-brand/20"
+              className="w-full bg-brand hover:bg-red-700 text-white font-bold py-3.5 rounded-xl text-xs sm:text-sm transition-all"
             >
               Finish Examination & View Grade
             </button>
@@ -1004,7 +1004,7 @@ export default function OSCEPractisePage() {
 
                       {isRevealed && (
                         <div className="px-4 pb-3.5 pt-1 border-t border-[#1a1a1a] space-y-1 animate-in fade-in duration-150">
-                          <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-400">
+                          <span className="text-[10px] font-bold uppercase tracking-wider text-white">
                             Patient Response:
                           </span>
                           <p className="text-xs text-gray-300 leading-relaxed italic">
@@ -1020,7 +1020,7 @@ export default function OSCEPractisePage() {
 
             <button
               onClick={() => setView("results")}
-              className="w-full bg-brand hover:bg-red-700 text-white font-bold py-3.5 rounded-xl text-xs sm:text-sm transition-all shadow-md shadow-brand/20"
+              className="w-full bg-brand hover:bg-red-700 text-white font-bold py-3.5 rounded-xl text-xs sm:text-sm transition-all"
             >
               Complete History & View Grade
             </button>
@@ -1063,7 +1063,7 @@ export default function OSCEPractisePage() {
             </div>
             <div className="bg-[#141414] border border-[#222] rounded-xl p-3.5">
               <span className="text-[10px] text-gray-500 uppercase font-bold block">Outcome</span>
-              <span className={`text-xs font-bold block mt-1.5 ${passed ? "text-emerald-400" : "text-brand"}`}>
+              <span className={`text-xs font-bold block mt-1.5 ${passed ? "text-white" : "text-brand"}`}>
                 {percentage >= 80 ? "Distinction" : percentage >= 70 ? "Merit" : passed ? "Pass" : "Review"}
               </span>
             </div>
@@ -1075,7 +1075,7 @@ export default function OSCEPractisePage() {
                 if (stationType === "vignette") setView("briefing")
                 else setView("active")
               }}
-              className="flex-1 bg-brand hover:bg-red-700 text-white font-bold py-3 rounded-xl text-xs transition-all shadow-md shadow-brand/20 flex items-center justify-center gap-1.5"
+              className="flex-1 bg-brand hover:bg-red-700 text-white font-bold py-3 rounded-xl text-xs transition-all flex items-center justify-center gap-1.5"
             >
               <RotateCcw size={13} /> Retry Station
             </button>

@@ -153,7 +153,7 @@ async function performDriveSync(rootFolderInput: string, apiKey: string, authTok
           folder_id: df.id,
           programme: df.programme || "All",
           item_count: df.itemCount,
-          icon: "📁",
+          icon: "",
           color: "brand",
         }
       })

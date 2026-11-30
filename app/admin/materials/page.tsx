@@ -72,7 +72,7 @@ export default function AdminMaterials() {
     programme: "Medicine (MBChB / MBBS)",
     level: "All",
     category: "General",
-    icon: "📁",
+    icon: "",
     item_count: 10
   })
   const [showFolderModal, setShowFolderModal] = useState(false)
@@ -305,7 +305,7 @@ export default function AdminMaterials() {
           programme: "Medicine (MBChB / MBBS)",
           level: "All",
           category: "General",
-          icon: "📁",
+          icon: "",
           item_count: 10
         })
         await fetchFolders()
@@ -392,7 +392,7 @@ export default function AdminMaterials() {
           onClick={() => setActiveTab("materials")}
           className={`px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-2 ${
             activeTab === "materials"
-              ? "bg-brand text-white shadow-md shadow-brand/20"
+              ? "bg-brand text-white"
               : "bg-[#141414] text-gray-400 hover:text-white border border-[#222]"
           }`}
         >
@@ -403,7 +403,7 @@ export default function AdminMaterials() {
           onClick={() => setActiveTab("folders")}
           className={`px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-2 ${
             activeTab === "folders"
-              ? "bg-brand text-white shadow-md shadow-brand/20"
+              ? "bg-brand text-white"
               : "bg-[#141414] text-gray-400 hover:text-white border border-[#222]"
           }`}
         >
@@ -414,7 +414,7 @@ export default function AdminMaterials() {
           onClick={() => setActiveTab("upload")}
           className={`px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-2 ${
             activeTab === "upload"
-              ? "bg-brand text-white shadow-md shadow-brand/20"
+              ? "bg-brand text-white"
               : "bg-[#141414] text-gray-400 hover:text-white border border-[#222]"
           }`}
         >
@@ -542,7 +542,7 @@ export default function AdminMaterials() {
             </div>
             <button
               onClick={() => setShowFolderModal(true)}
-              className="px-4 py-2 bg-brand hover:bg-red-700 text-white rounded-xl text-xs font-bold transition flex items-center gap-1.5 shadow-md shadow-brand/20"
+              className="px-4 py-2 bg-brand hover:bg-red-700 text-white rounded-xl text-xs font-bold transition flex items-center gap-1.5"
             >
               <Plus size={14} /> Add Drive Shelf
             </button>
@@ -569,7 +569,7 @@ export default function AdminMaterials() {
                   <div>
                     <div className="flex items-start justify-between gap-3 mb-2">
                       <div className="flex items-center gap-2.5">
-                        <span className="text-2xl">{f.icon || "📁"}</span>
+                        <span className="text-2xl">{f.icon || ""}</span>
                         <div>
                           <h3 className="text-sm font-bold text-white group-hover:text-brand transition-colors line-clamp-1">
                             {f.title}
@@ -732,7 +732,7 @@ export default function AdminMaterials() {
               <button
                 type="submit"
                 disabled={matLoading || !matFile}
-                className="bg-brand text-white px-6 py-2.5 rounded-xl text-xs font-bold flex items-center gap-2 hover:bg-red-700 transition disabled:opacity-50 shadow-md shadow-brand/20"
+                className="bg-brand text-white px-6 py-2.5 rounded-xl text-xs font-bold flex items-center gap-2 hover:bg-red-700 transition disabled:opacity-50"
               >
                 {matLoading ? <Loader2 size={14} className="animate-spin" /> : <Upload size={14} />}
                 <span>Upload & Publish to Library</span>
@@ -838,7 +838,7 @@ export default function AdminMaterials() {
                 <button
                   type="submit"
                   disabled={savingEdit}
-                  className="px-5 py-2 bg-brand hover:bg-red-700 text-white rounded-xl text-xs font-bold transition flex items-center gap-1.5 shadow-md shadow-brand/20"
+                  className="px-5 py-2 bg-brand hover:bg-red-700 text-white rounded-xl text-xs font-bold transition flex items-center gap-1.5"
                 >
                   {savingEdit ? <Loader2 size={13} className="animate-spin" /> : <Check size={13} />}
                   <span>Save Updates</span>
@@ -943,7 +943,7 @@ export default function AdminMaterials() {
                 <button
                   type="submit"
                   disabled={savingFolder}
-                  className="px-5 py-2 bg-brand hover:bg-red-700 text-white rounded-xl text-xs font-bold transition flex items-center gap-1.5 shadow-md shadow-brand/20"
+                  className="px-5 py-2 bg-brand hover:bg-red-700 text-white rounded-xl text-xs font-bold transition flex items-center gap-1.5"
                 >
                   {savingFolder ? <Loader2 size={13} className="animate-spin" /> : <Plus size={13} />}
                   <span>Publish Drive Shelf</span>
