@@ -297,27 +297,27 @@ function formatBytes(bytesStr?: string): string {
 function getFileTypeBadge(name: string, mimeType?: string): { label: string; color: string } {
   const ext = name.split(".").pop()?.toUpperCase() || ""
   if (ext === "PDF" || mimeType?.includes("pdf")) {
-    return { label: "PDF", color: "bg-red-500/10 text-red-400 border-red-500/25" }
+    return { label: "PDF", color: "bg-brand/10 text-brand border-brand/25" }
   }
   if (["DOC", "DOCX"].includes(ext) || mimeType?.includes("word") || mimeType?.includes("wordprocessingml")) {
-    return { label: "DOCX", color: "bg-blue-500/10 text-blue-400 border-blue-500/25" }
+    return { label: "DOCX", color: "bg-white/[0.05] text-zinc-300 border-white/[0.1]" }
   }
   if (["PPT", "PPTX"].includes(ext) || mimeType?.includes("presentation") || mimeType?.includes("powerpoint")) {
-    return { label: "PPTX", color: "bg-orange-500/10 text-orange-400 border-orange-500/25" }
+    return { label: "PPTX", color: "bg-white/[0.05] text-zinc-300 border-white/[0.1]" }
   }
   if (["MP4", "MOV", "WEBM", "MKV"].includes(ext) || mimeType?.startsWith("video/")) {
-    return { label: "MP4", color: "bg-red-500/20 text-red-400 border-red-500/35" }
+    return { label: "MP4", color: "bg-brand/15 text-brand border-brand/30" }
   }
   if (["MP3", "M4A", "WAV", "OGG"].includes(ext) || mimeType?.startsWith("audio/")) {
-    return { label: "AUDIO", color: "bg-purple-500/10 text-purple-400 border-purple-500/25" }
+    return { label: "AUDIO", color: "bg-white/[0.05] text-zinc-300 border-white/[0.1]" }
   }
   if (["XLS", "XLSX", "CSV"].includes(ext)) {
-    return { label: "SHEET", color: "bg-emerald-500/10 text-emerald-400 border-emerald-500/25" }
+    return { label: "SHEET", color: "bg-white/[0.05] text-zinc-300 border-white/[0.1]" }
   }
   if (["ZIP", "RAR", "7Z"].includes(ext)) {
-    return { label: "ARCHIVE", color: "bg-amber-500/10 text-amber-400 border-amber-500/25" }
+    return { label: "ARCHIVE", color: "bg-white/[0.05] text-zinc-300 border-white/[0.1]" }
   }
-  return { label: ext || "FILE", color: "bg-[#181818] text-gray-400 border-[#262626]" }
+  return { label: ext || "FILE", color: "bg-white/[0.04] text-zinc-400 border-white/[0.08]" }
 }
 
 export function matchEnrolledToLibrarySubject(enrolledSlugs: string[], subj: SubjectDef): boolean {
@@ -802,8 +802,8 @@ function LibraryContent() {
               <h1 className="text-xs font-black uppercase tracking-widest text-gray-400">
                 PODGUIDE DIGITAL LIBRARY
               </h1>
-              <p className="text-xs text-gray-500 mt-0.5">
-                Academic directory system: expand a category to view subjects and curated learning materials
+              <p className="text-xs text-zinc-500 mt-0.5">
+                Expand a discipline to browse textbooks, notes, slides, and past papers
               </p>
             </div>
             <div className="flex items-center gap-3">
@@ -833,21 +833,21 @@ function LibraryContent() {
 
               {/* ── My Enrolled Subject Shelves (pinned at top when enrolled) ── */}
               {enrolledSubjects.length > 0 && (
-                <div className="bg-gradient-to-r from-[#100e0e] via-[#0f0d0d] to-[#0e0e0e] border border-red-950/50 rounded-2xl p-4 sm:p-5 space-y-3.5 shadow-lg">
+                <div className="bg-[#0C0C0D] border border-white/[0.08] rounded-2xl p-5 space-y-4">
                   <div className="flex items-center justify-between gap-3">
-                    <div className="flex items-center gap-2.5">
-                      <div className="w-8 h-8 rounded-xl bg-red-600/10 border border-red-600/20 flex items-center justify-center text-red-500 flex-shrink-0">
-                        <GraduationCap size={16} />
+                    <div className="flex items-center gap-3">
+                      <div className="w-9 h-9 rounded-xl bg-brand/10 border border-brand/25 flex items-center justify-center text-brand flex-shrink-0">
+                        <GraduationCap size={17} strokeWidth={1.75} />
                       </div>
                       <div>
-                        <h2 className="text-xs sm:text-sm font-bold text-white flex items-center gap-2">
-                          My Enrolled Subject Shelves
-                          <span className="text-[10px] font-bold text-red-400 bg-red-600/10 border border-red-600/20 px-2 py-0.5 rounded-full">
-                            {enrolledSubjects.length} active
+                        <h2 className="text-sm font-display font-semibold text-white flex items-center gap-2">
+                          <span>Enrolled Shelves</span>
+                          <span className="text-xs font-medium text-brand bg-brand/10 border border-brand/25 px-2 py-0.5 rounded-full tabular-nums">
+                            {enrolledSubjects.length}
                           </span>
                         </h2>
-                        <p className="text-[11px] text-gray-500 mt-0.5">
-                          Quick access to textbooks, notes, slides and past papers for your enrolled courses
+                        <p className="text-xs text-zinc-500 mt-0.5">
+                          Textbooks, notes, slides, and past papers for your current courses
                         </p>
                       </div>
                     </div>
@@ -866,34 +866,30 @@ function LibraryContent() {
                         <div
                           key={`enrolled-shelf-${subj.id}`}
                           onClick={() => navigateToSubject(cat, subj)}
-                          className="p-3 sm:p-3.5 bg-[#131212] hover:bg-[#1a1818] border border-[#221c1c] hover:border-red-600/50 rounded-xl flex items-center justify-between gap-3 cursor-pointer group transition-all shadow-sm"
+                          className="p-3.5 bg-[#141416] hover:bg-[#1C1C1F] border border-white/[0.06] hover:border-white/[0.18] rounded-xl flex items-center justify-between gap-3 cursor-pointer group transition-all"
                         >
-                          <div className="flex items-center gap-2.5 min-w-0">
-                            <div className="w-9 h-9 rounded-lg bg-[#1b1515] border border-[#2e2222] flex items-center justify-center text-red-500 flex-shrink-0 group-hover:scale-105 transition-transform group-hover:border-red-600/40">
-                              <SubjIcon size={16} />
+                          <div className="flex items-center gap-3 min-w-0">
+                            <div className="w-9 h-9 rounded-lg bg-white/[0.04] border border-white/[0.08] flex items-center justify-center text-brand flex-shrink-0">
+                              <SubjIcon size={16} strokeWidth={1.75} />
                             </div>
                             <div className="min-w-0">
-                              <p className="text-xs font-bold text-white truncate group-hover:text-red-400 transition-colors">
+                              <p className="text-xs font-semibold text-white truncate">
                                 {subj.name}
                               </p>
                               <div className="flex items-center gap-1.5 mt-0.5 flex-wrap">
-                                <span className="text-[10px] text-gray-500 truncate">
+                                <span className="text-xs text-zinc-500">
                                   {cat.shortCode}
                                 </span>
-                                {totalFiles > 0 ? (
-                                  <span className="text-[10px] font-semibold text-gray-300 bg-[#1f1f1f] border border-[#2a2a2a] px-1.5 py-0.2 rounded">
-                                    {totalFiles} files
-                                  </span>
-                                ) : (
-                                  <span className="text-[10px] text-gray-600">No files yet</span>
-                                )}
+                                <span className="text-xs text-zinc-400 tabular-nums">
+                                  · {totalFiles > 0 ? `${totalFiles} files` : "Empty"}
+                                </span>
                                 {resourceTypes.includes("videos") && (
-                                  <span className="text-[9px] text-red-400 font-bold">▶ VIDEO</span>
+                                  <span className="text-xs text-brand font-medium">· Video</span>
                                 )}
                               </div>
                             </div>
                           </div>
-                          <ChevronRight size={14} className="text-gray-600 group-hover:text-red-400 transition-transform group-hover:translate-x-0.5 flex-shrink-0" />
+                          <ChevronRight size={14} className="text-zinc-600 group-hover:text-white transition-colors flex-shrink-0" />
                         </div>
                       )
                     })}

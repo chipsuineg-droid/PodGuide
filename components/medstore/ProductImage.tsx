@@ -1,5 +1,6 @@
 "use client"
 import { useState } from "react"
+import { ShoppingBag } from "lucide-react"
 
 interface ProductImageProps {
   src?: string
@@ -28,7 +29,7 @@ export function ProductImage({
           {/* Skeleton placeholder while image loads */}
           {!isLoaded && (
             <div className="absolute inset-0 bg-[#161616] animate-pulse flex items-center justify-center">
-              <span className="text-3xl opacity-20 select-none">{fallbackIcon}</span>
+              <ShoppingBag size={24} strokeWidth={1.5} className="text-zinc-700" />
             </div>
           )}
 
@@ -45,8 +46,8 @@ export function ProductImage({
         </>
       ) : (
         <div className="flex flex-col items-center justify-center gap-1.5 p-4 text-center select-none">
-          <div className="w-16 h-16 rounded-2xl bg-white/[0.03] border border-white/5 flex items-center justify-center text-4xl shadow-inner group-hover:scale-110 group-hover:border-brand/30 transition-all duration-300">
-            {fallbackIcon}
+          <div className="w-14 h-14 rounded-2xl bg-white/[0.03] border border-white/[0.08] flex items-center justify-center text-zinc-500 group-hover:border-brand/30 group-hover:text-brand transition-colors">
+            <ShoppingBag size={22} strokeWidth={1.5} />
           </div>
           <span className="text-[10px] uppercase font-bold tracking-wider text-gray-500 group-hover:text-gray-400 transition-colors line-clamp-1 max-w-[120px]">
             {alt}

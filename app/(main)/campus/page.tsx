@@ -3,7 +3,8 @@ import { useEffect, useState, useRef } from "react"
 import { createClient } from "@/lib/supabase/client"
 import {
   Heart, MessageSquare, Send, Users, CheckCircle,
-  Loader2, Globe, Lock, ChevronDown, ChevronUp, X
+  Loader2, Globe, Lock, ChevronDown, ChevronUp, X,
+  Megaphone, HelpCircle, Paperclip, Check
 } from "lucide-react"
 import { toast } from "sonner"
 import Link from "next/link"
@@ -19,9 +20,9 @@ type Group = { id: string; name: string; description: string; icon: string; memb
 
 const POST_TYPES: Record<string, { label: string; color: string }> = {
   post: { label: "Post", color: "" },
-  resource_share: { label: "Resource", color: "text-green-400" },
-  question: { label: "Question", color: "text-blue-400" },
-  achievement: { label: "Achievement", color: "text-yellow-400" },
+  resource_share: { label: "Resource", color: "text-zinc-300" },
+  question: { label: "Question", color: "text-brand" },
+  achievement: { label: "Achievement", color: "text-white" },
 }
 
 function timeAgo(d: string) {
@@ -178,17 +179,17 @@ export default function CampusPage() {
 
   return (
     <div className="max-w-5xl mx-auto space-y-5 pb-12">
-      <div>
-        <h1 className="text-3xl font-display font-bold text-white">Campus</h1>
-        <p className="text-gray-400 mt-1 text-sm">Connect with students across your faculty and beyond.</p>
-      </div>
+      <header className="space-y-1.5 pt-2">
+        <h1 className="text-3xl sm:text-4xl font-display font-semibold tracking-tight text-white">Campus</h1>
+        <p className="text-sm text-zinc-400">Connect with students across your faculty and study groups.</p>
+      </header>
 
       {/* Tabs */}
       <div className="flex border-b border-[#1f1f1f]">
         {(["feed", "groups"] as const).map(t => (
           <button key={t} onClick={() => setTab(t)}
-            className={`px-5 py-3 text-sm font-semibold capitalize transition-colors border-b-2 -mb-px ${tab === t ? "border-brand text-white" : "border-transparent text-gray-500 hover:text-white"}`}>
-            {t === "feed" ? "📢 Feed" : "👥 Groups"}
+            className={`flex items-center gap-2 px-5 py-3 text-sm font-semibold capitalize transition-colors border-b-2 -mb-px ${tab === t ? "border-brand text-white" : "border-transparent text-zinc-500 hover:text-white"}`}>
+            {t === "feed" ? <><Megaphone size={14} strokeWidth={1.75} /><span>Feed</span></> : <><Users size={14} strokeWidth={1.75} /><span>Groups</span></>}
           </button>
         ))}
       </div>
@@ -211,13 +212,14 @@ export default function CampusPage() {
               <div className="flex items-center justify-between pt-2 border-t border-[#1a1a1a]">
                 <div className="flex gap-1">
                   {[
-                    { val: "post", label: "Post" },
-                    { val: "question", label: "❓ Question" },
-                    { val: "resource_share", label: "📎 Resource" },
+                    { val: "post", label: "Post", Icon: MessageSquare },
+                    { val: "question", label: "Question", Icon: HelpCircle },
+                    { val: "resource_share", label: "Resource", Icon: Paperclip },
                   ].map(t => (
                     <button key={t.val} onClick={() => setPostType(t.val)}
-                      className={`text-[10px] font-bold px-2.5 py-1 rounded-full border transition-colors ${postType === t.val ? "bg-brand text-white border-brand" : "text-gray-500 border-[#333] hover:text-white"}`}>
-                      {t.label}
+                      className={`inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1 rounded-full border transition-colors ${postType === t.val ? "bg-brand text-white border-brand" : "text-zinc-400 border-white/[0.08] hover:text-white"}`}>
+                      <t.Icon size={12} strokeWidth={1.75} />
+                      <span>{t.label}</span>
                     </button>
                   ))}
                 </div>
@@ -232,10 +234,12 @@ export default function CampusPage() {
             {loading ? (
               <div className="flex justify-center py-12"><Loader2 size={24} className="animate-spin text-brand" /></div>
             ) : posts.length === 0 ? (
-              <div className="text-center py-16 space-y-3">
-                <p className="text-5xl">📢</p>
-                <p className="text-white font-bold">No posts yet</p>
-                <p className="text-gray-500 text-sm">Be the first to post something!</p>
+              <div className="text-center py-16 space-y-3 bg-[#0C0C0D] border border-white/[0.08] rounded-2xl">
+                <div className="w-11 h-11 rounded-xl bg-white/[0.04] border border-white/[0.08] flex items-center justify-center text-zinc-400 mx-auto">
+                  <Megaphone size={20} strokeWidth={1.75} />
+                </div>
+                <p className="text-white font-display font-semibold">No posts yet</p>
+                <p className="text-zinc-500 text-sm">Start a discussion or share a study note with your cohort.</p>
               </div>
             ) : (
               posts.map(post => (
@@ -316,12 +320,12 @@ export default function CampusPage() {
           {/* Sidebar */}
           <div className="space-y-4">
             <div className="bg-[#111] border border-[#1f1f1f] rounded-xl p-4">
-              <h2 className="font-bold text-white text-sm mb-3">📌 Groups to Join</h2>
+              <h2 className="font-display font-semibold text-white text-sm mb-3">Study Groups</h2>
               <div className="space-y-3">
                 {groups.slice(0, 5).map(g => (
                   <div key={g.id} className="flex items-center justify-between gap-2">
                     <div className="flex items-center gap-2 min-w-0">
-                      <span className="text-xl flex-shrink-0">{g.icon}</span>
+                      <div className="w-8 h-8 rounded-lg bg-white/[0.04] border border-white/[0.08] flex items-center justify-center text-zinc-300 flex-shrink-0"><Users size={14} strokeWidth={1.75} /></div>
                       <div className="min-w-0">
                         <p className="text-xs font-semibold text-white truncate">{g.name}</p>
                         <p className="text-[10px] text-gray-600">{g.member_count} members</p>
@@ -329,7 +333,7 @@ export default function CampusPage() {
                     </div>
                     <button onClick={() => handleJoinGroup(g.id, !!g.joined)}
                       className={`text-[10px] font-bold px-2.5 py-1.5 rounded-lg transition-colors flex-shrink-0 ${g.joined ? "bg-brand/10 text-brand border border-brand/20" : "bg-white text-black hover:bg-gray-200"}`}>
-                      {g.joined ? "✓" : "Join"}
+                      {g.joined ? <Check size={12} strokeWidth={2.25} /> : "Join"}
                     </button>
                   </div>
                 ))}
@@ -363,7 +367,7 @@ export default function CampusPage() {
                 <div key={g.id} className="bg-[#111] border border-[#1f1f1f] hover:border-[#333] rounded-xl p-5 transition-all">
                   <div className="flex items-start justify-between gap-4">
                     <div className="flex items-start gap-3">
-                      <span className="text-3xl">{g.icon}</span>
+                      <div className="w-10 h-10 rounded-xl bg-white/[0.04] border border-white/[0.08] flex items-center justify-center text-brand flex-shrink-0"><Users size={18} strokeWidth={1.75} /></div>
                       <div>
                         <div className="flex items-center gap-2">
                           <h3 className="font-bold text-white text-sm">{g.name}</h3>
@@ -377,7 +381,7 @@ export default function CampusPage() {
                     </div>
                     <button onClick={() => handleJoinGroup(g.id, !!g.joined)}
                       className={`text-xs font-bold px-4 py-2 rounded-lg transition-colors flex-shrink-0 mt-1 ${g.joined ? "bg-brand/10 text-brand border border-brand/20 hover:bg-brand/20" : "bg-white text-black hover:bg-gray-200"}`}>
-                      {g.joined ? "Joined ✓" : "Join"}
+                      <span className="inline-flex items-center gap-1">{g.joined ? <><Check size={12} strokeWidth={2.25} /><span>Joined</span></> : "Join"}</span>
                     </button>
                   </div>
                 </div>

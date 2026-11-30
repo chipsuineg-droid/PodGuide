@@ -117,10 +117,10 @@ export default function GrowPage() {
 
   return (
     <div className="max-w-6xl mx-auto space-y-10 pb-12">
-      <div>
-        <h1 className="text-3xl font-display font-bold text-white">Grow</h1>
-        <p className="text-gray-400 mt-1 text-sm">Track your progress and discover opportunities.</p>
-      </div>
+      <header className="space-y-1.5 pt-2">
+        <h1 className="text-3xl sm:text-4xl font-display font-semibold tracking-tight text-white">Grow</h1>
+        <p className="text-sm text-zinc-400">Track your study progress and explore fellowships, grants, and courses.</p>
+      </header>
 
       {/* Progress Stats */}
       <div>
@@ -135,10 +135,12 @@ export default function GrowPage() {
               { label: "Accuracy", value: `${accuracy}%`, icon: Target, color: "text-gray-400" },
               { label: "Sessions Completed", value: stats.sessions, icon: BookOpen, color: "text-gray-400" },
             ].map(s => (
-              <div key={s.label} className="bg-[#111] border border-[#1f1f1f] rounded-xl p-4">
-                <s.icon size={16} className={`${s.color} mb-2`} />
-                <p className="text-2xl font-bold text-white">{s.value}</p>
-                <p className="text-xs text-gray-500 mt-0.5">{s.label}</p>
+              <div key={s.label} className="bg-[#0C0C0D] border border-white/[0.08] rounded-2xl p-5 space-y-3">
+                <s.icon size={16} strokeWidth={1.75} className={s.color === "text-brand" ? "text-brand" : "text-zinc-500"} />
+                <div>
+                  <p className="text-2xl sm:text-3xl font-display font-semibold text-white tabular-nums tracking-tight">{s.value}</p>
+                  <p className="text-xs text-zinc-500 mt-1">{s.label}</p>
+                </div>
               </div>
             ))}
           </div>
@@ -160,12 +162,12 @@ export default function GrowPage() {
             { name: "Top Performer", Icon: CheckCircle, earned: accuracy >= 80 && stats.totalQ >= 20, desc: "80% accuracy over 20 questions" },
           ].map(a => (
             <div key={a.name}
-              className={`rounded-xl p-4 text-center border transition-all ${a.earned ? "bg-[#111] border-brand/20" : "bg-[#0a0a0a] border-[#1a1a1a] opacity-40"}`}>
-              <div className={`w-10 h-10 mx-auto mb-3 rounded-xl border flex items-center justify-center ${a.earned ? "border-brand/30 bg-brand/10 text-brand" : "border-[#222] bg-[#0f0f0f] text-gray-600"}`}>
-                <a.Icon size={18} />
+              className={`rounded-2xl p-4 text-center border transition-all ${a.earned ? "bg-[#0C0C0D] border-brand/30" : "bg-[#080809] border-white/[0.05] opacity-45"}`}>
+              <div className={`w-10 h-10 mx-auto mb-3 rounded-xl border flex items-center justify-center ${a.earned ? "border-brand/30 bg-brand/10 text-brand" : "border-white/[0.08] bg-white/[0.03] text-zinc-600"}`}>
+                <a.Icon size={17} strokeWidth={1.75} />
               </div>
-              <p className={`text-xs font-bold ${a.earned ? "text-white" : "text-gray-600"}`}>{a.name}</p>
-              <p className="text-[10px] text-gray-600 mt-0.5">{a.desc}</p>
+              <p className={`text-xs font-semibold ${a.earned ? "text-white" : "text-zinc-500"}`}>{a.name}</p>
+              <p className="text-xs text-zinc-500 mt-0.5 leading-snug">{a.desc}</p>
               {a.earned && <CheckCircle size={12} className="text-brand mx-auto mt-2" />}
             </div>
           ))}
@@ -190,25 +192,25 @@ export default function GrowPage() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {filtered.map(opp => (
-            <div key={opp.title} className="bg-[#111] border border-[#1f1f1f] hover:border-[#333] rounded-xl p-5 flex flex-col transition-all">
+            <div key={opp.title} className="bg-[#0C0C0D] border border-white/[0.08] hover:border-white/[0.18] rounded-2xl p-5 flex flex-col transition-all">
               <div className="flex items-start justify-between mb-3 gap-2">
-                <span className={`text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded border ${typeColors[opp.type] || "bg-gray-500/10 text-gray-400 border-gray-500/20"}`}>
+                <span className={`text-xs uppercase tracking-wider font-semibold px-2.5 py-0.5 rounded-full border ${typeColors[opp.type] || "bg-white/[0.04] text-zinc-400 border-white/[0.08]"}`}>
                   {opp.type}
                 </span>
-                <div className="flex gap-1 flex-wrap justify-end">
+                <div className="flex gap-1.5 flex-wrap justify-end">
                   {opp.tags.map(t => (
-                    <span key={t} className="text-[9px] bg-[#1a1a1a] text-gray-500 px-1.5 py-0.5 rounded border border-[#2a2a2a]">{t}</span>
+                    <span key={t} className="text-xs bg-white/[0.04] text-zinc-400 px-2 py-0.5 rounded-md border border-white/[0.06]">{t}</span>
                   ))}
                 </div>
               </div>
-              <h3 className="font-bold text-white text-sm leading-snug mb-1">{opp.title}</h3>
-              <p className="text-xs text-brand font-semibold mb-2">{opp.org}</p>
-              <p className="text-xs text-gray-400 leading-relaxed mb-4 flex-1">{opp.description}</p>
-              <div className="flex items-center justify-between pt-3 border-t border-[#1a1a1a]">
-                <p className="text-xs text-gray-500">Deadline: <span className="text-gray-300 font-semibold">{opp.deadline}</span></p>
+              <h3 className="font-display font-semibold text-white text-base leading-snug mb-1">{opp.title}</h3>
+              <p className="text-xs text-brand font-medium mb-2">{opp.org}</p>
+              <p className="text-xs text-zinc-400 leading-relaxed mb-4 flex-1">{opp.description}</p>
+              <div className="flex items-center justify-between pt-3 border-t border-white/[0.06]">
+                <p className="text-xs text-zinc-500 tabular-nums">Deadline: <span className="text-zinc-300 font-medium">{opp.deadline}</span></p>
                 <a href={opp.url} target="_blank" rel="noopener noreferrer"
-                  className="flex items-center gap-1 text-xs font-bold text-white hover:text-brand transition-colors">
-                  Apply <ExternalLink size={11} />
+                  className="flex items-center gap-1 text-xs font-semibold text-white hover:text-brand transition-colors">
+                  Apply <ExternalLink size={12} />
                 </a>
               </div>
             </div>

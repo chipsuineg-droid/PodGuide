@@ -389,7 +389,7 @@ function FlashcardViewer({ text }: { text: string }) {
                 : "bg-[#111] border-[#1f1f1f] text-gray-500 hover:text-white"
             }`}
           >
-            {isMastered ? "✓ Mastered" : "Mark Mastered"}
+            {isMastered ? "Mastered" : "Mark Mastered"}
           </button>
           <button
             onClick={() => { setFlipped(false); setCurrent(0); setMastered(new Set()) }}
@@ -1051,8 +1051,12 @@ ${sourcesSummary ? `ATTACHED SOURCE MATERIALS & EXTRACTED TEXT:\n${sourcesSummar
     </div>
   )
 
-  const sourceIcon = (type: Source["type"]) =>
-    type === "pdf" ? "📄" : type === "link" ? "🔗" : type === "drive" ? "📁" : "📝"
+  const sourceIcon = (type: Source["type"]) => {
+    if (type === "pdf") return <FileText size={14} strokeWidth={1.75} className="text-brand" />
+    if (type === "link") return <Link2 size={14} strokeWidth={1.75} className="text-zinc-400" />
+    if (type === "drive") return <HardDrive size={14} strokeWidth={1.75} className="text-zinc-400" />
+    return <PenLine size={14} strokeWidth={1.75} className="text-zinc-400" />
+  }
 
   // Dynamic starter prompts based on notebook and sources
   const dynamicWorkflowPrompts = sources.length > 0 ? [
@@ -1335,8 +1339,8 @@ ${sourcesSummary ? `ATTACHED SOURCE MATERIALS & EXTRACTED TEXT:\n${sourcesSummar
               <div className="px-3 pb-4 space-y-2">
                 {sources.length === 0 && !addingSource && (
                   <div className="text-center py-8 space-y-2">
-                    <div className="w-8 h-8 rounded-xl bg-[#111] border border-[#1f1f1f] flex items-center justify-center mx-auto text-sm">
-                      📚
+                    <div className="w-9 h-9 rounded-xl bg-white/[0.04] border border-white/[0.08] flex items-center justify-center mx-auto text-zinc-400">
+                      <BookOpen size={16} strokeWidth={1.75} />
                     </div>
                     <p className="text-[11px] text-gray-500 leading-relaxed">
                       No sources uploaded yet.<br />

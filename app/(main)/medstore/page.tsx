@@ -228,7 +228,7 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
   const [prodBadge, setProdBadge] = useState("")
   const [prodTech, setProdTech] = useState("")
   const [prodDesc, setProdDesc] = useState("")
-  const [prodIcon, setProdIcon] = useState("👕")
+  const [prodIcon, setProdIcon] = useState("")
   const [prodImages, setProdImages] = useState<string[]>([])
   const [prodColors, setProdColors] = useState<ProductColor[]>([
     { name: "Navy Blue", hex: "#1e3a8a" },
@@ -279,7 +279,7 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
             fabricTech: p.fabric_tech || undefined,
             imageUrl: p.image_url || undefined,
             imageUrls: Array.isArray(p.image_urls) ? p.image_urls : (p.image_url ? [p.image_url] : []),
-            imageIcon: p.image_icon || "🛍️",
+            imageIcon: p.image_icon || "",
             description: p.description || "",
             colors: Array.isArray(p.colors) ? p.colors : [],
             sizes: Array.isArray(p.sizes) ? p.sizes : ["S", "M", "L", "XL"],
@@ -454,9 +454,9 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
       const totalUSD = validation.subtotal_usd + embroideryTotal
       const totalItemsCount = validation.itemCount
 
-      let message = `🩺 *NEW PODGUIDE / TANC ORDER*\n`
+      let message = `*NEW PODGUIDE / TANC ORDER*\n`
       message += `────────────────────────────\n`
-      message += `📦 *Order Summary (${totalItemsCount} total item${totalItemsCount > 1 ? "s" : ""}):*\n\n`
+      message += `*Order Summary (${totalItemsCount} total item${totalItemsCount > 1 ? "s" : ""}):*\n\n`
 
       cart.forEach((item, idx) => {
         const validatedItem = validation.verifiedItems?.[idx]
@@ -465,7 +465,7 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
         const unitTotal = unitPrice + embCost
         const itemSubtotal = unitTotal * item.quantity
 
-        message += `${idx + 1}️⃣ *${item.product.name}*\n`
+        message += `${idx + 1}. *${item.product.name}*\n`
         message += `   • *Collection:* ${item.product.collection.toUpperCase()}\n`
         message += `   • *Colour:* ${item.selectedColor.name}\n`
         message += `   • *Size:* ${item.selectedSize}\n`
@@ -484,10 +484,10 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
       })
 
       message += `────────────────────────────\n`
-      message += `💰 *TOTAL AMOUNT (Server Verified):* $${totalUSD.toFixed(2)} USD\n`
-      message += `🚚 *Campus Delivery:* FREE Drop\n`
-      message += `📞 *Order Destination:* ${WHATSAPP_ORDER_NUMBER}\n`
-      message += `🔒 *Security Check:* Server-Validated Pricing\n`
+      message += `*TOTAL AMOUNT (Server Verified):* $${totalUSD.toFixed(2)} USD\n`
+      message += `*Campus Delivery:* Free Drop\n`
+      message += `*Order Destination:* ${WHATSAPP_ORDER_NUMBER}\n`
+      message += `*Security Check:* Server-Validated Pricing\n`
       message += `────────────────────────────\n`
       message += `Hi! I would like to place this order from PodGuide MedStore. Please confirm stock availability and send payment details. Thank you!`
 
@@ -510,7 +510,7 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
     setProdBadge("")
     setProdTech("LABx™ 4-Way Stretch")
     setProdDesc("")
-    setProdIcon("👕")
+    setProdIcon("")
     setProdImages([])
     setProdColors([
       { name: "Navy Blue", hex: "#1e3a8a" },
@@ -532,7 +532,7 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
     setProdBadge(p.badge || "")
     setProdTech(p.fabricTech || "")
     setProdDesc(p.description)
-    setProdIcon(p.imageIcon || "🛍️")
+    setProdIcon(p.imageIcon || "")
     setProdImages(p.imageUrls && p.imageUrls.length > 0 ? p.imageUrls : (p.imageUrl ? [p.imageUrl] : []))
     setProdColors(p.colors || [])
     setProdSizes(p.sizes || ["S", "M", "L", "XL"])
@@ -627,7 +627,7 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
       fabric_tech: prodTech.trim() || null,
       image_url: prodImages[0] || null,
       image_urls: prodImages,
-      image_icon: prodIcon || "🛍️",
+      image_icon: prodIcon || "",
       description: prodDesc.trim() || "",
       colors: prodColors,
       sizes: prodSizes,
@@ -1016,7 +1016,7 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
 
           <div className="flex items-center gap-3 flex-shrink-0 flex-wrap">
             {/* USD-only badge */}
-            <span className="px-3 py-1.5 bg-[#0f0f0f] border border-[#1f1f1f] rounded-xl text-xs font-bold text-green-400">USD ($)</span>
+            <span className="px-3 py-1.5 bg-[#0f0f0f] border border-[#1f1f1f] rounded-xl text-xs font-bold text-white">USD ($)</span>
 
             {/* Admin Add Merch Button */}
             {isAdmin && (
@@ -1585,7 +1585,7 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
                     <span className="text-2xl font-black text-white">
                       {formatPrice(activeModalProduct.priceZAR, activeModalProduct.priceUSD)}
                     </span>
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-full border border-emerald-500/20">
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-white bg-white/[0.06] px-2.5 py-0.5 rounded-full border border-white/[0.1]">
                       Medical Student Special
                     </span>
                   </div>
@@ -2192,7 +2192,7 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
 
                           {/* Custom Embroidery badge */}
                           {item.withEmbroidery && (
-                            <div className="text-[10px] text-amber-400 flex items-center gap-1 font-medium">
+                            <div className="text-[10px] text-brand flex items-center gap-1 font-medium">
                               <Scissors size={10} />
                               <span className="truncate">
                                 {item.embroideryName ? `"${item.embroideryName}"` : "Medical Embroidery"} (+$4)
@@ -2262,14 +2262,14 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
                     <span className="text-white font-medium">${getCartSubtotal().toFixed(2)} USD</span>
                   </div>
                   {getCartEmbroideryTotal() > 0 && (
-                    <div className="flex items-center justify-between text-amber-400 text-[11px]">
+                    <div className="flex items-center justify-between text-brand text-[11px]">
                       <span>Custom Embroidery</span>
                       <span>+${getCartEmbroideryTotal().toFixed(2)} USD</span>
                     </div>
                   )}
                   <div className="flex items-center justify-between text-gray-400">
                     <span>Campus Delivery</span>
-                    <span className="text-green-400 font-bold text-[11px] uppercase">Free Drop</span>
+                    <span className="text-white font-semibold text-xs uppercase">Free Drop</span>
                   </div>
                   <div className="border-t border-[#1f1f1f] pt-2 flex items-center justify-between">
                     <span className="text-sm font-black text-white">Total Amount</span>

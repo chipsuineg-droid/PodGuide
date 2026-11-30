@@ -154,7 +154,7 @@ function ResourceModal({ onClose }: { onClose: () => void }) {
     const { data: { user } } = await supabase.auth.getUser()
     if (!user) return
     await supabase.from("posts").insert({
-      content: `📎 **${form.title}**\n${form.description}\n🔗 ${form.url}`,
+      content: `**${form.title}**\n${form.description}\n${form.url}`,
       author_id: user.id,
       post_type: "resource_share"
     })

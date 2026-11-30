@@ -240,7 +240,7 @@ export default function LoginPage() {
         <div className="fixed bottom-0 left-0 right-0 z-50 animate-in slide-in-from-bottom-4 duration-300">
           <div className="bg-[#111] border-t border-[#333] shadow-2xl px-4 py-4 max-w-2xl mx-auto sm:rounded-t-xl">
             <div className="flex items-start gap-3">
-              <div className="text-2xl mt-0.5">📬</div>
+              <div className="w-9 h-9 rounded-xl bg-white/[0.05] border border-white/[0.08] flex items-center justify-center text-brand flex-shrink-0 mt-0.5"><Mail size={16} strokeWidth={1.75} /></div>
               <div className="flex-1 min-w-0">
                 <p className="text-white font-medium text-sm">Want PodGuide updates & reminders in your inbox?</p>
                 <p className="text-gray-400 text-xs mt-0.5">Study tips, exam reminders, and new feature announcements.</p>

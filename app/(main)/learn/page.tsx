@@ -7,7 +7,7 @@ import remarkGfm from "remark-gfm"
 import {
   BookMarked, FolderOpen, FileText, PlaySquare, Search,
   Plus, ChevronRight, Loader2, Download, ExternalLink, Filter,
-  Eye, Globe, Lock, Trash2, Copy, Check, X, PenLine, Sparkles
+  Eye, Globe, Lock, Trash2, Copy, Check, X, PenLine, ArrowUpRight, ClipboardList
 } from "lucide-react"
 import { toast } from "sonner"
 
@@ -23,8 +23,11 @@ type Notebook = {
 }
 type Material = { id: string; title: string; material_type: string; subject: string; programme: string; level: string; file_url: string; description: string }
 
-const TYPE_ICONS: Record<string, string> = {
-  pdf: "📄", video: "🎬", past_paper: "📋", other: "📁"
+const TYPE_ICONS: Record<string, typeof FileText> = {
+  pdf: FileText,
+  video: PlaySquare,
+  past_paper: ClipboardList,
+  other: FolderOpen,
 }
 
 const TYPE_COLORS: Record<string, string> = {
@@ -473,7 +476,7 @@ export default function LearnPage() {
                 href={`/learn/notebooks/${viewingNotebook.id}`}
                 className="inline-flex items-center justify-center gap-1.5 px-4 py-2 bg-brand hover:bg-red-700 text-white font-bold rounded-xl text-xs transition-all shadow-md shadow-brand/20 w-full sm:w-auto text-center"
               >
-                <Sparkles size={13} /> Open in Workspace ↗
+                <span className="inline-flex items-center gap-1.5"><span>Open Workspace</span><ArrowUpRight size={13} strokeWidth={1.75} /></span>
               </Link>
             </div>
           </div>
@@ -588,14 +591,14 @@ export default function LearnPage() {
 
 function MaterialCard({ material: m }: { material: Material }) {
   const isVideo = m.material_type === "video"
-  const icon = TYPE_ICONS[m.material_type] || "📁"
+  const TypeIcon = TYPE_ICONS[m.material_type] || FolderOpen
   const colorClass = TYPE_COLORS[m.material_type] || TYPE_COLORS.other
 
   return (
-    <div className="bg-[#111] border border-[#1f1f1f] hover:border-brand/40 p-4 rounded-xl transition-all group">
+    <div className="bg-[#0C0C0D] border border-white/[0.08] hover:border-white/[0.18] p-4 rounded-2xl transition-all group">
       <div className="flex items-start gap-3 mb-3">
-        <div className="w-10 h-10 bg-[#1a1a1a] rounded-lg flex items-center justify-center text-xl flex-shrink-0">
-          {icon}
+        <div className="w-10 h-10 bg-white/[0.04] border border-white/[0.08] rounded-xl flex items-center justify-center text-brand flex-shrink-0">
+          <TypeIcon size={18} strokeWidth={1.75} />
         </div>
         <div className="flex-1 min-w-0">
           <h4 className="font-semibold text-white text-sm line-clamp-2 group-hover:text-brand transition-colors">
