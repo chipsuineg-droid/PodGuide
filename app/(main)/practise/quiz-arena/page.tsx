@@ -16,7 +16,6 @@ interface ArenaChallenge {
   courseId: string
   timeLimit: number
   questionCount: number
-  participants: number
   rewardPoints: number
   description: string
 }
@@ -37,7 +36,6 @@ const ARENA_CHALLENGES: ArenaChallenge[] = [
     courseId: "internal-medicine",
     timeLimit: 120, // 2 minutes
     questionCount: 5,
-    participants: 142,
     rewardPoints: 100,
     description: "Rapid clinical recall. 5 high-yield clinical scenarios."
   },
@@ -48,7 +46,6 @@ const ARENA_CHALLENGES: ArenaChallenge[] = [
     courseId: "pharmacology",
     timeLimit: 180, // 3 minutes
     questionCount: 6,
-    participants: 98,
     rewardPoints: 150,
     description: "Antimicrobials, cardiovascular agents, and autonomic pharmacology."
   },
@@ -59,7 +56,6 @@ const ARENA_CHALLENGES: ArenaChallenge[] = [
     courseId: "anatomy",
     timeLimit: 240, // 4 minutes
     questionCount: 8,
-    participants: 236,
     rewardPoints: 250,
     description: "Upper limb, head and neck, conotruncal cardiac anomalies from Snell & Langman."
   },
@@ -70,7 +66,6 @@ const ARENA_CHALLENGES: ArenaChallenge[] = [
     courseId: "paediatrics",
     timeLimit: 150,
     questionCount: 5,
-    participants: 84,
     rewardPoints: 120,
     description: "RDS, nutritional syndromes, and severe falciparum malaria from Coovadia."
   }
@@ -462,9 +457,6 @@ export default function QuizArenaPage() {
                     </span>
                     <span className="flex items-center gap-1">
                       <Clock size={11} /> {Math.floor(challenge.timeLimit / 60)} mins
-                    </span>
-                    <span className="flex items-center gap-1">
-                      <Users size={11} /> {challenge.participants} scholars
                     </span>
                   </div>
 

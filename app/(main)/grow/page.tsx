@@ -4,8 +4,7 @@ import { createClient } from "@/lib/supabase/client"
 import { Rocket, Target, Trophy, TrendingUp, CheckCircle, ExternalLink, Loader2, Flame, BookOpen, Brain } from "lucide-react"
 import Link from "next/link"
 
-type Attempt = { is_correct: boolean; attempted_at: string }
-type Review = { rating: number; reviewed_at: string }
+type CompletedSession = { score: number | null; question_count: number | null; completed_at: string | null }
 
 const opportunities = [
   {
@@ -25,15 +24,6 @@ const opportunities = [
     deadline: "15 Nov 2026",
     url: "https://www.who.int/careers/internships",
     tags: ["Global Health", "Policy"],
-  },
-  {
-    title: "Africa Health Sciences Student Congress",
-    org: "AHSSC",
-    type: "Conference",
-    description: "Annual academic conference for health science students across Africa. Present research, attend workshops, and network.",
-    deadline: "30 Sep 2026",
-    url: "#",
-    tags: ["Conference", "Research", "Networking"],
   },
   {
     title: "MSF Field Medicine Online Course",
@@ -64,6 +54,12 @@ const opportunities = [
   },
 ]
 
+/** Hide listings whose deadline has passed. Non-date deadlines ("Open enrollment") stay. */
+const isStillOpen = (deadline: string) => {
+  const t = Date.parse(deadline)
+  return Number.isNaN(t) || t >= Date.now() - 24 * 60 * 60 * 1000
+}
+
 const typeColors: Record<string, string> = {
   Research:   "bg-[#1a1a1a] text-gray-300 border-[#2a2a2a]",
   Internship: "bg-[#1a1a1a] text-gray-300 border-[#2a2a2a]",
@@ -75,28 +71,32 @@ const typeColors: Record<string, string> = {
 
 export default function GrowPage() {
   const supabase = createClient()
-  const [stats, setStats] = useState({ streak: 0, totalQ: 0, correct: 0, flashcardReviews: 0 })
+  const [stats, setStats] = useState({ streak: 0, totalQ: 0, correct: 0, sessions: 0 })
   const [loading, setLoading] = useState(true)
   const [filter, setFilter] = useState("All")
 
   useEffect(() => {
     const load = async () => {
       const { data: { user } } = await supabase.auth.getUser()
-      if (!user) return
+      if (!user) { setLoading(false); return }
 
-      const [attempts, reviews] = await Promise.all([
-        supabase.from("question_attempts").select("is_correct, attempted_at").eq("user_id", user.id),
-        supabase.from("flashcard_reviews").select("rating, reviewed_at").eq("user_id", user.id),
-      ])
+      // Progress comes from completed Question Bank sessions, the single source of truth.
+      const { data } = await supabase
+        .from("quiz_sessions")
+        .select("score, question_count, completed_at")
+        .eq("user_id", user.id)
+        .eq("is_completed", true)
 
-      const att: Attempt[] = attempts.data || []
-      const rev: Review[] = reviews.data || []
-      const correct = att.filter(a => a.is_correct).length
+      const sessions: CompletedSession[] = data || []
+      const totalQ = sessions.reduce((s, r) => s + (Number(r.question_count) || 0), 0)
+      const correct = sessions.reduce((s, r) => s + (Number(r.score) || 0), 0)
 
       // Calculate streak
       const today = new Date()
       let streak = 0
-      const dates = new Set(att.map(a => new Date(a.attempted_at).toDateString()))
+      const dates = new Set(
+        sessions.filter(r => r.completed_at).map(r => new Date(r.completed_at as string).toDateString())
+      )
       for (let i = 0; i < 30; i++) {
         const d = new Date(today)
         d.setDate(d.getDate() - i)
@@ -104,15 +104,16 @@ export default function GrowPage() {
         else if (i > 0) break
       }
 
-      setStats({ streak, totalQ: att.length, correct, flashcardReviews: rev.length })
+      setStats({ streak, totalQ, correct, sessions: sessions.length })
       setLoading(false)
     }
     load()
   }, [])
 
   const accuracy = stats.totalQ > 0 ? Math.round((stats.correct / stats.totalQ) * 100) : 0
-  const types = ["All", ...Array.from(new Set(opportunities.map(o => o.type)))]
-  const filtered = filter === "All" ? opportunities : opportunities.filter(o => o.type === filter)
+  const openOpportunities = opportunities.filter(o => isStillOpen(o.deadline))
+  const types = ["All", ...Array.from(new Set(openOpportunities.map(o => o.type)))]
+  const filtered = filter === "All" ? openOpportunities : openOpportunities.filter(o => o.type === filter)
 
   return (
     <div className="max-w-6xl mx-auto space-y-10 pb-12">
@@ -132,7 +133,7 @@ export default function GrowPage() {
               { label: "Study Streak", value: `${stats.streak} days`, icon: Flame, color: "text-brand" },
               { label: "Questions Attempted", value: stats.totalQ, icon: Brain, color: "text-gray-400" },
               { label: "Accuracy", value: `${accuracy}%`, icon: Target, color: "text-gray-400" },
-              { label: "Flashcard Reviews", value: stats.flashcardReviews, icon: BookOpen, color: "text-gray-400" },
+              { label: "Sessions Completed", value: stats.sessions, icon: BookOpen, color: "text-gray-400" },
             ].map(s => (
               <div key={s.label} className="bg-[#111] border border-[#1f1f1f] rounded-xl p-4">
                 <s.icon size={16} className={`${s.color} mb-2`} />
@@ -149,18 +150,20 @@ export default function GrowPage() {
         <h2 className="text-xs font-bold text-gray-500 uppercase tracking-widest mb-3">Achievements</h2>
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
           {[
-            { name: "First Question", icon: "🎯", earned: stats.totalQ >= 1, desc: "Answer your first question" },
-            { name: "10 Questions", icon: "🔟", earned: stats.totalQ >= 10, desc: "Complete 10 questions" },
-            { name: "First Review", icon: "🃏", earned: stats.flashcardReviews >= 1, desc: "Review your first flashcard" },
-            { name: "3-Day Streak", icon: "🔥", earned: stats.streak >= 3, desc: "Study 3 days in a row" },
-            { name: "50% Accuracy", icon: "📊", earned: accuracy >= 50 && stats.totalQ >= 5, desc: "Hit 50% accuracy" },
-            { name: "Scholar", icon: "🎓", earned: stats.totalQ >= 100, desc: "Answer 100 questions" },
-            { name: "Week Streak", icon: "⚡", earned: stats.streak >= 7, desc: "7-day study streak" },
-            { name: "Top Performer", icon: "🏆", earned: accuracy >= 80 && stats.totalQ >= 20, desc: "80%+ accuracy on 20+ questions" },
+            { name: "First Question", Icon: Target, earned: stats.totalQ >= 1, desc: "Answer your first question" },
+            { name: "10 Questions", Icon: Brain, earned: stats.totalQ >= 10, desc: "Answer 10 questions" },
+            { name: "First Session", Icon: BookOpen, earned: stats.sessions >= 1, desc: "Complete a practice session" },
+            { name: "3-Day Streak", Icon: Flame, earned: stats.streak >= 3, desc: "Study 3 days in a row" },
+            { name: "50% Accuracy", Icon: TrendingUp, earned: accuracy >= 50 && stats.totalQ >= 5, desc: "Reach 50% accuracy" },
+            { name: "Scholar", Icon: Trophy, earned: stats.totalQ >= 100, desc: "Answer 100 questions" },
+            { name: "Week Streak", Icon: Rocket, earned: stats.streak >= 7, desc: "Study 7 days in a row" },
+            { name: "Top Performer", Icon: CheckCircle, earned: accuracy >= 80 && stats.totalQ >= 20, desc: "80% accuracy over 20 questions" },
           ].map(a => (
             <div key={a.name}
               className={`rounded-xl p-4 text-center border transition-all ${a.earned ? "bg-[#111] border-brand/20" : "bg-[#0a0a0a] border-[#1a1a1a] opacity-40"}`}>
-              <div className="text-3xl mb-2">{a.icon}</div>
+              <div className={`w-10 h-10 mx-auto mb-3 rounded-xl border flex items-center justify-center ${a.earned ? "border-brand/30 bg-brand/10 text-brand" : "border-[#222] bg-[#0f0f0f] text-gray-600"}`}>
+                <a.Icon size={18} />
+              </div>
               <p className={`text-xs font-bold ${a.earned ? "text-white" : "text-gray-600"}`}>{a.name}</p>
               <p className="text-[10px] text-gray-600 mt-0.5">{a.desc}</p>
               {a.earned && <CheckCircle size={12} className="text-brand mx-auto mt-2" />}

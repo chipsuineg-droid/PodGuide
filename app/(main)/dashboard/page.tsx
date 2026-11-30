@@ -1,6 +1,7 @@
 import { createClient } from "@/lib/supabase/server"
 import { AdminDashboardClient } from "@/components/admin/AdminDashboardClient"
 import { PersonalisedDashboardClient } from "@/components/dashboard/PersonalisedDashboardClient"
+import { QUESTION_STATS } from "@/lib/data/question-stats.generated"
 
 export default async function DashboardPage() {
   const supabase = await createClient()
@@ -49,11 +50,12 @@ export default async function DashboardPage() {
         : Promise.resolve({ count: 0 }),
       userId
         ? supabase
-            .from("question_attempts")
-            .select("is_correct, attempted_at")
+            .from("quiz_sessions")
+            .select("score, question_count, completed_at")
             .eq("user_id", userId)
-            .order("attempted_at", { ascending: false })
-            .limit(10)
+            .eq("is_completed", true)
+            .order("completed_at", { ascending: false })
+            .limit(60)
         : Promise.resolve({ data: [] }),
       supabase.from("materials").select("id", { count: "exact", head: true }),
       isAdmin
@@ -67,14 +69,18 @@ export default async function DashboardPage() {
         : Promise.resolve({ data: [] }),
     ])
 
-  const attempts = (recentAttempts.data ?? []) as { is_correct: boolean; attempted_at: string }[]
-  const correct = attempts.filter((a) => a.is_correct).length
-  const accuracy = attempts.length > 0 ? Math.round((correct / attempts.length) * 100) : 0
+  // Accuracy and streak come from completed Question Bank sessions (single source of truth)
+  const sessions = (recentAttempts.data ?? []) as { score: number | null; question_count: number | null; completed_at: string | null }[]
+  const answered = sessions.reduce((s, r) => s + (Number(r.question_count) || 0), 0)
+  const correct = sessions.reduce((s, r) => s + (Number(r.score) || 0), 0)
+  const accuracy = answered > 0 ? Math.round((correct / answered) * 100) : 0
 
   // Calculate learning streak
   const today = new Date()
   let streak = 0
-  const datesStudied = new Set(attempts.map((a) => new Date(a.attempted_at).toDateString()))
+  const datesStudied = new Set(
+    sessions.filter((r) => r.completed_at).map((r) => new Date(r.completed_at as string).toDateString())
+  )
   for (let i = 0; i < 30; i++) {
     const d = new Date(today)
     d.setDate(d.getDate() - i)
@@ -91,7 +97,7 @@ export default async function DashboardPage() {
       initialEnrolledSlugs={enrolledSlugs}
       initialUserCourses={userSelectedCourses}
       stats={{
-        questionCount: qCount.count ?? 0,
+        questionCount: QUESTION_STATS.total,
         deckCount: deckCount.count ?? 0,
         accuracy,
         streak,

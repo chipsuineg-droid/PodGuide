@@ -6,9 +6,10 @@
   --color-brand: #DC2626;
   --color-brand-light: #EF4444;
   --color-brand-dark: #991B1B;
-  --color-surface: #111111;
-  --color-surface-2: #1a1a1a;
-  --color-surface-3: #222222;
+  --color-canvas: #000000;
+  --color-surface: #0C0C0D;
+  --color-surface-2: #141416;
+  --color-surface-3: #1C1C1F;
 }
 
 @layer base {
@@ -28,7 +29,13 @@
     color-scheme: dark;
   }
 
-  body { font-family: var(--font-inter, system-ui, sans-serif); -webkit-font-smoothing: antialiased; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", var(--font-inter), system-ui, sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
 
   /* Scrollbar — light */
   ::-webkit-scrollbar { width: 4px; height: 4px; }
@@ -44,9 +51,13 @@
 }
 
 @layer utilities {
-  .font-display { font-family: var(--font-outfit, system-ui, sans-serif); }
-  .card-hover { transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease; }
-  .card-hover:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(0,0,0,0.4); }
+  .font-display {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", var(--font-inter), system-ui, sans-serif;
+    letter-spacing: -0.025em;
+  }
+  .tabular-nums { font-variant-numeric: tabular-nums; }
+  .card-hover { transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.18s ease, background-color 0.18s ease; }
+  .card-hover:hover { transform: translateY(-1px); }
 
   .animate-float-1 { animation: float1 12s ease-in-out infinite; will-change: transform; }
   .animate-float-2 { animation: float2 9s ease-in-out infinite; will-change: transform; }

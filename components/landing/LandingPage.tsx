@@ -5,6 +5,7 @@ import Link from "next/link"
 import { useRouter } from "next/navigation"
 import { createClient } from "@/lib/supabase/client"
 import MobileFooter from "./MobileFooter"
+import { QUESTION_TOTAL_LABEL } from "@/lib/data/question-stats.generated"
 import {
   Zap,
   BookMarked,
@@ -88,7 +89,7 @@ const ALL_FLOATING_BADGES: FloatingBadgeData[] = [
   {
     href: "/practise",
     icon: BrainCircuit,
-    title: "10,000+ MCQs",
+    title: `${QUESTION_TOTAL_LABEL} MCQs`,
     subtitle: "Adaptive Question Banks",
     animationClass: "animate-float-2",
   },
@@ -230,7 +231,7 @@ interface MobileBadgeData {
  */
 const MOBILE_BADGES: MobileBadgeData[] = [
   { href: "/library", icon: BookMarked, title: "Curated Shelves", subtitle: "Medical Library" },
-  { href: "/practise", icon: BrainCircuit, title: "Question Bank", subtitle: "10,000+ MCQs" },
+  { href: "/practise", icon: BrainCircuit, title: "Question Bank", subtitle: `${QUESTION_TOTAL_LABEL} MCQs` },
   { href: "/medstore", icon: ShoppingBag, title: "TANC MedStore", subtitle: "Clinical Gear" },
   { href: "/learn", icon: Stethoscope, title: "Clinical Guides", subtitle: "Ward Rounds" },
   { href: "/campus", icon: Users, title: "Campus Feed", subtitle: "Peer Cases" },
@@ -1545,15 +1546,15 @@ export function LandingPage({ isLoggedIn }: LandingPageProps) {
               </div>
             )}
 
-            {/* ── TAB 4: PRACTISE (10,000+ HIGH YIELD MCQS) ── */}
+            {/* ── TAB 4: PRACTISE ── */}
             {activeTab === "practise" && (
               <div className="space-y-6 animate-in fade-in duration-200">
                 <div className="bg-[#101010] p-6 rounded-2xl border border-[#202020] relative overflow-hidden">
                   <div>
-                    <span className="text-[10px] font-bold text-red-500 tracking-widest uppercase">Adaptive Question Bank</span>
-                    <h3 className="text-xl font-bold text-white mt-1">10,000+ High-Yield MCQs</h3>
+                    <span className="text-[10px] font-bold text-red-500 tracking-widest uppercase">Question Bank</span>
+                    <h3 className="text-xl font-bold text-white mt-1">{QUESTION_TOTAL_LABEL} Exam-Style MCQs</h3>
                     <p className="text-xs text-gray-400 mt-2 max-w-lg leading-relaxed">
-                      Practice real examination questions with step-by-step rationale, breakdown of distractors, and targeted weakness tracking across every organ system.
+                      Practise exam-style questions with an explanation and textbook reference for every answer, and see which topics need more work.
                     </p>
                     <Link
                       id="tour-practise-start-quiz"

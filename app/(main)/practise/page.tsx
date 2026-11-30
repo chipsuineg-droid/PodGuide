@@ -2,173 +2,247 @@
 import { useEffect, useState } from "react"
 import { createClient } from "@/lib/supabase/client"
 import Link from "next/link"
-import { Brain, Layers, Stethoscope, Trophy, ChevronRight, Loader2, Target, TrendingUp, CheckCircle } from "lucide-react"
+import { QUESTION_STATS } from "@/lib/data/question-stats.generated"
+import {
+  Brain, Layers, Stethoscope, Trophy, ChevronRight,
+  Loader2, Target, TrendingUp, CheckCircle, History, ArrowUpRight
+} from "lucide-react"
 
 export default function PractisePage() {
   const supabase = createClient()
-  const [stats, setStats] = useState({ questions: 0, flashcardDecks: 0, attempts: 0, correct: 0 })
-  const [recentAttempts, setRecentAttempts] = useState<any[]>([])
+  const [stats, setStats] = useState({
+    flashcardDecks: 0,
+    totalSessions: 0,
+    totalQuestionsAnswered: 0,
+    totalCorrect: 0,
+  })
+  const [recentSessions, setRecentSessions] = useState<any[]>([])
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
     const load = async () => {
       const { data: { user } } = await supabase.auth.getUser()
-      if (!user) return
+      if (!user) { setLoading(false); return }
 
-      const [qCount, deckCount, attempts] = await Promise.all([
-        supabase.from("questions").select("id", { count: "exact", head: true }),
+      const [deckResult, sessionResult] = await Promise.all([
         supabase.from("flashcard_decks").select("id", { count: "exact", head: true }).eq("user_id", user.id),
-        supabase.from("question_attempts")
-          .select("is_correct, attempted_at, questions(stem)")
+        supabase
+          .from("quiz_sessions")
+          .select("id, course_name, section, score, question_count, completed_at, course_id")
           .eq("user_id", user.id)
-          .order("attempted_at", { ascending: false })
-          .limit(5),
+          .eq("is_completed", true)
+          .order("completed_at", { ascending: false })
+          .limit(10),
       ])
 
-      const totalAttempts = attempts.data?.length || 0
-      const correctAttempts = attempts.data?.filter((a: any) => a.is_correct).length || 0
+      const sessions = sessionResult.data || []
+      const totalQuestionsAnswered = sessions.reduce((s, r) => s + (Number(r.question_count) || 0), 0)
+      const totalCorrect = sessions.reduce((s, r) => s + (Number(r.score) || 0), 0)
 
       setStats({
-        questions: qCount.count || 0,
-        flashcardDecks: deckCount.count || 0,
-        attempts: totalAttempts,
-        correct: correctAttempts,
+        flashcardDecks: deckResult.count || 0,
+        totalSessions: sessions.length,
+        totalQuestionsAnswered,
+        totalCorrect,
       })
-      setRecentAttempts(attempts.data || [])
+      setRecentSessions(sessions.slice(0, 5))
       setLoading(false)
     }
     load()
   }, [])
 
-  const accuracy = stats.attempts > 0 ? Math.round((stats.correct / stats.attempts) * 100) : 0
+  const accuracy = stats.totalQuestionsAnswered > 0
+    ? Math.round((stats.totalCorrect / stats.totalQuestionsAnswered) * 100)
+    : 0
 
   const sections = [
     {
       name: "Question Bank",
       icon: Brain,
       href: "/practise/questions",
-      desc: "Comprehensive Med Quiz with 10,000+ clinical MCQs, Multiple True/False, SBA, and regional filters.",
-      count: "10,000+ questions",
-      color: "group-hover:text-brand",
-      bg: "group-hover:bg-brand/10",
+      desc: "Exam-style single best answer questions across 13 subjects, filtered by section and difficulty.",
+      meta: `${QUESTION_STATS.total.toLocaleString()} questions`,
     },
     {
       name: "Flashcards",
       icon: Layers,
       href: "/practise/flashcards",
-      desc: "Study your decks using spaced repetition. Create custom decks for any subject.",
-      count: `${stats.flashcardDecks} decks`,
-      color: "group-hover:text-brand",
-      bg: "group-hover:bg-brand/10",
+      desc: "Active recall cards for rapid review between rotations and lectures.",
+      meta: stats.flashcardDecks > 0 ? `${stats.flashcardDecks} decks` : "Starter deck",
     },
     {
       name: "Med OSCE",
       icon: Stethoscope,
       href: "/practise/cases",
-      desc: "Virtual clinical simulation stations: Physical Examination checklists, History Taking, and Clinical Vignettes.",
-      count: "Stations Active",
-      color: "group-hover:text-brand",
-      bg: "group-hover:bg-brand/10",
+      desc: "Structured clinical vignettes, physical examination checklists, and history-taking stations.",
+      meta: "Stations active",
     },
     {
       name: "Quiz Arena",
       icon: Trophy,
       href: "/practise/quiz-arena",
-      desc: "Daily challenges, weekly competitions and subject battles with other students.",
-      count: "Live",
-      color: "group-hover:text-brand",
-      bg: "group-hover:bg-brand/10",
+      desc: "Timed clinical sprints across core disciplines with campus rankings.",
+      meta: "Timed mode",
     },
   ]
 
   return (
-    <div className="max-w-5xl mx-auto space-y-8 pb-12">
-      <div>
-        <h1 className="text-3xl font-display font-bold text-white">Practise</h1>
-        <p className="text-gray-400 mt-1 text-sm">Test yourself. Identify gaps. Build lasting confidence.</p>
-      </div>
+    <div className="max-w-5xl mx-auto space-y-10 pb-16">
+      {/* Header */}
+      <header className="space-y-1.5 pt-2">
+        <h1 className="text-3xl sm:text-4xl font-display font-semibold tracking-tight text-white">
+          Practise
+        </h1>
+        <p className="text-sm text-zinc-400 max-w-xl">
+          Test clinical recall, track accuracy by section, and focus on what needs review.
+        </p>
+      </header>
 
-      {/* Stats Row */}
+      {/* Metrics Strip */}
       {loading ? (
-        <div className="flex items-center gap-2 text-gray-500 text-sm"><Loader2 size={16} className="animate-spin text-brand" /> Loading your stats...</div>
+        <div className="flex items-center gap-2.5 text-zinc-500 text-sm py-4">
+          <Loader2 size={16} className="animate-spin text-brand" />
+          <span>Loading your progress…</span>
+        </div>
       ) : (
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        <section className="grid grid-cols-2 sm:grid-cols-4 gap-3">
           {[
-            { label: "Questions Available", value: "10,000+", icon: Brain, color: "text-brand" },
-            { label: "My Flashcard Decks", value: stats.flashcardDecks, icon: Layers, color: "text-gray-400" },
-            { label: "Total Attempts", value: stats.attempts, icon: Target, color: "text-gray-400" },
-            { label: "Overall Accuracy", value: `${accuracy}%`, icon: TrendingUp, color: "text-brand" },
-          ].map(s => (
-            <div key={s.label} className="bg-[#111] border border-[#1f1f1f] rounded-xl p-4">
-              <s.icon size={16} className={`${s.color} mb-2`} />
-              <p className="text-2xl font-bold text-white">{s.value}</p>
-              <p className="text-xs text-gray-500 mt-0.5">{s.label}</p>
+            { label: "Questions Available", value: QUESTION_STATS.total.toLocaleString(), icon: Brain, accent: false },
+            { label: "Sessions Completed", value: stats.totalSessions.toLocaleString(), icon: Target, accent: false },
+            { label: "Questions Answered", value: stats.totalQuestionsAnswered.toLocaleString(), icon: CheckCircle, accent: false },
+            {
+              label: "Overall Accuracy",
+              value: stats.totalQuestionsAnswered > 0 ? `${accuracy}%` : "—",
+              icon: TrendingUp,
+              accent: true,
+            },
+          ].map((m) => (
+            <div
+              key={m.label}
+              className="bg-[#0C0C0D] border border-white/[0.08] rounded-2xl p-5 space-y-3"
+            >
+              <m.icon
+                size={16}
+                strokeWidth={1.75}
+                className={m.accent ? "text-brand" : "text-zinc-500"}
+              />
+              <div>
+                <p className="text-2xl sm:text-3xl font-display font-semibold text-white tabular-nums tracking-tight">
+                  {m.value}
+                </p>
+                <p className="text-xs text-zinc-500 mt-1">{m.label}</p>
+              </div>
             </div>
           ))}
-        </div>
+        </section>
       )}
 
-      {/* Quick Start Banner */}
-      <div className="bg-[#0f0a0a] border border-brand/20 rounded-xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div>
-          <p className="text-xs font-bold uppercase tracking-widest text-brand mb-1">Daily Practice</p>
-          <p className="text-white font-semibold">20 questions recommended today</p>
-          <p className="text-sm text-gray-400 mt-0.5">Consistent daily practice improves retention by up to 60%.</p>
+      {/* Primary Action Banner */}
+      <section className="bg-[#0C0C0D] border border-white/[0.08] rounded-2xl p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+        <div className="space-y-1.5">
+          <p className="text-xs font-semibold uppercase tracking-widest text-brand">
+            Daily Practice
+          </p>
+          <h2 className="text-lg sm:text-xl font-display font-semibold text-white tracking-tight">
+            A short session keeps you in rhythm
+          </h2>
+          <p className="text-sm text-zinc-400">
+            Twenty questions is enough. Pick up where you left off.
+          </p>
         </div>
-        <Link href="/practise/questions"
-          className="flex items-center gap-2 bg-brand text-white text-sm font-bold px-5 py-2.5 rounded-xl hover:bg-red-700 transition-colors flex-shrink-0">
-          Start Now <ChevronRight size={16} />
+        <Link
+          href="/practise/questions"
+          className="inline-flex items-center justify-center gap-2 bg-brand hover:bg-red-700 text-white text-sm font-semibold px-5 py-3 rounded-xl transition-colors flex-shrink-0"
+        >
+          <span>Start Session</span>
+          <ChevronRight size={16} strokeWidth={2} />
         </Link>
-      </div>
+      </section>
 
-      {/* Sections Grid */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        {sections.map(s => {
-          const Icon = s.icon
-          return (
-            <Link key={s.name} href={s.href}
-              className="bg-[#111] border border-[#1f1f1f] hover:border-[#333] rounded-xl p-6 flex flex-col gap-4 transition-all group">
-              <div className="flex items-start justify-between">
-                <div className={`w-10 h-10 bg-[#1a1a1a] rounded-lg flex items-center justify-center transition-colors ${s.bg}`}>
-                  <Icon size={20} className={`text-gray-400 transition-colors ${s.color}`} />
+      {/* Practice Modes */}
+      <section className="space-y-4">
+        <h2 className="text-xs font-semibold uppercase tracking-widest text-zinc-500">
+          Modes
+        </h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          {sections.map((s) => {
+            const Icon = s.icon
+            return (
+              <Link
+                key={s.name}
+                href={s.href}
+                className="bg-[#0C0C0D] border border-white/[0.08] hover:border-white/[0.2] hover:bg-[#111113] rounded-2xl p-6 flex flex-col justify-between gap-5 transition-all group"
+              >
+                <div className="flex items-start justify-between">
+                  <div className="w-10 h-10 rounded-xl bg-white/[0.04] border border-white/[0.08] group-hover:border-brand/40 group-hover:bg-brand/10 flex items-center justify-center text-zinc-300 group-hover:text-brand transition-colors">
+                    <Icon size={19} strokeWidth={1.75} />
+                  </div>
+                  <span className="text-xs text-zinc-500 tabular-nums">{s.meta}</span>
                 </div>
-                <span className="text-xs text-gray-600">{s.count}</span>
-              </div>
-              <div>
-                <h3 className="font-bold text-white">{s.name}</h3>
-                <p className="text-sm text-gray-500 mt-1 leading-relaxed">{s.desc}</p>
-              </div>
-              <div className="flex items-center gap-1 text-xs text-brand font-semibold mt-auto">
-                Open <ChevronRight size={14} />
-              </div>
-            </Link>
-          )
-        })}
-      </div>
 
-      {/* Recent Attempts */}
-      {recentAttempts.length > 0 && (
-        <div>
-          <h2 className="text-lg font-bold text-white mb-3">Recent Activity</h2>
-          <div className="bg-[#111] border border-[#1f1f1f] rounded-xl overflow-hidden">
-            {recentAttempts.map((a: any, i: number) => (
-              <div key={i} className="flex items-start gap-3 px-5 py-3.5 border-b border-[#1a1a1a] last:border-0">
-                <div className={`w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5 ${a.is_correct ? "bg-green-500/10" : "bg-brand/10"}`}>
-                  {a.is_correct
-                    ? <CheckCircle size={12} className="text-green-400" />
-                    : <span className="text-brand text-xs font-bold">✗</span>}
+                <div className="space-y-1.5">
+                  <h3 className="text-base font-display font-semibold text-white group-hover:text-white flex items-center justify-between">
+                    <span>{s.name}</span>
+                    <ArrowUpRight
+                      size={16}
+                      strokeWidth={1.75}
+                      className="text-zinc-600 group-hover:text-brand transition-colors"
+                    />
+                  </h3>
+                  <p className="text-sm text-zinc-400 leading-relaxed">{s.desc}</p>
                 </div>
-                <p className="text-sm text-gray-300 line-clamp-1 flex-1">{a.questions?.stem || "Question"}</p>
-                <span className="text-xs text-gray-600 flex-shrink-0">
-                  {new Date(a.attempted_at).toLocaleDateString()}
-                </span>
-              </div>
-            ))}
-          </div>
-          <Link href="/practise/questions" className="text-xs text-brand hover:text-white transition-colors mt-3 inline-block font-semibold">
-            Practice more questions →
-          </Link>
+              </Link>
+            )
+          })}
         </div>
+      </section>
+
+      {/* Recent Activity */}
+      {!loading && recentSessions.length > 0 && (
+        <section className="space-y-4">
+          <div className="flex items-center justify-between">
+            <h2 className="text-xs font-semibold uppercase tracking-widest text-zinc-500 flex items-center gap-2">
+              <History size={14} strokeWidth={1.75} />
+              <span>Recent Sessions</span>
+            </h2>
+            <Link
+              href="/practise/questions"
+              className="text-xs font-medium text-zinc-400 hover:text-white transition-colors"
+            >
+              Open Question Bank →
+            </Link>
+          </div>
+
+          <div className="bg-[#0C0C0D] border border-white/[0.08] rounded-2xl overflow-hidden divide-y divide-white/[0.06]">
+            {recentSessions.map((sess: any) => {
+              const pct = sess.question_count > 0
+                ? Math.round((sess.score / sess.question_count) * 100)
+                : 0
+              const strong = pct >= 70
+              return (
+                <div key={sess.id} className="flex items-center justify-between gap-4 px-5 py-4">
+                  <div className="min-w-0">
+                    <p className="text-sm font-medium text-white truncate">{sess.course_name}</p>
+                    <p className="text-xs text-zinc-500 truncate mt-0.5">
+                      {sess.section
+                        ? sess.section.replace(/-/g, " ").replace(/\b\w/g, (l: string) => l.toUpperCase())
+                        : "All Sections"}
+                      {" · "}{sess.question_count} questions
+                    </p>
+                  </div>
+                  <div className="text-right flex-shrink-0 tabular-nums">
+                    <span className={`text-sm font-semibold ${strong ? "text-white" : "text-brand"}`}>
+                      {pct}%
+                    </span>
+                    <p className="text-xs text-zinc-500 mt-0.5">
+                      {sess.score} / {sess.question_count}
+                    </p>
+                  </div>
+                </div>
+              )
+            })}
+          </div>
+        </section>
       )}
     </div>
   )

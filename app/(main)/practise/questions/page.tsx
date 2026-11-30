@@ -11,6 +11,7 @@ import {
 } from "lucide-react"
 import Link from "next/link"
 import { toast } from "sonner"
+import { QUESTION_STATS, questionTypeAvailable } from "@/lib/data/question-stats.generated"
 
 // ─── Types ───────────────────────────────────────────────────────────────────
 
@@ -196,7 +197,7 @@ export function matchEnrolledToMcqCourse(enrolledSlugs: string[], courseId: stri
   })
 }
 
-export const COURSES: MCQCourse[] = [
+const RAW_COURSES: MCQCourse[] = [
   {
     id: "internal-medicine",
     name: "Internal Medicine",
@@ -420,6 +421,18 @@ export const COURSES: MCQCourse[] = [
     ],
   },
 ]
+
+export const COURSES: MCQCourse[] = RAW_COURSES.map(course => {
+  const stat = QUESTION_STATS.byCourse[course.id]
+  // Sections are generated from the questions themselves, so every section a
+  // student can pick exists and every count shown is real.
+  const sections: MCQCourseSection[] = stat
+    ? Object.entries(stat.sections)
+        .map(([id, s]) => ({ id, name: s.name, questionCount: s.count }))
+        .sort((a, b) => a.name.localeCompare(b.name))
+    : []
+  return { ...course, sections }
+})
 
 function getTotalQuestions(course: MCQCourse): number {
   return course.sections.reduce((sum, s) => sum + s.questionCount, 0)
@@ -868,48 +881,45 @@ function QuestionsContent() {
   if (step === "courses") {
     return (
       <div className="max-w-5xl mx-auto pb-24 space-y-6">
-        {/* Top Header Card */}
-        <div className="bg-[#0e0e0e] border border-[#1f1f1f] rounded-2xl p-6 sm:p-8 space-y-4 shadow-xl">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div>
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#161616] border border-[#262626] text-gray-300 text-[11px] font-bold uppercase tracking-wider mb-2">
-                Curriculum Question Bank
-              </div>
-              <h1 className="text-3xl sm:text-4xl font-display font-bold text-white tracking-tight">Med Quiz</h1>
-              <p className="text-xs sm:text-sm text-gray-400 mt-1 max-w-2xl leading-relaxed">
-                10,000+ clinical examination questions across core medical subjects and rotations.
-                Pick a difficulty, choose your region or mixed bag, and test your clinical mastery.
-              </p>
-            </div>
-
-            {/* Top Right Action Buttons */}
-            <div className="flex items-center gap-2">
-              <button
-                onClick={loadHistory}
-                className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#141414] hover:bg-[#1a1a1a] border border-[#222] text-xs font-semibold text-gray-300 hover:text-white transition-colors"
-              >
-                <History size={14} className="text-gray-400" /> History
-              </button>
-              <button
-                onClick={loadLeaderboard}
-                className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#141414] hover:bg-[#1a1a1a] border border-[#222] text-xs font-semibold text-gray-300 hover:text-white transition-colors"
-              >
-                <Trophy size={14} className="text-brand" /> Leaderboard
-              </button>
-            </div>
+        {/* Header */}
+        <header className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pt-2 pb-2">
+          <div className="space-y-1.5">
+            <h1 className="text-3xl sm:text-4xl font-display font-semibold tracking-tight text-white">
+              Question Bank
+            </h1>
+            <p className="text-sm text-zinc-400 max-w-xl tabular-nums">
+              {QUESTION_STATS.total.toLocaleString()} exam-style questions across {COURSES.length} subjects.
+            </p>
           </div>
-        </div>
 
-        {/* Resume In-Progress Quiz Banner */}
+          <div className="flex items-center gap-2">
+            <button
+              onClick={loadHistory}
+              className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#0C0C0D] hover:bg-[#141416] border border-white/[0.08] text-xs font-medium text-zinc-300 hover:text-white transition-colors"
+            >
+              <History size={14} strokeWidth={1.75} className="text-zinc-400" />
+              <span>History</span>
+            </button>
+            <button
+              onClick={loadLeaderboard}
+              className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#0C0C0D] hover:bg-[#141416] border border-white/[0.08] text-xs font-medium text-zinc-300 hover:text-white transition-colors"
+            >
+              <Trophy size={14} strokeWidth={1.75} className="text-brand" />
+              <span>Leaderboard</span>
+            </button>
+          </div>
+        </header>
+
+        {/* Resume In-Progress Session */}
         {inProgressSession && (
-          <div className="bg-[#121212] border border-[#262626] rounded-xl px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div className="flex items-center gap-3">
-              <div className="w-8 h-8 rounded-lg bg-brand/10 border border-brand/20 flex items-center justify-center text-brand flex-shrink-0">
-                <RefreshCw size={15} />
+          <div className="bg-[#0C0C0D] border border-white/[0.08] rounded-2xl px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="flex items-center gap-3.5">
+              <div className="w-9 h-9 rounded-xl bg-brand/10 border border-brand/20 flex items-center justify-center text-brand flex-shrink-0">
+                <RefreshCw size={15} strokeWidth={1.75} />
               </div>
               <div>
-                <p className="text-sm text-white font-semibold">Resume in-progress quiz</p>
-                <p className="text-xs text-gray-400 mt-0.5">
+                <p className="text-sm text-white font-medium">Unfinished session</p>
+                <p className="text-xs text-zinc-400 mt-0.5 tabular-nums">
                   {inProgressSession.course_name}
                   {inProgressSession.section ? ` · ${inProgressSession.section}` : " · All Sections"}
                   {` · ${inProgressSession.question_count} questions`}
@@ -919,13 +929,13 @@ function QuestionsContent() {
             <div className="flex items-center gap-2">
               <button
                 onClick={handleDiscardProgress}
-                className="text-xs text-gray-500 hover:text-white transition-colors px-3 py-1.5 font-medium"
+                className="text-xs text-zinc-500 hover:text-white transition-colors px-3 py-2 font-medium"
               >
                 Discard
               </button>
               <button
                 onClick={handleResumeSession}
-                className="bg-brand hover:bg-red-700 text-white text-xs font-bold px-4 py-2 rounded-xl transition-all shadow-md shadow-brand/20 flex items-center gap-1.5"
+                className="bg-brand hover:bg-red-700 text-white text-xs font-semibold px-4 py-2 rounded-xl transition-colors flex items-center gap-1.5"
               >
                 <Play size={12} fill="currentColor" /> Resume
               </button>
@@ -933,21 +943,20 @@ function QuestionsContent() {
           </div>
         )}
 
-        {/* Navigation & Course Filter Tabs */}
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#1b1b1b] pb-3">
-          <div className="flex items-center gap-2">
+        {/* Segmented Control */}
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="inline-flex items-center bg-[#0C0C0D] p-1 rounded-xl border border-white/[0.08] self-start">
             <button
               onClick={() => setCourseFilter("enrolled")}
-              className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
+              className={`flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs font-medium transition-colors ${
                 courseFilter === "enrolled"
-                  ? "bg-brand text-white shadow-md shadow-brand/20"
-                  : "bg-[#111] hover:bg-[#181818] text-gray-400 hover:text-white border border-[#222]"
+                  ? "bg-white text-black font-semibold"
+                  : "text-zinc-400 hover:text-white"
               }`}
             >
-              <GraduationCap size={14} />
-              <span>My Enrolled Courses</span>
-              <span className={`text-[10px] px-1.5 py-0.2 rounded-full font-semibold ${
-                courseFilter === "enrolled" ? "bg-white/20 text-white" : "bg-[#1f1f1f] text-gray-400"
+              <span>My Courses</span>
+              <span className={`text-xs tabular-nums ${
+                courseFilter === "enrolled" ? "text-zinc-600" : "text-zinc-500"
               }`}>
                 {enrolledCoursesCount}
               </span>
@@ -955,69 +964,61 @@ function QuestionsContent() {
 
             <button
               onClick={() => setCourseFilter("all")}
-              className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
+              className={`flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs font-medium transition-colors ${
                 courseFilter === "all"
-                  ? "bg-brand text-white shadow-md shadow-brand/20"
-                  : "bg-[#111] hover:bg-[#181818] text-gray-400 hover:text-white border border-[#222]"
+                  ? "bg-white text-black font-semibold"
+                  : "text-zinc-400 hover:text-white"
               }`}
             >
-              <BookOpen size={14} />
-              <span>All 13 Subjects</span>
-              <span className={`text-[10px] px-1.5 py-0.2 rounded-full font-semibold ${
-                courseFilter === "all" ? "bg-white/20 text-white" : "bg-[#1f1f1f] text-gray-400"
+              <span>All Subjects</span>
+              <span className={`text-xs tabular-nums ${
+                courseFilter === "all" ? "text-zinc-600" : "text-zinc-500"
               }`}>
-                13
+                {COURSES.length}
               </span>
             </button>
           </div>
 
-          <div className="text-xs text-gray-500">
-            Showing <span className="font-semibold text-gray-300">{displayedCourses.length}</span> {displayedCourses.length === 1 ? "subject" : "subjects"}
-          </div>
+          <p className="text-xs text-zinc-500 tabular-nums">
+            Showing {displayedCourses.length} {displayedCourses.length === 1 ? "subject" : "subjects"}
+          </p>
         </div>
 
-        {/* Recommended Focus / Weakest Topics Card */}
+        {/* Needs Review */}
         {weakTopics.length > 0 && (
-          <div className="bg-gradient-to-r from-[#171010] via-[#120d0d] to-[#0e0e0e] border border-amber-500/25 rounded-2xl p-5 sm:p-6 space-y-4 shadow-xl">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-              <div className="flex items-center gap-2.5">
-                <div className="w-8 h-8 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 flex-shrink-0">
-                  <AlertTriangle size={16} />
-                </div>
-                <div>
-                  <div className="flex items-center gap-2">
-                    <h2 className="text-sm sm:text-base font-bold text-white">Recommended Focus · Needs Practice</h2>
-                    <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-400">
-                      Smart Feedback
-                    </span>
-                  </div>
-                  <p className="text-xs text-gray-400 mt-0.5">
-                    Topics where past quiz accuracy is under 75%. Prioritising these will maximise exam readiness.
-                  </p>
-                </div>
+          <section className="bg-[#0C0C0D] border border-white/[0.08] rounded-2xl p-5 sm:p-6 space-y-4">
+            <div className="flex items-start justify-between gap-4">
+              <div className="space-y-1">
+                <p className="text-xs font-semibold uppercase tracking-widest text-brand">
+                  Needs Review
+                </p>
+                <h2 className="text-base font-display font-semibold text-white">
+                  Sections with your lowest accuracy
+                </h2>
               </div>
+              <Target size={16} strokeWidth={1.75} className="text-brand flex-shrink-0 mt-1" />
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
               {weakTopics.slice(0, 3).map((topic, idx) => {
                 const crs = COURSES.find(c => c.id === topic.courseId)
                 return (
                   <div
                     key={`${topic.courseId}-${topic.sectionId}-${idx}`}
-                    className="bg-[#141212] border border-[#2b2222] hover:border-amber-500/40 rounded-xl p-3.5 flex flex-col justify-between space-y-3 transition-colors"
+                    className="bg-[#141416] border border-white/[0.06] rounded-xl p-4 flex flex-col justify-between space-y-4"
                   >
-                    <div>
-                      <div className="flex items-center justify-between text-[11px] text-gray-400 mb-1">
-                        <span className="font-semibold text-gray-300 truncate">{topic.courseName}</span>
-                        <span className="font-bold text-amber-400 bg-amber-500/10 border border-amber-500/20 px-2 py-0.5 rounded text-[10px]">
-                          {topic.accuracy}% accuracy
+                    <div className="space-y-1">
+                      <div className="flex items-center justify-between gap-2 text-xs">
+                        <span className="text-zinc-400 truncate">{topic.courseName}</span>
+                        <span className="font-semibold text-brand tabular-nums flex-shrink-0">
+                          {topic.accuracy}%
                         </span>
                       </div>
-                      <p className="text-xs sm:text-sm font-bold text-white line-clamp-1">
+                      <p className="text-sm font-medium text-white line-clamp-1">
                         {topic.sectionName}
                       </p>
-                      <p className="text-[11px] text-gray-500 mt-0.5">
-                        {topic.correctQuestions} of {topic.totalQuestions} questions correct
+                      <p className="text-xs text-zinc-500 tabular-nums">
+                        {topic.correctQuestions} of {topic.totalQuestions} correct
                       </p>
                     </div>
 
@@ -1029,40 +1030,40 @@ function QuestionsContent() {
                           setStep("config")
                         }
                       }}
-                      className="w-full bg-[#1e1515] hover:bg-brand text-amber-300 hover:text-white border border-amber-500/30 hover:border-brand text-xs font-bold py-2 px-3 rounded-lg transition-all flex items-center justify-center gap-1.5"
+                      className="w-full bg-white/[0.06] hover:bg-brand text-white text-xs font-semibold py-2.5 px-3 rounded-lg transition-colors flex items-center justify-center gap-1.5"
                     >
-                      <span>Practice Section</span>
+                      <span>Practise Section</span>
                       <ChevronRight size={13} />
                     </button>
                   </div>
                 )
               })}
             </div>
-          </div>
+          </section>
         )}
 
         {/* Empty State when enrolled filter is active but no courses found */}
         {courseFilter === "enrolled" && displayedCourses.length === 0 ? (
-          <div className="bg-[#0e0e0e] border border-[#1f1f1f] rounded-2xl p-10 text-center space-y-4 max-w-lg mx-auto shadow-lg">
-            <div className="w-12 h-12 rounded-2xl bg-brand/10 border border-brand/20 flex items-center justify-center text-brand mx-auto">
-              <GraduationCap size={24} />
+          <div className="bg-[#0C0C0D] border border-white/[0.08] rounded-2xl p-10 text-center space-y-4 max-w-lg mx-auto">
+            <div className="w-11 h-11 rounded-xl bg-white/[0.04] border border-white/[0.08] flex items-center justify-center text-brand mx-auto">
+              <GraduationCap size={20} strokeWidth={1.75} />
             </div>
-            <div>
-              <h3 className="text-base font-bold text-white">No Enrolled Courses Found</h3>
-              <p className="text-xs text-gray-400 mt-1.5 leading-relaxed">
-                You haven&apos;t enrolled in any curriculum courses yet. Add courses on your Dashboard to see them surfaced here, or explore all 13 medical disciplines below.
+            <div className="space-y-1.5">
+              <h3 className="text-base font-display font-semibold text-white">No enrolled courses</h3>
+              <p className="text-sm text-zinc-400 leading-relaxed">
+                Add courses on your Dashboard to surface them here, or browse all {COURSES.length} subjects.
               </p>
             </div>
             <div className="flex items-center justify-center gap-3 pt-2">
               <button
                 onClick={() => setCourseFilter("all")}
-                className="bg-[#161616] hover:bg-[#202020] border border-[#2a2a2a] text-gray-200 text-xs font-bold px-4 py-2.5 rounded-xl transition-colors"
+                className="bg-[#141416] hover:bg-[#1C1C1F] border border-white/[0.08] text-white text-xs font-semibold px-4 py-2.5 rounded-xl transition-colors"
               >
-                Browse All 13 Subjects
+                All Subjects
               </button>
               <Link
                 href="/dashboard"
-                className="bg-brand hover:bg-red-700 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-colors shadow-md shadow-brand/20"
+                className="bg-brand hover:bg-red-700 text-white text-xs font-semibold px-4 py-2.5 rounded-xl transition-colors"
               >
                 Go to Dashboard
               </Link>
@@ -1083,47 +1084,43 @@ function QuestionsContent() {
                     setPreselectedSection(undefined)
                     setStep("config")
                   }}
-                  className="bg-[#0e0e0e] border border-[#1f1f1f] hover:border-[#333] hover:bg-[#121212] rounded-2xl p-5 text-left transition-all group flex flex-col justify-between space-y-4 shadow-sm"
+                  className="bg-[#0C0C0D] border border-white/[0.08] hover:border-white/[0.2] hover:bg-[#111113] rounded-2xl p-5 text-left transition-all group flex flex-col justify-between space-y-5"
                 >
                   <div className="flex items-start justify-between">
-                    <div className="w-11 h-11 rounded-xl bg-[#161616] group-hover:bg-brand/10 border border-[#242424] group-hover:border-brand/30 flex items-center justify-center text-gray-300 group-hover:text-brand transition-all">
+                    <div className="w-10 h-10 rounded-xl bg-white/[0.04] border border-white/[0.08] group-hover:border-brand/40 group-hover:bg-brand/10 flex items-center justify-center text-zinc-300 group-hover:text-brand transition-colors">
                       {course.icon}
                     </div>
-                    <div className="flex items-center gap-1.5">
+                    <div className="flex items-center gap-2">
                       {isEnrolled && (
-                        <span className="inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full bg-brand/10 border border-brand/20 text-brand">
-                          <GraduationCap size={11} /> Enrolled
+                        <span className="text-xs font-medium px-2.5 py-0.5 rounded-full bg-brand/10 border border-brand/25 text-brand">
+                          Enrolled
                         </span>
                       )}
-                      <ChevronRight size={16} className="text-gray-600 group-hover:text-brand transition-colors mt-0.5" />
+                      <ChevronRight size={16} className="text-zinc-600 group-hover:text-white transition-colors" />
                     </div>
                   </div>
 
-                  <div>
+                  <div className="space-y-1.5">
                     <div className="flex items-center justify-between gap-2">
-                      <h3 className="font-bold text-white text-base group-hover:text-brand transition-colors truncate">
+                      <h3 className="font-display font-semibold text-white text-base truncate">
                         {course.name}
                       </h3>
                       {stats && stats.totalQuestions > 0 && (
-                        <span className="text-[11px] font-bold text-gray-300 bg-[#161616] border border-[#262626] px-2 py-0.5 rounded-md flex items-center gap-1 flex-shrink-0">
-                          <Target size={11} className={stats.accuracy >= 70 ? "text-emerald-400" : "text-amber-400"} />
+                        <span className={`text-xs font-semibold tabular-nums flex-shrink-0 ${
+                          stats.accuracy >= 70 ? "text-white" : "text-brand"
+                        }`}>
                           {stats.accuracy}%
                         </span>
                       )}
                     </div>
-                    <p className="text-xs text-gray-400 mt-1">
-                      {course.sections.length} sections · 10,000+ questions
+                    <p className="text-xs text-zinc-400 tabular-nums">
+                      {course.sections.length} sections · {getTotalQuestions(course).toLocaleString()} questions
                       {stats && stats.totalQuestions > 0 && ` · ${stats.totalQuestions} answered`}
                     </p>
-                    <p className="text-[11px] text-gray-500 mt-2 truncate flex items-center gap-1">
-                      <BookOpen size={11} className="text-gray-600 flex-shrink-0" />
-                      {course.textbook}
+                    <p className="text-xs text-zinc-500 pt-1 truncate flex items-center gap-1.5">
+                      <BookOpen size={12} strokeWidth={1.75} className="text-zinc-600 flex-shrink-0" />
+                      <span>{course.textbook}</span>
                     </p>
-                  </div>
-
-                  <div className="pt-2 border-t border-[#1a1a1a] flex items-center justify-between text-xs text-gray-400 group-hover:text-white">
-                    <span>{stats && stats.totalAttempts > 0 ? "Continue Practice" : "Start Practice"}</span>
-                    <ChevronRight size={14} className="text-gray-600 group-hover:text-brand transition-transform group-hover:translate-x-0.5" />
                   </div>
                 </button>
               )
@@ -1523,18 +1520,18 @@ function QuestionsContent() {
 
               {/* Rationale & Textbook Reference Box */}
               {revealed && (
-                <div className="bg-[#0c0c0c] border border-[#222] rounded-xl p-5 space-y-3 animate-in fade-in duration-200">
+                <div className="bg-[#0C0C0D] border border-white/[0.08] rounded-xl p-5 space-y-2.5 animate-in fade-in duration-200">
                   <div className="flex items-center justify-between flex-wrap gap-2">
-                    <span className="text-[11px] font-bold uppercase tracking-wider text-brand flex items-center gap-1.5">
-                      <Sparkles size={13} /> High-Yield Rationale
+                    <span className="text-xs font-semibold uppercase tracking-wider text-brand">
+                      Explanation
                     </span>
                     {q.reference && (
-                      <span className="text-[10px] text-gray-500 flex items-center gap-1">
-                        <BookOpen size={11} /> {q.reference}
+                      <span className="text-xs text-zinc-500 flex items-center gap-1.5">
+                        <BookOpen size={12} strokeWidth={1.75} /> {q.reference}
                       </span>
                     )}
                   </div>
-                  <p className="text-xs sm:text-sm text-gray-300 leading-relaxed">
+                  <p className="text-sm text-zinc-300 leading-relaxed">
                     {q.explanation}
                   </p>
                 </div>
@@ -1565,10 +1562,10 @@ function QuestionsContent() {
     const correct = answers.filter(a => a.isCorrect).length
     const pct = total > 0 ? Math.round((correct / total) * 100) : 0
     const grade =
-      pct >= 80 ? { label: "Distinction", color: "text-brand" } :
-      pct >= 65 ? { label: "Merit", color: "text-green-400" } :
-      pct >= 50 ? { label: "Pass", color: "text-yellow-400" } :
-      { label: "Below Pass", color: "text-red-400" }
+      pct >= 80 ? { label: "Distinction", color: "text-white" } :
+      pct >= 65 ? { label: "Merit", color: "text-zinc-200" } :
+      pct >= 50 ? { label: "Pass", color: "text-zinc-400" } :
+      { label: "Needs Review", color: "text-brand" }
 
     return (
       <div className="max-w-xl mx-auto py-10 space-y-6">
@@ -1678,10 +1675,26 @@ interface SessionConfigViewProps {
   onStart: (cfg: SessionConfig) => void
 }
 
+/**
+ * Question formats offered in the session setup. Only formats that actually have
+ * questions in the bank are shown, so a student can never pick a format and
+ * silently receive a different one. ("abcde" is the same item type as "sba".)
+ */
+const ALL_FORMATS: { id: QuestionType; label: string; desc: string }[] = [
+  { id: "sba", label: "Single Best Answer", desc: "Choose the one best option from five" },
+  { id: "multiple_true_false", label: "Multiple True / False", desc: "Mark each statement true or false" },
+  { id: "true_false", label: "True / False", desc: "Judge a single clinical statement" },
+]
+const AVAILABLE_FORMATS = ALL_FORMATS.filter(f => questionTypeAvailable(f.id))
+const DEFAULT_FORMAT: QuestionType = AVAILABLE_FORMATS[0]?.id ?? "sba"
+
 function SessionConfigView({ course, programme, initialSection, onBack, onStart }: SessionConfigViewProps) {
-  const [questionType, setQuestionType] = useState<QuestionType>("multiple_true_false")
+  const [questionType, setQuestionType] = useState<QuestionType>(DEFAULT_FORMAT)
   const [difficulty, setDifficulty] = useState<Difficulty>("mixed")
-  const [section, setSection] = useState(initialSection || "all")
+  // Ignore a stale section (e.g. from an old session) that no longer exists for this course
+  const [section, setSection] = useState(
+    initialSection && course.sections.some(s => s.id === initialSection) ? initialSection : "all"
+  )
   const [count, setCount] = useState<10 | 20 | 50 | 100>(20)
   const [timingMode, setTimingMode] = useState<TimingMode>("off")
   const [secondsPerQuestion, setSecondsPerQuestion] = useState(60)
@@ -1690,10 +1703,10 @@ function SessionConfigView({ course, programme, initialSection, onBack, onStart 
   const dropdownRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
-    if (initialSection) {
+    if (initialSection && course.sections.some(s => s.id === initialSection)) {
       setSection(initialSection)
     }
-  }, [initialSection])
+  }, [initialSection, course])
 
   useEffect(() => {
     const handler = (e: MouseEvent) => {
@@ -1752,36 +1765,11 @@ function SessionConfigView({ course, programme, initialSection, onBack, onStart 
             <label className="text-xs font-bold uppercase tracking-wider text-gray-300">
               Question Format
             </label>
-            <span className="text-[11px] text-brand font-medium">Standard Medical Exam Types</span>
+            <span className="text-[11px] text-gray-500 font-medium">{QUESTION_STATS.byCourse[course.id]?.count ?? 0} questions available</span>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
-            {[
-              {
-                id: "multiple_true_false",
-                label: "Multiple True/False",
-                desc: "Mark every sub-statement T/F (Medical standard)",
-                badge: "Most Common"
-              },
-              {
-                id: "sba",
-                label: "Single Best Answer",
-                desc: "Pick 1 of 4 or 5 options with vignette",
-                badge: "SBA"
-              },
-              {
-                id: "true_false",
-                label: "True / False",
-                desc: "Judge one high-yield clinical statement",
-                badge: "T/F"
-              },
-              {
-                id: "abcde",
-                label: "Structured / ABCDE",
-                desc: "5 options (A-E) clinical vignette",
-                badge: "ABCDE"
-              },
-            ].map(opt => (
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            {AVAILABLE_FORMATS.map(opt => (
               <button
                 key={opt.id}
                 onClick={() => setQuestionType(opt.id as QuestionType)}
@@ -1842,8 +1830,8 @@ function SessionConfigView({ course, programme, initialSection, onBack, onStart 
                 <span className="font-semibold">
                   {section === "all" ? "All Sections (Mixed Bag)" : selectedSection?.name}
                 </span>
-                <span className="text-gray-500 text-xs">
-                  · {totalQs.toLocaleString()}+ in bank
+                <span className="text-zinc-500 text-xs tabular-nums">
+                  · {totalQs.toLocaleString()} questions
                 </span>
               </span>
               <ChevronDown size={16} className={`text-gray-500 transition-transform ${sectionOpen ? "rotate-180" : ""}`} />
@@ -1869,7 +1857,7 @@ function SessionConfigView({ course, programme, initialSection, onBack, onStart 
                     }`}
                   >
                     <span>{sec.name}</span>
-                    <span className="text-[11px] text-gray-500">{sec.questionCount.toLocaleString()}+ in bank</span>
+                    <span className="text-xs text-zinc-500 tabular-nums">{sec.questionCount.toLocaleString()}</span>
                   </button>
                 ))}
               </div>

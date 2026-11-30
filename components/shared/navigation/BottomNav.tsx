@@ -17,10 +17,10 @@ const primaryItems = [
 
 const menuItems = [
   { name: "Network", href: "/campus", icon: Users, desc: "Campus feed & study groups" },
-  { name: "Library", href: "/library", icon: Library, desc: "Google Drive books & archives" },
+  { name: "Library", href: "/library", icon: Library, desc: "Textbooks, notes, slides & past papers" },
   { name: "Create", href: "/create", icon: PenTool, desc: "Upload notes, questions & summaries" },
   { name: "Grow", href: "/grow", icon: TrendingUp, desc: "Progress stats & opportunities" },
-  { name: "Mentor", href: "/mentor", icon: GraduationCap, desc: "Clinical & peer mentorship" },
+  { name: "Mentor", href: "/mentor", icon: GraduationCap, desc: "Coming soon · Clinical & peer mentorship" },
   { name: "Profile", href: "/profile", icon: User, desc: "Personal settings & level" },
 ]
 

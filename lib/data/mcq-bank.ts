@@ -2221,9 +2221,16 @@ export function getQuestionsByFilter(params: {
 
   const course = courseId ? MCQ_COURSES.find(c => c.id === courseId) : null
   const targetSubjects = courseId ? (courseSubjectMap[courseId] || [courseId]) : []
-  const sectionName = section && course
-    ? course.sections.find(s => s.id === section)?.name
-    : undefined
+
+  // A section can arrive as a bank section id, or as a slug of the real section
+  // name (the Question Bank UI now lists sections straight from the data).
+  const slugify = (s: string) =>
+    s.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "")
+  const matchesSection = (qSection: string) => {
+    if (!section) return true
+    const declared = course?.sections.find(s => s.id === section)?.name
+    return qSection === declared || slugify(qSection) === section
+  }
 
   // Match subject helper
   const matchesCourseSubject = (qSubject: string) => {
@@ -2232,53 +2239,46 @@ export function getQuestionsByFilter(params: {
     return targetSubjects.some(ts => cleanQ.includes(ts.toLowerCase()) || ts.toLowerCase().includes(cleanQ))
   }
 
-  // 1. Attempt strict match with all filters applied
+  const matchesProgramme = (qProgramme: string) =>
+    !(programme && programme !== "both" && qProgramme !== "both" && qProgramme !== programme)
+
+  // 1. Strict match with every filter applied
   let pool = MCQ_QUESTION_BANK.filter(q => {
-    if (programme && programme !== "both" && q.programme !== "both" && q.programme !== programme) {
-      return false
-    }
-
-    if (courseId && !matchesCourseSubject(q.subject)) {
-      return false
-    }
-
-    if (sectionName && q.section !== sectionName) {
-      return false
-    }
-
-    if (questionType && q.question_type !== questionType) {
-      return false
-    }
-
-    if (difficulty && difficulty !== "mixed" && q.difficulty !== difficulty) {
-      return false
-    }
-
+    if (!matchesProgramme(q.programme)) return false
+    if (courseId && !matchesCourseSubject(q.subject)) return false
+    if (!matchesSection(q.section)) return false
+    if (questionType && q.question_type !== questionType) return false
+    if (difficulty && difficulty !== "mixed" && q.difficulty !== difficulty) return false
     return true
   })
 
-  // 2. If exact sub-filters yielded 0, relax ONLY the section/difficulty/type filters WITHIN THE EXACT SAME SUBJECT!
-  // STRICT SUBJECT QUARANTINE: NEVER EVER pull questions from other subjects!
+  // 2. If the exact combination is empty, relax difficulty and type only.
+  // The chosen course AND section are never silently widened, and questions from
+  // other subjects are never used (strict subject quarantine).
   if (pool.length === 0 && courseId) {
-    pool = MCQ_QUESTION_BANK.filter(q => {
-      // Must match subject
-      if (!matchesCourseSubject(q.subject)) return false
-      // Programme match if specified
-      if (programme && programme !== "both" && q.programme !== "both" && q.programme !== programme) {
-        return false
-      }
-      return true
-    })
+    pool = MCQ_QUESTION_BANK.filter(q =>
+      matchesProgramme(q.programme) && matchesCourseSubject(q.subject) && matchesSection(q.section)
+    )
   }
 
-  // If no courseId was provided at all (e.g. general mixed mode)
+  // General mixed mode: no course was requested at all
   if (pool.length === 0 && !courseId) {
     pool = [...MCQ_QUESTION_BANK]
   }
 
-  // Shuffle within the isolated subject pool
-  pool = [...pool].sort(() => Math.random() - 0.5)
+  // Unbiased Fisher-Yates shuffle (Array.sort with a random comparator is biased)
+  const shuffle = <T,>(arr: T[]): T[] => {
+    const a = [...arr]
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1))
+      ;[a[i], a[j]] = [a[j], a[i]]
+    }
+    return a
+  }
 
-  // Return strictly from this pool up to requested count (NEVER PAD FROM OTHER SUBJECTS)
-  return pool.slice(0, count)
+  // Randomise answer order for single-best-answer items so the correct option
+  // is not tied to a fixed position.
+  return shuffle(pool).slice(0, count).map(q =>
+    q.question_type === "sba" ? { ...q, options: shuffle(q.options) } : q
+  )
 }

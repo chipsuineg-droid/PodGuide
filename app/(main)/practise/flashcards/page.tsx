@@ -2,18 +2,16 @@
 import { useState } from "react"
 import { ChevronLeft, ChevronRight, RotateCcw, CheckCircle, XCircle, Minus, Trophy } from "lucide-react"
 import Link from "next/link"
-import { createClient } from "@/lib/supabase/client"
 
 const deckData = [
   { id: "1", front: "What is the normal resting heart rate in adults?", back: "60–100 bpm. Bradycardia < 60 bpm. Tachycardia > 100 bpm.", subject: "Physiology" },
-  { id: "2", front: "What are the 4 components of Virchow's Triad?", back: "Stasis of blood flow, Endothelial injury, Hypercoagulability. Note: Virchow's Triad has 3 components, not 4 (this is a test question).", subject: "Pathology" },
+  { id: "2", front: "What are the three components of Virchow's triad?", back: "Stasis of blood flow, endothelial injury, and hypercoagulability.", subject: "Pathology" },
   { id: "3", front: "What is the mechanism of action of beta-blockers?", back: "Competitive antagonism of β-adrenergic receptors → ↓ HR, ↓ BP, ↓ myocardial contractility.", subject: "Pharmacology" },
   { id: "4", front: "Describe the Frank-Starling Law of the Heart.", back: "Increased venous return → increased end-diastolic volume → increased stroke volume. The heart pumps what it receives.", subject: "Physiology" },
   { id: "5", front: "What electrolyte abnormality causes prolonged QT interval?", back: "Hypocalcaemia, Hypokalaemia, Hypomagnesaemia. Remember: hypO-calcaemia, hypO-kalaemia, hypO-magnesaemia.", subject: "Cardiology" },
 ]
 
 export default function FlashcardsPage() {
-  const supabase = createClient()
   const [index, setIndex] = useState(0)
   const [flipped, setFlipped] = useState(false)
   const [results, setResults] = useState<Record<string, "correct" | "wrong" | "skip">>({})
@@ -23,17 +21,10 @@ export default function FlashcardsPage() {
   const total = deckData.length
   const correct = Object.values(results).filter(r => r === "correct").length
 
-  const handleRate = async (rating: "correct" | "wrong" | "skip") => {
+  // Starter deck only: cards are not stored in the database yet, so ratings are
+  // kept for this session instead of being written against ids that do not exist.
+  const handleRate = (rating: "correct" | "wrong" | "skip") => {
     setResults(r => ({ ...r, [card.id]: rating }))
-    const { data: { user } } = await supabase.auth.getUser()
-    if (user) {
-      const ratingNum = rating === "correct" ? 4 : rating === "skip" ? 2 : 1
-      await supabase.from("flashcard_reviews").insert({
-        flashcard_id: card.id,
-        user_id: user.id,
-        rating: ratingNum,
-      }).then(() => {})
-    }
     if (index + 1 >= total) { setFinished(true); return }
     setIndex(i => i + 1)
     setFlipped(false)
@@ -62,8 +53,8 @@ export default function FlashcardsPage() {
       <div className="flex items-center justify-between">
         <Link href="/practise" className="text-gray-500 hover:text-white text-sm transition-colors">← Back</Link>
         <div className="flex items-center gap-2 text-sm text-gray-500">
-          <span className="text-green-500 font-bold">{Object.values(results).filter(r=>r==="correct").length} ✓</span>
-          <span className="text-brand font-bold">{Object.values(results).filter(r=>r==="wrong").length} ✗</span>
+          <span className="text-green-500 font-bold">{Object.values(results).filter(r=>r==="correct").length} correct</span>
+          <span className="text-brand font-bold">{Object.values(results).filter(r=>r==="wrong").length} missed</span>
           <span className="text-gray-500">{index + 1}/{total}</span>
         </div>
       </div>
@@ -72,7 +63,7 @@ export default function FlashcardsPage() {
         <div className="bg-brand h-1.5 rounded-full transition-all duration-500" style={{ width: `${((index) / total) * 100}%` }} />
       </div>
 
-      <div className="text-center text-xs font-bold uppercase tracking-widest text-gray-500">{card.subject}</div>
+      <div className="text-center text-xs font-bold uppercase tracking-widest text-gray-500">{card.subject} · Starter deck</div>
 
       {/* Flip Card */}
       <div onClick={() => setFlipped(f => !f)} className="cursor-pointer select-none" style={{ perspective: "1000px" }}>
@@ -103,7 +94,7 @@ export default function FlashcardsPage() {
           </button>
           <button onClick={() => handleRate("correct")}
             className="flex flex-col items-center gap-2 bg-green-500/10 border border-green-500/30 hover:bg-green-500/20 text-green-500 py-4 rounded-xl transition-colors font-bold">
-            <CheckCircle size={24} /> <span className="text-xs">Got it!</span>
+            <CheckCircle size={24} /> <span className="text-xs">Got it</span>
           </button>
         </div>
       ) : (

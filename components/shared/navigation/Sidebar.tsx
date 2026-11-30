@@ -3,7 +3,7 @@ import Link from "next/link"
 import { usePathname, useRouter } from "next/navigation"
 import {
   LayoutDashboard, BookOpen, Library, BrainCircuit,
-  ShoppingBag, Users, PenTool, TrendingUp, LogOut
+  ShoppingBag, Users, PenTool, TrendingUp, LogOut, GraduationCap
 } from "lucide-react"
 import { useEffect, useState } from "react"
 import { createClient } from "@/lib/supabase/client"
@@ -17,7 +17,7 @@ const items = [
   { name: "Network", href: "/campus", icon: Users },
   { name: "MedStore", href: "/medstore", icon: ShoppingBag },
   { name: "Create", href: "/create", icon: PenTool },
-  { name: "Mentor", href: "/mentor", icon: Users },
+  { name: "Mentor", href: "/mentor", icon: GraduationCap, soon: true },
   { name: "Grow", href: "/grow", icon: TrendingUp },
 ]
 
@@ -54,17 +54,29 @@ export function Sidebar() {
 
       <div className="flex-1 overflow-y-auto py-6 px-4">
         <nav className="space-y-1">
-          {items.map((item) => (
-            <Link key={item.name} href={item.href}
-              className={`flex items-center gap-3 px-3 py-2.5 rounded-lg mb-1 transition-colors ${
-                pathname === item.href || (item.href !== "/dashboard" && pathname.startsWith(item.href))
-                  ? "bg-brand text-white font-bold"
-                  : "text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white hover:bg-gray-100 dark:hover:bg-[#1a1a1a]"
-              }`}>
-              <item.icon size={18} />
-              <span className="font-semibold text-sm">{item.name}</span>
-            </Link>
-          ))}
+          {items.map((item) => {
+            const active = pathname === item.href || (item.href !== "/dashboard" && pathname.startsWith(item.href))
+            return (
+              <Link key={item.name} href={item.href}
+                className={`flex items-center justify-between px-3 py-2.5 rounded-xl mb-1 transition-colors ${
+                  active
+                    ? "bg-brand text-white font-semibold"
+                    : "text-gray-600 dark:text-zinc-400 hover:text-black dark:hover:text-white hover:bg-gray-100 dark:hover:bg-white/[0.05]"
+                }`}>
+                <span className="flex items-center gap-3">
+                  <item.icon size={17} strokeWidth={1.75} />
+                  <span className="font-medium text-[13px]">{item.name}</span>
+                </span>
+                {item.soon && (
+                  <span className={`text-[11px] font-medium px-2 py-0.5 rounded-full ${
+                    active ? "bg-white/20 text-white" : "bg-white/[0.06] text-zinc-400"
+                  }`}>
+                    Soon
+                  </span>
+                )}
+              </Link>
+            )
+          })}
           <UpgradePlansModal variant="sidebar" />
         </nav>
       </div>

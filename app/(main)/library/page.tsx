@@ -45,6 +45,7 @@ import {
   Bone,
   LucideIcon,
   FolderOpen,
+  GraduationCap,
 } from "lucide-react"
 import { toast } from "sonner"
 import { StudyMaterialViewer, StudyMaterial } from "@/components/library/StudyMaterialViewer"
@@ -828,9 +829,81 @@ function LibraryContent() {
               </p>
             </div>
           ) : (
-            /* Vertical Expandable Rows Layout */
-            <div className="space-y-2.5">
-              {MAIN_ACADEMIC_CATEGORIES.map(cat => {
+            <div className="space-y-4">
+
+              {/* ── My Enrolled Subject Shelves (pinned at top when enrolled) ── */}
+              {enrolledSubjects.length > 0 && (
+                <div className="bg-gradient-to-r from-[#100e0e] via-[#0f0d0d] to-[#0e0e0e] border border-red-950/50 rounded-2xl p-4 sm:p-5 space-y-3.5 shadow-lg">
+                  <div className="flex items-center justify-between gap-3">
+                    <div className="flex items-center gap-2.5">
+                      <div className="w-8 h-8 rounded-xl bg-red-600/10 border border-red-600/20 flex items-center justify-center text-red-500 flex-shrink-0">
+                        <GraduationCap size={16} />
+                      </div>
+                      <div>
+                        <h2 className="text-xs sm:text-sm font-bold text-white flex items-center gap-2">
+                          My Enrolled Subject Shelves
+                          <span className="text-[10px] font-bold text-red-400 bg-red-600/10 border border-red-600/20 px-2 py-0.5 rounded-full">
+                            {enrolledSubjects.length} active
+                          </span>
+                        </h2>
+                        <p className="text-[11px] text-gray-500 mt-0.5">
+                          Quick access to textbooks, notes, slides and past papers for your enrolled courses
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2.5">
+                    {enrolledSubjects.map(({ cat, subj }) => {
+                      const data = resolveSubjectData(subj)
+                      const totalFiles = data?.totalFiles || 0
+                      const SubjIcon = subj.icon
+                      const resourceTypes = data
+                        ? Object.entries(data.resources).filter(([, files]) => files.length > 0).map(([k]) => k)
+                        : []
+
+                      return (
+                        <div
+                          key={`enrolled-shelf-${subj.id}`}
+                          onClick={() => navigateToSubject(cat, subj)}
+                          className="p-3 sm:p-3.5 bg-[#131212] hover:bg-[#1a1818] border border-[#221c1c] hover:border-red-600/50 rounded-xl flex items-center justify-between gap-3 cursor-pointer group transition-all shadow-sm"
+                        >
+                          <div className="flex items-center gap-2.5 min-w-0">
+                            <div className="w-9 h-9 rounded-lg bg-[#1b1515] border border-[#2e2222] flex items-center justify-center text-red-500 flex-shrink-0 group-hover:scale-105 transition-transform group-hover:border-red-600/40">
+                              <SubjIcon size={16} />
+                            </div>
+                            <div className="min-w-0">
+                              <p className="text-xs font-bold text-white truncate group-hover:text-red-400 transition-colors">
+                                {subj.name}
+                              </p>
+                              <div className="flex items-center gap-1.5 mt-0.5 flex-wrap">
+                                <span className="text-[10px] text-gray-500 truncate">
+                                  {cat.shortCode}
+                                </span>
+                                {totalFiles > 0 ? (
+                                  <span className="text-[10px] font-semibold text-gray-300 bg-[#1f1f1f] border border-[#2a2a2a] px-1.5 py-0.2 rounded">
+                                    {totalFiles} files
+                                  </span>
+                                ) : (
+                                  <span className="text-[10px] text-gray-600">No files yet</span>
+                                )}
+                                {resourceTypes.includes("videos") && (
+                                  <span className="text-[9px] text-red-400 font-bold">▶ VIDEO</span>
+                                )}
+                              </div>
+                            </div>
+                          </div>
+                          <ChevronRight size={14} className="text-gray-600 group-hover:text-red-400 transition-transform group-hover:translate-x-0.5 flex-shrink-0" />
+                        </div>
+                      )
+                    })}
+                  </div>
+                </div>
+              )}
+
+              {/* ── Vertical Expandable Category Rows ── */}
+              <div className="space-y-2.5">
+                {MAIN_ACADEMIC_CATEGORIES.map(cat => {
                 const IconComp = cat.icon
                 const filesCount = getCategoryTotalFiles(cat)
                 const subjectCount = cat.subjects.length
@@ -950,6 +1023,7 @@ function LibraryContent() {
                   </div>
                 )
               })}
+              </div>
             </div>
           )}
         </div>
