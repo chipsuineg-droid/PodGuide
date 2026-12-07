@@ -3,7 +3,7 @@ import type { MCQQuestion } from "../mcq-bank"
 export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
   {
     "id": "hist-sba-001",
-    "stem": "Which type of epithelium lines the lumen of the proximal convoluted tubule in the kidney, characterized by a prominent apical brush border?",
+    "stem": "Which type of epithelium lines the lumen of the proximal convoluted tubule in the kidney?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -19,22 +19,22 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "hist-sba-001-d",
-        "text": "Pseudostratified columnar ciliated epithelium",
+        "text": "Pseudostratified columnar ciliated epithelium with secretory cells",
         "is_correct": false
       },
       {
         "id": "hist-sba-001-e",
-        "text": "Transitional epithelium (urothelium)",
+        "text": "Transitional urothelium specialized for extensive luminal distension",
         "is_correct": false
       },
       {
         "id": "hist-sba-001-b",
-        "text": "Simple squamous epithelium",
+        "text": "Simple squamous epithelium optimized for rapid passive molecular diffusion",
         "is_correct": false
       },
       {
         "id": "hist-sba-001-c",
-        "text": "Non-keratinized stratified squamous epithelium",
+        "text": "Non-keratinized stratified squamous epithelium with protective properties",
         "is_correct": false
       }
     ]
@@ -52,7 +52,7 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-002-b",
-        "text": "Simple columnar epithelium with stereocilia",
+        "text": "Simple columnar epithelium with apical stereocilia and absorptive functions",
         "is_correct": false
       },
       {
@@ -62,24 +62,24 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "hist-sba-002-d",
-        "text": "Keratinized stratified squamous epithelium",
+        "text": "Keratinized stratified squamous epithelium exposed to external friction",
         "is_correct": false
       },
       {
         "id": "hist-sba-002-e",
-        "text": "Simple squamous mesothelium",
+        "text": "Simple squamous mesothelium lining internal serous cavities and organs",
         "is_correct": false
       },
       {
         "id": "hist-sba-002-c",
-        "text": "Stratified columnar non-ciliated epithelium",
+        "text": "Stratified columnar non-ciliated epithelium located in large gland ducts",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-003",
-    "stem": "What distinguishes transitional epithelium (urothelium) found in the urinary bladder from stratified squamous epithelium?",
+    "stem": "What distinguishes transitional epithelium found in the urinary bladder from stratified squamous epithelium?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Histology",
@@ -90,34 +90,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-003-c",
-        "text": "Multiple layers of cuboidal cells with extensive apical stereocilia",
+        "text": "Multiple layers of cuboidal cells with extensive apical stereocilia networks",
         "is_correct": false
       },
       {
         "id": "hist-sba-003-d",
-        "text": "Absence of desmosomes between intermediate cell layers",
+        "text": "Complete absence of desmosomes between intermediate epithelial cell layers",
         "is_correct": false
       },
       {
         "id": "hist-sba-003-b",
-        "text": "Presence of surface keratin filaments and lack of basal lamina",
+        "text": "Presence of surface keratin filaments and lack of an underlying basal lamina",
         "is_correct": false
       },
       {
         "id": "hist-sba-003-a",
-        "text": "Superficial dome-shaped (umbrella) cells that flatten during distension and apical uroplakin plaques",
+        "text": "Superficial dome-shaped umbrella cells and apical uroplakin plaques",
         "is_correct": true
       },
       {
         "id": "hist-sba-003-e",
-        "text": "Abundant goblet cells producing thick acidic mucus",
+        "text": "Abundant goblet cells producing thick acidic mucus for luminal protection",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-004",
-    "stem": "Which cellular junctional structure creates a selective intercellular permeability barrier (diffusion barrier) near the apical surface of epithelial sheets?",
+    "stem": "Which cellular junctional structure creates a selective intercellular permeability barrier near the apical surface of epithelial sheets?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -128,34 +128,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-004-e",
-        "text": "Hemidesmosomes composed of alpha-6 beta-4 integrin",
+        "text": "Hemidesmosomes composed of alpha-6 beta-4 integrin heterodimer complexes",
         "is_correct": false
       },
       {
         "id": "hist-sba-004-c",
-        "text": "Zonula adherens (adherens junctions with E-cadherin)",
+        "text": "Zonula adherens representing classical adherens junctions with E-cadherin",
         "is_correct": false
       },
       {
         "id": "hist-sba-004-b",
-        "text": "Macula adherens (desmosomes composed of desmoglein and desmocollin)",
+        "text": "Macula adherens corresponding to desmosomes with desmoglein and desmocollin",
         "is_correct": false
       },
       {
         "id": "hist-sba-004-a",
-        "text": "Zonula occludens (tight junctions composed of claudins and occludins)",
+        "text": "Zonula occludens",
         "is_correct": true
       },
       {
         "id": "hist-sba-004-d",
-        "text": "Nexus (gap junctions composed of connexins)",
+        "text": "Nexus communication channels composed of aggregated transmembrane connexins",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-005",
-    "stem": "What constitutes the core structural framework of an epithelial Microvillus?",
+    "stem": "What constitutes the core structural framework of an epithelial microvillus?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Histology",
@@ -166,27 +166,27 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-005-a",
-        "text": "A bundle of parallel actin microfilaments cross-linked by fimbrin and villin",
+        "text": "A bundle of parallel actin microfilaments",
         "is_correct": true
       },
       {
         "id": "hist-sba-005-c",
-        "text": "Intermediate filaments composed of keratin and vimentin",
+        "text": "Intermediate filaments composed of cytokeratin and cytoplasmic vimentin",
         "is_correct": false
       },
       {
         "id": "hist-sba-005-e",
-        "text": "Collagen type IV fibrils embedded in laminin",
+        "text": "Collagen type IV fibrils embedded within a specialized laminin matrix",
         "is_correct": false
       },
       {
         "id": "hist-sba-005-b",
-        "text": "A 9+2 axoneme arrangement of alpha- and beta-tubulin microtubules",
+        "text": "A standard 9+2 axoneme arrangement of alpha- and beta-tubulin microtubules",
         "is_correct": false
       },
       {
         "id": "hist-sba-005-d",
-        "text": "Myosin heavy chain filaments with ATPase activity",
+        "text": "Myosin heavy chain filaments possessing intrinsic magnesium ATPase activity",
         "is_correct": false
       }
     ]
@@ -204,27 +204,27 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-006-e",
-        "text": "A solid cylinder of keratin filaments cross-linked by filaggrin",
+        "text": "A solid cylinder of keratin filaments cross-linked by dense filaggrin blocks",
         "is_correct": false
       },
       {
         "id": "hist-sba-006-d",
-        "text": "Nine concentric rings of neurofilaments without motor proteins",
+        "text": "Nine concentric rings of neurofilaments completely devoid of motor proteins",
         "is_correct": false
       },
       {
         "id": "hist-sba-006-c",
-        "text": "A central actin core surrounded by radial collagen fibres",
+        "text": "A central actin core surrounded entirely by radially arranged collagen fibres",
         "is_correct": false
       },
       {
         "id": "hist-sba-006-b",
-        "text": "Nine peripheral microtubule triplets with no central tubules (9+0 arrangement)",
+        "text": "Nine peripheral microtubule triplets with no central tubules in a 9+0 pattern",
         "is_correct": false
       },
       {
         "id": "hist-sba-006-a",
-        "text": "Nine peripheral microtubule doublets surrounding two central singlet microtubules (9+2 arrangement) with dynein arms",
+        "text": "Nine peripheral microtubule doublets surrounding two central singlet microtubules",
         "is_correct": true
       }
     ]
@@ -242,27 +242,27 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-007-a",
-        "text": "Hemidesmosome (alpha-6 beta-4 integrin linked to plectin and keratin filaments)",
+        "text": "Hemidesmosome",
         "is_correct": true
       },
       {
         "id": "hist-sba-007-d",
-        "text": "Gap junction",
+        "text": "Gap junction mediating direct intercellular metabolic and electrical coupling",
         "is_correct": false
       },
       {
         "id": "hist-sba-007-b",
-        "text": "Desmosome (macula adherens)",
+        "text": "Desmosome providing strong spot-like mechanical adhesion between cells",
         "is_correct": false
       },
       {
         "id": "hist-sba-007-e",
-        "text": "Focal adhesion linked exclusively to dystrophin",
+        "text": "Focal adhesion linked exclusively to intracellular dystrophin glycoprotein",
         "is_correct": false
       },
       {
         "id": "hist-sba-007-c",
-        "text": "Zonula occludens",
+        "text": "Zonula occludens establishing tight sealing barriers between adjacent cells",
         "is_correct": false
       }
     ]
@@ -280,22 +280,22 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-008-d",
-        "text": "Parietal layer of Bowman's capsule",
+        "text": "Parietal layer lining the outer wall of the renal Bowman's capsule",
         "is_correct": false
       },
       {
         "id": "hist-sba-008-e",
-        "text": "Lining of the fallopian tubes and endometrium",
+        "text": "Lining epithelium of the fallopian tubes and the internal endometrium",
         "is_correct": false
       },
       {
         "id": "hist-sba-008-c",
-        "text": "Lumen of the gall bladder and small intestine",
+        "text": "Mucosal lumen of the gall bladder and proximal small intestine loops",
         "is_correct": false
       },
       {
         "id": "hist-sba-008-b",
-        "text": "Epidermis of palms and soles",
+        "text": "Outer stratified epidermis covering the palms of hands and soles",
         "is_correct": false
       },
       {
@@ -345,7 +345,7 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "hist-sba-010",
-    "stem": "What is the primary histological feature of the Basal Lamina visible on electron microscopy?",
+    "stem": "What is the primary histological feature of the basal lamina visible on electron microscopy?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -356,34 +356,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-010-e",
-        "text": "A crystalline matrix of hydroxyapatite crystals and osteocalcin",
+        "text": "A crystalline mineralized matrix of hydroxyapatite crystals and osteocalcin",
         "is_correct": false
       },
       {
         "id": "hist-sba-010-a",
-        "text": "Composed of lamina lucida and lamina densa containing Type IV collagen, laminin, enactin/nidogen, and perlecan",
+        "text": "Lamina lucida and lamina densa containing Type IV collagen and laminin",
         "is_correct": true
       },
       {
         "id": "hist-sba-010-c",
-        "text": "Stratified layers of fibronectin without proteoglycans",
+        "text": "Stratified layers of cellular fibronectin completely lacking proteoglycans",
         "is_correct": false
       },
       {
         "id": "hist-sba-010-b",
-        "text": "Thick bundles of parallel Type I collagen cross-linked by elastin",
+        "text": "Thick bundles of parallel Type I collagen cross-linked by mature elastin",
         "is_correct": false
       },
       {
         "id": "hist-sba-010-d",
-        "text": "A continuous lipid bilayer continuous with the plasma membrane",
+        "text": "A continuous lipid bilayer directly continuous with the plasma membrane",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-011",
-    "stem": "Which cellular feature distinguishes Stereocilia in the epididymis and inner ear hair cells from true motile cilia?",
+    "stem": "Which cellular feature distinguishes stereocilia in the epididymis and inner ear hair cells from true motile cilia?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Histology",
@@ -394,27 +394,27 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-011-a",
-        "text": "Stereocilia are extremely long, non-motile microvilli supported by an internal actin filament core",
+        "text": "Stereocilia are extremely long, non-motile microvilli supported by actin",
         "is_correct": true
       },
       {
         "id": "hist-sba-011-b",
-        "text": "Stereocilia contain a 9+0 microtubule axoneme with active kinesin motors",
+        "text": "Stereocilia contain a specialized 9+0 microtubule axoneme with kinesin",
         "is_correct": false
       },
       {
         "id": "hist-sba-011-c",
-        "text": "Stereocilia are covered by thick keratin plates",
+        "text": "Stereocilia are covered by thick protective extracellular keratin plates",
         "is_correct": false
       },
       {
         "id": "hist-sba-011-d",
-        "text": "Stereocilia actively beat at 15 Hz to propel spermatozoa",
+        "text": "Stereocilia actively beat at high frequency to propel moving spermatozoa",
         "is_correct": false
       },
       {
         "id": "hist-sba-011-e",
-        "text": "Stereocilia lack a plasma membrane coating",
+        "text": "Stereocilia lack any surrounding plasma membrane coating whatsoever",
         "is_correct": false
       }
     ]
@@ -432,27 +432,27 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-012-a",
-        "text": "Unicellular exocrine merocrine glands secreting mucin glycoproteins",
+        "text": "Unicellular exocrine merocrine glands",
         "is_correct": true
       },
       {
         "id": "hist-sba-012-b",
-        "text": "Multicellular compound acinar endocrine glands",
+        "text": "Multicellular compound acinar endocrine glands producing systemic hormones",
         "is_correct": false
       },
       {
         "id": "hist-sba-012-c",
-        "text": "Unicellular apocrine steroid-secreting cells",
+        "text": "Unicellular apocrine secretory cells releasing complex lipid components",
         "is_correct": false
       },
       {
         "id": "hist-sba-012-e",
-        "text": "Paracrine amine precursor uptake and decarboxylation (APUD) cells",
+        "text": "Paracrine neuroendocrine cells derived from amine precursor uptake lines",
         "is_correct": false
       },
       {
         "id": "hist-sba-012-d",
-        "text": "Simple coiled tubular holocrine glands",
+        "text": "Simple coiled tubular holocrine glands undergoing total cell lysis",
         "is_correct": false
       }
     ]
@@ -497,7 +497,7 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "hist-sba-014",
-    "stem": "Which protein family forms the core adhesion molecules of Desmosomes (macula adherens)?",
+    "stem": "Which protein family forms the core adhesion molecules of desmosomes?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Histology",
@@ -508,34 +508,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-014-d",
-        "text": "Laminin and fibronectin",
+        "text": "Extracellular matrix glycoproteins including laminin and large fibronectin",
         "is_correct": false
       },
       {
         "id": "hist-sba-014-b",
-        "text": "Claudins and occludins",
+        "text": "Tight junction transmembrane proteins like claudins and structural occludins",
         "is_correct": false
       },
       {
         "id": "hist-sba-014-c",
-        "text": "Connexins and pannexins",
+        "text": "Gap junction channel proteins comprising connexins and related pannexins",
         "is_correct": false
       },
       {
         "id": "hist-sba-014-a",
-        "text": "Desmogleins and desmocollins (calcium-dependent cadherin family proteins)",
+        "text": "Desmogleins and desmocollins",
         "is_correct": true
       },
       {
         "id": "hist-sba-014-e",
-        "text": "Selectins and integrins",
+        "text": "Vascular cell adhesion molecules such as selectins and matrix integrins",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-015",
-    "stem": "In what location is Simple Columnar Epithelium with non-ciliated microvilli and intercalated goblet cells characteristically found?",
+    "stem": "In what location is simple columnar epithelium with non-ciliated microvilli and intercalated goblet cells characteristically found?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Histology",
@@ -546,22 +546,22 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-015-e",
-        "text": "Anterior surface of the cornea",
+        "text": "Anterior protective epithelial surface layer of the human cornea",
         "is_correct": false
       },
       {
         "id": "hist-sba-015-d",
-        "text": "Skin epidermis",
+        "text": "Outer keratinized protective layer of the cutaneous skin epidermis",
         "is_correct": false
       },
       {
         "id": "hist-sba-015-c",
-        "text": "Alveoli of the lung",
+        "text": "Thin gas-exchange respiratory membrane alveoli inside the human lung",
         "is_correct": false
       },
       {
         "id": "hist-sba-015-b",
-        "text": "Distal convoluted tubule of the kidney",
+        "text": "Distal convoluted tubule segments located within the renal cortex",
         "is_correct": false
       },
       {
@@ -573,7 +573,7 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "hist-sba-016",
-    "stem": "In Pemphigus Vulgaris, autoantibodies target which epithelial junctional structure, causing intraepidermal blistering?",
+    "stem": "In pemphigus vulgaris, autoantibodies target which epithelial junctional structure, causing intraepidermal blistering?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -584,34 +584,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-016-a",
-        "text": "Desmoglein-3 and desmoglein-1 in desmosomes, causing acantholysis",
+        "text": "Desmoglein-3 and desmoglein-1 in desmosomes",
         "is_correct": true
       },
       {
         "id": "hist-sba-016-b",
-        "text": "Hemidesmosomal BP180 and BP230 antigens in the basement membrane",
+        "text": "Hemidesmosomal BP180 and BP230 antigens in the cutaneous basement membrane",
         "is_correct": false
       },
       {
         "id": "hist-sba-016-c",
-        "text": "Connexin-43 gap junctions in the stratum basale",
+        "text": "Connexin-43 gap junction proteins located within the stratum basale layer",
         "is_correct": false
       },
       {
         "id": "hist-sba-016-e",
-        "text": "Type VII collagen anchoring fibrils in the dermis",
+        "text": "Type VII collagen anchoring fibrils embedded deeply in the dermal matrix",
         "is_correct": false
       },
       {
         "id": "hist-sba-016-d",
-        "text": "Claudin-1 tight junctions in the stratum corneum",
+        "text": "Claudin-1 tight junction complexes distributed across the stratum corneum",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-017",
-    "stem": "In Bullous Pemphigoid, autoantibodies target which junctional components, producing subepidermal tense blisters?",
+    "stem": "In bullous pemphigoid, autoantibodies target which junctional components, producing subepidermal tense blisters?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Histology",
@@ -622,34 +622,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-017-a",
-        "text": "BP180 (type XVII collagen) and BP230 in Hemidesmosomes at the dermo-epidermal junction",
+        "text": "BP180 and BP230 in hemidesmosomes",
         "is_correct": true
       },
       {
         "id": "hist-sba-017-e",
-        "text": "Connexin-26 in gap junctions",
+        "text": "Connexin-26 transmembrane channels found within specialized gap junctions",
         "is_correct": false
       },
       {
         "id": "hist-sba-017-d",
-        "text": "E-cadherin in adherens junctions",
+        "text": "E-cadherin calcium-dependent adhesion receptors in cell adherens junctions",
         "is_correct": false
       },
       {
         "id": "hist-sba-017-b",
-        "text": "Desmoglein-1 and desmoglein-3 in epidermal desmosomes",
+        "text": "Desmoglein-1 and desmoglein-3 structural proteins within epidermal desmosomes",
         "is_correct": false
       },
       {
         "id": "hist-sba-017-c",
-        "text": "Occludin and ZO-1 in tight junctions",
+        "text": "Occludin and ZO-1 scaffolding proteins localized to epithelial tight junctions",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-018",
-    "stem": "Metaplasia of the lower oesophagus (Barrett's oesophagus) represents what histological epithelial transformation?",
+    "stem": "Metaplasia of the lower oesophagus represents what histological epithelial transformation?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Histology",
@@ -660,27 +660,27 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-018-e",
-        "text": "Transformation into simple squamous mesothelium",
+        "text": "Transformation into simple squamous mesothelium with secretory properties",
         "is_correct": false
       },
       {
         "id": "hist-sba-018-d",
-        "text": "Loss of all basement membrane components with nuclear atypia",
+        "text": "Loss of all basement membrane components accompanied by severe nuclear atypia",
         "is_correct": false
       },
       {
         "id": "hist-sba-018-c",
-        "text": "Replacement of transitional epithelium with keratinized stratified squamous epithelium",
+        "text": "Replacement of transitional urothelium with keratinized stratified squamous cells",
         "is_correct": false
       },
       {
         "id": "hist-sba-018-b",
-        "text": "Conversion of simple columnar epithelium to pseudostratified ciliated epithelium",
+        "text": "Conversion of simple columnar epithelium to pseudostratified ciliated cells",
         "is_correct": false
       },
       {
         "id": "hist-sba-018-a",
-        "text": "Conversion from normal stratified squamous epithelium to simple columnar epithelium with intestinal goblet cells",
+        "text": "Conversion from stratified squamous to simple columnar with goblet cells",
         "is_correct": true
       }
     ]
@@ -736,34 +736,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-020-d",
-        "text": "Plasma cells",
+        "text": "Differentiated plasma cells specialized for synthesizing immunoglobulins",
         "is_correct": false
       },
       {
         "id": "hist-sba-020-c",
-        "text": "Mast cells",
+        "text": "Mast cells containing dense secretory granules filled with potent mediators",
         "is_correct": false
       },
       {
         "id": "hist-sba-020-e",
-        "text": "Eosinophils",
+        "text": "Eosinophils exhibiting bilobed nuclei and cytotoxic secondary granules",
         "is_correct": false
       },
       {
         "id": "hist-sba-020-b",
-        "text": "Tissue macrophages (histiocytes)",
+        "text": "Tissue macrophages functioning primarily in phagocytosis and presentation",
         "is_correct": false
       },
       {
         "id": "hist-sba-020-a",
-        "text": "Fibroblasts (and active myofibroblasts)",
+        "text": "Fibroblasts",
         "is_correct": true
       }
     ]
   },
   {
     "id": "hist-sba-021",
-    "stem": "Reticular fibres that form the delicate supportive stroma of lymphoid and haematopoietic organs are composed primarily of which collagen type?",
+    "stem": "Reticular fibres that form the supportive stroma of lymphoid and haematopoietic organs are composed primarily of which collagen type?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Histology",
@@ -774,34 +774,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-021-b",
-        "text": "Type I Collagen",
+        "text": "Type I collagen providing strong tensile resistance in dense connective tissue",
         "is_correct": false
       },
       {
         "id": "hist-sba-021-d",
-        "text": "Type IV Collagen",
+        "text": "Type IV collagen forming sheet-like meshworks within the basement lamina",
         "is_correct": false
       },
       {
         "id": "hist-sba-021-a",
-        "text": "Type III Collagen (stained black by silver impregnation/argyrophilic)",
+        "text": "Type III collagen",
         "is_correct": true
       },
       {
         "id": "hist-sba-021-c",
-        "text": "Type II Collagen",
+        "text": "Type II collagen acting as the major fibrillar component of articular cartilage",
         "is_correct": false
       },
       {
         "id": "hist-sba-021-e",
-        "text": "Type X Collagen",
+        "text": "Type X collagen expressed specifically in hypertrophic growth plate cartilage",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-022",
-    "stem": "Mast cell granules stain metachromatically (shift from blue to purple/red with toluidine blue) primarily due to high content of which polyanion?",
+    "stem": "Mast cell granules stain metachromatically with toluidine blue primarily due to high content of which polyanion?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -812,34 +812,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-022-d",
-        "text": "Leukotriene C4",
+        "text": "Leukotriene C4 synthesized de novo during inflammatory immune responses",
         "is_correct": false
       },
       {
         "id": "hist-sba-022-b",
-        "text": "Histamine",
+        "text": "Vasoactive histamine stored preformed within cytoplasmic secretory vesicles",
         "is_correct": false
       },
       {
         "id": "hist-sba-022-a",
-        "text": "Heparin (sulfated glycosaminoglycan)",
+        "text": "Heparin",
         "is_correct": true
       },
       {
         "id": "hist-sba-022-e",
-        "text": "Eosinophil chemotactic factor (ECF)",
+        "text": "Eosinophil chemotactic factor released to recruit inflammatory leukocytes",
         "is_correct": false
       },
       {
         "id": "hist-sba-022-c",
-        "text": "Neutral proteases (tryptase and chymase)",
+        "text": "Neutral proteases including mast cell tryptase and chymase enzymes",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-023",
-    "stem": "What is the primary histological and biochemical characteristic of Brown Adipose Tissue (BAT) compared to White Adipose Tissue (WAT)?",
+    "stem": "What is the primary histological and biochemical characteristic of brown adipose tissue compared to white adipose tissue?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Histology",
@@ -850,34 +850,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-023-b",
-        "text": "A single huge unilocular lipid droplet with an eccentric flattened peripheral nucleus",
+        "text": "A single huge unilocular lipid droplet with an eccentric flattened nucleus",
         "is_correct": false
       },
       {
         "id": "hist-sba-023-e",
-        "text": "Calcified extracellular matrix containing chondroitin sulfate",
+        "text": "A heavily calcified extracellular matrix containing abundant chondroitin sulfate",
         "is_correct": false
       },
       {
         "id": "hist-sba-023-c",
-        "text": "Absence of vascularization and total lack of autonomic innervation",
+        "text": "Complete absence of vascularization and a total lack of autonomic innervation",
         "is_correct": false
       },
       {
         "id": "hist-sba-023-d",
-        "text": "High expression of leptin with zero mitochondrial uncoupling proteins",
+        "text": "High expression levels of circulating leptin with zero uncoupling proteins",
         "is_correct": false
       },
       {
         "id": "hist-sba-023-a",
-        "text": "Multilocular lipid droplets, central nucleus, abundant cytochrome-rich mitochondria, and expression of Thermogenin (UCP1)",
+        "text": "Multilocular lipid droplets and thermogenin",
         "is_correct": true
       }
     ]
   },
   {
     "id": "hist-sba-024",
-    "stem": "Which glycosaminoglycan (GAG) is uniquely non-sulfated, lacks a protein core (does not form a proteoglycan monomer), and forms enormous polymers that bind water?",
+    "stem": "Which glycosaminoglycan is uniquely non-sulfated, lacks a protein core, and forms enormous polymers that bind water?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Histology",
@@ -888,34 +888,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-024-c",
-        "text": "Heparan sulfate",
+        "text": "Heparan sulfate molecules distributed widely throughout the extracellular matrix",
         "is_correct": false
       },
       {
         "id": "hist-sba-024-b",
-        "text": "Chondroitin 4-sulfate",
+        "text": "Chondroitin 4-sulfate bound covalently to large core proteins in cartilage",
         "is_correct": false
       },
       {
         "id": "hist-sba-024-a",
-        "text": "Hyaluronic acid (Hyaluronan)",
+        "text": "Hyaluronic acid",
         "is_correct": true
       },
       {
         "id": "hist-sba-024-d",
-        "text": "Keratan sulfate",
+        "text": "Keratan sulfate polymers synthesized extensively within corneal stroma",
         "is_correct": false
       },
       {
         "id": "hist-sba-024-e",
-        "text": "Dermatan sulfate",
+        "text": "Dermatan sulfate chains found predominantly in skin and heart valves",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-025",
-    "stem": "What gives Elastic Fibres their unique reversible stretch and recoil properties?",
+    "stem": "What gives elastic fibres their unique reversible stretch and recoil properties?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -926,34 +926,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-025-b",
-        "text": "Triple-helical cross-links of hydroxyproline and hydroxylysine",
+        "text": "Triple-helical cross-links of hydroxyproline and hydroxylysine residues",
         "is_correct": false
       },
       {
         "id": "hist-sba-025-d",
-        "text": "High concentration of calcium phosphate hydroxyapatite",
+        "text": "High concentration of calcium phosphate hydroxyapatite crystals within matrices",
         "is_correct": false
       },
       {
         "id": "hist-sba-025-a",
-        "text": "Cross-linking of amorphous Elastin molecules by desmosine and isodesmosine, surrounded by Fibrillin-1 microfibrils",
+        "text": "Cross-linking of elastin by desmosine",
         "is_correct": true
       },
       {
         "id": "hist-sba-025-c",
-        "text": "Rigid parallel sheets of beta-keratin held by disulfide bridges",
+        "text": "Rigid parallel sheets of beta-keratin held tightly by extensive disulfide bridges",
         "is_correct": false
       },
       {
         "id": "hist-sba-025-e",
-        "text": "Coiled-coil alpha-actinin dimers anchored to dense bodies",
+        "text": "Coiled-coil alpha-actinin dimers anchored securely to dense bodies throughout cells",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-026",
-    "stem": "In Marfan Syndrome, a mutation in which connective tissue gene leads to aortic root aneurysm and ectopia lentis?",
+    "stem": "In Marfan syndrome, a mutation in which connective tissue gene leads to aortic root aneurysm and ectopia lentis?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Histology",
@@ -964,27 +964,27 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-026-d",
-        "text": "Elastin gene (ELN)",
+        "text": "Elastin gene located on chromosome seven encoding structural vascular proteins",
         "is_correct": false
       },
       {
         "id": "hist-sba-026-b",
-        "text": "COL1A1 / COL1A2 (type I collagen)",
+        "text": "Collagen type one alpha one and two genes responsible for bone matrix strength",
         "is_correct": false
       },
       {
         "id": "hist-sba-026-a",
-        "text": "Fibrillin-1 (FBN1) on chromosome 15",
+        "text": "Fibrillin-1",
         "is_correct": true
       },
       {
         "id": "hist-sba-026-e",
-        "text": "Lysyl hydroxylase (PLOD1)",
+        "text": "Lysyl hydroxylase gene mutations affecting proper intracellular collagen folding",
         "is_correct": false
       },
       {
         "id": "hist-sba-026-c",
-        "text": "COL3A1 (type III collagen)",
+        "text": "Collagen type three alpha one gene linked to vascular Ehlers-Danlos syndrome",
         "is_correct": false
       }
     ]
@@ -1002,34 +1002,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-027-c",
-        "text": "Multilobated nucleus with neutral cytoplasmic granules",
+        "text": "Multilobated nucleus containing neutral cytoplasmic granules and prominent azurophilic inclusions",
         "is_correct": false
       },
       {
         "id": "hist-sba-027-b",
-        "text": "Kidney-shaped nucleus with abundant clear foamy cytoplasm",
+        "text": "Kidney-shaped nucleus surrounded by abundant clear foamy cytoplasm and phagocytic vacuoles",
         "is_correct": false
       },
       {
         "id": "hist-sba-027-d",
-        "text": "Small pyknotic nucleus surrounded by a huge unilocular lipid vacuole",
+        "text": "Small pyknotic nucleus surrounded by a huge unilocular lipid vacuole displacing organelles",
         "is_correct": false
       },
       {
         "id": "hist-sba-027-e",
-        "text": "Spindle-shaped cell with bipolar cytoplasmic processes and eosinophilic cytoplasm",
+        "text": "Spindle-shaped cell possessing bipolar cytoplasmic processes and deeply eosinophilic cytoplasm",
         "is_correct": false
       },
       {
         "id": "hist-sba-027-a",
-        "text": "Eccentric round nucleus with 'cartwheel' or 'clock-face' heterochromatin, basophilic cytoplasm, and a prominent pale perinuclear Golgi halo",
+        "text": "Eccentric round nucleus",
         "is_correct": true
       }
     ]
   },
   {
     "id": "hist-sba-028",
-    "stem": "Which vitamin is an obligate cofactor for Prolyl and Lysyl Hydroxylase enzymes during intracellular collagen synthesis?",
+    "stem": "Which vitamin is an obligate cofactor for prolyl and lysyl hydroxylase enzymes during intracellular collagen synthesis?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -1040,34 +1040,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-028-c",
-        "text": "Vitamin D (Cholecalciferol)",
+        "text": "Vitamin D cholecalciferol required for maintaining systemic calcium and phosphate homeostasis",
         "is_correct": false
       },
       {
         "id": "hist-sba-028-b",
-        "text": "Vitamin A (Retinol)",
+        "text": "Vitamin A retinol essential for epithelial differentiation and normal visual transduction",
         "is_correct": false
       },
       {
         "id": "hist-sba-028-d",
-        "text": "Vitamin K (Phylloquinone)",
+        "text": "Vitamin K phylloquinone acting as a cofactor for hepatic gamma-glutamyl carboxylase activity",
         "is_correct": false
       },
       {
         "id": "hist-sba-028-a",
-        "text": "Vitamin C (Ascorbic acid)",
+        "text": "Vitamin C",
         "is_correct": true
       },
       {
         "id": "hist-sba-028-e",
-        "text": "Vitamin B6 (Pyridoxine)",
+        "text": "Vitamin B6 pyridoxine functioning as a coenzyme in various transamination metabolic pathways",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-029",
-    "stem": "Where is Hyaline Cartilage found in the adult human body?",
+    "stem": "Where is hyaline cartilage found in the adult human body?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Histology",
@@ -1078,34 +1078,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-029-a",
-        "text": "Articular surfaces of synovial joints, costal cartilages, thyroid and cricoid cartilages, and tracheal rings",
+        "text": "Articular surfaces",
         "is_correct": true
       },
       {
         "id": "hist-sba-029-b",
-        "text": "Intervertebral discs and pubic symphysis (fibrocartilage)",
+        "text": "Intervertebral discs and pubic symphysis containing abundant robust fibrocartilage bundles",
         "is_correct": false
       },
       {
         "id": "hist-sba-029-e",
-        "text": "Wall of the thoracic aorta and large elastic arteries",
+        "text": "Wall of the thoracic aorta and large elastic arteries containing concentric lamellar units",
         "is_correct": false
       },
       {
         "id": "hist-sba-029-c",
-        "text": "Epiglottis and auricle of the external ear (elastic cartilage)",
+        "text": "Epiglottis and auricle of the external ear supported by flexible elastic cartilage networks",
         "is_correct": false
       },
       {
         "id": "hist-sba-029-d",
-        "text": "Deep dermis of the skin and tendons",
+        "text": "Deep dermis of the skin and tendons composed primarily of dense irregular connective tissue",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-030",
-    "stem": "What distinguishes Fibrocartilage histologically from hyaline and elastic cartilage?",
+    "stem": "What distinguishes fibrocartilage histologically from hyaline and elastic cartilage?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Histology",
@@ -1116,34 +1116,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-030-a",
-        "text": "Alternating rows of chondrocytes in lacunae interspersed with dense bundles of Type I collagen fibres, lacking a perichondrium",
+        "text": "Alternating rows of chondrocytes",
         "is_correct": true
       },
       {
         "id": "hist-sba-030-b",
-        "text": "Dense networks of branching elastic fibres stained black by Weigert's stain",
+        "text": "Dense networks of branching elastic fibres stained intensely black by specialized connective stains",
         "is_correct": false
       },
       {
         "id": "hist-sba-030-c",
-        "text": "A complete absence of extracellular matrix proteoglycans",
+        "text": "Abundant vascular channels penetrating deep into the cartilaginous matrix to supply nutrients",
         "is_correct": false
       },
       {
         "id": "hist-sba-030-d",
-        "text": "Abundant vascular channels penetrating the cartilage matrix",
+        "text": "A complete absence of extracellular matrix proteoglycans throughout all territorial zones",
         "is_correct": false
       },
       {
         "id": "hist-sba-030-e",
-        "text": "Isogenous groups of chondrocytes embedded exclusively in type IV collagen",
+        "text": "Isogenous groups of chondrocytes embedded exclusively within basement membrane type four collagen",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-031",
-    "stem": "In compact bone, what runs longitudinally through the center of an Osteon (Haversian system)?",
+    "stem": "In compact bone, what runs longitudinally through the center of an osteon?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -1154,27 +1154,27 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-031-a",
-        "text": "Haversian canal containing blood vessels, unmyelinated nerves, and loose connective tissue",
+        "text": "Haversian canal",
         "is_correct": true
       },
       {
         "id": "hist-sba-031-b",
-        "text": "Volkmann's canal carrying perforating periosteal vessels at right angles",
+        "text": "Volkmann canal carrying perforating periosteal vessels horizontally at right angles",
         "is_correct": false
       },
       {
         "id": "hist-sba-031-c",
-        "text": "Canaliculi filled with osteocyte filopodial processes",
+        "text": "Canaliculi filled entirely with extensive osteocyte cytoplasmic filopodial processes",
         "is_correct": false
       },
       {
         "id": "hist-sba-031-d",
-        "text": "Lacunae housing active osteoclasts",
+        "text": "Lacunae housing actively resorbing multinucleated osteoclasts within Howship resorption bays",
         "is_correct": false
       },
       {
         "id": "hist-sba-031-e",
-        "text": "Concentric lamellae composed exclusively of unmineralized osteoid",
+        "text": "Concentric lamellae composed exclusively of unmineralized osteoid matrix awaiting calcification",
         "is_correct": false
       }
     ]
@@ -1295,7 +1295,7 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "hist-sba-035",
-    "stem": "Which substance in ground substance is responsible for the deep basophilic staining of cartilage matrix (territorial matrix)?",
+    "stem": "Which substance in ground substance is responsible for the deep basophilic staining of cartilage matrix?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Histology",
@@ -1306,34 +1306,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-035-c",
-        "text": "Type I collagen fibrillar networks",
+        "text": "Type one collagen fibrillar networks providing tensile strength to the extracellular matrix",
         "is_correct": false
       },
       {
         "id": "hist-sba-035-b",
-        "text": "Fibronectin and tenascin glycoproteins",
+        "text": "Fibronectin and tenascin glycoproteins mediating cellular adhesion within the tissue bed",
         "is_correct": false
       },
       {
         "id": "hist-sba-035-d",
-        "text": "Unmineralized hydroxyapatite crystals",
+        "text": "Unmineralized hydroxyapatite crystals precipitating uniformly throughout the territorial zones",
         "is_correct": false
       },
       {
         "id": "hist-sba-035-a",
-        "text": "Chondroitin sulfate and keratan sulfate proteoglycans (Aggrecan)",
+        "text": "Chondroitin sulfate",
         "is_correct": true
       },
       {
         "id": "hist-sba-035-e",
-        "text": "Alkaline phosphatase enzymes",
+        "text": "Alkaline phosphatase enzymes localized along the plasma membrane of active chondrocytes",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-036",
-    "stem": "In Ehlers-Danlos Syndrome (classical type), joint hypermobility and skin hyperextensibility are caused by mutations in:",
+    "stem": "In Ehlers-Danlos syndrome, joint hypermobility and skin hyperextensibility are caused by mutations in which factor?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Histology",
@@ -1344,34 +1344,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-036-e",
-        "text": "Lysyl oxidase (LOX)",
+        "text": "Lysyl oxidase enzyme necessary for creating covalent cross-links between collagen fibrils",
         "is_correct": false
       },
       {
         "id": "hist-sba-036-d",
-        "text": "Elastin (ELN)",
+        "text": "Elastin macromolecular proteins that provide passive stretch properties to the dermis",
         "is_correct": false
       },
       {
         "id": "hist-sba-036-c",
-        "text": "COL4A5 (Type IV collagen)",
+        "text": "Collagen type four alpha five chains forming specialized basement membrane networks",
         "is_correct": false
       },
       {
         "id": "hist-sba-036-b",
-        "text": "COL2A1 (Type II collagen)",
+        "text": "Collagen type two alpha one chains predominantly found within normal articular cartilage",
         "is_correct": false
       },
       {
         "id": "hist-sba-036-a",
-        "text": "COL5A1 or COL5A2 (Type V collagen, which regulates type I collagen fibrillogenesis)",
+        "text": "COL5A1",
         "is_correct": true
       }
     ]
   },
   {
     "id": "hist-sba-037",
-    "stem": "In a skeletal muscle sarcomere, the region extending from one Z-disc to the adjacent Z-disc contains which central band that does NOT change width during muscle contraction?",
+    "stem": "In a skeletal muscle sarcomere, the region extending from one Z-disc to the adjacent Z-disc contains which central band that does not change width during muscle contraction?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -1382,34 +1382,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-037-a",
-        "text": "A-band (anisotropic band, corresponding to the length of thick myosin filaments)",
+        "text": "A-band",
         "is_correct": true
       },
       {
         "id": "hist-sba-037-b",
-        "text": "I-band (isotropic band containing thin actin filaments)",
+        "text": "I-band isotropic region containing thin actin filaments that shorten during contraction",
         "is_correct": false
       },
       {
         "id": "hist-sba-037-d",
-        "text": "M-line (central anchoring proteins)",
+        "text": "M-line central anchoring proteins maintaining structural alignment of thick filaments",
         "is_correct": false
       },
       {
         "id": "hist-sba-037-e",
-        "text": "Z-disc (alpha-actinin anchoring lattice)",
+        "text": "Z-disc alpha-actinin anchoring lattice defining the structural boundaries of each sarcomere",
         "is_correct": false
       },
       {
         "id": "hist-sba-037-c",
-        "text": "H-zone (central zone of thick filaments without actin)",
+        "text": "H-zone central zone of thick filaments lacking overlapping thin actin filaments",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-038",
-    "stem": "What specialized histological structures connect adjacent Cardiac Myocytes at Intercalated Discs?",
+    "stem": "What specialized histological structures connect adjacent cardiac myocytes at intercalated discs?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Histology",
@@ -1420,34 +1420,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-038-c",
-        "text": "Hemidesmosomes anchoring cells directly into a bony framework",
+        "text": "Hemidesmosomes anchoring intracellular intermediate filaments directly into a rigid bony framework",
         "is_correct": false
       },
       {
         "id": "hist-sba-038-b",
-        "text": "Zonula occludens (tight junctions) encircling the entire cell periphery",
+        "text": "Zonula occludens tight junctions completely encircling the entire peripheral cell membrane",
         "is_correct": false
       },
       {
         "id": "hist-sba-038-e",
-        "text": "Continuous basement membranes preventing all ionic communication",
+        "text": "Continuous basement membranes preventing all ionic communication between neighboring cardiomyocytes",
         "is_correct": false
       },
       {
         "id": "hist-sba-038-a",
-        "text": "Fascia adherens and macula adherens (desmosomes) on transverse faces, with Gap junctions on longitudinal faces",
+        "text": "Fascia adherens",
         "is_correct": true
       },
       {
         "id": "hist-sba-038-d",
-        "text": "Synaptic clefts with acetylcholine receptor motor endplates",
+        "text": "Synaptic clefts containing specialized acetylcholine receptor motor endplate specializations",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-039",
-    "stem": "In skeletal muscle, what structures constitute the 'Triad' located at the junction of the A and I bands?",
+    "stem": "In skeletal muscle, what structures constitute the triad located at the junction of the A and I bands?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Histology",
@@ -1458,34 +1458,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-039-b",
-        "text": "Two T-tubules flanking one central sarcoplasmic reticulum cisterna",
+        "text": "Two T-tubules flanking one central sarcoplasmic reticulum cisterna within the myofibril",
         "is_correct": false
       },
       {
         "id": "hist-sba-039-a",
-        "text": "One central T-tubule (invagination of sarcolemma) flanked by two terminal cisternae of the sarcoplasmic reticulum",
+        "text": "One central T-tubule",
         "is_correct": true
       },
       {
         "id": "hist-sba-039-e",
-        "text": "One glycogen granule, one mitochondrion, and one lipid droplet",
+        "text": "One glycogen granule, one large mitochondrion, and one lipid droplet supplying energy",
         "is_correct": false
       },
       {
         "id": "hist-sba-039-c",
-        "text": "Three adjacent myofibrils enclosed by a shared endomysium",
+        "text": "Three adjacent myofibrils enclosed together by a shared reticular fiber endomysium layer",
         "is_correct": false
       },
       {
         "id": "hist-sba-039-d",
-        "text": "A motor nerve terminal, Schwann cell process, and synaptic trough",
+        "text": "A motor nerve terminal, Schwann cell cytoplasmic process, and deep synaptic cleft trough",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-040",
-    "stem": "In Cardiac Muscle, how does the excitation-contraction coupling anatomy differ from skeletal muscle triads?",
+    "stem": "In cardiac muscle, how does the excitation-contraction coupling anatomy differ from skeletal muscle triads?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -1496,34 +1496,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-040-e",
-        "text": "Cardiac myocytes have four T-tubules per sarcomere",
+        "text": "Cardiac myocytes contain four distinct T-tubules per individual repeating sarcomere unit",
         "is_correct": false
       },
       {
         "id": "hist-sba-040-d",
-        "text": "Cardiac muscle lacks sarcoplasmic reticulum entirely",
+        "text": "Cardiac muscle completely lacks any sarcoplasmic reticulum network throughout the cytoplasm",
         "is_correct": false
       },
       {
         "id": "hist-sba-040-c",
-        "text": "Cardiac myocytes completely lack T-tubules and rely solely on caveolae",
+        "text": "Cardiac myocytes completely lack T-tubules and rely solely on surface membrane caveolae",
         "is_correct": false
       },
       {
         "id": "hist-sba-040-b",
-        "text": "Cardiac myocytes have huge triads located at every M-line",
+        "text": "Cardiac myocytes possess exceptionally large triads located precisely at every M-line",
         "is_correct": false
       },
       {
         "id": "hist-sba-040-a",
-        "text": "Cardiac myocytes possess 'Diads' (one T-tubule paired with one SR terminal cistern) located at the Z-discs rather than A-I junctions",
+        "text": "Cardiac myocytes possess diads",
         "is_correct": true
       }
     ]
   },
   {
     "id": "hist-sba-041",
-    "stem": "What histological feature reliably distinguishes Smooth Muscle from skeletal and cardiac muscle on light microscopy?",
+    "stem": "What histological feature reliably distinguishes smooth muscle from skeletal and cardiac muscle on light microscopy?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Histology",
@@ -1534,27 +1534,27 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-041-d",
-        "text": "Abundant sarcomeres visible under polarized light",
+        "text": "Abundant highly organized sarcomeres clearly visible under polarized light microscopy",
         "is_correct": false
       },
       {
         "id": "hist-sba-041-e",
-        "text": "Clusters of neuromuscular motor endplates on every single fiber",
+        "text": "Clusters of complex neuromuscular motor endplates distributed across every single fiber",
         "is_correct": false
       },
       {
         "id": "hist-sba-041-a",
-        "text": "Non-striated, spindle-shaped (fusiform) cells with a single, centrally located corkscrew-like nucleus and no T-tubules",
+        "text": "Non-striated cells",
         "is_correct": true
       },
       {
         "id": "hist-sba-041-b",
-        "text": "Multinucleated peripheral nuclei with prominent transverse cross-striations",
+        "text": "Multinucleated peripheral nuclei accompanied by prominent transverse cross-striations",
         "is_correct": false
       },
       {
         "id": "hist-sba-041-c",
-        "text": "Branched fibers with central nuclei and intercalated discs",
+        "text": "Branched fibers containing central nuclei and dark staining intercalated disk junctions",
         "is_correct": false
       }
     ]
@@ -1572,34 +1572,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-042-c",
-        "text": "Intercalated discs",
+        "text": "Intercalated discs containing specialized mechanical and electrical junctional complexes",
         "is_correct": false
       },
       {
         "id": "hist-sba-042-b",
-        "text": "M-lines (composed of myomesin and creatine kinase)",
+        "text": "M-lines composed of myomesin and creatine kinase enzymes stabilizing thick filaments",
         "is_correct": false
       },
       {
         "id": "hist-sba-042-d",
-        "text": "Triads and terminal cisternae",
+        "text": "Triads and terminal cisternae regulating intracellular calcium release for contraction",
         "is_correct": false
       },
       {
         "id": "hist-sba-042-e",
-        "text": "Terminal webs of spectrin",
+        "text": "Terminal webs of spectrin underlying the erythrocyte and muscular plasma membrane",
         "is_correct": false
       },
       {
         "id": "hist-sba-042-a",
-        "text": "Dense bodies (containing alpha-actinin, functionally analogous to Z-discs)",
+        "text": "Dense bodies",
         "is_correct": true
       }
     ]
   },
   {
     "id": "hist-sba-043",
-    "stem": "Which connective tissue sheath wraps around individual skeletal muscle fibers (outside the sarcolemma)?",
+    "stem": "Which connective tissue sheath wraps around individual skeletal muscle fibers directly outside the sarcolemma?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -1610,27 +1610,27 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-043-e",
-        "text": "Tendon aponeurosis",
+        "text": "Tendon aponeurosis connecting muscular contractile units directly to skeletal bone",
         "is_correct": false
       },
       {
         "id": "hist-sba-043-c",
-        "text": "Epimysium (dense connective tissue surrounding the entire gross muscle)",
+        "text": "Epimysium composed of dense irregular connective tissue surrounding the entire gross muscle",
         "is_correct": false
       },
       {
         "id": "hist-sba-043-d",
-        "text": "Deep investing fascia",
+        "text": "Deep investing fascia compartmentalizing muscle groups within distinct anatomical limbs",
         "is_correct": false
       },
       {
         "id": "hist-sba-043-b",
-        "text": "Perimysium (surrounds muscle fascicles)",
+        "text": "Perimysium surrounding individual muscle fascicles with dense collagenous partitions",
         "is_correct": false
       },
       {
         "id": "hist-sba-043-a",
-        "text": "Endomysium (delicate reticular fibers and capillaries)",
+        "text": "Endomysium",
         "is_correct": true
       }
     ]
@@ -1648,34 +1648,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-044-c",
-        "text": "Type IIx fibers",
+        "text": "Type two x fast glycolytic fibers utilized during short bursts of maximal exertion",
         "is_correct": false
       },
       {
         "id": "hist-sba-044-b",
-        "text": "Type IIb (Fast-twitch, white glycolytic fibers)",
+        "text": "Type two b fast-twitch white glycolytic fibers relying primarily on anaerobic metabolism",
         "is_correct": false
       },
       {
         "id": "hist-sba-044-d",
-        "text": "Intrafusal nuclear bag fibers",
+        "text": "Intrafusal nuclear bag fibers functioning as specialized stretch muscle spindle receptors",
         "is_correct": false
       },
       {
         "id": "hist-sba-044-e",
-        "text": "Smooth vascular myocytes",
+        "text": "Smooth vascular myocytes regulating luminal diameter within peripheral blood vessels",
         "is_correct": false
       },
       {
         "id": "hist-sba-044-a",
-        "text": "Type I (Slow-twitch, red oxidative fibers)",
+        "text": "Type I",
         "is_correct": true
       }
     ]
   },
   {
     "id": "hist-sba-045",
-    "stem": "What is the function of Satellite Cells located between the sarcolemma and basal lamina of skeletal muscle fibers?",
+    "stem": "What is the function of satellite cells located between the sarcolemma and basal lamina of skeletal muscle fibers?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Histology",
@@ -1686,27 +1686,27 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-045-d",
-        "text": "Provide electrical insulation to prevent cross-activation between fibers",
+        "text": "Provide electrical insulation around motor units to prevent aberrant cross-activation",
         "is_correct": false
       },
       {
         "id": "hist-sba-045-c",
-        "text": "Phagocytose necrotic muscle fibers during acute infection",
+        "text": "Phagocytose necrotic muscle cellular debris following severe acute traumatic infection",
         "is_correct": false
       },
       {
         "id": "hist-sba-045-b",
-        "text": "Secrete acetylcholine into the synaptic gutter",
+        "text": "Secrete acetylcholine neurotransmitter molecules directly into the synaptic gutter",
         "is_correct": false
       },
       {
         "id": "hist-sba-045-e",
-        "text": "Synthesize myoglobin during periods of severe tissue hypoxia",
+        "text": "Synthesize and store myoglobin proteins during prolonged periods of severe tissue hypoxia",
         "is_correct": false
       },
       {
         "id": "hist-sba-045-a",
-        "text": "Stem/progenitor cells capable of proliferating and differentiating to regenerate injured skeletal muscle fibers",
+        "text": "Stem cells",
         "is_correct": true
       }
     ]
@@ -1751,7 +1751,7 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "hist-sba-047",
-    "stem": "What morphological feature characterizes Purkinje Fibers in the heart on histological examination?",
+    "stem": "What morphological feature characterizes Purkinje fibers in the heart on histological examination?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Histology",
@@ -1762,17 +1762,17 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-047-d",
-        "text": "Spindle-shaped cells containing dense bodies and caveolae",
+        "text": "Spindle-shaped cells containing dense bodies and numerous sarcolemmal caveolae invaginations",
         "is_correct": false
       },
       {
         "id": "hist-sba-047-e",
-        "text": "Identical to skeletal muscle fibers with multiple peripheral nuclei",
+        "text": "Identical structure to skeletal muscle fibers containing multiple flattened peripheral nuclei",
         "is_correct": false
       },
       {
         "id": "hist-sba-047-c",
-        "text": "Non-nucleated syncytial fibers filled entirely with lipid droplets",
+        "text": "Non-nucleated syncytial fibers filled entirely with large unilocular lipid storage droplets",
         "is_correct": false
       },
       {
@@ -1782,7 +1782,7 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "hist-sba-047-a",
-        "text": "Larger than contractile ventricular myocytes, pale-staining due to abundant glycogen, few peripheral myofibrils, and lacking T-tubules",
+        "text": "Larger than contractile ventricular myocytes",
         "is_correct": true
       }
     ]
@@ -2701,7 +2701,7 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "hist-sba-072",
-    "stem": "What is the primary histological feature of a Chemical Synapse on transmission electron microscopy?",
+    "stem": "What is the primary histological feature of a chemical synapse on transmission electron microscopy?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Histology",
@@ -2712,28 +2712,28 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-072-c",
-        "text": "Continuous myelin sheath traversing across the junction without interruption",
-        "is_correct": false
+        "text": "Pre-synaptic membrane with vesicles, 20-30 nm cleft, and post-synaptic density",
+        "is_correct": true
       },
       {
         "id": "hist-sba-072-d",
-        "text": "Thick basement membrane containing continuous tight junctions",
-        "is_correct": false
-      },
-      {
-        "id": "hist-sba-072-b",
         "text": "Hexameric connexon channels directly connecting pre- and post-synaptic cytoplasms",
         "is_correct": false
       },
       {
+        "id": "hist-sba-072-b",
+        "text": "Continuous myelin sheath traversing across the junction without interruption",
+        "is_correct": false
+      },
+      {
         "id": "hist-sba-072-e",
-        "text": "Desmosomal attachment plaques without any vesicular structures",
+        "text": "Thick basement membrane containing continuous tight junctions",
         "is_correct": false
       },
       {
         "id": "hist-sba-072-a",
-        "text": "Pre-synaptic membrane with synaptic vesicles, a 20-30 nm synaptic cleft, and a post-synaptic membrane with electron-dense post-synaptic density",
-        "is_correct": true
+        "text": "Desmosomal attachment plaques without any vesicular structures",
+        "is_correct": false
       }
     ]
   },
@@ -2750,23 +2750,23 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-073-d",
-        "text": "Epithelium, Submucosa, Circular muscle, and Mesothelium only",
-        "is_correct": false
+        "text": "Mucosa, Submucosa, Muscularis externa, and Serosa or Adventitia",
+        "is_correct": true
       },
       {
         "id": "hist-sba-073-c",
-        "text": "Endothelium, Media, Intima, and Adventitia",
-        "is_correct": false
-      },
-      {
-        "id": "hist-sba-073-b",
         "text": "Mucosa, Muscularis externa, Submucosa, and Peritoneum",
         "is_correct": false
       },
       {
+        "id": "hist-sba-073-b",
+        "text": "Endothelium, Media, Intima, and Adventitia",
+        "is_correct": false
+      },
+      {
         "id": "hist-sba-073-a",
-        "text": "Mucosa (epithelium, lamina propria, muscularis mucosae), Submucosa, Muscularis externa, and Serosa (or Adventitia)",
-        "is_correct": true
+        "text": "Epithelium, Submucosa, Circular muscle, and Mesothelium only",
+        "is_correct": false
       },
       {
         "id": "hist-sba-073-e",
@@ -2777,7 +2777,7 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "hist-sba-074",
-    "stem": "Where are the two major intrinsic autonomic nerve plexuses of the Enteric Nervous System located in the gut wall?",
+    "stem": "Where are the two major intrinsic autonomic nerve plexuses of the enteric nervous system located in the gut wall?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Histology",
@@ -2788,34 +2788,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-074-d",
-        "text": "Both plexuses within the adventitia outside the muscularis externa",
-        "is_correct": false
+        "text": "Submucosal plexus in submucosa; myenteric plexus between muscle layers",
+        "is_correct": true
       },
       {
         "id": "hist-sba-074-c",
-        "text": "Meissner's within the epithelium; Auerbach's in the muscularis mucosae",
+        "text": "Myenteric plexus in lamina propria; submucosal plexus in serosa",
         "is_correct": false
       },
       {
         "id": "hist-sba-074-e",
-        "text": "Auerbach's in the submucosa; Meissner's in the subserosa",
+        "text": "Submucosal plexus within epithelium; myenteric plexus in muscularis mucosae",
         "is_correct": false
       },
       {
         "id": "hist-sba-074-b",
-        "text": "Auerbach's in the lamina propria; Meissner's in the serosa",
+        "text": "Both plexuses within the adventitia outside the muscularis externa",
         "is_correct": false
       },
       {
         "id": "hist-sba-074-a",
-        "text": "Meissner's (submucosal) plexus in the submucosa; Auerbach's (myenteric) plexus between circular and longitudinal smooth muscle layers",
-        "is_correct": true
+        "text": "Myenteric plexus in the submucosa; submucosal plexus in the subserosa",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-075",
-    "stem": "Which cells in the gastric fundic glands stain intensely eosinophilic (pink) on H&E due to their vast abundance of mitochondria and intracellular canaliculi?",
+    "stem": "Which cells in the gastric fundic glands stain intensely eosinophilic on H&E due to their vast abundance of mitochondria and intracellular canaliculi?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Histology",
@@ -2826,12 +2826,12 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-075-a",
-        "text": "Parietal (oxyntic) cells",
+        "text": "Parietal oxyntic cells",
         "is_correct": true
       },
       {
         "id": "hist-sba-075-d",
-        "text": "Mucous neck cells",
+        "text": "Chief peptic cells",
         "is_correct": false
       },
       {
@@ -2841,19 +2841,19 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "hist-sba-075-e",
-        "text": "D-cells",
+        "text": "Mucous neck cells",
         "is_correct": false
       },
       {
         "id": "hist-sba-075-b",
-        "text": "Chief (peptic) cells (basophilic due to abundant rough ER)",
+        "text": "D-cells",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-076",
-    "stem": "Chief (peptic) cells in the gastric glands appear distinctly basophilic on H&E due to high concentrations of:",
+    "stem": "Chief cells in the gastric glands appear distinctly basophilic on H&E due to high concentrations of which cellular component?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -2864,27 +2864,27 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-076-d",
-        "text": "Smooth endoplasmic reticulum synthesizing cholesterol",
-        "is_correct": false
-      },
-      {
-        "id": "hist-sba-076-a",
-        "text": "Rough Endoplasmic Reticulum required for synthesizing pepsinogen",
+        "text": "Rough endoplasmic reticulum required for synthesizing pepsinogen",
         "is_correct": true
       },
       {
-        "id": "hist-sba-076-b",
+        "id": "hist-sba-076-a",
         "text": "Mitochondria required for aerobic ATP generation",
         "is_correct": false
       },
       {
+        "id": "hist-sba-076-b",
+        "text": "Zymogen granules packed with hydrochloric acid",
+        "is_correct": false
+      },
+      {
         "id": "hist-sba-076-e",
-        "text": "Heterochromatin packed inside the cytoplasm",
+        "text": "Smooth endoplasmic reticulum synthesizing cholesterol",
         "is_correct": false
       },
       {
         "id": "hist-sba-076-c",
-        "text": "Zymogen granules packed with hydrochloric acid",
+        "text": "Heterochromatin packed inside the cytoplasm",
         "is_correct": false
       }
     ]
@@ -2902,34 +2902,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-077-d",
-        "text": "Crypts of Lieberkühn, Brunner's glands, and Peyer's patches exclusively",
-        "is_correct": false
-      },
-      {
-        "id": "hist-sba-077-a",
-        "text": "Plicae circulares (valves of Kerckring), intestinal Villi, and apical Microvilli",
+        "text": "Plicae circulares, intestinal villi, and apical microvilli",
         "is_correct": true
       },
       {
-        "id": "hist-sba-077-b",
+        "id": "hist-sba-077-a",
         "text": "Rugae, gastric pits, and parietal canaliculi",
         "is_correct": false
       },
       {
+        "id": "hist-sba-077-b",
+        "text": "Haustra, taeniae coli, and appendices epiploicae",
+        "is_correct": false
+      },
+      {
         "id": "hist-sba-077-e",
-        "text": "Striated ducts, intercalated ducts, and acini",
+        "text": "Crypts of Lieberkühn, Brunner's glands, and Peyer's patches",
         "is_correct": false
       },
       {
         "id": "hist-sba-077-c",
-        "text": "Haustra, taeniae coli, and appendices epiploicae",
+        "text": "Striated ducts, intercalated ducts, and acini",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-078",
-    "stem": "In which segment of the small intestine are Brunner's Glands characteristically found in the submucosa?",
+    "stem": "In which segment of the small intestine are Brunner's glands characteristically found in the submucosa?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Histology",
@@ -2940,34 +2940,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-078-d",
-        "text": "Appendix",
-        "is_correct": false
-      },
-      {
-        "id": "hist-sba-078-a",
-        "text": "Duodenum (secreting alkaline, bicarbonate-rich mucus to neutralize gastric acid)",
+        "text": "Duodenum",
         "is_correct": true
       },
       {
+        "id": "hist-sba-078-a",
+        "text": "Jejunum",
+        "is_correct": false
+      },
+      {
         "id": "hist-sba-078-e",
-        "text": "Caecum",
+        "text": "Terminal ileum",
         "is_correct": false
       },
       {
         "id": "hist-sba-078-b",
-        "text": "Jejunum (characterized by prominent plicae circulares without glands)",
+        "text": "Appendix",
         "is_correct": false
       },
       {
         "id": "hist-sba-078-c",
-        "text": "Terminal ileum (characterized by Peyer's patches)",
+        "text": "Caecum",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-079",
-    "stem": "What histological landmark uniquely identifies the Ileum on full-thickness cross-section?",
+    "stem": "What histological landmark uniquely identifies the ileum on full-thickness cross-section?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -2978,7 +2978,7 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-079-a",
-        "text": "Peyer's patches (aggregated lymphoid nodules in the lamina propria and submucosa, covered by M-cells)",
+        "text": "Peyer's patches",
         "is_correct": true
       },
       {
@@ -2988,24 +2988,24 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "hist-sba-079-e",
-        "text": "An outer muscular layer organized into taeniae coli",
-        "is_correct": false
-      },
-      {
-        "id": "hist-sba-079-c",
         "text": "Absence of intestinal crypts and villi",
         "is_correct": false
       },
       {
-        "id": "hist-sba-079-d",
+        "id": "hist-sba-079-c",
         "text": "Complete absence of goblet cells",
+        "is_correct": false
+      },
+      {
+        "id": "hist-sba-079-d",
+        "text": "An outer muscular layer organized into taeniae coli",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-080",
-    "stem": "Paneth cells, located at the base of the Crypts of Lieberkühn, contain prominent apical eosinophilic granules containing:",
+    "stem": "Paneth cells, located at the base of the crypts of Lieberkühn, contain prominent apical eosinophilic granules containing which substances?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Histology",
@@ -3016,8 +3016,8 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-080-d",
-        "text": "Alkaline phosphatase and enterokinase",
-        "is_correct": false
+        "text": "Lysozyme, alpha-defensins, and phospholipase A2",
+        "is_correct": true
       },
       {
         "id": "hist-sba-080-b",
@@ -3026,24 +3026,24 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "hist-sba-080-e",
-        "text": "Cholecystokinin and secretin",
+        "text": "Gastrin and somatostatin",
         "is_correct": false
       },
       {
         "id": "hist-sba-080-a",
-        "text": "Lysozyme, alpha-defensins (cryptdins), and phospholipase A2 (antimicrobial defense)",
-        "is_correct": true
+        "text": "Alkaline phosphatase and enterokinase",
+        "is_correct": false
       },
       {
         "id": "hist-sba-080-c",
-        "text": "Gastrin and somatostatin",
+        "text": "Cholecystokinin and secretin",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-081",
-    "stem": "What histological features distinguish the Large Intestine (colon) from the small intestine?",
+    "stem": "What histological features distinguish the large intestine from the small intestine?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Histology",
@@ -3054,17 +3054,17 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-081-b",
-        "text": "Abundant tall finger-like villi, no goblet cells, and continuous thick longitudinal muscle",
-        "is_correct": false
-      },
-      {
-        "id": "hist-sba-081-a",
-        "text": "Complete absence of villi, straight tubular crypts of Lieberkühn packed with abundant goblet cells, and outer longitudinal muscle organized into three Taeniae Coli",
+        "text": "Absence of villi, goblet-rich crypts, and taeniae coli",
         "is_correct": true
       },
       {
+        "id": "hist-sba-081-a",
+        "text": "Tall villi, absence of goblet cells, and thick longitudinal muscle",
+        "is_correct": false
+      },
+      {
         "id": "hist-sba-081-c",
-        "text": "Presence of Brunner's glands in the submucosa throughout its length",
+        "text": "Presence of Brunner's glands in the submucosa throughout",
         "is_correct": false
       },
       {
@@ -3081,7 +3081,7 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "hist-sba-082",
-    "stem": "In the hepatic lobule, what structures comprise the classic Portal Triad (portal tract)?",
+    "stem": "In the hepatic lobule, what structures comprise the classic portal triad?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -3092,34 +3092,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-082-b",
-        "text": "A central vein, a hepatic sinusoid, and a lymphatic vessel",
-        "is_correct": false
-      },
-      {
-        "id": "hist-sba-082-a",
-        "text": "A branch of the Portal Vein, a branch of the Hepatic Artery, and an interlobular Bile Duct (encased in Glisson's connective tissue)",
+        "text": "Portal vein branch, hepatic artery branch, and bile duct",
         "is_correct": true
       },
       {
+        "id": "hist-sba-082-a",
+        "text": "Central vein, hepatic sinusoid, and lymphatic vessel",
+        "is_correct": false
+      },
+      {
         "id": "hist-sba-082-e",
-        "text": "A Kupffer cell, Ito cell, and canal of Hering",
+        "text": "Inferior vena cava branch, hepatic vein, and cystic duct",
         "is_correct": false
       },
       {
         "id": "hist-sba-082-d",
-        "text": "An interlobular arteriole, central venule, and space of Disse",
+        "text": "Interlobular arteriole, central venule, and space of Disse",
         "is_correct": false
       },
       {
         "id": "hist-sba-082-c",
-        "text": "A branch of the inferior vena cava, hepatic vein, and cystic duct",
+        "text": "Kupffer cell, Ito cell, and canal of Hering",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-083",
-    "stem": "Where are Kupffer Cells located in the liver, and what is their histological function?",
+    "stem": "Where are Kupffer cells located in the liver, and what is their primary histological function?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Histology",
@@ -3130,34 +3130,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-083-d",
-        "text": "In the portal connective tissue; synthesize albumin and clotting factors",
-        "is_correct": false
-      },
-      {
-        "id": "hist-sba-083-a",
-        "text": "Lining the luminal surface of hepatic sinusoids; resident tissue macrophages that phagocytose senescent red cells, bacteria, and debris",
+        "text": "Sinusoidal lining; resident macrophages that phagocytose debris",
         "is_correct": true
       },
       {
+        "id": "hist-sba-083-a",
+        "text": "Space of Disse; synthesize extracellular collagen during fibrosis",
+        "is_correct": false
+      },
+      {
         "id": "hist-sba-083-e",
-        "text": "In the central vein endothelium; regulate portal pressure",
+        "text": "Bile canaliculi; secrete primary bile salts into ducts",
         "is_correct": false
       },
       {
         "id": "hist-sba-083-b",
-        "text": "In the space of Disse; synthesize extracellular collagen during cirrhosis",
+        "text": "Portal connective tissue; synthesize albumin and clotting factors",
         "is_correct": false
       },
       {
         "id": "hist-sba-083-c",
-        "text": "In the bile canaliculi; secrete primary bile salts",
+        "text": "Central vein endothelium; regulate hepatic portal pressure",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-084",
-    "stem": "What is the primary function of Hepatic Stellate Cells (Ito cells) located in the Space of Disse?",
+    "stem": "What is the primary function of hepatic stellate cells located in the space of Disse?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Histology",
@@ -3168,18 +3168,18 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-084-c",
-        "text": "Phagocytose circulating microbial antigens from the portal vein",
-        "is_correct": false
+        "text": "Store Vitamin A and form collagen-producing myofibroblasts",
+        "is_correct": true
       },
       {
         "id": "hist-sba-084-b",
-        "text": "Synthesize and secrete bile into bile canaliculi",
+        "text": "Synthesize and secrete bile directly into bile canaliculi",
         "is_correct": false
       },
       {
         "id": "hist-sba-084-a",
-        "text": "Store Vitamin A (retinyl esters) in lipid droplets; transform into collagen-producing myofibroblasts during hepatic fibrosis",
-        "is_correct": true
+        "text": "Phagocytose circulating microbial antigens from the portal vein",
+        "is_correct": false
       },
       {
         "id": "hist-sba-084-d",
@@ -3188,14 +3188,14 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "hist-sba-084-e",
-        "text": "Form tight junctions to seal the portal tract",
+        "text": "Form tight junctions to seal the portal tract boundaries",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-085",
-    "stem": "How is the Space of Disse defined anatomically in liver histology?",
+    "stem": "How is the space of Disse defined anatomically in liver histology?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -3206,34 +3206,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-085-b",
-        "text": "The canal between adjacent hepatocytes carrying bile to portal ducts",
-        "is_correct": false
+        "text": "Perisinusoidal space between endothelial cells and hepatocytes",
+        "is_correct": true
       },
       {
         "id": "hist-sba-085-e",
-        "text": "The fibrous capsule surrounding the gallbladder",
+        "text": "Canal between adjacent hepatocytes carrying bile to ducts",
         "is_correct": false
       },
       {
         "id": "hist-sba-085-a",
-        "text": "The narrow perisinusoidal space separating fenestrated sinusoidal endothelial cells from the microvillar surface of hepatocytes",
-        "is_correct": true
+        "text": "Cleft between hepatic artery and portal vein in triads",
+        "is_correct": false
       },
       {
         "id": "hist-sba-085-d",
-        "text": "The lumen of the central vein draining into hepatic veins",
+        "text": "Lumen of central vein draining blood into hepatic veins",
         "is_correct": false
       },
       {
         "id": "hist-sba-085-c",
-        "text": "The cleft between the hepatic artery and portal vein in portal triads",
+        "text": "Fibrous connective tissue capsule surrounding gallbladder",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-086",
-    "stem": "What histological feature distinguishes the exocrine Pancreas from the Parotid salivary gland?",
+    "stem": "What histological feature distinguishes the exocrine pancreas from the parotid salivary gland?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Histology",
@@ -3244,34 +3244,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-086-a",
-        "text": "Presence of Centroacinar cells in acini and absence of striated (intralobular) ducts in the pancreas",
+        "text": "Presence of centroacinar cells and absence of striated ducts",
         "is_correct": true
       },
       {
         "id": "hist-sba-086-d",
-        "text": "Presence of large myoepithelial cells surrounding every pancreatic acinus",
+        "text": "Abundant mucinous acini and purely serous parotid acini",
         "is_correct": false
       },
       {
         "id": "hist-sba-086-b",
-        "text": "Abundant mucinous acini in the pancreas; pure serous in the parotid",
+        "text": "Complete absence of blood vessels in pancreatic parenchyma",
         "is_correct": false
       },
       {
         "id": "hist-sba-086-e",
-        "text": "Presence of central veins in the parotid gland",
+        "text": "Presence of large myoepithelial cells surrounding acini",
         "is_correct": false
       },
       {
         "id": "hist-sba-086-c",
-        "text": "Absence of any blood vessels in the pancreatic parenchyma",
+        "text": "Presence of distinct central veins in the parotid gland",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-087",
-    "stem": "The Islets of Langerhans are scattered throughout the pancreas and contain beta-cells located predominantly in which zone?",
+    "stem": "Which zone of the pancreatic islet contains beta-cells predominantly?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Histology",
@@ -3282,34 +3282,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-087-a",
-        "text": "Centrally within the islet (secreting insulin, constituting ~70% of islet cells)",
+        "text": "Centrally positioned within the pancreatic islet core",
         "is_correct": true
       },
       {
         "id": "hist-sba-087-b",
-        "text": "Exclusively in the outer periphery (secreting glucagon)",
+        "text": "Exclusively distributed in the outer peripheral rim",
         "is_correct": false
       },
       {
         "id": "hist-sba-087-c",
-        "text": "Scattered randomly outside the islet in acinar basement membranes",
+        "text": "Scattered randomly outside the islet structure",
         "is_correct": false
       },
       {
         "id": "hist-sba-087-d",
-        "text": "Confined entirely to the head of the pancreas without tail representation",
+        "text": "Confined entirely to the head of the pancreas",
         "is_correct": false
       },
       {
         "id": "hist-sba-087-e",
-        "text": "Lining the lumen of intercalated ducts",
+        "text": "Lining the epithelial lumen of intercalated ducts",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-088",
-    "stem": "What is the histological lining of the Gallbladder lumen?",
+    "stem": "What is the histological lining of the gallbladder lumen?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -3320,12 +3320,12 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-088-a",
-        "text": "Simple columnar epithelium with apical microvilli, resting on a lamina propria, with NO submucosa and NO muscularis mucosae",
+        "text": "Simple columnar epithelium resting upon lamina propria",
         "is_correct": true
       },
       {
         "id": "hist-sba-088-e",
-        "text": "Simple cuboidal epithelium with a thick muscularis mucosae",
+        "text": "Simple cuboidal epithelium with thick muscularis mucosae",
         "is_correct": false
       },
       {
@@ -3335,19 +3335,19 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "hist-sba-088-b",
-        "text": "Stratified squamous non-keratinized epithelium with thick submucosa",
+        "text": "Stratified squamous epithelium with thick submucosa",
         "is_correct": false
       },
       {
         "id": "hist-sba-088-c",
-        "text": "Pseudostratified ciliated epithelium with goblet cells and deep submucosa",
+        "text": "Pseudostratified epithelium with goblet cells and submucosa",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-089",
-    "stem": "In Hirschsprung's Disease (congenital aganglionic megacolon), what histological finding confirms the diagnosis on rectal biopsy?",
+    "stem": "Which histological finding confirms Hirschsprung's disease on a rectal biopsy?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Histology",
@@ -3358,12 +3358,12 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-089-b",
-        "text": "Complete absence of goblet cells in the surface mucosa",
+        "text": "Complete absence of goblet cells in surface mucosa",
         "is_correct": false
       },
       {
         "id": "hist-sba-089-a",
-        "text": "Absence of ganglion cells in both the submucosal (Meissner) and myenteric (Auerbach) plexuses, with hypertrophied non-myelinated nerve trunks (positive for acetylcholinesterase)",
+        "text": "Absence of ganglion cells within submucosal plexuses",
         "is_correct": true
       },
       {
@@ -3373,19 +3373,19 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "hist-sba-089-d",
-        "text": "Infiltration of the lamina propria by thousands of plasma cells",
+        "text": "Infiltration of lamina propria by numerous plasma cells",
         "is_correct": false
       },
       {
         "id": "hist-sba-089-e",
-        "text": "Atrophy of the inner circular smooth muscle layer only",
+        "text": "Atrophy of the inner circular smooth muscle layer",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-090",
-    "stem": "Microfold (M) cells overlying Peyer's patches in the gut are specialized for:",
+    "stem": "What is the primary function of microfold (M) cells overlying Peyer's patches?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Histology",
@@ -3396,34 +3396,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-090-a",
-        "text": "Endocytosis and transcytosis of luminal antigens and microorganisms to underlying dendritic cells and lymphocytes in the pocket",
+        "text": "Transcytosis of luminal antigens to underlying lymphocytes",
         "is_correct": true
       },
       {
         "id": "hist-sba-090-d",
-        "text": "Active transport of vitamin B12 across the apical membrane",
+        "text": "Active transport of vitamin B12 across the membrane",
         "is_correct": false
       },
       {
         "id": "hist-sba-090-b",
-        "text": "Secretion of large quantities of hydrochloric acid and pepsinogen",
+        "text": "Secretion of large quantities of acid and pepsinogen",
         "is_correct": false
       },
       {
         "id": "hist-sba-090-c",
-        "text": "Absorption of triglycerides and assembly into chylomicrons",
+        "text": "Absorption of triglycerides and assembly of chylomicrons",
         "is_correct": false
       },
       {
         "id": "hist-sba-090-e",
-        "text": "Synthesis of secretory IgA dimers into the intestinal lumen",
+        "text": "Synthesis of secretory immunoglobulin dimers locally",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-091",
-    "stem": "What components constitute the Glomerular Filtration Barrier in the renal corpuscle, listed from capillary lumen to urinary space?",
+    "stem": "What components constitute the glomerular filtration barrier in order from capillary lumen to urinary space?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -3434,27 +3434,27 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-091-b",
-        "text": "Continuous non-fenestrated endothelium, lamina propria, and transitional epithelium",
+        "text": "Non-fenestrated endothelium, lamina propria, epithelium",
         "is_correct": false
       },
       {
         "id": "hist-sba-091-c",
-        "text": "Mesangial matrix, parietal layer of Bowman's capsule, and brush border",
+        "text": "Mesangial matrix, parietal capsule layer, brush border",
         "is_correct": false
       },
       {
         "id": "hist-sba-091-a",
-        "text": "Fenestrated capillary endothelium, Glomerular Basement Membrane (GBM), and Podocyte foot processes (pedicels) with slit diaphragms",
+        "text": "Fenestrated endothelium, basement membrane, podocytes",
         "is_correct": true
       },
       {
         "id": "hist-sba-091-d",
-        "text": "Peritubular capillary endothelium, macula densa, and podocyte cell bodies",
+        "text": "Peritubular endothelium, macula densa, cell bodies",
         "is_correct": false
       },
       {
         "id": "hist-sba-091-e",
-        "text": "Juxtaglomerular cells, Bowman's space, and proximal tubule microvilli",
+        "text": "Juxtaglomerular cells, Bowman space, tubule microvilli",
         "is_correct": false
       }
     ]
@@ -3499,7 +3499,7 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "hist-sba-093",
-    "stem": "What are the histological and functional characteristics of Intraglomerular Mesangial Cells?",
+    "stem": "What are the histological and functional characteristics of intraglomerular mesangial cells?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Histology",
@@ -3510,34 +3510,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-093-d",
-        "text": "Epithelial cells that form the parietal layer of Bowman's capsule",
+        "text": "Epithelial cells forming parietal layer of capsule",
         "is_correct": false
       },
       {
         "id": "hist-sba-093-b",
-        "text": "Endothelial cells that synthesize renin granules in response to low pressure",
+        "text": "Endothelial cells synthesizing renin-rich granules",
         "is_correct": false
       },
       {
         "id": "hist-sba-093-a",
-        "text": "Contractile, phagocytic cells embedded in mesangial matrix that provide structural support to capillary loops and clear macromolecular debris",
+        "text": "Contractile phagocytic cells providing structural support",
         "is_correct": true
       },
       {
         "id": "hist-sba-093-e",
-        "text": "Stem cells that regenerate injured podocyte foot processes",
+        "text": "Stem cells regenerating injured podocyte foot processes",
         "is_correct": false
       },
       {
         "id": "hist-sba-093-c",
-        "text": "Modified tubular cells that sense luminal sodium chloride concentrations",
+        "text": "Modified tubular cells sensing sodium concentration",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-094",
-    "stem": "The Juxtaglomerular Apparatus (JGA) consists of which three histological structures?",
+    "stem": "Which three histological structures comprise the juxtaglomerular apparatus?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -3548,34 +3548,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-094-d",
-        "text": "Arcuate artery, arcuate vein, and cortical radiate artery",
+        "text": "Arcuate artery, arcuate vein, cortical radiate artery",
         "is_correct": false
       },
       {
         "id": "hist-sba-094-a",
-        "text": "Juxtaglomerular (granular) cells of afferent arteriole, Macula Densa of distal tubule, and Extraglomerular Mesangial (Lacis) cells",
+        "text": "Granular cells, macula densa, and extraglomerular cells",
         "is_correct": true
       },
       {
         "id": "hist-sba-094-b",
-        "text": "Podocytes, parietal epithelium of Bowman's capsule, and proximal convoluted tubule",
+        "text": "Podocytes, parietal epithelium, proximal convoluted tubule",
         "is_correct": false
       },
       {
         "id": "hist-sba-094-e",
-        "text": "Loop of Henle, collecting duct, and renal papillary duct",
+        "text": "Loop of Henle, collecting duct, renal papillary duct",
         "is_correct": false
       },
       {
         "id": "hist-sba-094-c",
-        "text": "Intercalated cells, principal cells, and vasa recta capillaries",
+        "text": "Intercalated cells, principal cells, vasa recta vessels",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-095",
-    "stem": "How is the Macula Densa identified on histological sections of renal cortex?",
+    "stem": "How is the macula densa identified on histological sections of the renal cortex?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Histology",
@@ -3586,34 +3586,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-095-b",
-        "text": "A cluster of renin-producing cells in the wall of the efferent arteriole",
+        "text": "A cluster of renin-producing cells in efferent arteriole",
         "is_correct": false
       },
       {
         "id": "hist-sba-095-d",
-        "text": "A rosette of podocytes wrapping around the urinary pole",
+        "text": "A rosette of podocytes wrapping around urinary pole",
         "is_correct": false
       },
       {
         "id": "hist-sba-095-e",
-        "text": "A thickened segment of the descending thin limb of Henle",
+        "text": "A thickened segment of descending thin Henle limb",
         "is_correct": false
       },
       {
         "id": "hist-sba-095-a",
-        "text": "A plaque of crowded, columnar epithelial cells with prominent apical nuclei in the wall of the distal straight tubule where it contacts its parent vascular pole",
+        "text": "A plaque of crowded columnar cells with apical nuclei",
         "is_correct": true
       },
       {
         "id": "hist-sba-095-c",
-        "text": "A group of multinucleated giant cells inside Bowman's space",
+        "text": "A group of multinucleated giant cells in Bowman space",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-096",
-    "stem": "On light microscopy of the renal cortex, how can Proximal Convoluted Tubules (PCT) be differentiated from Distal Convoluted Tubules (DCT)?",
+    "stem": "How can proximal convoluted tubules be differentiated from distal convoluted tubules on light microscopy?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Histology",
@@ -3624,34 +3624,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-096-e",
-        "text": "PCT stains intensely blue with Alcian Blue; DCT stains black with silver",
+        "text": "Proximal stains blue with Alcian and distal with silver",
         "is_correct": false
       },
       {
         "id": "hist-sba-096-a",
-        "text": "PCT has a prominent apical brush border that often occludes the lumen, heavily eosinophilic cytoplasm, and fewer nuclei per cross-section; DCT has a wider, clear lumen, less eosinophilic cytoplasm, and more visible nuclei",
+        "text": "Proximal has a brush border and distal has clear lumen",
         "is_correct": true
       },
       {
         "id": "hist-sba-096-c",
-        "text": "PCT is lined by simple squamous epithelium; DCT is lined by stratified columnar epithelium",
+        "text": "Proximal is squamous and distal is stratified columnar",
         "is_correct": false
       },
       {
         "id": "hist-sba-096-d",
-        "text": "PCT contains abundant renin secretory granules; DCT contains glycogen droplets",
+        "text": "Proximal contains renin and distal contains glycogen",
         "is_correct": false
       },
       {
         "id": "hist-sba-096-b",
-        "text": "PCT has a wide patent lumen without microvilli; DCT is lined by transitional epithelium",
+        "text": "Proximal has a wide lumen and distal is transitional",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-097",
-    "stem": "In the renal collecting system, what is the histological difference between Principal Cells and Intercalated Cells?",
+    "stem": "What is the histological difference between principal cells and intercalated cells in the collecting system?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -3662,34 +3662,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-097-d",
-        "text": "Principal cells form the brush border; Intercalated cells synthesize renin",
+        "text": "Principal cells form brush borders and intercalated renin",
         "is_correct": false
       },
       {
         "id": "hist-sba-097-c",
-        "text": "Principal cells are multinucleated; Intercalated cells lack nuclei",
+        "text": "Principal cells are multinucleated and intercalated anucleate",
         "is_correct": false
       },
       {
         "id": "hist-sba-097-b",
-        "text": "Principal cells secrete hydrochloric acid; Intercalated cells synthesize erythropoietin",
+        "text": "Principal cells secrete acid and intercalated erythropoietin",
         "is_correct": false
       },
       {
         "id": "hist-sba-097-a",
-        "text": "Principal cells are pale-staining with few organelles and central cilia (reabsorb Na+ and water); Intercalated cells are darker with abundant mitochondria and apical microplicae (regulate acid-base)",
+        "text": "Principal cells reabsorb sodium while intercalated secrete acid",
         "is_correct": true
       },
       {
         "id": "hist-sba-097-e",
-        "text": "Principal cells are restricted to the renal papilla; Intercalated cells are only in the cortex",
+        "text": "Principal cells are in papilla and intercalated in cortex",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-098",
-    "stem": "The Thin Descending Limb of Henle is lined by which type of epithelium?",
+    "stem": "Which type of epithelium lines the thin descending limb of Henle?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Histology",
@@ -3710,12 +3710,12 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "hist-sba-098-b",
-        "text": "Simple cuboidal epithelium with thick brush border",
+        "text": "Simple cuboidal epithelium with brush border",
         "is_correct": false
       },
       {
         "id": "hist-sba-098-a",
-        "text": "Simple squamous epithelium highly permeable to water (abundant Aquaporin-1)",
+        "text": "Simple squamous epithelium permeable to water",
         "is_correct": true
       },
       {
@@ -3727,7 +3727,7 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "hist-sba-099",
-    "stem": "What is the structural hallmark of the Thick Ascending Limb of the loop of Henle?",
+    "stem": "What is the structural hallmark of the thick ascending limb of the loop of Henle?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Histology",
@@ -3738,34 +3738,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-099-c",
-        "text": "Pseudostratified epithelium with goblet cells",
+        "text": "Pseudostratified epithelium containing goblet cells",
         "is_correct": false
       },
       {
         "id": "hist-sba-099-b",
-        "text": "Simple squamous epithelium with fenestrated intercellular pores",
+        "text": "Simple squamous epithelium with fenestrated pores",
         "is_correct": false
       },
       {
         "id": "hist-sba-099-d",
-        "text": "Columnar cells with tall apical microvilli and aquaporin-2",
+        "text": "Columnar cells with tall apical microvilli",
         "is_correct": false
       },
       {
         "id": "hist-sba-099-a",
-        "text": "Simple cuboidal epithelium with extensive basolateral membrane invaginations packed with vertical mitochondria, impermeable to water",
+        "text": "Cuboidal cells with basolateral membrane invaginations",
         "is_correct": true
       },
       {
         "id": "hist-sba-099-e",
-        "text": "Transitional epithelium with umbrella cells",
+        "text": "Transitional epithelium containing umbrella cells",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-100",
-    "stem": "What is the Medullary Ray (of Ferrein) observed in renal cortical histology?",
+    "stem": "What constitutes a medullary ray within the renal cortex?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -3776,17 +3776,17 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-100-c",
-        "text": "Columns of renal cortical tissue extending between renal pyramids (columns of Bertin)",
+        "text": "Columns of cortical tissue extending between pyramids",
         "is_correct": false
       },
       {
         "id": "hist-sba-100-a",
-        "text": "Parallel straight tubules (straight portions of proximal and distal tubules and collecting ducts) radiating from the medulla up into the cortex",
+        "text": "Parallel straight tubules radiating from the medulla",
         "is_correct": true
       },
       {
         "id": "hist-sba-100-b",
-        "text": "Arteriolar bundles carrying oxygenated blood directly to the renal capsule",
+        "text": "Arteriolar bundles carrying blood to renal capsule",
         "is_correct": false
       },
       {
@@ -3796,14 +3796,14 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "hist-sba-100-d",
-        "text": "Nerve fibers innervating the juxtaglomerular apparatus",
+        "text": "Nerve fibers innervating juxtaglomerular structures",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-101",
-    "stem": "What is the histological organization of the Renal Columns of Bertin?",
+    "stem": "What is the histological organization of the renal columns of Bertin?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Histology",
@@ -3814,27 +3814,27 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-101-d",
-        "text": "Vascular cushions of vasa recta in the inner medulla",
+        "text": "Vascular cushions of vasa recta in inner medulla",
         "is_correct": false
       },
       {
         "id": "hist-sba-101-c",
-        "text": "Collections of major and minor calyces within the renal sinus",
+        "text": "Collections of major and minor calyces in sinus",
         "is_correct": false
       },
       {
         "id": "hist-sba-101-e",
-        "text": "Bundles of smooth muscle surrounding the ureteropelvic junction",
+        "text": "Bundles of smooth muscle surrounding junction",
         "is_correct": false
       },
       {
         "id": "hist-sba-101-b",
-        "text": "Bands of dense fibrous scar tissue separating lobes of the kidney",
+        "text": "Bands of fibrous scar tissue separating lobes",
         "is_correct": false
       },
       {
         "id": "hist-sba-101-a",
-        "text": "Extensions of renal cortical tissue (containing glomeruli and convoluted tubules) projecting downward between adjacent medullary pyramids",
+        "text": "Extensions of renal cortical tissue projecting downward",
         "is_correct": true
       }
     ]
@@ -3879,7 +3879,7 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "hist-sba-103",
-    "stem": "What are the histological layers of the Ureter wall from inside out?",
+    "stem": "What are the histological layers of the ureter wall from inside out?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -3890,34 +3890,34 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-103-d",
-        "text": "Pseudostratified epithelium, cartilage rings, and perichondrium",
+        "text": "Pseudostratified epithelium, cartilage, perichondrium",
         "is_correct": false
       },
       {
         "id": "hist-sba-103-a",
-        "text": "Transitional epithelium, fibroelastic lamina propria, inner longitudinal and outer circular smooth muscle layers, and adventitia",
+        "text": "Transitional epithelium, lamina propria, muscle, adventitia",
         "is_correct": true
       },
       {
         "id": "hist-sba-103-b",
-        "text": "Simple squamous epithelium, submucosa, striated muscle, and serosa",
+        "text": "Simple squamous epithelium, submucosa, muscle, serosa",
         "is_correct": false
       },
       {
         "id": "hist-sba-103-c",
-        "text": "Stratified squamous epithelium, muscularis mucosae, and skeletal muscle coat",
+        "text": "Stratified squamous epithelium, mucosa, skeletal coat",
         "is_correct": false
       },
       {
         "id": "hist-sba-103-e",
-        "text": "Transitional epithelium, thick submucosa, three taeniae, and mesothelium",
+        "text": "Transitional epithelium, submucosa, taeniae, mesothelium",
         "is_correct": false
       }
     ]
   },
   {
     "id": "hist-sba-104",
-    "stem": "The muscular coat of the Urinary Bladder, known as the Detrusor Muscle, consists of:",
+    "stem": "Which structural arrangement best describes the muscular coat of the urinary bladder?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Histology",
@@ -3933,29 +3933,29 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "hist-sba-104-c",
-        "text": "A single continuous circular sheet of smooth muscle with zero connective tissue",
+        "text": "A single continuous circular sheet of smooth muscle",
         "is_correct": false
       },
       {
         "id": "hist-sba-104-e",
-        "text": "A thin band of smooth muscle confined strictly to the bladder neck",
+        "text": "A thin band of smooth muscle confined to the bladder neck",
         "is_correct": false
       },
       {
         "id": "hist-sba-104-b",
-        "text": "Two distinct orthogonal layers of skeletal muscle under voluntary somatic control",
+        "text": "Two distinct orthogonal layers of skeletal muscle fibers",
         "is_correct": false
       },
       {
         "id": "hist-sba-104-a",
-        "text": "Three poorly delineated, interweaving layers of smooth muscle (inner longitudinal, middle circular, outer longitudinal)",
+        "text": "Three poorly delineated, interweaving layers of smooth muscle",
         "is_correct": true
       }
     ]
   },
   {
     "id": "hist-sba-105",
-    "stem": "In Alport Syndrome, what structural defect in the Glomerular Basement Membrane is seen on transmission electron microscopy?",
+    "stem": "What structural defect in the glomerular basement membrane is seen on transmission electron microscopy in Alport syndrome?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Histology",
@@ -3966,7 +3966,7 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-105-c",
-        "text": "Massive expansion of the mesangium by amorphous Congo red-positive amyloid fibrils",
+        "text": "Massive expansion of the mesangium by amyloid fibrils",
         "is_correct": false
       },
       {
@@ -3976,24 +3976,24 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "hist-sba-105-b",
-        "text": "Diffuse subepithelial 'spike-and-dome' immune complex deposits",
+        "text": "Diffuse subepithelial spike-and-dome immune complex deposits",
         "is_correct": false
       },
       {
         "id": "hist-sba-105-e",
-        "text": "Subendothelial 'wire-loop' deposits of cryoglobulins",
+        "text": "Subendothelial wire-loop deposits of circulating cryoglobulins",
         "is_correct": false
       },
       {
         "id": "hist-sba-105-a",
-        "text": "Basket-weave appearance with irregular thinning, thickening, and longitudinal splitting of the lamina densa (mutations in alpha-3, 4, or 5 chains of Type IV collagen)",
+        "text": "Basket-weave appearance with irregular lamina densa splitting",
         "is_correct": true
       }
     ]
   },
   {
     "id": "hist-sba-106",
-    "stem": "In Minimal Change Disease (lipoid nephrosis), what is the sole ultrastructural abnormality observed on transmission electron microscopy?",
+    "stem": "What is the sole ultrastructural abnormality observed on transmission electron microscopy in minimal change disease?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Histology",
@@ -4004,7 +4004,7 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-106-e",
-        "text": "Deposition of linear IgG and C3 along the entire length of the GBM",
+        "text": "Deposition of linear IgG and C3 along the entire basement membrane",
         "is_correct": false
       },
       {
@@ -4014,7 +4014,7 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "hist-sba-106-c",
-        "text": "Extensive crescents filling Bowman's space composed of parietal cells",
+        "text": "Extensive cellular crescents filling Bowman space composed of parietal cells",
         "is_correct": false
       },
       {
@@ -4024,7 +4024,7 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "hist-sba-106-a",
-        "text": "Diffuse effacement (flattening and fusion) of podocyte visceral epithelial foot processes (pedicels), with normal light microscopy and negative immunofluorescence",
+        "text": "Diffuse effacement and flattening of podocyte visceral epithelial foot processes",
         "is_correct": true
       }
     ]
@@ -4069,7 +4069,7 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "hist-sba-108",
-    "stem": "Renal erythropoietin-producing cells are identified histologically in the adult kidney as:",
+    "stem": "Where are renal erythropoietin-producing cells primarily identified histologically in the adult kidney?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Histology",
@@ -4080,27 +4080,331 @@ export const HISTOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "hist-sba-108-d",
-        "text": "Podocytes lining the visceral layer of the glomerulus",
+        "text": "Podocytes lining the visceral layer of the renal corpuscle",
         "is_correct": false
       },
       {
         "id": "hist-sba-108-a",
-        "text": "Intertubular peritubular capillary endothelial cells and fibroblast-like interstitial cells in the deep cortex and outer medulla",
+        "text": "Peritubular capillary endothelial and interstitial fibroblast cells",
         "is_correct": true
       },
       {
         "id": "hist-sba-108-b",
-        "text": "Macula densa cells within the distal convoluted tubule",
+        "text": "Macula densa cells located within the distal convoluted tubule",
         "is_correct": false
       },
       {
         "id": "hist-sba-108-c",
-        "text": "Parietal epithelial cells lining Bowman's capsule",
+        "text": "Parietal epithelial cells lining the outer layer of Bowman capsule",
         "is_correct": false
       },
       {
         "id": "hist-sba-108-e",
-        "text": "Mesangial cells residing inside the vascular stalk",
+        "text": "Mesangial cells residing inside the central vascular stalk",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "hist-lib-109",
+    "stem": "A medical researcher is preparing tissue samples for light microscopy and needs to stop dynamic cellular processes, prevent autolysis, and preserve the native structural integrity of the cell components. Which group of chemical agents is most appropriate for achieving this initial preparation step?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Histology",
+    "section": "Epithelial Tissue",
+    "programme": "both",
+    "explanation": "Fixatives are chemical agents used to stop dynamic cellular processes, render cell components insoluble, prevent autolysis, and preserve overall cell structure for histological analysis.",
+    "reference": "PodGuide Library: Histology mcq.pdf",
+    "options": [
+      {
+        "id": "hist-lib-109-a",
+        "text": "Fixatives",
+        "is_correct": true
+      },
+      {
+        "id": "hist-lib-109-b",
+        "text": "Vital dyes that are administered to living cells to selectively color specific intracellular structures without causing immediate cell toxicity",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-109-c",
+        "text": "Clearing agents that completely dissolve lipids and prepare the tissue for subsequent paraffin wax embedding and microtome sectioning",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-109-d",
+        "text": "Clearing agents designed to remove water molecules from the dehydrated tissue block prior to infiltration",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-109-e",
+        "text": "Basic stains",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "hist-lib-110",
+    "stem": "During a laboratory practical examination on histological stains, a student is asked to identify a common dye that functions as a basic dye and stains cell nuclei blue. Which of the following stains fits this description?",
+    "question_type": "sba",
+    "difficulty": "easy",
+    "subject": "Histology",
+    "section": "Epithelial Tissue",
+    "programme": "both",
+    "explanation": "Hematoxylin is a basic dye that stains nuclei and other basic components of cellular structures a distinct blue color.",
+    "reference": "PodGuide Library: Histology mcq.pdf",
+    "options": [
+      {
+        "id": "hist-lib-110-a",
+        "text": "Hematoxylin",
+        "is_correct": true
+      },
+      {
+        "id": "hist-lib-110-b",
+        "text": "Eosin",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-110-c",
+        "text": "Trypan blue",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-110-d",
+        "text": "Neutral red",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-110-e",
+        "text": "Janus green",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "hist-lib-111",
+    "stem": "A researcher is examining a histological slide of the kidney and needs to identify the segment of the nephron characterized by an epithelium featuring an abundant brush border on its apical surface. Which renal structure possesses this specialization?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Histology",
+    "section": "Epithelial Tissue",
+    "programme": "both",
+    "explanation": "The proximal segment of the nephron is lined by epithelium with a prominent 'brush border' consisting of microvilli to facilitate reabsorption.",
+    "reference": "PodGuide Library: Histology mcq.pdf",
+    "options": [
+      {
+        "id": "hist-lib-111-a",
+        "text": "Proximal segment of the nephron",
+        "is_correct": true
+      },
+      {
+        "id": "hist-lib-111-b",
+        "text": "Visceral layer of Bowman's capsule",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-111-c",
+        "text": "Thick ascending limb of the loop of Henle",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-111-d",
+        "text": "Distal convoluted tubule of the renal corpuscle",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-111-e",
+        "text": "Collecting duct system within the renal medulla",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "hist-lib-112",
+    "stem": "A histology instructor reviews the primary cellular and extracellular characteristics of various tissue types. When discussing epithelial tissues, which of the following features is considered a defining characteristic?",
+    "question_type": "sba",
+    "difficulty": "easy",
+    "subject": "Histology",
+    "section": "Epithelial Tissue",
+    "programme": "both",
+    "explanation": "Epithelial tissues are characterized by cells that are tightly joined to each other with minimal intercellular substance, and they are separated from underlying connective tissue by a basal lamina.",
+    "reference": "PodGuide Library: Histology mcq.pdf",
+    "options": [
+      {
+        "id": "hist-lib-112-a",
+        "text": "Cells tightly joined to each other",
+        "is_correct": true
+      },
+      {
+        "id": "hist-lib-112-b",
+        "text": "Abundant intercellular substance surrounding isolated cells",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-112-c",
+        "text": "Extensive vascular networks permeating the epithelial cell layers",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-112-d",
+        "text": "Direct attachment to muscular structures without a basal lamina",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-112-e",
+        "text": "Dominance of collagen fibers within the intercellular spaces",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "hist-lib-113",
+    "stem": "An investigator is analyzing the extracellular matrix of loose connective tissue and focuses on the principal cell type responsible for synthesizing collagen, elastic fibers, reticular fibers, and amorphous ground substance. Which cell is responsible for these secretions?",
+    "question_type": "sba",
+    "difficulty": "easy",
+    "subject": "Histology",
+    "section": "Connective Tissue",
+    "programme": "both",
+    "explanation": "Fibroblasts are the main cell type found in connective tissue and are responsible for synthesizing collagen, elastic fibers, reticular fibers, and amorphous extracellular material.",
+    "reference": "PodGuide Library: Histology mcq.pdf",
+    "options": [
+      {
+        "id": "hist-lib-113-a",
+        "text": "Fibroblast",
+        "is_correct": true
+      },
+      {
+        "id": "hist-lib-113-b",
+        "text": "Mast cell",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-113-c",
+        "text": "Plasma cell",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-113-d",
+        "text": "Adipocyte",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-113-e",
+        "text": "Macrophage",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "hist-lib-114",
+    "stem": "During a histology slide review of human organs, a pathologist observes a connective tissue cell type characterized by an eccentrically placed nucleus, basophilic cytoplasm, and a well-developed capability for antibody production in areas of chronic inflammation. What is this cell called?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Histology",
+    "section": "Connective Tissue",
+    "programme": "both",
+    "explanation": "Plasma cells are commonly found in connective tissue and areas of chronic inflammation, recognized by their eccentrically-placed nuclei, basophilic cytoplasm, and role in producing antibodies.",
+    "reference": "PodGuide Library: Histology mcq.pdf",
+    "options": [
+      {
+        "id": "hist-lib-114-a",
+        "text": "Plasma cell",
+        "is_correct": true
+      },
+      {
+        "id": "hist-lib-114-b",
+        "text": "Fibroblast",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-114-c",
+        "text": "Adipocyte",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-114-d",
+        "text": "Mast cell",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-114-e",
+        "text": "Monocyte",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "hist-lib-115",
+    "stem": "A medical student is studying the histological features of cartilage in the respiratory tract and joints. Which of the following structural components is a normal feature of hyaline cartilage matrix?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Histology",
+    "section": "Connective Tissue",
+    "programme": "both",
+    "explanation": "The interstitial matrix of hyaline cartilage contains collagen fibers along with sulfated proteoglycans like chondroitin-4-sulfate and keratan sulfate, but it lacks blood capillaries and nerves.",
+    "reference": "PodGuide Library: Histology mcq.pdf",
+    "options": [
+      {
+        "id": "hist-lib-115-a",
+        "text": "Collagen fibers",
+        "is_correct": true
+      },
+      {
+        "id": "hist-lib-115-b",
+        "text": "Blood capillaries",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-115-c",
+        "text": "Myelinated nerve fibers",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-115-d",
+        "text": "Haversian canal systems",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-115-e",
+        "text": "Unmyelinated nerve endings",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "hist-lib-116",
+    "stem": "An anatomy teaching assistant is preparing a demonstration on specialized connective tissues that connect skeletal muscles to bones and are classified as regular dense connective tissue. Which structure should be presented?",
+    "question_type": "sba",
+    "difficulty": "easy",
+    "subject": "Histology",
+    "section": "Connective Tissue",
+    "programme": "both",
+    "explanation": "Tendons are classified as regular dense connective tissue, appear white in the fresh unfixed state, are virtually inextensible, and connect skeletal muscles to bones.",
+    "reference": "PodGuide Library: Histology mcq.pdf",
+    "options": [
+      {
+        "id": "hist-lib-116-a",
+        "text": "Tendons",
+        "is_correct": true
+      },
+      {
+        "id": "hist-lib-116-b",
+        "text": "Articular cartilage",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-116-c",
+        "text": "Hyaline costal cartilage",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-116-d",
+        "text": "Loose areolar connective tissue",
+        "is_correct": false
+      },
+      {
+        "id": "hist-lib-116-e",
+        "text": "Embryonic mucous connective tissue",
         "is_correct": false
       }
     ]

@@ -3,7 +3,7 @@ import type { MCQQuestion } from "../mcq-bank"
 export const ANATOMY_QUESTIONS: MCQQuestion[] = [
   {
     "id": "anat-sba-001",
-    "stem": "A 28-year-old male sustains a midshaft humeral fracture and develops wrist drop and sensory loss over the first dorsal web space. Which nerve and vessel are injured?",
+    "stem": "Which nerve and vessel are most vulnerable to injury in a midshaft humeral fracture?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -34,14 +34,14 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "anat-sba-001-a",
-        "text": "Radial nerve and Profunda brachii (deep brachial) artery in the radial (spiral) groove",
+        "text": "Radial nerve and profunda brachii artery",
         "is_correct": true
       }
     ]
   },
   {
     "id": "anat-sba-002",
-    "stem": "A 65-year-old osteoporotic woman falls on her shoulder sustaining a fracture of the surgical neck of the humerus. Which nerve is at high risk?",
+    "stem": "Which nerve is at highest risk of injury in a fracture of the surgical neck of the humerus?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -52,7 +52,7 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-002-a",
-        "text": "Axillary nerve (courses through the quadrangular space to supply deltoid and teres minor)",
+        "text": "Axillary nerve",
         "is_correct": true
       },
       {
@@ -72,14 +72,14 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "anat-sba-002-e",
-        "text": "Long thoracic nerve of Bell",
+        "text": "Long thoracic nerve",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-003",
-    "stem": "A 14-year-old boy fractures the medial epicondyle of the humerus. Which nerve passes posterior to the medial epicondyle?",
+    "stem": "Which nerve passes immediately posterior to the medial epicondyle of the humerus?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -90,7 +90,7 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-003-a",
-        "text": "Ulnar nerve (causing 'claw hand' deformity and loss of sensation over the medial 1.5 digits)",
+        "text": "Ulnar nerve",
         "is_correct": true
       },
       {
@@ -110,14 +110,14 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "anat-sba-003-e",
-        "text": "Lateral cutaneous nerve of the forearm",
+        "text": "Lateral cutaneous nerve",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-004",
-    "stem": "Which ten structures pass through the carpal tunnel deep to the flexor retinaculum?",
+    "stem": "Which structures pass through the carpal tunnel deep to the flexor retinaculum?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -128,7 +128,7 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-004-d",
-        "text": "Flexor carpi radialis and palmaris longus",
+        "text": "Flexor carpi radialis and palmaris longus tendons",
         "is_correct": false
       },
       {
@@ -148,14 +148,14 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "anat-sba-004-a",
-        "text": "Median nerve, 4 tendons of FDS, 4 tendons of FDP, and 1 tendon of Flexor Pollicis Longus",
+        "text": "Median nerve and nine long flexor tendons",
         "is_correct": true
       }
     ]
   },
   {
     "id": "anat-sba-005",
-    "stem": "An infant delivered with shoulder dystocia presents with an arm hanging limp by the side in adduction, internal rotation, and forearm pronation ('waiter's tip' posture).",
+    "stem": "Which condition results from a traction injury to the upper trunk of the brachial plexus (C5-C6)?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -176,24 +176,24 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "anat-sba-005-b",
-        "text": "Klumpke's palsy (lower trunk injury, roots C8-T1)",
+        "text": "Klumpke palsy involving lower trunk roots",
         "is_correct": false
       },
       {
         "id": "anat-sba-005-a",
-        "text": "Erb-Duchenne Palsy (traction injury to the Upper Trunk of the Brachial Plexus, roots C5-C6)",
+        "text": "Erb-Duchenne palsy",
         "is_correct": true
       },
       {
         "id": "anat-sba-005-d",
-        "text": "Thoracic outlet syndrome",
+        "text": "Thoracic outlet compression syndrome",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-006",
-    "stem": "A person catching a tree branch while falling sustains a traction injury to the lower trunk of the brachial plexus (C8-T1), producing a total claw hand and ipsilateral Horner syndrome.",
+    "stem": "Which condition is caused by a traction injury to the lower trunk of the brachial plexus (C8-T1)?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -204,34 +204,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-006-a",
-        "text": "Klumpke's Palsy (damage to C8-T1 roots and sympathetic fibers to the head/neck traversing T1)",
+        "text": "Klumpke palsy with sympathetic disruption",
         "is_correct": true
       },
       {
         "id": "anat-sba-006-d",
-        "text": "Radial nerve injury in the axilla",
+        "text": "Radial nerve injury in the axillary region",
         "is_correct": false
       },
       {
         "id": "anat-sba-006-b",
-        "text": "Erb's palsy (C5-C6 roots)",
+        "text": "Erb palsy affecting upper trunk roots",
         "is_correct": false
       },
       {
         "id": "anat-sba-006-e",
-        "text": "Long thoracic nerve palsy",
+        "text": "Long thoracic nerve palsy with winging",
         "is_correct": false
       },
       {
         "id": "anat-sba-006-c",
-        "text": "Isolated median nerve severance at the wrist",
+        "text": "Isolated median nerve severance at wrist",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-007",
-    "stem": "Following axillary lymph node dissection for breast cancer, a patient is unable to abduct her arm above 90 degrees and develops prominent medial winging of the scapula on pushing against a wall.",
+    "stem": "Which nerve is injured when a patient presents with medial winging of the scapula and inability to abduct the arm above 90 degrees?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -242,34 +242,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-007-e",
-        "text": "Suprascapular nerve paralyzing Supraspinatus",
+        "text": "Suprascapular nerve innervating supraspinatus",
         "is_correct": false
       },
       {
         "id": "anat-sba-007-d",
-        "text": "Accessory nerve (CN XI) paralyzing Trapezius",
+        "text": "Accessory nerve innervating trapezius",
         "is_correct": false
       },
       {
         "id": "anat-sba-007-c",
-        "text": "Dorsal scapular nerve paralyzing Rhomboids",
+        "text": "Dorsal scapular nerve innervating rhomboids",
         "is_correct": false
       },
       {
         "id": "anat-sba-007-b",
-        "text": "Thoracodorsal nerve paralyzing Latissimus dorsi",
+        "text": "Thoracodorsal nerve innervating latissimus",
         "is_correct": false
       },
       {
         "id": "anat-sba-007-a",
-        "text": "Long Thoracic Nerve of Bell (roots C5, C6, C7) paralyzing Serratus Anterior muscle",
+        "text": "Long thoracic nerve innervating serratus",
         "is_correct": true
       }
     ]
   },
   {
     "id": "anat-sba-008",
-    "stem": "Which four muscles comprise the Rotator Cuff (SITS) that stabilize the glenohumeral joint?",
+    "stem": "Which group of muscles forms the rotator cuff stabilizing the glenohumeral joint?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -280,27 +280,27 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-008-d",
-        "text": "Trapezius, Rhomboid major, Levator scapulae, and Serratus",
+        "text": "Trapezius, rhomboid major, levator and serratus",
         "is_correct": false
       },
       {
         "id": "anat-sba-008-a",
-        "text": "Supraspinatus (abduction), Infraspinatus (external rotation), Teres minor (external rotation), and Subscapularis (internal rotation)",
+        "text": "Supraspinatus, infraspinatus, teres and subscap",
         "is_correct": true
       },
       {
         "id": "anat-sba-008-e",
-        "text": "Pectoralis minor, Subclavius, Omohyoid, and Sternocleidomastoid",
+        "text": "Pectoralis minor, subclavius, omohyoid, sternum",
         "is_correct": false
       },
       {
         "id": "anat-sba-008-c",
-        "text": "Biceps brachii, Coracobrachialis, Brachialis, and Triceps",
+        "text": "Biceps brachii, coracobrachialis, brachialis, triceps",
         "is_correct": false
       },
       {
         "id": "anat-sba-008-b",
-        "text": "Deltoid, Teres major, Latissimus dorsi, and Pectoralis major",
+        "text": "Deltoid, teres major, latissimus dorsi, pectoralis",
         "is_correct": false
       }
     ]
@@ -383,7 +383,7 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "anat-sba-011",
-    "stem": "From medial to lateral, what are the four primary contents within the cubital fossa deep to the bicipital aponeurosis?",
+    "stem": "What is the correct medial-to-lateral arrangement of the primary contents within the cubital fossa?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -394,34 +394,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-011-d",
-        "text": "Cephalic vein, Musculocutaneous nerve, Basilic vein",
+        "text": "Cephalic vein, musculocutaneous nerve, basilic",
         "is_correct": false
       },
       {
         "id": "anat-sba-011-c",
-        "text": "Ulnar nerve, Ulnar artery, Median nerve, Radial nerve",
+        "text": "Ulnar nerve, ulnar artery, median, radial nerve",
         "is_correct": false
       },
       {
         "id": "anat-sba-011-e",
-        "text": "Brachial artery, Median nerve, Ulnar nerve, Cephalic vein",
+        "text": "Brachial artery, median nerve, ulnar, cephalic",
         "is_correct": false
       },
       {
         "id": "anat-sba-011-b",
-        "text": "Radial nerve, Biceps tendon, Brachial artery, Median nerve",
+        "text": "Radial nerve, biceps tendon, brachial, median",
         "is_correct": false
       },
       {
         "id": "anat-sba-011-a",
-        "text": "Median nerve, Brachial artery (bifurcating into radial and ulnar), Biceps tendon, and Radial nerve",
+        "text": "Median nerve, brachial artery, tendon, radial",
         "is_correct": true
       }
     ]
   },
   {
     "id": "anat-sba-012",
-    "stem": "What are the medial (ulnar) and lateral (radial) muscular tendon boundaries of the Anatomical Snuffbox?",
+    "stem": "Which tendons form the medial and lateral boundaries of the anatomical snuffbox?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -432,17 +432,17 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-012-a",
-        "text": "Medial: Extensor Pollicis Longus (EPL); Lateral: Extensor Pollicis Brevis (EPB) and Abductor Pollicis Longus (APL)",
+        "text": "Medial: EPL; Lateral: EPB and APL tendons",
         "is_correct": true
       },
       {
         "id": "anat-sba-012-b",
-        "text": "Medial: Flexor pollicis longus; Lateral: Flexor carpi radialis",
+        "text": "Medial: FPL; Lateral: Flexor carpi radialis",
         "is_correct": false
       },
       {
         "id": "anat-sba-012-c",
-        "text": "Medial: Extensor digitorum; Lateral: Extensor indicis",
+        "text": "Medial: Extensor digitorum; Lateral: Indicis",
         "is_correct": false
       },
       {
@@ -452,14 +452,14 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "anat-sba-012-d",
-        "text": "Medial: Abductor pollicis brevis; Lateral: Opponens pollicis",
+        "text": "Medial: APB; Lateral: Opponens pollicis muscle",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-013",
-    "stem": "Which intrinsic hand muscles are innervated by the recurrent motor branch of the Median Nerve (the 'LOAF' muscles)?",
+    "stem": "Which intrinsic hand muscles are innervated by the recurrent motor branch of the median nerve?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -470,7 +470,7 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-013-a",
-        "text": "Lateral two Lumbricals, Opponens pollicis, Abductor pollicis brevis, and Flexor pollicis brevis (superficial head)",
+        "text": "Thenar compartment muscles",
         "is_correct": true
       },
       {
@@ -480,12 +480,12 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "anat-sba-013-e",
-        "text": "Extensor digitorum and extensor indicis",
+        "text": "Extensor digitorum and extensor indicis muscles",
         "is_correct": false
       },
       {
         "id": "anat-sba-013-b",
-        "text": "All Dorsal and Palmar Interossei and Adductor pollicis",
+        "text": "Dorsal and palmar interossei and adductor",
         "is_correct": false
       },
       {
@@ -497,7 +497,7 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "anat-sba-014",
-    "stem": "What are the actions of the Palmar and Dorsal Interossei muscles of the human hand?",
+    "stem": "What are the primary functions of the palmar and dorsal interossei muscles in the hand?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -513,29 +513,29 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "anat-sba-014-c",
-        "text": "Both sets strictly flex the distal interphalangeal joints",
+        "text": "Both sets strictly flex distal interphalangeal",
         "is_correct": false
       },
       {
         "id": "anat-sba-014-d",
-        "text": "Both sets strictly extend the wrist joint",
+        "text": "Both sets strictly extend the human wrist joint",
         "is_correct": false
       },
       {
         "id": "anat-sba-014-b",
-        "text": "Palmar Interossei abduct; Dorsal Interossei adduct",
+        "text": "Palmar interossei abduct; dorsal adduct fingers",
         "is_correct": false
       },
       {
         "id": "anat-sba-014-a",
-        "text": "Palmar Interossei ADduct fingers toward middle finger (PAD); Dorsal Interossei ABduct fingers away (DAB)",
+        "text": "Palmar adduct and dorsal abduct",
         "is_correct": true
       }
     ]
   },
   {
     "id": "anat-sba-015",
-    "stem": "Prior to radial artery cannulation or harvesting for CABG, how is collateral ulnar arterial circulation through the superficial palmar arch verified?",
+    "stem": "How is collateral ulnar arterial circulation tested prior to radial artery cannulation?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -546,34 +546,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-015-d",
-        "text": "Phalen's wrist flexion test",
+        "text": "Phalen wrist flexion compression test",
         "is_correct": false
       },
       {
         "id": "anat-sba-015-a",
-        "text": "Modified Allen's Test (compressing both radial and ulnar arteries, then releasing ulnar pressure to verify hand reperfusion within 5-10 seconds)",
+        "text": "Modified Allen test",
         "is_correct": true
       },
       {
         "id": "anat-sba-015-c",
-        "text": "Tinel's percussive test",
+        "text": "Tinel percussive nerve sensitivity test",
         "is_correct": false
       },
       {
         "id": "anat-sba-015-b",
-        "text": "Trendelenburg tourniquet test",
+        "text": "Trendelenburg venous tourniquet test",
         "is_correct": false
       },
       {
         "id": "anat-sba-015-e",
-        "text": "Adson's radial pulse test",
+        "text": "Adson thoracic outlet vascular test",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-016",
-    "stem": "What are the superior, lateral, and medial boundaries of the Femoral Triangle?",
+    "stem": "What are the superior, lateral, and medial boundaries of the femoral triangle?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -584,34 +584,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-016-c",
-        "text": "Superior: Pubic crest; Lateral: Iliopsoas; Medial: Vastus medialis",
+        "text": "Superior: Pubic crest; Lateral: Iliopsoas; Medial: Vastus",
         "is_correct": false
       },
       {
         "id": "anat-sba-016-b",
-        "text": "Superior: Pectineus; Lateral: Gracilis; Medial: Rectus femoris",
+        "text": "Superior: Pectineus; Lateral: Gracilis; Medial: Rectus",
         "is_correct": false
       },
       {
         "id": "anat-sba-016-a",
-        "text": "Superior: Inguinal ligament; Lateral: Sartorius muscle; Medial: Adductor longus muscle",
+        "text": "Inguinal ligament, sartorius, and adductor longus",
         "is_correct": true
       },
       {
         "id": "anat-sba-016-d",
-        "text": "Superior: Sacrotuberous ligament; Lateral: Biceps femoris; Medial: Semimembranosus",
+        "text": "Superior: Sacrotuberous; Lateral: Biceps; Medial: Semimemb",
         "is_correct": false
       },
       {
         "id": "anat-sba-016-e",
-        "text": "Superior: Arcuate ligament; Lateral: Tensor fasciae latae; Medial: Pectineus",
+        "text": "Superior: Arcuate ligament; Lateral: Tensor; Medial: Pect",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-017",
-    "stem": "From lateral to medial within the femoral triangle, what is the arrangement of the femoral neurovascular structures (NAVEL)?",
+    "stem": "What is the lateral-to-medial arrangement of structures within the femoral triangle?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -622,34 +622,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-017-e",
-        "text": "Femoral Canal, Femoral Nerve, Femoral Artery, Vein",
+        "text": "Femoral canal, nerve, artery, and femoral vein",
         "is_correct": false
       },
       {
         "id": "anat-sba-017-d",
-        "text": "Lymphatics, Femoral Vein, Femoral Artery, Femoral Nerve",
+        "text": "Lymphatics, femoral vein, artery, and nerve",
         "is_correct": false
       },
       {
         "id": "anat-sba-017-c",
-        "text": "Femoral Artery, Femoral Nerve, Femoral Vein, Canal",
+        "text": "Femoral artery, nerve, vein, and femoral canal",
         "is_correct": false
       },
       {
         "id": "anat-sba-017-b",
-        "text": "Femoral Vein, Femoral Artery, Femoral Nerve, Lymphatics",
+        "text": "Femoral vein, artery, nerve, and lymphatics",
         "is_correct": false
       },
       {
         "id": "anat-sba-017-a",
-        "text": "Femoral Nerve, Femoral Artery, Femoral Vein, Empty space (Femoral Canal), and Lacunar ligament / Lymphatics",
+        "text": "Nerve, artery, vein, canal, and lymphatics",
         "is_correct": true
       }
     ]
   },
   {
     "id": "anat-sba-018",
-    "stem": "A 70-year-old female presents with a tender, irreducible mass in the groin located INFERIOR and LATERAL to the pubic tubercle. What is the hernia type?",
+    "stem": "A 70-year-old female presents with a tender, irreducible mass in the groin located inferior and lateral to the pubic tubercle. What is the hernia type?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -660,27 +660,27 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-018-a",
-        "text": "Femoral Hernia (protruding through the rigid femoral ring into the femoral canal, high strangulation risk)",
+        "text": "Femoral hernia",
         "is_correct": true
       },
       {
         "id": "anat-sba-018-b",
-        "text": "Direct Inguinal Hernia (superior and medial to pubic tubercle)",
+        "text": "Direct inguinal hernia",
         "is_correct": false
       },
       {
         "id": "anat-sba-018-e",
-        "text": "Saphena varix with thrill on coughing",
+        "text": "Indirect inguinal hernia",
         "is_correct": false
       },
       {
         "id": "anat-sba-018-d",
-        "text": "Obturator hernia through obturator canal",
+        "text": "Obturator hernia",
         "is_correct": false
       },
       {
         "id": "anat-sba-018-c",
-        "text": "Indirect Inguinal Hernia traversing the superficial ring",
+        "text": "Saphena varix",
         "is_correct": false
       }
     ]
@@ -698,34 +698,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-019-e",
-        "text": "Left Obturator Nerve paralyzing Adductor magnus",
-        "is_correct": false
+        "text": "Right superior gluteal nerve and gluteus medius",
+        "is_correct": true
       },
       {
         "id": "anat-sba-019-b",
-        "text": "Left Inferior Gluteal Nerve paralyzing Gluteus maximus",
+        "text": "Left inferior gluteal nerve paralyzing gluteus maximus",
         "is_correct": false
       },
       {
         "id": "anat-sba-019-d",
-        "text": "Right Sciatic Nerve paralyzing Hamstrings",
+        "text": "Right femoral nerve paralyzing quadriceps femoris",
         "is_correct": false
       },
       {
         "id": "anat-sba-019-a",
-        "text": "Right Superior Gluteal Nerve (L4, L5, S1) paralyzing the Right Gluteus Medius and Minimus muscles",
-        "is_correct": true
+        "text": "Right sciatic nerve paralyzing hamstrings",
+        "is_correct": false
       },
       {
         "id": "anat-sba-019-c",
-        "text": "Right Femoral Nerve paralyzing Quadriceps femoris",
+        "text": "Left obturator nerve paralyzing adductor magnus",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-020",
-    "stem": "A patient sustains a deep stab wound to the buttock damaging the Inferior Gluteal Nerve. Which motor function is severely impaired?",
+    "stem": "A patient sustains a deep stab wound to the buttock damaging the inferior gluteal nerve. Which motor function is severely impaired?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -736,34 +736,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-020-b",
-        "text": "Walking on level ground (normal gait)",
-        "is_correct": false
-      },
-      {
-        "id": "anat-sba-020-a",
-        "text": "Climbing stairs or rising from a deep sitting position (paralysis of Gluteus Maximus, chief hip extensor)",
+        "text": "Climbing stairs or rising from sitting",
         "is_correct": true
       },
       {
+        "id": "anat-sba-020-a",
+        "text": "Walking forward on completely level ground",
+        "is_correct": false
+      },
+      {
         "id": "anat-sba-020-c",
-        "text": "Hip adduction while sitting",
+        "text": "Adducting the hip joint while sitting down",
         "is_correct": false
       },
       {
         "id": "anat-sba-020-e",
-        "text": "Knee flexion while standing",
+        "text": "Dorsiflexing the ankle against resistance",
         "is_correct": false
       },
       {
         "id": "anat-sba-020-d",
-        "text": "Ankle dorsiflexion",
+        "text": "Flexing the knee joint while standing up",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-021",
-    "stem": "Which anatomical quadrant of the gluteal region is the standard safe site for intramuscular injections to avoid injuring the Sciatic Nerve?",
+    "stem": "Which anatomical quadrant of the gluteal region is the standard safe site for intramuscular injections to avoid injuring the sciatic nerve?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -774,34 +774,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-021-b",
-        "text": "Lower inner (inferomedial) quadrant",
-        "is_correct": false
+        "text": "Upper outer quadrant",
+        "is_correct": true
       },
       {
         "id": "anat-sba-021-d",
-        "text": "Upper inner (superomedial) quadrant",
+        "text": "Lower inner quadrant of the buttock",
         "is_correct": false
       },
       {
         "id": "anat-sba-021-c",
-        "text": "Lower outer (inferolateral) quadrant",
+        "text": "Lower outer quadrant of the buttock",
         "is_correct": false
       },
       {
         "id": "anat-sba-021-a",
-        "text": "Upper outer (superolateral) quadrant of the buttock",
-        "is_correct": true
+        "text": "Upper inner quadrant of the buttock",
+        "is_correct": false
       },
       {
         "id": "anat-sba-021-e",
-        "text": "Directly into the center of the buttock cheek",
+        "text": "Central region of the gluteal cheek",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-022",
-    "stem": "A fracture of the neck of the fibula paralyzes the Common Fibular Nerve. What is the clinical presentation?",
+    "stem": "A fracture of the neck of the fibula paralyzes the common fibular nerve. What is the clinical presentation?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -812,28 +812,28 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-022-e",
-        "text": "Total loss of sensation over the plantar surface of the heel",
-        "is_correct": false
+        "text": "Foot drop with sensory loss over the leg",
+        "is_correct": true
       },
       {
         "id": "anat-sba-022-d",
-        "text": "Inability to extend the knee joint",
+        "text": "Calcaneovalgus deformity with plantarflexion",
         "is_correct": false
       },
       {
         "id": "anat-sba-022-c",
-        "text": "Severe pain in the medial arch of the foot with claw toes",
+        "text": "Severe arch pain with claw toe deformity",
         "is_correct": false
       },
       {
         "id": "anat-sba-022-b",
-        "text": "Calcaneovalgus deformity with inability to plantarflex",
+        "text": "Inability to extend the knee joint fully",
         "is_correct": false
       },
       {
         "id": "anat-sba-022-a",
-        "text": "Foot Drop (loss of ankle dorsiflexion and foot eversion, causing a high-stepping gait) and sensory loss over the anterolateral leg and foot dorsum",
-        "is_correct": true
+        "text": "Total sensory loss over the heel sole",
+        "is_correct": false
       }
     ]
   },
@@ -877,7 +877,7 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "anat-sba-024",
-    "stem": "What are the anatomical course milestones of the Great Saphenous Vein in the lower extremity?",
+    "stem": "What are the anatomical course milestones of the great saphenous vein in the lower extremity?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -888,34 +888,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-024-c",
-        "text": "Originates in the popliteal fossa and drains into the internal iliac vein",
-        "is_correct": false
+        "text": "Ascends medially to drain into the femoral vein",
+        "is_correct": true
       },
       {
         "id": "anat-sba-024-e",
-        "text": "Has zero valves throughout its entire length",
+        "text": "Passes lateral malleolus and drains into popliteal",
         "is_correct": false
       },
       {
         "id": "anat-sba-024-b",
-        "text": "Passes posterior to the lateral malleolus and drains into the popliteal vein",
+        "text": "Originates in fossa and drains into internal iliac",
         "is_correct": false
       },
       {
         "id": "anat-sba-024-d",
-        "text": "Accompanies the deep femoral artery within the adductor canal",
+        "text": "Accompanies femoral artery in the adductor canal",
         "is_correct": false
       },
       {
         "id": "anat-sba-024-a",
-        "text": "Originates from the medial marginal vein of the foot, passes 1 cm ANTERIOR to the medial malleolus, ascends medially, and drains into the Femoral Vein at the saphenous opening",
-        "is_correct": true
+        "text": "Contains zero valves throughout its entire length",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-025",
-    "stem": "Where does the Small Saphenous Vein terminate and drain in the lower limb?",
+    "stem": "Where does the small saphenous vein terminate and drain in the lower limb?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -926,34 +926,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-025-a",
-        "text": "Passes POSTERIOR to the lateral malleolus alongside the Sural Nerve and drains into the Popliteal Vein in the popliteal fossa",
+        "text": "Popliteal vein",
         "is_correct": true
       },
       {
         "id": "anat-sba-025-e",
-        "text": "Passes through the obturator foramen",
+        "text": "Drains into the femoral vein anterior to malleolus",
         "is_correct": false
       },
       {
         "id": "anat-sba-025-b",
-        "text": "Passes anterior to the medial malleolus into the femoral vein",
+        "text": "Drains directly into the inferior vena cava trunk",
         "is_correct": false
       },
       {
         "id": "anat-sba-025-d",
-        "text": "Drains into the anterior tibial vein",
+        "text": "Drains into the anterior tibial vein of the calf",
         "is_correct": false
       },
       {
         "id": "anat-sba-025-c",
-        "text": "Drains directly into the inferior vena cava",
+        "text": "Passes through the obturator foramen into pelvis",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-026",
-    "stem": "From superficial to deep in the central axis of the Popliteal Fossa, what is the order of the neurovascular structures?",
+    "stem": "From superficial to deep in the central axis of the popliteal fossa, what is the order of the neurovascular structures?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -964,34 +964,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-026-c",
-        "text": "Common fibular nerve -> Popliteal artery -> Popliteal vein",
-        "is_correct": false
+        "text": "Tibial nerve, popliteal vein, then popliteal artery",
+        "is_correct": true
       },
       {
         "id": "anat-sba-026-d",
-        "text": "Femoral nerve -> Popliteal vein -> Popliteal artery",
+        "text": "Popliteal artery, popliteal vein, then tibial nerve",
         "is_correct": false
       },
       {
         "id": "anat-sba-026-a",
-        "text": "Tibial Nerve (most superficial) -> Popliteal Vein -> Popliteal Artery (deepest, abutting the femur)",
-        "is_correct": true
+        "text": "Common fibular nerve, artery, then popliteal vein",
+        "is_correct": false
       },
       {
         "id": "anat-sba-026-e",
-        "text": "Popliteal Vein -> Tibial Nerve -> Popliteal Artery",
+        "text": "Femoral nerve, popliteal vein, then popliteal artery",
         "is_correct": false
       },
       {
         "id": "anat-sba-026-b",
-        "text": "Popliteal Artery -> Popliteal Vein -> Tibial Nerve",
+        "text": "Popliteal vein, tibial nerve, then popliteal artery",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-027",
-    "stem": "A lateral impact blow to the flexed knee of a footballer damages three structures known as the classic 'Unhappy Triad'. What are they?",
+    "stem": "Which three structures are damaged in a lateral impact blow to the flexed knee, known as the classic 'Unhappy Triad'?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -1002,34 +1002,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-027-a",
-        "text": "Anterior Cruciate Ligament (ACL), Medial Collateral Ligament (MCL), and Medial (or Lateral) Meniscus",
+        "text": "Anterior cruciate ligament, medial collateral ligament, and medial meniscus",
         "is_correct": true
       },
       {
         "id": "anat-sba-027-e",
-        "text": "Popliteus tendon, Plantaris muscle, and Soleus",
+        "text": "Posterior cruciate ligament, lateral collateral ligament, and patellar tendon",
         "is_correct": false
       },
       {
         "id": "anat-sba-027-b",
-        "text": "Posterior cruciate ligament, Lateral collateral ligament, and Patellar tendon",
+        "text": "Quadriceps tendon, patella bone, and fabella",
         "is_correct": false
       },
       {
         "id": "anat-sba-027-c",
-        "text": "Quadriceps tendon, Patella, and Fabella",
+        "text": "Iliotibial band, biceps femoris tendon, and common peroneal nerve",
         "is_correct": false
       },
       {
         "id": "anat-sba-027-d",
-        "text": "Iliotibial band, Biceps femoris, and Peroneal nerve",
+        "text": "Popliteus tendon, plantaris muscle, and soleus muscle",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-028",
-    "stem": "Which clinical physical examination test is the MOST SENSITIVE and reliable for evaluating an acute tear of the Anterior Cruciate Ligament (ACL)?",
+    "stem": "Which clinical physical examination test is the most sensitive and reliable for evaluating an acute tear of the anterior cruciate ligament?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -1040,34 +1040,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-028-b",
-        "text": "Anterior Drawer Test at 90 degrees flexion",
-        "is_correct": false
-      },
-      {
-        "id": "anat-sba-028-a",
-        "text": "Lachman Test (knee flexed at 20-30 degrees with anterior translation of the tibia relative to the femur)",
+        "text": "Lachman test",
         "is_correct": true
       },
       {
+        "id": "anat-sba-028-a",
+        "text": "Anterior drawer test",
+        "is_correct": false
+      },
+      {
         "id": "anat-sba-028-d",
-        "text": "Apley's grind test",
+        "text": "McMurray test",
         "is_correct": false
       },
       {
         "id": "anat-sba-028-e",
-        "text": "Patellar apprehension test",
+        "text": "Apley grind test",
         "is_correct": false
       },
       {
         "id": "anat-sba-028-c",
-        "text": "McMurray test for meniscal tears",
+        "text": "Patellar apprehension",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-029",
-    "stem": "Which major neurovascular structures enter the Adductor (Subsartorial) Canal, and which nerve exits early without passing through the adductor hiatus?",
+    "stem": "Which major neurovascular structures enter the adductor canal, and which nerve exits early without passing through the adductor hiatus?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -1078,34 +1078,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-029-c",
+        "text": "Femoral vessels and saphenous nerve",
+        "is_correct": true
+      },
+      {
+        "id": "anat-sba-029-a",
+        "text": "Sciatic nerve and profunda femoris",
+        "is_correct": false
+      },
+      {
+        "id": "anat-sba-029-e",
         "text": "Obturator nerve and obturator artery",
         "is_correct": false
       },
       {
-        "id": "anat-sba-029-a",
-        "text": "Femoral Artery, Femoral Vein, and Saphenous Nerve enter; Saphenous Nerve exits anteromedially to become subcutaneous",
-        "is_correct": true
-      },
-      {
-        "id": "anat-sba-029-e",
-        "text": "Lateral cutaneous nerve of the thigh",
-        "is_correct": false
-      },
-      {
         "id": "anat-sba-029-b",
-        "text": "Sciatic nerve and profunda femoris artery",
+        "text": "Tibial nerve and popliteal vein",
         "is_correct": false
       },
       {
         "id": "anat-sba-029-d",
-        "text": "Tibial nerve and popliteal vein",
+        "text": "Lateral cutaneous nerve of thigh",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-030",
-    "stem": "Which four muscles occupy the Anterior Compartment of the leg, innervated by the Deep Fibular (Peroneal) Nerve?",
+    "stem": "Which four muscles occupy the anterior compartment of the leg, innervated by the deep fibular nerve?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -1116,27 +1116,27 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-030-c",
-        "text": "Fibularis longus and Fibularis brevis",
-        "is_correct": false
+        "text": "Tibialis anterior, extensors, and tertius",
+        "is_correct": true
       },
       {
         "id": "anat-sba-030-e",
-        "text": "Rectus femoris, Vastus lateralis, Vastus medialis, and Vastus intermedius",
+        "text": "Gastrocnemius, soleus, plantaris, popliteus",
         "is_correct": false
       },
       {
         "id": "anat-sba-030-b",
-        "text": "Gastrocnemius, Soleus, Plantaris, and Popliteus",
+        "text": "Fibularis longus and fibularis brevis",
         "is_correct": false
       },
       {
         "id": "anat-sba-030-a",
-        "text": "Tibialis anterior, Extensor digitorum longus, Extensor hallucis longus, and Fibularis (Peroneus) tertius",
-        "is_correct": true
+        "text": "Tibialis posterior, flexor digitorum",
+        "is_correct": false
       },
       {
         "id": "anat-sba-030-d",
-        "text": "Tibialis posterior, Flexor digitorum longus, and Flexor hallucis longus",
+        "text": "Rectus femoris and vastus muscles",
         "is_correct": false
       }
     ]
@@ -1154,34 +1154,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-031-e",
-        "text": "Transverse venous sinus",
-        "is_correct": false
-      },
-      {
-        "id": "anat-sba-031-a",
-        "text": "Middle Meningeal Artery (anterior branch) traversing deep to the pterion, causing an Extradural (Epidural) Haematoma",
+        "text": "Middle meningeal artery",
         "is_correct": true
       },
       {
+        "id": "anat-sba-031-a",
+        "text": "Bridging cerebral vein",
+        "is_correct": false
+      },
+      {
         "id": "anat-sba-031-d",
-        "text": "Internal carotid artery within the cavernous sinus",
+        "text": "Circle of willis aneurysm",
         "is_correct": false
       },
       {
         "id": "anat-sba-031-b",
-        "text": "Bridging cerebral cortical veins draining into superior sagittal sinus (Subdural hematoma)",
+        "text": "Internal carotid artery",
         "is_correct": false
       },
       {
         "id": "anat-sba-031-c",
-        "text": "Aneurysmal circle of Willis (Subarachnoid hemorrhage)",
+        "text": "Transverse venous sinus",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-032",
-    "stem": "Which cranial nerve traverses the CENTER of the Cavernous Sinus alongside the Internal Carotid Artery (making it earliest affected in cavernous thrombosis)?",
+    "stem": "Which cranial nerve traverses the center of the cavernous sinus alongside the internal carotid artery, making it earliest affected in cavernous thrombosis?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -1192,34 +1192,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-032-c",
-        "text": "Trochlear Nerve (CN IV, in lateral wall)",
-        "is_correct": false
+        "text": "Abducens nerve",
+        "is_correct": true
       },
       {
         "id": "anat-sba-032-b",
-        "text": "Oculomotor Nerve (CN III, in lateral wall)",
+        "text": "Oculomotor nerve",
         "is_correct": false
       },
       {
         "id": "anat-sba-032-d",
-        "text": "Ophthalmic Nerve (CN V1, in lateral wall)",
+        "text": "Trochlear nerve",
         "is_correct": false
       },
       {
         "id": "anat-sba-032-a",
-        "text": "Abducens Nerve (Cranial Nerve VI)",
-        "is_correct": true
+        "text": "Ophthalmic nerve",
+        "is_correct": false
       },
       {
         "id": "anat-sba-032-e",
-        "text": "Maxillary Nerve (CN V2, in lateral wall)",
+        "text": "Maxillary nerve",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-033",
-    "stem": "Upon exiting the stylomastoid foramen, the main trunk of the Facial Nerve (CN VII) enters which salivary gland and divides into its five terminal motor branches?",
+    "stem": "Upon exiting the stylomastoid foramen, the main trunk of the facial nerve enters which salivary gland and divides into its five terminal motor branches?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -1230,17 +1230,17 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-033-c",
-        "text": "Sublingual gland",
-        "is_correct": false
-      },
-      {
-        "id": "anat-sba-033-a",
-        "text": "Parotid Gland (dividing into Temporal, Zygomatic, Buccal, Marginal Mandibular, and Cervical branches)",
+        "text": "Parotid gland",
         "is_correct": true
       },
       {
-        "id": "anat-sba-033-b",
+        "id": "anat-sba-033-a",
         "text": "Submandibular gland",
+        "is_correct": false
+      },
+      {
+        "id": "anat-sba-033-b",
+        "text": "Sublingual gland",
         "is_correct": false
       },
       {
@@ -1257,7 +1257,7 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "anat-sba-034",
-    "stem": "What is the complete pathway of parasympathetic secretomotor fibers to the Parotid Gland?",
+    "stem": "What is the complete pathway of parasympathetic secretomotor fibers to the parotid gland?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -1268,34 +1268,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-034-a",
-        "text": "Inferior salivatory nucleus -> CN IX (Glossopharyngeal) -> Lesser Petrosal Nerve -> Otic Ganglion -> Auriculotemporal Nerve (V3)",
+        "text": "Inferior salivatory nucleus to CN IX to lesser petrosal nerve to otic ganglion to auriculotemporal nerve",
         "is_correct": true
       },
       {
         "id": "anat-sba-034-b",
-        "text": "Superior salivatory nucleus -> CN VII -> Chorda tympani -> Submandibular ganglion -> Lingual nerve",
+        "text": "Superior salivatory nucleus to CN VII to chorda tympani to submandibular ganglion to lingual nerve",
         "is_correct": false
       },
       {
         "id": "anat-sba-034-c",
-        "text": "Edinger-Westphal nucleus -> CN III -> Ciliary ganglion -> Short ciliary nerves",
+        "text": "Edinger-Westphal nucleus to CN III to ciliary ganglion to short ciliary nerves to sphincter pupillae",
         "is_correct": false
       },
       {
         "id": "anat-sba-034-d",
-        "text": "Dorsal motor nucleus of vagus -> CN X -> Pulmonary plexus",
+        "text": "Dorsal motor nucleus of vagus to CN X to pulmonary plexus to visceral branches of the bronchial tree",
         "is_correct": false
       },
       {
         "id": "anat-sba-034-e",
-        "text": "Sympathetic chain -> Superior cervical ganglion -> Internal carotid plexus",
+        "text": "Sympathetic chain to superior cervical ganglion to internal carotid plexus to deep petrosal nerve",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-035",
-    "stem": "Which nerve carries parasympathetic secretomotor preganglionic fibers to the Submandibular and Sublingual salivary glands?",
+    "stem": "Which nerve carries parasympathetic secretomotor preganglionic fibers to the submandibular and sublingual salivary glands?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -1306,34 +1306,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-035-a",
-        "text": "Chorda Tympani branch of the Facial Nerve (CN VII), hitchhiking along the Lingual Nerve (CN V3) to the Submandibular Ganglion",
+        "text": "Chorda tympani branch of facial nerve",
         "is_correct": true
       },
       {
         "id": "anat-sba-035-b",
-        "text": "Greater petrosal nerve hitchhiking on the zygomatic nerve",
+        "text": "Greater petrosal nerve hitchhiking on the zygomatic nerve to reach the lacrimal gland via the orbit",
         "is_correct": false
       },
       {
         "id": "anat-sba-035-c",
-        "text": "Glossopharyngeal nerve hitchhiking on the auriculotemporal nerve",
+        "text": "Glossopharyngeal nerve hitchhiking on the auriculotemporal nerve to reach the parotid gland capsule",
         "is_correct": false
       },
       {
         "id": "anat-sba-035-d",
-        "text": "Hypoglossal nerve (CN XII) directly",
+        "text": "Hypoglossal nerve directly supplying the intrinsic and extrinsic musculature of the floor of mouth",
         "is_correct": false
       },
       {
         "id": "anat-sba-035-e",
-        "text": "Maxillary nerve (CN V2) via pterygopalatine ganglion",
+        "text": "Maxillary nerve via the pterygopalatine ganglion to distribute secretomotor fibers to the palate",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-036",
-    "stem": "What are the three muscular boundaries of the Carotid Triangle of the neck?",
+    "stem": "What are the three muscular boundaries of the carotid triangle of the neck?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -1344,34 +1344,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-036-e",
-        "text": "Hyoid bone, Mylohyoid, and Anterior belly of digastric",
+        "text": "Hyoid bone, mylohyoid muscle, and anterior belly of the digastric muscle forming superior border",
         "is_correct": false
       },
       {
         "id": "anat-sba-036-a",
-        "text": "Superior belly of Omohyoid, Anterior border of Sternocleidomastoid, and Posterior belly of Digastric",
+        "text": "Superior belly of omohyoid, anterior border of sternocleidomastoid, and posterior belly of digastric",
         "is_correct": true
       },
       {
         "id": "anat-sba-036-d",
-        "text": "Sternohyoid, Sternothyroid, and SCM",
+        "text": "Sternohyoid, sternothyroid, and sternocleidomastoid muscles forming the deep muscular floor",
         "is_correct": false
       },
       {
         "id": "anat-sba-036-b",
-        "text": "Trapezius, Clavicle, and Omohyoid inferior belly",
+        "text": "Trapezius muscle, clavicle bone, and inferior belly of the omohyoid muscle forming posterior triangle",
         "is_correct": false
       },
       {
         "id": "anat-sba-036-c",
-        "text": "Anterior midline, Digastric, and Mandible",
+        "text": "Anterior midline of neck, digastric muscle, and inferior border of mandible forming submental space",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-037",
-    "stem": "During total thyroidectomy, ligating the inferior thyroid artery near the gland risks damaging the Recurrent Laryngeal Nerve. What clinical deficit results from bilateral injury?",
+    "stem": "What clinical deficit results from bilateral injury to the recurrent laryngeal nerve during thyroid surgery?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -1382,34 +1382,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-037-a",
-        "text": "Bilateral adduction of vocal cords causing acute stridor, upper airway obstruction, and requiring emergency tracheostomy",
+        "text": "Bilateral vocal cord adduction causing acute stridor and respiratory distress",
         "is_correct": true
       },
       {
         "id": "anat-sba-037-b",
-        "text": "Complete loss of sensation to the anterior tongue",
+        "text": "Complete loss of general sensory innervation to the anterior two thirds of the mobile tongue surface",
         "is_correct": false
       },
       {
         "id": "anat-sba-037-d",
-        "text": "Inability to elevate the soft palate causing nasal regurgitation",
+        "text": "Inability to elevate the soft palate during swallowing causing nasal regurgitation of fluid contents",
         "is_correct": false
       },
       {
         "id": "anat-sba-037-e",
-        "text": "Unilateral tongue deviation to the side of the lesion",
+        "text": "Unilateral paralysis and atrophy causing tongue deviation toward the side of the hypoglossal lesion",
         "is_correct": false
       },
       {
         "id": "anat-sba-037-c",
-        "text": "Paralysis of the sternocleidomastoid muscle",
+        "text": "Paralysis of the sternocleidomastoid and trapezius muscles resulting in shoulder drop and head turn",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-038",
-    "stem": "Which single intrinsic laryngeal muscle is innervated by the External Branch of the Superior Laryngeal Nerve (at risk during ligation of superior thyroid vessels)?",
+    "stem": "Which single intrinsic laryngeal muscle is innervated by the external branch of the superior laryngeal nerve?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -1420,27 +1420,27 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-038-c",
-        "text": "Lateral cricoarytenoid muscle",
+        "text": "Lateral cricoarytenoid muscle receiving motor supply exclusively via the recurrent laryngeal nerve",
         "is_correct": false
       },
       {
         "id": "anat-sba-038-d",
-        "text": "Thyroarytenoid muscle",
+        "text": "Thyroarytenoid muscle receiving motor supply exclusively via the recurrent laryngeal nerve branch",
         "is_correct": false
       },
       {
         "id": "anat-sba-038-a",
-        "text": "Cricothyroid muscle (tenses and elongates vocal cords for high-pitch phonation)",
+        "text": "Cricothyroid muscle receiving motor supply from the external branch of the superior laryngeal nerve",
         "is_correct": true
       },
       {
         "id": "anat-sba-038-b",
-        "text": "Posterior cricoarytenoid muscle (sole vocal cord abductor)",
+        "text": "Posterior cricoarytenoid muscle receiving motor supply exclusively via the recurrent laryngeal nerve",
         "is_correct": false
       },
       {
         "id": "anat-sba-038-e",
-        "text": "Interarytenoid muscle",
+        "text": "Interarytenoid muscle receiving dual motor supply via the bilateral recurrent laryngeal nerves",
         "is_correct": false
       }
     ]
@@ -1485,7 +1485,7 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "anat-sba-040",
-    "stem": "Which cranial nerve innervates all intrinsic and extrinsic muscles of the tongue (except Palatoglossus)?",
+    "stem": "Which cranial nerve innervates all intrinsic and extrinsic muscles of the tongue except the palatoglossus?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -1496,34 +1496,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-040-d",
-        "text": "Facial Nerve (CN VII)",
+        "text": "Facial nerve supplying muscles of facial expression and posterior belly of the digastric muscle",
         "is_correct": false
       },
       {
         "id": "anat-sba-040-a",
-        "text": "Hypoglossal Nerve (Cranial Nerve XII)",
+        "text": "Hypoglossal nerve",
         "is_correct": true
       },
       {
         "id": "anat-sba-040-b",
-        "text": "Glossopharyngeal Nerve (CN IX)",
+        "text": "Glossopharyngeal nerve supplying stylopharyngeus muscle and providing taste to posterior tongue",
         "is_correct": false
       },
       {
         "id": "anat-sba-040-e",
-        "text": "Vagus Nerve (CN X)",
+        "text": "Vagus nerve supplying pharyngeal constrictors, intrinsic laryngeal muscles, and palatoglossus",
         "is_correct": false
       },
       {
         "id": "anat-sba-040-c",
-        "text": "Lingual Nerve (branch of CN V3)",
+        "text": "Lingual nerve providing general sensory innervation to the anterior two thirds of the tongue",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-041",
-    "stem": "What nerves supply General Sensation and Special Sensation (taste) to the Anterior 2/3 and Posterior 1/3 of the human tongue?",
+    "stem": "What are the pathways supplying general sensation and special sensation to the anterior two thirds and posterior one third of the tongue?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -1534,34 +1534,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-041-d",
-        "text": "Anterior 2/3: Both by Glossopharyngeal; Posterior 1/3: Both by Lingual",
+        "text": "Anterior two thirds supplied by glossopharyngeal nerve and posterior one third supplied by lingual nerve branches",
         "is_correct": false
       },
       {
         "id": "anat-sba-041-a",
-        "text": "Anterior 2/3: General by Lingual (V3), Taste by Chorda tympani (VII); Posterior 1/3: BOTH general and taste by Glossopharyngeal (CN IX)",
+        "text": "Anterior two thirds general by lingual and taste by chorda tympani; posterior one third by glossopharyngeal",
         "is_correct": true
       },
       {
         "id": "anat-sba-041-b",
-        "text": "Anterior 2/3: Both by V3; Posterior 1/3: Both by Vagus (X)",
+        "text": "Anterior two thirds supplied by trigeminal nerve divisions and posterior one third supplied by vagus nerve branches",
         "is_correct": false
       },
       {
         "id": "anat-sba-041-c",
-        "text": "Anterior 2/3: Both by VII; Posterior 1/3: Both by XII",
+        "text": "Anterior two thirds supplied by facial nerve branches and posterior one third supplied by hypoglossal nerve roots",
         "is_correct": false
       },
       {
         "id": "anat-sba-041-e",
-        "text": "Entire tongue: Both by Trigeminal (CN V)",
+        "text": "Entire tongue general and special sensation supplied exclusively by branches originating from the trigeminal nerve",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-042",
-    "stem": "A patient with an apical lung Pancoast tumor develops unilateral ptosis, miosis, and anhidrosis. What neural structure is invaded?",
+    "stem": "Which neural structure is invaded when a patient with an apical lung Pancoast tumor develops Horner's syndrome?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -1572,27 +1572,27 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-042-a",
-        "text": "Cervical Sympathetic Trunk / Superior Cervical Ganglion (Horner's Syndrome)",
+        "text": "Cervical sympathetic trunk",
         "is_correct": true
       },
       {
         "id": "anat-sba-042-b",
-        "text": "Oculomotor nerve (CN III) in the orbit",
+        "text": "Oculomotor nerve within the cavernous sinus or entering through the superior orbital fissure space",
         "is_correct": false
       },
       {
         "id": "anat-sba-042-c",
-        "text": "Facial nerve canal in temporal bone",
+        "text": "Facial nerve within the facial canal of the temporal bone close to the stylomastoid foramen exit",
         "is_correct": false
       },
       {
         "id": "anat-sba-042-d",
-        "text": "Optic chiasm",
+        "text": "Optic chiasm located directly above the pituitary fossa within the middle cranial fossa floor",
         "is_correct": false
       },
       {
         "id": "anat-sba-042-e",
-        "text": "Abducens nerve in Dorello's canal",
+        "text": "Abducens nerve passing through Dorello's canal beneath the petroclinoid ligament in the skull base",
         "is_correct": false
       }
     ]
@@ -1637,7 +1637,7 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "anat-sba-044",
-    "stem": "Which three cranial nerves and major venous sinus traverse the Jugular Foramen?",
+    "stem": "Which three cranial nerves and major vascular structure traverse the jugular foramen of the skull base?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -1648,34 +1648,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-044-b",
-        "text": "CN VII, CN VIII, and Internal acoustic meatus",
+        "text": "CN VII, CN VIII, and internal acoustic meatus located in the petrous part of the temporal bone",
         "is_correct": false
       },
       {
         "id": "anat-sba-044-e",
-        "text": "CN V1, V2, V3, and Carotid artery",
+        "text": "CN V1, CN V2, CN V3, and internal carotid artery passing through the base of the middle fossa",
         "is_correct": false
       },
       {
         "id": "anat-sba-044-c",
-        "text": "CN III, IV, VI, and Ophthalmic veins",
+        "text": "CN III, CN IV, CN VI, and ophthalmic veins traversing the superior orbital fissure into the orbit",
         "is_correct": false
       },
       {
         "id": "anat-sba-044-a",
-        "text": "Glossopharyngeal (CN IX), Vagus (CN X), and Accessory (CN XI) nerves, and the Internal Jugular Vein (sigmoid sinus continuation)",
+        "text": "Glossopharyngeal, vagus, and accessory nerves, alongside the internal jugular vein continuation",
         "is_correct": true
       },
       {
         "id": "anat-sba-044-d",
-        "text": "CN XII and Hypoglossal canal",
+        "text": "CN XII and hypoglossal canal situated directly above the occipital condyle of the posterior fossa",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-045",
-    "stem": "When the posterior pharyngeal wall is touched with a wooden tongue spatula, what cranial nerves mediate the Sensory (afferent) and Motor (efferent) limbs of the Gag Reflex?",
+    "stem": "Which cranial nerves mediate the sensory and motor limbs of the gag reflex when the pharyngeal wall is touched?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -1686,34 +1686,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-045-e",
-        "text": "Afferent: Facial (CN VII); Efferent: Accessory (CN XI)",
+        "text": "Afferent limb via facial nerve and efferent motor limb via the spinal accessory nerve rootlets",
         "is_correct": false
       },
       {
         "id": "anat-sba-045-d",
-        "text": "Afferent: Hypoglossal (CN XII); Efferent: Vagus (CN X)",
+        "text": "Afferent limb via hypoglossal nerve and efferent motor limb via the main trunk of vagus nerve",
         "is_correct": false
       },
       {
         "id": "anat-sba-045-b",
-        "text": "Afferent: Trigeminal (CN V3); Efferent: Facial (CN VII)",
+        "text": "Afferent limb via mandibular nerve and efferent motor limb via the facial nerve motor branches",
         "is_correct": false
       },
       {
         "id": "anat-sba-045-a",
-        "text": "Afferent: Glossopharyngeal Nerve (CN IX); Efferent: Vagus Nerve (CN X)",
+        "text": "Afferent sensory limb via glossopharyngeal nerve and efferent motor limb via the vagus nerve",
         "is_correct": true
       },
       {
         "id": "anat-sba-045-c",
-        "text": "Afferent: Vagus (CN X); Efferent: Glossopharyngeal (CN IX)",
+        "text": "Afferent limb via vagus nerve and efferent motor limb via the glossopharyngeal nerve pathway",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-046",
-    "stem": "In an intercostal space beneath the lower border of a rib, what is the superior-to-inferior order of the neurovascular bundle in the subcostal groove?",
+    "stem": "What is the superior-to-inferior order of the neurovascular structures in the subcostal groove of a rib?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -1724,34 +1724,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-046-d",
-        "text": "Artery, Nerve, Vein (ANV)",
+        "text": "Intercostal artery, intercostal nerve, and intercostal vein arranged from superior to inferior",
         "is_correct": false
       },
       {
         "id": "anat-sba-046-b",
-        "text": "Nerve, Artery, Vein (NAV)",
+        "text": "Intercostal nerve, intercostal artery, and intercostal vein arranged from superior to inferior",
         "is_correct": false
       },
       {
         "id": "anat-sba-046-a",
-        "text": "Vein, Artery, Nerve (VAN, from superior to inferior)",
+        "text": "Vein, artery, and nerve",
         "is_correct": true
       },
       {
         "id": "anat-sba-046-c",
-        "text": "Artery, Vein, Nerve (AVN)",
+        "text": "Intercostal artery, intercostal vein, and intercostal nerve arranged from superior to inferior",
         "is_correct": false
       },
       {
         "id": "anat-sba-046-e",
-        "text": "Vein, Nerve, Artery (VNA)",
+        "text": "Intercostal vein, intercostal nerve, and intercostal artery arranged from superior to inferior",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-047",
-    "stem": "At which vertebral level does the manubriosternal joint (Sternal Angle of Louis) lie, and which anatomical events occur at this plane?",
+    "stem": "At which vertebral level does the sternal angle of Louis lie and what major anatomical events occur here?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -1762,34 +1762,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-047-a",
-        "text": "T4/T5 intervertebral disc plane; bifurcation of trachea (carina), start and end of aortic arch, azygos vein arching into SVC, 2nd costal cartilage junction",
+        "text": "T4-T5 disc plane",
         "is_correct": true
       },
       {
         "id": "anat-sba-047-b",
-        "text": "C6/C7 vertebral plane; start of esophagus and trachea",
+        "text": "C6-C7 vertebral plane; commencement of the cervical esophagus and lower margin of the larynx",
         "is_correct": false
       },
       {
         "id": "anat-sba-047-e",
-        "text": "T12 plane; aortic hiatus in diaphragm",
+        "text": "T12 vertebral plane; passage of the descending thoracic aorta through the aortic hiatus of diaphragm",
         "is_correct": false
       },
       {
         "id": "anat-sba-047-d",
-        "text": "T10 plane; esophageal hiatus in diaphragm",
+        "text": "T10 vertebral plane; passage of the tubular esophagus through the muscular esophageal hiatus",
         "is_correct": false
       },
       {
         "id": "anat-sba-047-c",
-        "text": "T8/T9 plane; caval opening in diaphragm",
+        "text": "T8-T9 vertebral plane; passage of the inferior vena cava through the caval opening of the diaphragm",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-048",
-    "stem": "To drain a pleural effusion via needle thoracocentesis, where should the needle be inserted relative to the rib to avoid the intercostal vessels?",
+    "stem": "Where should a needle be inserted relative to the rib during needle thoracocentesis to avoid vascular injury?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -1800,34 +1800,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-048-e",
-        "text": "Between the vertebral spinous processes",
+        "text": "Directly between the posterior spinous processes of the adjacent thoracic vertebrae levels",
         "is_correct": false
       },
       {
         "id": "anat-sba-048-c",
-        "text": "Directly through the centre of the costal cartilage",
+        "text": "Directly through the central portion of the costal cartilage anteriorly near the sternum",
         "is_correct": false
       },
       {
         "id": "anat-sba-048-d",
-        "text": "Over the sternal angle of Louis",
+        "text": "Directly over the sternal angle of Louis to access the anterior mediastinal pleural space",
         "is_correct": false
       },
       {
         "id": "anat-sba-048-a",
-        "text": "Immediately superior to the upper border of the lower rib (avoiding the subcostal groove of the upper rib)",
+        "text": "Immediately superior to the upper border of the lower rib",
         "is_correct": true
       },
       {
         "id": "anat-sba-048-b",
-        "text": "Directly through the inferior border of the upper rib",
+        "text": "Directly through the inferior border of the upper rib to penetrate the intercostal muscle layers",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-049",
-    "stem": "At which thoracic vertebral levels do the three major apertures pierce the human diaphragm (I Eat Apples)?",
+    "stem": "At which thoracic vertebral levels do the three major apertures pierce the human diaphragm?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -1838,34 +1838,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-049-d",
-        "text": "T8 (Aortic), T10 (IVC), T12 (Esophageal)",
+        "text": "T8 for aortic opening, T10 for inferior vena cava, and T12 for the esophageal hiatus opening",
         "is_correct": false
       },
       {
         "id": "anat-sba-049-a",
-        "text": "T8 (Caval opening for IVC), T10 (Oesophageal hiatus for esophagus and vagus), T12 (Aortic hiatus for aorta, thoracic duct, azygos)",
+        "text": "T8 for caval opening, T10 for esophageal hiatus, and T12 for the aortic hiatus opening",
         "is_correct": true
       },
       {
         "id": "anat-sba-049-e",
-        "text": "All three penetrate simultaneously at T12",
+        "text": "All three major vascular and visceral structures penetrate simultaneously at the T12 vertebral level",
         "is_correct": false
       },
       {
         "id": "anat-sba-049-b",
-        "text": "T6 (Caval), T8 (Oesophageal), T10 (Aortic)",
+        "text": "T6 for caval opening, T8 for esophageal hiatus, and T10 for the aortic hiatus opening",
         "is_correct": false
       },
       {
         "id": "anat-sba-049-c",
-        "text": "T10 (Caval), T12 (Oesophageal), L2 (Aortic)",
+        "text": "T10 for caval opening, T12 for esophageal hiatus, and L2 for the aortic hiatus opening",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-050",
-    "stem": "In cardiac anatomy, what determines whether a human heart is 'Right Dominant' or 'Left Dominant'?",
+    "stem": "What anatomical feature determines whether a human heart is right-dominant or left-dominant?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -1876,27 +1876,27 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-050-a",
-        "text": "The origin of the Posterior Descending Artery (PDA / posterior interventricular artery); right-dominant (85-90%) arises from the Right Coronary Artery (RCA)",
+        "text": "The origin of the posterior descending artery arising from the right coronary artery in right dominance",
         "is_correct": true
       },
       {
         "id": "anat-sba-050-b",
-        "text": "Whether the left ventricle has thicker walls than the right ventricle",
+        "text": "Whether the muscular wall of the left ventricle is significantly thicker than the right ventricular wall",
         "is_correct": false
       },
       {
         "id": "anat-sba-050-e",
-        "text": "The site of drainage of the coronary sinus",
+        "text": "The specific anatomical site of venous drainage of the coronary sinus directly into the right atrium",
         "is_correct": false
       },
       {
         "id": "anat-sba-050-c",
-        "text": "The diameter of the left anterior descending artery",
+        "text": "The luminal diameter and branching pattern of the left anterior descending coronary artery branch",
         "is_correct": false
       },
       {
         "id": "anat-sba-050-d",
-        "text": "The number of marginal branches arising from the circumflex artery",
+        "text": "The total number of marginal branches arising from the circumflex coronary artery branch system",
         "is_correct": false
       }
     ]
@@ -1914,27 +1914,27 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-051-c",
-        "text": "Lateral wall of the left ventricle exclusively (leads I, aVL)",
+        "text": "Lateral wall of the left ventricle exclusively identified in leads I and aVL",
         "is_correct": false
       },
       {
         "id": "anat-sba-051-b",
-        "text": "Inferior wall of the left ventricle and posterior septum (leads II, III, aVF)",
+        "text": "Inferior wall of the left ventricle and posterior septum identified in leads II, III, and aVF",
         "is_correct": false
       },
       {
         "id": "anat-sba-051-e",
-        "text": "Posterior right ventricular myocardium alone",
+        "text": "Posterior right ventricular myocardium alone without septal involvement",
         "is_correct": false
       },
       {
         "id": "anat-sba-051-d",
-        "text": "Right atrium and sinoatrial node",
+        "text": "Right atrium and sinoatrial node located near the superior vena cava",
         "is_correct": false
       },
       {
         "id": "anat-sba-051-a",
-        "text": "Anterior wall of the left ventricle and anterior two-thirds of the interventricular septum (leads V1-V4 on ECG)",
+        "text": "Anterior wall of the left ventricle and anterior two-thirds of the interventricular septum",
         "is_correct": true
       }
     ]
@@ -1979,7 +1979,7 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "anat-sba-053",
-    "stem": "What are the spinal roots of the Phrenic Nerve (C3, C4, C5 keep the diaphragm alive), and where does it course relative to the scalenus anterior muscle in the neck?",
+    "stem": "What are the spinal roots of the Phrenic Nerve, and where does it course relative to the scalenus anterior muscle in the neck?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -1995,29 +1995,29 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "anat-sba-053-b",
-        "text": "C1, C2, C3; descends posterior to scalenus medius",
+        "text": "C1, C2, C3; descends posterior to scalenus medius and anterior to the brachial plexus trunks",
         "is_correct": false
       },
       {
         "id": "anat-sba-053-c",
-        "text": "C5, C6, C7; descends inside the carotid sheath",
+        "text": "C5, C6, C7; descends inside the carotid sheath alongside the internal jugular vein and vagus nerve",
         "is_correct": false
       },
       {
         "id": "anat-sba-053-d",
-        "text": "T1, T2, T3; descends along the sympathetic chain",
+        "text": "T1, T2, T3; descends along the sympathetic chain posterior to the subclavian artery branches",
         "is_correct": false
       },
       {
         "id": "anat-sba-053-e",
-        "text": "C8, T1; passes posterior to the lung hilum with the vagus",
+        "text": "C8, T1; passes posterior to the lung hilum alongside the main trunk of the vagus nerve",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-054",
-    "stem": "How does the anatomical course of the Vagus Nerve (CN X) through the thorax compare to that of the Phrenic Nerve relative to the lung root (hilum)?",
+    "stem": "How does the anatomical course of the Vagus Nerve through the thorax compare to that of the Phrenic Nerve relative to the lung root?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -2028,34 +2028,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-054-d",
-        "text": "The Vagus passes anterior and Phrenic passes posterior",
+        "text": "The Vagus passes anterior and the Phrenic nerve passes posterior to the pulmonary hilum",
         "is_correct": false
       },
       {
         "id": "anat-sba-054-a",
-        "text": "The Vagus Nerve passes POSTERIOR to the lung hilum, while the Phrenic Nerve passes ANTERIOR to the lung hilum",
+        "text": "The Vagus Nerve passes posterior to the lung hilum, while the Phrenic Nerve passes anterior to the lung hilum",
         "is_correct": true
       },
       {
         "id": "anat-sba-054-e",
-        "text": "Neither nerve enters the thoracic cavity",
+        "text": "Neither of these two nerves enters the thoracic cavity during normal embryonic development",
         "is_correct": false
       },
       {
         "id": "anat-sba-054-b",
-        "text": "Both nerves pass anterior to the lung hilum",
+        "text": "Both nerves pass anterior to the lung hilum before reaching the diaphragm muscle insertions",
         "is_correct": false
       },
       {
         "id": "anat-sba-054-c",
-        "text": "Both nerves pass posterior to the lung hilum",
+        "text": "Both nerves pass posterior to the lung hilum within the posterior mediastinal compartment",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-055",
-    "stem": "Where does the Thoracic Duct, the largest lymphatic vessel in the human body, terminate and empty into the venous system?",
+    "stem": "Where does the Thoracic Duct terminate and empty into the venous system?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -2066,34 +2066,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-055-d",
-        "text": "Into the inferior vena cava at T8",
+        "text": "Into the inferior vena cava at the level of the eighth thoracic vertebra",
         "is_correct": false
       },
       {
         "id": "anat-sba-055-c",
-        "text": "Into the right atrium directly",
+        "text": "Into the right atrium of the heart directly adjacent to the coronary sinus opening",
         "is_correct": false
       },
       {
         "id": "anat-sba-055-a",
-        "text": "At the junction of the Left Internal Jugular Vein and Left Subclavian Vein (the left venous angle / Pirogoff's angle)",
+        "text": "At the junction of the Left Internal Jugular Vein and Left Subclavian Vein",
         "is_correct": true
       },
       {
         "id": "anat-sba-055-b",
-        "text": "Directly into the superior vena cava",
+        "text": "Directly into the superior vena cava superior to the entry of the azygos vein",
         "is_correct": false
       },
       {
         "id": "anat-sba-055-e",
-        "text": "At the junction of the right internal jugular and right subclavian veins",
+        "text": "At the junction of the right internal jugular vein and right subclavian vein",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-056",
-    "stem": "Why are aspirated foreign bodies in children and adults far more likely to lodge in the Right Principal (Main) Bronchus than the Left?",
+    "stem": "Why are aspirated foreign bodies in children and adults far more likely to lodge in the Right Principal Bronchus than the Left?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -2104,34 +2104,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-056-b",
-        "text": "The right lung has fewer lobes than the left lung",
+        "text": "The right lung possesses fewer anatomical lobes compared to the contralateral left lung",
         "is_correct": false
       },
       {
         "id": "anat-sba-056-a",
-        "text": "The Right Main Bronchus is wider, shorter (2.5 cm vs 5 cm), and runs more vertically in line with the trachea",
+        "text": "The Right Main Bronchus is wider, shorter, and runs more vertically in line with the trachea",
         "is_correct": true
       },
       {
         "id": "anat-sba-056-c",
-        "text": "The left main bronchus is completely occluded by the aortic arch",
+        "text": "The left main bronchus is completely occluded by the overlying tortuous aortic arch",
         "is_correct": false
       },
       {
         "id": "anat-sba-056-e",
-        "text": "The carina is deviated entirely to the left wall",
+        "text": "The tracheal carina is structurally deviated entirely toward the left bronchial wall",
         "is_correct": false
       },
       {
         "id": "anat-sba-056-d",
-        "text": "The right bronchus lacks cartilage rings",
+        "text": "The right main bronchus completely lacks supportive hyaline cartilage rings",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-057",
-    "stem": "How many functional, surgically resectable Bronchopulmonary Segments are present in the normal right and left lungs?",
+    "stem": "How many functional, surgically resectable Bronchopulmonary Segments are present in the normal right and left human lungs?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -2142,27 +2142,27 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-057-a",
-        "text": "10 segments in the Right lung (3 superior, 2 middle, 5 inferior) and 8-10 segments in the Left lung",
+        "text": "10 segments in the Right lung and 8-10 segments in the Left lung",
         "is_correct": true
       },
       {
         "id": "anat-sba-057-e",
-        "text": "Zero segments; lungs are single syncytial units",
+        "text": "Zero segments; human lungs function as single homogeneous syncytial units",
         "is_correct": false
       },
       {
         "id": "anat-sba-057-b",
-        "text": "5 segments in the right lung and 3 in the left lung",
+        "text": "5 segments located in the right lung and 3 segments located in the left lung",
         "is_correct": false
       },
       {
         "id": "anat-sba-057-d",
-        "text": "20 segments in each lung",
+        "text": "20 distinct segments distributed evenly within each individual human lung",
         "is_correct": false
       },
       {
         "id": "anat-sba-057-c",
-        "text": "2 segments in each lung",
+        "text": "2 segments in each lung corresponding to superior and inferior anatomical lobes",
         "is_correct": false
       }
     ]
@@ -2256,27 +2256,27 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-060-c",
-        "text": "Right Brachiocephalic Vein",
+        "text": "Right Brachiocephalic Vein near the level of the first costal cartilage junction",
         "is_correct": false
       },
       {
         "id": "anat-sba-060-d",
-        "text": "Left Internal Jugular Vein",
+        "text": "Left Internal Jugular Vein after crossing anterior to the aortic arch branches",
         "is_correct": false
       },
       {
         "id": "anat-sba-060-b",
-        "text": "Inferior Vena Cava at the diaphragm",
+        "text": "Inferior Vena Cava at the level of the caval opening within the diaphragm muscle",
         "is_correct": false
       },
       {
         "id": "anat-sba-060-e",
-        "text": "Coronary Sinus",
+        "text": "Coronary Sinus within the posterior atrioventricular groove of the heart",
         "is_correct": false
       },
       {
         "id": "anat-sba-060-a",
-        "text": "Superior Vena Cava (SVC) just before it enters the pericardium",
+        "text": "Superior Vena Cava just before it enters the fibrous pericardium",
         "is_correct": true
       }
     ]
@@ -2294,27 +2294,27 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-061-e",
-        "text": "Anterior wall: Internal oblique; Floor: Falx inguinalis",
+        "text": "Anterior wall formed by internal oblique; Floor formed by falx inguinalis",
         "is_correct": false
       },
       {
         "id": "anat-sba-061-d",
-        "text": "Anterior wall: Peritoneum; Floor: Linea alba",
+        "text": "Anterior wall formed by peritoneum; Floor formed by thickened linea alba",
         "is_correct": false
       },
       {
         "id": "anat-sba-061-c",
-        "text": "Anterior wall: Rectus abdominis; Floor: Pectineal ligament",
+        "text": "Anterior wall formed by rectus abdominis; Floor formed by pectineal ligament",
         "is_correct": false
       },
       {
         "id": "anat-sba-061-b",
-        "text": "Anterior wall: Transversalis fascia; Floor: Conjoint tendon",
+        "text": "Anterior wall formed by transversalis fascia; Floor formed by conjoint tendon",
         "is_correct": false
       },
       {
         "id": "anat-sba-061-a",
-        "text": "Anterior wall: External Oblique Aponeurosis (reinforced laterally by internal oblique); Floor: Inguinal Ligament (Poupart's) and lacunar ligament medially",
+        "text": "Anterior wall: External Oblique Aponeurosis; Floor: Inguinal Ligament and lacunar ligament",
         "is_correct": true
       }
     ]
@@ -2332,7 +2332,7 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-062-e",
-        "text": "Psoas major and Iliacus",
+        "text": "Psoas major and Iliacus muscle aponeurotic expansions",
         "is_correct": false
       },
       {
@@ -2342,17 +2342,17 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "anat-sba-062-b",
-        "text": "External oblique and Internal oblique aponeuroses",
+        "text": "External oblique and Internal oblique fascial aponeuroses",
         "is_correct": false
       },
       {
         "id": "anat-sba-062-d",
-        "text": "Transversus abdominis and Rectus sheath",
+        "text": "Transversus abdominis and anterior Rectus sheath layers",
         "is_correct": false
       },
       {
         "id": "anat-sba-062-c",
-        "text": "Rectus abdominis and Pyramidalis",
+        "text": "Rectus abdominis tendon and Pyramidalis muscle insertions",
         "is_correct": false
       }
     ]
@@ -2375,22 +2375,22 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "anat-sba-063-b",
-        "text": "Medial: Pectineal line; Lateral: Femoral vein; Inferior: Sartorius",
+        "text": "Medial: Pectineal line of pubis; Lateral: Femoral vein sheath; Inferior: Origin of sartorius muscle",
         "is_correct": false
       },
       {
         "id": "anat-sba-063-c",
-        "text": "Medial: Linea alba; Lateral: Linea semilunaris; Inferior: Pubic crest",
+        "text": "Medial: Anterior linea alba; Lateral: Linea semilunaris of Spigelius; Inferior: Superior pubic crest",
         "is_correct": false
       },
       {
         "id": "anat-sba-063-d",
-        "text": "Medial: Umbilicus; Lateral: ASIS; Inferior: Pectineus",
+        "text": "Medial: Umbilicus insertion; Lateral: Anterior superior iliac spine; Inferior: Pectineus muscle fascia",
         "is_correct": false
       },
       {
         "id": "anat-sba-063-e",
-        "text": "Medial: Deep inguinal ring; Lateral: Femoral canal; Inferior: Iliopsoas",
+        "text": "Medial: Deep inguinal ring opening; Lateral: Femoral canal ring; Inferior: Iliopsoas muscle tendon",
         "is_correct": false
       }
     ]
@@ -2435,7 +2435,7 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "anat-sba-065",
-    "stem": "Which portion of the duodenum is crossed anteriorly by the Superior Mesenteric Artery and Vein (site of superior mesenteric artery syndrome)?",
+    "stem": "Which portion of the duodenum is crossed anteriorly by the Superior Mesenteric Artery and Vein?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -2451,29 +2451,29 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "anat-sba-065-b",
-        "text": "First (superior/bulb) part of the Duodenum",
+        "text": "First (superior/bulb) part of the Duodenal C-loop",
         "is_correct": false
       },
       {
         "id": "anat-sba-065-d",
-        "text": "Fourth (ascending) part of the Duodenum",
+        "text": "Fourth (ascending) part of the Duodenum near the duodenojejunal flexure",
         "is_correct": false
       },
       {
         "id": "anat-sba-065-c",
-        "text": "Second (descending) part of the Duodenum",
+        "text": "Second (descending) part of the Duodenum containing the major duodenal papilla",
         "is_correct": false
       },
       {
         "id": "anat-sba-065-e",
-        "text": "Duodenojejunal flexure",
+        "text": "Duodenojejunal flexure suspended by the suspensory muscle of Treitz",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-066",
-    "stem": "What anatomical structures form the Anterior, Posterior, Superior, and Inferior boundaries of the Epiploic Foramen of Winslow (entrance to the lesser sac)?",
+    "stem": "What anatomical structures form the Anterior, Posterior, Superior, and Inferior boundaries of the Epiploic Foramen of Winslow?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -2484,34 +2484,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-066-d",
-        "text": "Anterior: Greater omentum; Posterior: Kidney; Superior: Adrenal; Inferior: Ureter",
+        "text": "Anterior formed by greater omentum; Posterior formed by kidney; Superior formed by adrenal gland; Inferior formed by ureter",
         "is_correct": false
       },
       {
         "id": "anat-sba-066-c",
-        "text": "Anterior: Falciform ligament; Posterior: Aorta; Superior: Diaphragm; Inferior: Gallbladder",
+        "text": "Anterior formed by falciform ligament; Posterior formed by aorta; Superior formed by diaphragm; Inferior formed by gallbladder bed",
         "is_correct": false
       },
       {
         "id": "anat-sba-066-b",
-        "text": "Anterior: Stomach; Posterior: Pancreas; Superior: Spleen; Inferior: Colon",
+        "text": "Anterior formed by stomach body; Posterior formed by pancreas neck; Superior formed by spleen; Inferior formed by transverse colon",
         "is_correct": false
       },
       {
         "id": "anat-sba-066-a",
-        "text": "Anterior: Hepatoduodenal ligament (containing portal triad); Posterior: IVC; Superior: Caudate lobe of liver; Inferior: 1st part of duodenum",
+        "text": "Anterior: Hepatoduodenal ligament; Posterior: IVC; Superior: Caudate lobe; Inferior: 1st part of duodenum",
         "is_correct": true
       },
       {
         "id": "anat-sba-066-e",
-        "text": "Anterior: Rectus muscle; Posterior: Peritoneum; Superior: Ribs; Inferior: Pelvis",
+        "text": "Anterior formed by rectus muscle; Posterior formed by peritoneum; Superior formed by ribs; Inferior formed by pelvis floor",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-067",
-    "stem": "During traumatic liver laceration surgery, a surgeon applies an atraumatic vascular clamp across the Hepatoduodenal Ligament (Pringle maneuver). Which three structures are occluded?",
+    "stem": "Which three structures are occluded when a surgeon applies an atraumatic vascular clamp across the Hepatoduodenal Ligament during a Pringle maneuver?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -2522,22 +2522,22 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-067-a",
-        "text": "Portal Vein, Hepatic Artery Proper, and Common Bile Duct (the Portal Triad)",
+        "text": "Portal Vein, Hepatic Artery Proper, and Common Bile Duct",
         "is_correct": true
       },
       {
         "id": "anat-sba-067-d",
-        "text": "Cystic duct, Cystic artery, and Gallbladder neck",
+        "text": "Cystic duct, Cystic artery branch, and Gallbladder neck region",
         "is_correct": false
       },
       {
         "id": "anat-sba-067-b",
-        "text": "Inferior Vena Cava, Aorta, and Celiac trunk",
+        "text": "Inferior Vena Cava, Abdominal Aorta, and Celiac trunk bifurcation",
         "is_correct": false
       },
       {
         "id": "anat-sba-067-e",
-        "text": "Hepatic veins entering the IVC",
+        "text": "Hepatic veins draining directly into the inferior vena cava orifice",
         "is_correct": false
       },
       {
@@ -2549,7 +2549,7 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "anat-sba-068",
-    "stem": "What is the single most common anatomical position of the vermiform appendix relative to the caecum (found in ~65% of humans)?",
+    "stem": "What is the single most common anatomical position of the vermiform appendix relative to the caecum in humans?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -2560,27 +2560,27 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-068-a",
-        "text": "Retrocaecal (and retrocolic) position",
+        "text": "Retrocaecal and retrocolic anatomical position",
         "is_correct": true
       },
       {
         "id": "anat-sba-068-b",
-        "text": "Pelvic (descending over pelvic brim)",
+        "text": "Pelvic position descending downward over the pelvic brim inlet",
         "is_correct": false
       },
       {
         "id": "anat-sba-068-c",
-        "text": "Subcaecal",
+        "text": "Subcaecal position located immediately inferior to the caecal fundus",
         "is_correct": false
       },
       {
         "id": "anat-sba-068-d",
-        "text": "Pre-ileal",
+        "text": "Pre-ileal position crossing anterior to the terminal ileum loop",
         "is_correct": false
       },
       {
         "id": "anat-sba-068-e",
-        "text": "Post-ileal",
+        "text": "Post-ileal position passing posterior to the terminal ileum loop",
         "is_correct": false
       }
     ]
@@ -2598,34 +2598,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-069-d",
-        "text": "Directly at the right costal margin at the midclavicular line",
+        "text": "Directly at the right costal margin located along the midclavicular reference line",
         "is_correct": false
       },
       {
         "id": "anat-sba-069-a",
-        "text": "One-third of the distance along a line drawn from the Right Anterior Superior Iliac Spine (ASIS) to the Umbilicus",
+        "text": "One-third of the distance along a line drawn from the Right ASIS to the Umbilicus",
         "is_correct": true
       },
       {
         "id": "anat-sba-069-b",
-        "text": "Midpoint between the xiphisternum and umbilicus",
+        "text": "Midpoint along an imaginary line drawn between the xiphisternum and umbilicus",
         "is_correct": false
       },
       {
         "id": "anat-sba-069-e",
-        "text": "Directly over the anterior superior iliac spine",
+        "text": "Directly over the palpable bony prominence of the anterior superior iliac spine",
         "is_correct": false
       },
       {
         "id": "anat-sba-069-c",
-        "text": "Two-thirds of the distance from the pubic symphysis to the right ASIS",
+        "text": "Two-thirds of the distance measured from the pubic symphysis to the right ASIS",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-070",
-    "stem": "How does the composition of the Posterior Rectus Sheath change BELOW the Arcuate Line (line of Douglas)?",
+    "stem": "How does the composition of the Posterior Rectus Sheath change below the arcuate line?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -2636,34 +2636,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-070-a",
-        "text": "All three aponeuroses (external oblique, internal oblique, transversus) pass ANTERIOR to the rectus abdominis, leaving only Transversalis Fascia and peritoneum posteriorly",
+        "text": "All three aponeuroses pass anteriorly, leaving only transversalis fascia and peritoneum",
         "is_correct": true
       },
       {
         "id": "anat-sba-070-b",
-        "text": "All three aponeuroses pass posterior to the rectus abdominis muscle",
+        "text": "All three muscle aponeuroses pass posterior to the rectus abdominis muscle belly",
         "is_correct": false
       },
       {
         "id": "anat-sba-070-c",
-        "text": "The posterior sheath becomes twice as thick with dense bone",
+        "text": "The posterior sheath becomes twice as thick with dense fibroconnective tissue",
         "is_correct": false
       },
       {
         "id": "anat-sba-070-d",
-        "text": "The rectus muscle disappears completely below the arcuate line",
+        "text": "The rectus abdominis muscle disappears completely below the arcuate line level",
         "is_correct": false
       },
       {
         "id": "anat-sba-070-e",
-        "text": "The aponeuroses split equally anterior and posterior",
+        "text": "The aponeuroses split equally anterior and posterior to the rectus muscle",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-071",
-    "stem": "Which of the following represents a major anatomical site of Portosystemic Anastomosis that develops varices in portal hypertension?",
+    "stem": "Which of the following represents a major anatomical site of portosystemic anastomosis that develops varices in portal hypertension?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -2674,34 +2674,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-071-d",
-        "text": "Umbilicus: Superior epigastric vein with internal thoracic vein",
-        "is_correct": false
+        "text": "Lower third of oesophagus: Left gastric vein anastomosing with azygos veins",
+        "is_correct": true
       },
       {
         "id": "anat-sba-071-c",
-        "text": "Splenic hilum: Splenic artery anastomosing with splenic vein",
-        "is_correct": false
-      },
-      {
-        "id": "anat-sba-071-b",
         "text": "Renal cortex: Renal vein anastomosing with suprarenal veins",
         "is_correct": false
       },
       {
+        "id": "anat-sba-071-b",
+        "text": "Splenic hilum: Splenic artery anastomosing with splenic vein",
+        "is_correct": false
+      },
+      {
         "id": "anat-sba-071-e",
-        "text": "Lesser curvature: Short gastric veins with gastroepiploic veins",
+        "text": "Umbilicus: Superior epigastric vein anastomosing with internal thoracic vein",
         "is_correct": false
       },
       {
         "id": "anat-sba-071-a",
-        "text": "Lower third of oesophagus: Left gastric vein (portal) anastomosing with Azygos veins (systemic)",
-        "is_correct": true
+        "text": "Lesser curvature: Short gastric veins anastomosing with gastroepiploic veins",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-072",
-    "stem": "In female pelvic surgery (hysterectomy), where does the Ureter pass in relation to the Uterine Artery near the lateral fornix of the vagina ('water under the bridge')?",
+    "stem": "In female pelvic surgery, where does the ureter pass in relation to the uterine artery near the lateral fornix of the vagina?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -2712,27 +2712,27 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-072-e",
-        "text": "The Ureter enters the uterine cavity",
-        "is_correct": false
+        "text": "The ureter passes under the uterine artery approximately 2 cm lateral to the cervix",
+        "is_correct": true
       },
       {
         "id": "anat-sba-072-b",
-        "text": "The Ureter passes anterior and superior over the uterine artery",
+        "text": "The ureter passes anterior and superior over the uterine artery",
         "is_correct": false
       },
       {
         "id": "anat-sba-072-c",
-        "text": "The Ureter passes through the lumen of the uterine artery",
+        "text": "The ureter passes directly through the lumen of the uterine artery",
         "is_correct": false
       },
       {
         "id": "anat-sba-072-a",
-        "text": "The Ureter passes UNDER the Uterine Artery (approximately 1.5 to 2 cm lateral to the cervix)",
-        "is_correct": true
+        "text": "The ureter maintains zero anatomical proximity to the uterine artery",
+        "is_correct": false
       },
       {
         "id": "anat-sba-072-d",
-        "text": "The Ureter has zero proximity to the uterine artery",
+        "text": "The ureter enters the superior aspect of the uterine cavity",
         "is_correct": false
       }
     ]
@@ -2777,7 +2777,7 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "anat-sba-074",
-    "stem": "Which nerve originates from spinal segments S2, S3, S4, leaves the pelvis via the greater sciatic foramen, hooks around the Ischial Spine, and enters the perineum via the lesser sciatic foramen?",
+    "stem": "Which nerve originates from spinal segments S2 to S4, hooks around the ischial spine, and enters the perineum?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -2788,34 +2788,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-074-e",
-        "text": "Ilioinguinal nerve",
-        "is_correct": false
-      },
-      {
-        "id": "anat-sba-074-d",
-        "text": "Obturator nerve",
-        "is_correct": false
-      },
-      {
-        "id": "anat-sba-074-a",
-        "text": "Pudendal Nerve (infiltrated with local anaesthetic near the ischial spine for pudendal nerve block)",
+        "text": "Pudendal nerve",
         "is_correct": true
       },
       {
-        "id": "anat-sba-074-b",
+        "id": "anat-sba-074-d",
         "text": "Sciatic nerve",
         "is_correct": false
       },
       {
-        "id": "anat-sba-074-c",
+        "id": "anat-sba-074-a",
         "text": "Femoral nerve",
+        "is_correct": false
+      },
+      {
+        "id": "anat-sba-074-b",
+        "text": "Obturator nerve",
+        "is_correct": false
+      },
+      {
+        "id": "anat-sba-074-c",
+        "text": "Ilioinguinal nerve",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-075",
-    "stem": "What occupies the large wedge-shaped space of the Ischioanal Fossa on either side of the anal canal, predisposing to large occult abscesses?",
+    "stem": "What occupies the large wedge-shaped space of the ischioanal fossa on either side of the anal canal?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -2826,34 +2826,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-075-e",
-        "text": "The external iliac artery and vein",
-        "is_correct": false
+        "text": "Fatty tissue crossed by the inferior rectal vessels and nerves",
+        "is_correct": true
       },
       {
         "id": "anat-sba-075-d",
-        "text": "The prostate gland and seminal vesicles",
+        "text": "Dense cancellous bone marrow and trabecular network",
         "is_correct": false
       },
       {
         "id": "anat-sba-075-c",
-        "text": "Loops of jejunum and ileum",
+        "text": "Terminal loops of the jejunum and ileum",
         "is_correct": false
       },
       {
         "id": "anat-sba-075-b",
-        "text": "Dense cancellous bone marrow",
+        "text": "The prostate gland and associated seminal vesicles",
         "is_correct": false
       },
       {
         "id": "anat-sba-075-a",
-        "text": "Fatty tissue (ischioanal fat pad) with minimal blood supply, crossed by inferior rectal vessels and nerves",
-        "is_correct": true
+        "text": "The external iliac artery and accompanying vein",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-076",
-    "stem": "Which arteries anastomose to complete the anterior and posterior components of the arterial Circle of Willis at the base of the brain?",
+    "stem": "Which arteries anastomose to complete the anterior and posterior components of the circle of Willis?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -2864,34 +2864,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-076-a",
-        "text": "Anterior Communicating connecting Anterior Cerebrals; Posterior Communicating connecting Internal Carotids to Posterior Cerebrals",
+        "text": "Anterior communicating connecting anterior cerebrals; posterior communicating connecting internal carotids to posterior cerebrals",
         "is_correct": true
       },
       {
         "id": "anat-sba-076-b",
-        "text": "Middle cerebral arteries connecting directly to the basilar artery",
+        "text": "Middle cerebral arteries connecting directly to the termination of the basilar artery",
         "is_correct": false
       },
       {
         "id": "anat-sba-076-d",
-        "text": "External carotid arteries anastomosing with transverse sinuses",
+        "text": "Vertebral arteries anastomosing directly with the superior cerebellar arteries",
         "is_correct": false
       },
       {
         "id": "anat-sba-076-c",
-        "text": "Vertebral arteries anastomosing with superior cerebellar arteries",
+        "text": "External carotid arteries anastomosing with the transverse venous sinuses",
         "is_correct": false
       },
       {
         "id": "anat-sba-076-e",
-        "text": "Ophthalmic arteries anastomosing with middle meningeal arteries",
+        "text": "Ophthalmic arteries anastomosing with branches of the middle meningeal arteries",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-077",
-    "stem": "What is the complete anatomical pathway of Cerebrospinal Fluid (CSF) circulation from production to venous absorption?",
+    "stem": "What is the complete anatomical pathway of cerebrospinal fluid circulation from production to venous absorption?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -2902,34 +2902,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-077-e",
-        "text": "Ependymal cells -> Subdural space -> Epidural space -> Lymphatics",
-        "is_correct": false
+        "text": "Choroid plexuses to lateral ventricles to interventricular foramina to third ventricle to cerebral aqueduct to fourth ventricle to subarachnoid space to arachnoid granulations",
+        "is_correct": true
       },
       {
         "id": "anat-sba-077-c",
-        "text": "Subarachnoid space -> Central canal -> Pia mater -> Jugular vein",
+        "text": "Fourth ventricle to cerebral aqueduct to third ventricle to lateral ventricles to foramen magnum to spinal cord",
         "is_correct": false
       },
       {
         "id": "anat-sba-077-b",
-        "text": "Fourth ventricle -> Aqueduct -> Third ventricle -> Lateral ventricles -> Foramen magnum",
+        "text": "Subarachnoid space to central canal to pia mater layers to internal jugular vein",
         "is_correct": false
       },
       {
         "id": "anat-sba-077-d",
-        "text": "Cerebral cortex -> Cavernous sinus -> Foramen spinosum -> Dura mater",
+        "text": "Cerebral cortex surface to cavernous sinus to foramen spinosum to dura mater layers",
         "is_correct": false
       },
       {
         "id": "anat-sba-077-a",
-        "text": "Choroid Plexuses -> Lateral Ventricles -> Foramen of Monro -> Third Ventricle -> Cerebral Aqueduct of Sylvius -> Fourth Ventricle -> Foramina of Luschka/Magendie -> Subarachnoid space -> Arachnoid Granulations -> Superior Sagittal Sinus",
-        "is_correct": true
+        "text": "Ependymal cell lining to subdural space to epidural venous plexus to local lymphatics",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-078",
-    "stem": "An occlusion of the main stem of the Left Middle Cerebral Artery (MCA) in a right-handed individual produces which characteristic constellation of deficits?",
+    "stem": "An occlusion of the main stem of the left middle cerebral artery in a right-handed individual produces which characteristic constellation of deficits?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -2940,34 +2940,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-078-d",
-        "text": "Pure sensory loss over the left half of the body without motor deficit",
-        "is_correct": false
+        "text": "Right-sided hemiplegia, hemisensory loss, homonymous hemianopia, and aphasia",
+        "is_correct": true
       },
       {
         "id": "anat-sba-078-e",
-        "text": "Ipsilateral cerebellar ataxia and vertigo with facial numbness",
+        "text": "Left-sided lower limb monoplegia accompanied by acute urinary incontinence",
         "is_correct": false
       },
       {
         "id": "anat-sba-078-c",
-        "text": "Bilateral visual loss with visual agnosia (Anton's syndrome)",
+        "text": "Bilateral visual loss accompanied by visual agnosia andAnton syndrome",
         "is_correct": false
       },
       {
         "id": "anat-sba-078-b",
-        "text": "Left-sided lower limb monoplegia with urinary incontinence",
+        "text": "Pure sensory loss restricted to the left half of the body without motor deficit",
         "is_correct": false
       },
       {
         "id": "anat-sba-078-a",
-        "text": "Right-sided hemiplegia and hemisensory loss (face and upper limb > lower limb), homonymous hemianopia, and Global/Broca's Aphasia",
-        "is_correct": true
+        "text": "Ipsilateral cerebellar ataxia and vertigo with localized facial numbness",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-079",
-    "stem": "An ischemic stroke restricted to the territory of the Anterior Cerebral Artery (ACA) predominantly produces motor and sensory deficits in which body region?",
+    "stem": "An ischemic stroke restricted to the territory of the anterior cerebral artery predominantly produces motor and sensory deficits in which body region?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -2978,34 +2978,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-079-a",
-        "text": "Contralateral Lower Limb (leg and foot) with urinary incontinence and abulia/personality change",
+        "text": "Contralateral lower limb with urinary incontinence and personality change",
         "is_correct": true
       },
       {
         "id": "anat-sba-079-b",
-        "text": "Contralateral face and upper extremity",
+        "text": "Contralateral face and upper extremity with sparing of the lower limb",
         "is_correct": false
       },
       {
         "id": "anat-sba-079-c",
-        "text": "Ipsilateral tongue and palate",
+        "text": "Ipsilateral tongue and palate with preserved upper extremity function",
         "is_correct": false
       },
       {
         "id": "anat-sba-079-d",
-        "text": "Bilateral homonymous quadrantanopia",
+        "text": "Bilateral homonymous quadrantanopia without any motor impairment",
         "is_correct": false
       },
       {
         "id": "anat-sba-079-e",
-        "text": "Isolated bilateral hearing loss",
+        "text": "Isolated bilateral hearing loss with preserved vestibular function",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-080",
-    "stem": "Occlusion of the Posterior Cerebral Artery (PCA) supplying the primary visual cortex (calcarine sulcus) produces which classic visual field defect?",
+    "stem": "Occlusion of the posterior cerebral artery supplying the primary visual cortex produces which classic visual field defect?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -3016,34 +3016,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-080-a",
-        "text": "Contralateral Homonymous Hemianopia with Macular Sparing",
+        "text": "Contralateral homonymous hemianopia with macular sparing",
         "is_correct": true
       },
       {
         "id": "anat-sba-080-e",
-        "text": "Superior homonymous quadrantanopia ('pie in the sky')",
+        "text": "Total bilateral blindness with preserved pupillary light reflexes",
         "is_correct": false
       },
       {
         "id": "anat-sba-080-b",
-        "text": "Total bilateral blindness without pupil reactivity",
+        "text": "Bitemporal hemianopia caused by compression of the optic chiasm",
         "is_correct": false
       },
       {
         "id": "anat-sba-080-d",
-        "text": "Ipsilateral monocular blindness",
+        "text": "Ipsilateral monocular blindness due to direct optic nerve damage",
         "is_correct": false
       },
       {
         "id": "anat-sba-080-c",
-        "text": "Bitemporal hemianopia (chiasmal lesion)",
+        "text": "Superior homonymous quadrantanopia affecting the upper visual fields",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-081",
-    "stem": "Where are Broca's and Wernicke's speech areas anatomically located in the dominant cerebral hemisphere, and what characterizes Broca's aphasia?",
+    "stem": "Where are Broca's and Wernicke's speech areas anatomically located in the dominant cerebral hemisphere?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -3054,34 +3054,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-081-d",
-        "text": "Both reside within the cerebellum",
-        "is_correct": false
+        "text": "Broca's in inferior frontal gyrus and Wernicke's in superior temporal gyrus",
+        "is_correct": true
       },
       {
         "id": "anat-sba-081-c",
-        "text": "Broca's in parietal lobule; Wernicke's in prefrontal cortex",
+        "text": "Broca's in occipital lobe and Wernicke's in the postcentral gyrus",
         "is_correct": false
       },
       {
         "id": "anat-sba-081-b",
-        "text": "Broca's in occipital lobe; Wernicke's in postcentral gyrus",
+        "text": "Broca's in inferior parietal lobule and Wernicke's in prefrontal cortex",
         "is_correct": false
       },
       {
         "id": "anat-sba-081-a",
-        "text": "Broca's in Inferior Frontal Gyrus (Brodmann 44/45, motor non-fluent expressive aphasia); Wernicke's in Superior Temporal Gyrus (Brodmann 22, sensory fluent aphasia)",
-        "is_correct": true
+        "text": "Both speech areas reside entirely within the cerebellar hemispheres",
+        "is_correct": false
       },
       {
         "id": "anat-sba-081-e",
-        "text": "Both reside in the non-dominant right temporal lobe",
+        "text": "Both speech areas reside within the non-dominant right temporal lobe",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-082",
-    "stem": "Through which anatomical portion of the Internal Capsule do the descending Corticospinal (pyramidal) motor fibers travel?",
+    "stem": "Through which anatomical portion of the internal capsule do the descending corticospinal motor fibers travel?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -3092,34 +3092,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-082-b",
+        "text": "Posterior limb of the internal capsule",
+        "is_correct": true
+      },
+      {
+        "id": "anat-sba-082-d",
         "text": "Anterior limb of the internal capsule",
         "is_correct": false
       },
       {
-        "id": "anat-sba-082-d",
-        "text": "Retrolenticular part",
-        "is_correct": false
-      },
-      {
         "id": "anat-sba-082-e",
-        "text": "Sublenticular part",
+        "text": "Genu of the internal capsule",
         "is_correct": false
       },
       {
         "id": "anat-sba-082-a",
-        "text": "Posterior Limb of the Internal Capsule (supplied predominantly by lenticulostriate branches of MCA and anterior choroidal artery)",
-        "is_correct": true
+        "text": "Retrolenticular part of the internal capsule",
+        "is_correct": false
       },
       {
         "id": "anat-sba-082-c",
-        "text": "Genu of the internal capsule (corticobulbar fibers)",
+        "text": "Sublenticular part of the internal capsule",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-083",
-    "stem": "A patient sustains a lateral hemisection of the spinal cord at T10. What are the neurological findings below the level of the lesion?",
+    "stem": "What neurological findings are present below the level of the lesion in a patient with a lateral hemisection of the spinal cord at T10?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -3130,34 +3130,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-083-a",
-        "text": "Ipsilateral upper motor neuron paralysis and loss of vibration/proprioception; Contralateral loss of pain and temperature sensation starting 1-2 segments below",
+        "text": "Ipsilateral motor paralysis and vibration loss with contralateral pain and temperature loss",
         "is_correct": true
       },
       {
         "id": "anat-sba-083-b",
-        "text": "Bilateral total loss of all motor and sensory modalities",
+        "text": "Bilateral total loss of all motor and sensory modalities below the lesion",
         "is_correct": false
       },
       {
         "id": "anat-sba-083-c",
-        "text": "Contralateral motor paralysis and ipsilateral loss of pain/temperature",
+        "text": "Contralateral motor paralysis and ipsilateral loss of pain and temperature",
         "is_correct": false
       },
       {
         "id": "anat-sba-083-d",
-        "text": "Ipsilateral loss of all sensations with normal motor function",
+        "text": "Ipsilateral loss of all sensory modalities with completely normal motor function",
         "is_correct": false
       },
       {
         "id": "anat-sba-083-e",
-        "text": "Bilateral loss of pain and temperature with intact proprioception",
+        "text": "Bilateral loss of pain and temperature with fully intact conscious proprioception",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-084",
-    "stem": "A 25-year-old female presents with 'cape-like' bilateral loss of pain and temperature sensation over her shoulders and arms, with preserved light touch and proprioception. What is the pathology?",
+    "stem": "What underlying pathology accounts for cape-like bilateral loss of pain and temperature sensation over the shoulders and arms with preserved light touch?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -3168,8 +3168,8 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-084-c",
-        "text": "Subacute combined degeneration of the spinal cord",
-        "is_correct": false
+        "text": "Syringomyelia with central canal cavitation",
+        "is_correct": true
       },
       {
         "id": "anat-sba-084-b",
@@ -3178,24 +3178,24 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "anat-sba-084-d",
-        "text": "Multiple sclerosis plaques in the cerebellar peduncles",
+        "text": "Subacute combined degeneration of the spinal cord",
         "is_correct": false
       },
       {
         "id": "anat-sba-084-a",
-        "text": "Syringomyelia (fluid-filled cavitation of the central canal compressing the decussating fibers of the spinothalamic tract in the Anterior White Commissure)",
-        "is_correct": true
+        "text": "Multiple sclerosis plaques located in the cerebellar peduncles",
+        "is_correct": false
       },
       {
         "id": "anat-sba-084-e",
-        "text": "Guillain-Barré demyelination of peripheral nerves",
+        "text": "Guillain-Barre syndrome causing peripheral nerve demyelination",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-085",
-    "stem": "A complete lesion of Cranial Nerve III (Oculomotor) produces which classic clinical constellation in the affected eye?",
+    "stem": "A complete lesion of cranial nerve III produces which classic clinical constellation in the affected eye?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -3206,27 +3206,27 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-085-a",
-        "text": "'Down-and-out' eye position (unopposed action of lateral rectus CN VI and superior oblique CN IV), complete ptosis, and a dilated unreactive pupil",
+        "text": "Down-and-out eye position, complete ptosis, and a dilated unreactive pupil",
         "is_correct": true
       },
       {
         "id": "anat-sba-085-b",
-        "text": "Constricted pinpoint pupil with partial ptosis (Horner syndrome)",
+        "text": "Constricted pinpoint pupil accompanied by mild partial ptosis",
         "is_correct": false
       },
       {
         "id": "anat-sba-085-e",
-        "text": "Complete bitemporal visual field loss",
+        "text": "Inability to abduct the affected eye past the midline axis",
         "is_correct": false
       },
       {
         "id": "anat-sba-085-c",
-        "text": "Inability to abduct the eye past the midline (CN VI palsy)",
+        "text": "Inability to look down when the affected eye is adducted",
         "is_correct": false
       },
       {
         "id": "anat-sba-085-d",
-        "text": "Inability to look down when the eye is adducted (CN IV palsy)",
+        "text": "Complete bitemporal visual field loss affecting peripheral vision",
         "is_correct": false
       }
     ]
@@ -3244,34 +3244,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-086-c",
-        "text": "Abducens Nerve (CN VI)",
+        "text": "Abducens nerve (CN VI)",
         "is_correct": false
       },
       {
         "id": "anat-sba-086-a",
-        "text": "Trochlear Nerve (Cranial Nerve IV, supplying the Superior Oblique muscle)",
+        "text": "Trochlear nerve (CN IV)",
         "is_correct": true
       },
       {
         "id": "anat-sba-086-e",
-        "text": "Optic Nerve (CN II)",
+        "text": "Optic nerve (CN II)",
         "is_correct": false
       },
       {
         "id": "anat-sba-086-d",
-        "text": "Trigeminal Nerve (CN V1)",
+        "text": "Trigeminal nerve (CN V1)",
         "is_correct": false
       },
       {
         "id": "anat-sba-086-b",
-        "text": "Oculomotor Nerve (CN III)",
+        "text": "Oculomotor nerve (CN III)",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-087",
-    "stem": "Why is the Abducens Nerve (CN VI, supplying Lateral Rectus) frequently termed a 'false localizing sign' in raised intracranial pressure?",
+    "stem": "Why is the Abducens Nerve (CN VI) frequently termed a 'false localizing sign' in raised intracranial pressure?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -3282,34 +3282,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-087-e",
-        "text": "It has no motor function",
+        "text": "It lacks any peripheral motor function",
         "is_correct": false
       },
       {
         "id": "anat-sba-087-a",
-        "text": "It has the longest intracranial subarachnoid course, becoming stretched over the sharp petrous temporal ridge in generalized high ICP",
+        "text": "It has an extended subarachnoid course",
         "is_correct": true
       },
       {
         "id": "anat-sba-087-b",
-        "text": "It is the only nerve with zero myelin sheath",
+        "text": "It is the only unmyelinated cranial nerve",
         "is_correct": false
       },
       {
         "id": "anat-sba-087-d",
-        "text": "It originates in the cerebral cortex rather than brainstem",
+        "text": "It originates from the cerebral cortex",
         "is_correct": false
       },
       {
         "id": "anat-sba-087-c",
-        "text": "It passes directly through the third ventricle",
+        "text": "It passes directly through the ventricle",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-088",
-    "stem": "Occlusion of the Posterior Inferior Cerebellar Artery (PICA) produces Wallenberg syndrome. What is the classic clinical presentation?",
+    "stem": "What is the classic clinical presentation of Wallenberg syndrome resulting from occlusion of the Posterior Inferior Cerebellar Artery?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -3320,27 +3320,27 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-088-d",
-        "text": "Bitemporal hemianopia and hyperprolactinemia",
+        "text": "Bitemporal hemianopia with hyperprolactinemia",
         "is_correct": false
       },
       {
         "id": "anat-sba-088-a",
-        "text": "Ipsilateral facial pain/temperature loss (CN V spinal nucleus), Contralateral body pain/temperature loss (spinothalamic), ataxia, vertigo/nystagmus, dysphagia/hoarseness (nucleus ambiguus), and ipsilateral Horner syndrome",
+        "text": "Ipsilateral facial and contralateral body sensory loss",
         "is_correct": true
       },
       {
         "id": "anat-sba-088-b",
-        "text": "Contralateral hemiplegia with ipsilateral tongue deviation (Medial medullary syndrome)",
+        "text": "Contralateral hemiplegia with tongue deviation",
         "is_correct": false
       },
       {
         "id": "anat-sba-088-e",
-        "text": "Pure expressive motor aphasia",
+        "text": "Pure expressive motor aphasia syndrome",
         "is_correct": false
       },
       {
         "id": "anat-sba-088-c",
-        "text": "Bilateral spastic quadriplegia with preserved eye opening (Locked-in syndrome)",
+        "text": "Bilateral spastic quadriplegia with preserved gaze",
         "is_correct": false
       }
     ]
@@ -3358,27 +3358,27 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-089-c",
-        "text": "Vermis lesions cause isolated deafness; Hemisphere lesions cause blindness",
+        "text": "Vermis lesions cause deafness and hemisphere lesions blindness",
         "is_correct": false
       },
       {
         "id": "anat-sba-089-d",
-        "text": "Both cause identical clinical signs",
+        "text": "Both locations produce identical neurological symptoms",
         "is_correct": false
       },
       {
         "id": "anat-sba-089-e",
-        "text": "Vermis lesions cause hyperreflexia and positive Babinski sign",
+        "text": "Vermis lesions cause hyperreflexia and positive Babinski",
         "is_correct": false
       },
       {
         "id": "anat-sba-089-b",
-        "text": "Vermis lesions cause dense contralateral hemiplegia; Hemisphere lesions cause aphasia",
+        "text": "Vermis lesions cause hemiplegia and hemisphere aphasia",
         "is_correct": false
       },
       {
         "id": "anat-sba-089-a",
-        "text": "Vermis lesions cause truncal ataxia and gait instability (axial balance); Hemisphere lesions cause ipsilateral limb ataxia, dysmetria, and intention tremor",
+        "text": "Vermis lesions cause truncal ataxia and hemisphere limb ataxia",
         "is_correct": true
       }
     ]
@@ -3396,27 +3396,27 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-090-a",
-        "text": "Direct pathway disinhibits the thalamus, FACILITATING movement; Indirect pathway increases thalamic inhibition, SUPPRESSING unwanted movement",
+        "text": "Direct pathway facilitates and indirect pathway suppresses",
         "is_correct": true
       },
       {
         "id": "anat-sba-090-b",
-        "text": "Direct pathway suppresses movement; Indirect pathway facilitates movement",
+        "text": "Direct pathway suppresses and indirect pathway facilitates",
         "is_correct": false
       },
       {
         "id": "anat-sba-090-d",
-        "text": "Both pathways directly stimulate skeletal muscle endplates",
+        "text": "Both pathways directly stimulate skeletal muscle fibers",
         "is_correct": false
       },
       {
         "id": "anat-sba-090-e",
-        "text": "Direct pathway controls sensory perception; Indirect controls reflexes",
+        "text": "Direct pathway controls sensory and indirect reflexes",
         "is_correct": false
       },
       {
         "id": "anat-sba-090-c",
-        "text": "Both pathways permanently paralyze motor output",
+        "text": "Both pathways cause permanent paralysis of motor output",
         "is_correct": false
       }
     ]
@@ -3434,27 +3434,27 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-091-d",
-        "text": "Level of S2 vertebra (termination of dural sac)",
+        "text": "At the level of the second sacral vertebra",
         "is_correct": false
       },
       {
         "id": "anat-sba-091-a",
-        "text": "Lower border of L1 or upper border of L2 (in neonates it terminates lower at L3)",
+        "text": "At the lower border of the first lumbar vertebra",
         "is_correct": true
       },
       {
         "id": "anat-sba-091-e",
-        "text": "Level of the coccyx",
+        "text": "At the level of the distal coccygeal segments",
         "is_correct": false
       },
       {
         "id": "anat-sba-091-c",
-        "text": "Level of T10 vertebra",
+        "text": "At the level of the tenth thoracic vertebra",
         "is_correct": false
       },
       {
         "id": "anat-sba-091-b",
-        "text": "Lower border of L4/L5 intervertebral disc",
+        "text": "At the lower border of the fourth lumbar disc",
         "is_correct": false
       }
     ]
@@ -3472,27 +3472,27 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-092-d",
-        "text": "S1/S2 sacral foramina",
+        "text": "First and second sacral foramina space",
         "is_correct": false
       },
       {
         "id": "anat-sba-092-c",
-        "text": "L1/L2 intervertebral space",
+        "text": "First and second lumbar disc space",
         "is_correct": false
       },
       {
         "id": "anat-sba-092-b",
-        "text": "T12/L1 intervertebral space",
+        "text": "Twelfth thoracic and first lumbar space",
         "is_correct": false
       },
       {
         "id": "anat-sba-092-e",
-        "text": "C7/T1 cervical junction",
+        "text": "Seventh cervical and first thoracic space",
         "is_correct": false
       },
       {
         "id": "anat-sba-092-a",
-        "text": "L3/L4 or L4/L5 interspinous space; marked by Jacoby's line (supracristal line connecting the iliac crests)",
+        "text": "Third and fourth lumbar interspinous space",
         "is_correct": true
       }
     ]
@@ -3510,27 +3510,27 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-093-a",
-        "text": "Skin -> Subcutaneous tissue -> Supraspinous ligament -> Interspinous ligament -> Ligamentum flavum -> Epidural space -> Dura mater -> Arachnoid mater",
+        "text": "Skin, fascia, supraspinous, interspinous, ligamentum flavum",
         "is_correct": true
       },
       {
         "id": "anat-sba-093-b",
-        "text": "Skin -> Dura mater -> Pia mater -> Ligamentum flavum -> Bone",
+        "text": "Skin, dura mater, pia mater, ligamentum flavum, bone",
         "is_correct": false
       },
       {
         "id": "anat-sba-093-c",
-        "text": "Skin -> Supraspinous ligament -> Dura mater -> Spinal cord -> Pia",
+        "text": "Skin, supraspinous ligament, dura, spinal cord, pia",
         "is_correct": false
       },
       {
         "id": "anat-sba-093-e",
-        "text": "Skin -> Posterior longitudinal ligament -> Anterior longitudinal ligament",
+        "text": "Skin, posterior longitudinal, anterior longitudinal",
         "is_correct": false
       },
       {
         "id": "anat-sba-093-d",
-        "text": "Skin -> Epidural space -> Subarachnoid space -> Ligamentum flavum",
+        "text": "Skin, epidural space, subarachnoid space, ligamentum",
         "is_correct": false
       }
     ]
@@ -3548,34 +3548,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-094-a",
-        "text": "L5 nerve root (the traversing nerve root; produces weakness of great toe dorsiflexion and sensory loss over the first web space)",
+        "text": "The fifth lumbar nerve root traversing",
         "is_correct": true
       },
       {
         "id": "anat-sba-094-b",
-        "text": "L4 nerve root (the exiting nerve root)",
+        "text": "The fourth lumbar nerve root exiting",
         "is_correct": false
       },
       {
         "id": "anat-sba-094-c",
-        "text": "S1 nerve root (causing absent ankle jerk)",
+        "text": "The first sacral nerve root traversing",
         "is_correct": false
       },
       {
         "id": "anat-sba-094-d",
-        "text": "L2 nerve root",
+        "text": "The second lumbar nerve root exiting",
         "is_correct": false
       },
       {
         "id": "anat-sba-094-e",
-        "text": "S3 nerve root",
+        "text": "The third sacral nerve root traversing",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-095",
-    "stem": "Which clinical signs distinguish an S1 radiculopathy (e.g. L5/S1 disc herniation) from an L5 radiculopathy?",
+    "stem": "Which clinical signs distinguish an S1 radiculopathy from an L5 radiculopathy?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Anatomy",
@@ -3586,7 +3586,7 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-095-b",
-        "text": "S1 features hyperactive knee jerk reflex and foot drop",
+        "text": "S1 features hyperactive knee reflex and foot drop",
         "is_correct": false
       },
       {
@@ -3596,24 +3596,24 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "anat-sba-095-a",
-        "text": "S1 features diminished/absent Ankle Jerk reflex, weakness of plantarflexion (walking on toes), and sensory loss over the lateral foot and sole",
+        "text": "S1 features absent ankle jerk and plantarflexion weak",
         "is_correct": true
       },
       {
         "id": "anat-sba-095-d",
-        "text": "S1 features loss of sensation over the anterior thigh",
+        "text": "S1 features loss of sensation over anterior thigh",
         "is_correct": false
       },
       {
         "id": "anat-sba-095-c",
-        "text": "S1 features isolated weakness of the quadriceps femoris",
+        "text": "S1 features isolated weakness of quadriceps femoris",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-096",
-    "stem": "Which spinal curvatures are considered Secondary (compensatory lordotic) curves acquired after birth?",
+    "stem": "Which spinal curvatures are considered Secondary compensatory curves acquired after birth?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -3624,34 +3624,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-096-e",
-        "text": "Lateral scoliosis of the thoracic spine",
+        "text": "Lateral scoliosis deformity of the thoracic spine",
         "is_correct": false
       },
       {
         "id": "anat-sba-096-d",
-        "text": "Lumbar kyphosis and Sacral lordosis",
+        "text": "Lumbar kyphosis curve and sacral lordosis curve",
         "is_correct": false
       },
       {
         "id": "anat-sba-096-b",
-        "text": "Thoracic kyphosis and Sacral kyphosis (Primary curves present at birth)",
+        "text": "Thoracic kyphosis curve and sacral kyphosis curve",
         "is_correct": false
       },
       {
         "id": "anat-sba-096-a",
-        "text": "Cervical lordosis (acquired when infant holds head up at 3-4 months) and Lumbar lordosis (acquired when walking at 12-15 months)",
+        "text": "Cervical lordosis curve and lumbar lordosis curve",
         "is_correct": true
       },
       {
         "id": "anat-sba-096-c",
-        "text": "Thoracic lordosis and Cervical kyphosis",
+        "text": "Thoracic lordosis curve and cervical kyphosis curve",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-097",
-    "stem": "What is the anatomical function and extent of the Anterior Longitudinal Ligament (ALL) of the spine?",
+    "stem": "What is the anatomical function and extent of the Anterior Longitudinal Ligament of the spine?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -3662,27 +3662,27 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-097-e",
-        "text": "Surrounds the spinal cord inside the subarachnoid space",
+        "text": "Surrounds the spinal cord inside the dural sac",
         "is_correct": false
       },
       {
         "id": "anat-sba-097-d",
-        "text": "Attaches to the tips of spinous processes, limiting hyperextension",
+        "text": "Attaches to spinous process tips limiting flexion",
         "is_correct": false
       },
       {
         "id": "anat-sba-097-c",
-        "text": "Connects adjacent laminae, limiting lateral rotation",
+        "text": "Connects adjacent laminae limiting axial rotation",
         "is_correct": false
       },
       {
         "id": "anat-sba-097-b",
-        "text": "Spans the posterior vertebral bodies inside the canal, limiting flexion",
+        "text": "Spans posterior vertebral bodies limiting flexion",
         "is_correct": false
       },
       {
         "id": "anat-sba-097-a",
-        "text": "Spans the anterior surfaces of all vertebral bodies from occiput to sacrum, and is the ONLY spinal ligament that limits EXTENSION",
+        "text": "Spans anterior vertebral bodies limiting extension",
         "is_correct": true
       }
     ]
@@ -3705,7 +3705,7 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "anat-sba-098-a",
-        "text": "Composed predominantly of yellow Elastic tissue (80% elastin), providing continuous tension that helps maintain upright posture and smooth spinal recoil",
+        "text": "Composed predominantly of yellow elastic tissue",
         "is_correct": true
       },
       {
@@ -3715,19 +3715,19 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "anat-sba-098-e",
-        "text": "Contains zero elastic fibers",
+        "text": "Contains zero elastic fibers throughout matrix",
         "is_correct": false
       },
       {
         "id": "anat-sba-098-c",
-        "text": "Composed of dense calcified woven bone",
+        "text": "Composed of dense calcified woven bone matrix",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-099",
-    "stem": "What unique anatomical feature distinguishes the Atlas (C1) vertebra from all other vertebrae in the human spine?",
+    "stem": "What unique anatomical feature distinguishes the Atlas vertebra from all other vertebrae in the human spine?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Anatomy",
@@ -3738,34 +3738,34 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-099-c",
-        "text": "The Atlas has the longest bifid spinous process in the neck",
+        "text": "It has the longest bifid spinous process",
         "is_correct": false
       },
       {
         "id": "anat-sba-099-b",
-        "text": "The Atlas possesses the dens (odontoid process)",
+        "text": "It possesses the central dens odontoid process",
         "is_correct": false
       },
       {
         "id": "anat-sba-099-e",
-        "text": "The Atlas articulates directly with the clavicle",
+        "text": "It forms a direct articulation with clavicle",
         "is_correct": false
       },
       {
         "id": "anat-sba-099-a",
-        "text": "The Atlas (C1) has NO vertebral body and NO spinous process; consists of anterior and posterior arches and two lateral masses",
+        "text": "It lacks a vertebral body and spinous process",
         "is_correct": true
       },
       {
         "id": "anat-sba-099-d",
-        "text": "The Atlas has no transverse foramina",
+        "text": "It completely lacks any transverse foramina",
         "is_correct": false
       }
     ]
   },
   {
     "id": "anat-sba-100",
-    "stem": "Which strong ligament spans between the lateral masses of the Atlas (C1), securing the dens of the Axis (C2) against the anterior arch of C1?",
+    "stem": "Which strong ligament spans between the lateral masses of the Atlas, securing the dens of the Axis against the anterior arch?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Anatomy",
@@ -3776,27 +3776,27 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "anat-sba-100-b",
-        "text": "Alar ligament connecting dens to occipital condyles",
+        "text": "Alar ligament connecting to occipital bone",
         "is_correct": false
       },
       {
         "id": "anat-sba-100-d",
-        "text": "Supraspinous ligament",
+        "text": "Supraspinous ligament of the cervical spine",
         "is_correct": false
       },
       {
         "id": "anat-sba-100-a",
-        "text": "Transverse Ligament of the Atlas (rupture or laxity in Rheumatoid Arthritis risks fatal spinal cord compression)",
+        "text": "Transverse ligament of the atlas vertebra",
         "is_correct": true
       },
       {
         "id": "anat-sba-100-c",
-        "text": "Apical ligament of the dens",
+        "text": "Apical ligament of the dens process apex",
         "is_correct": false
       },
       {
         "id": "anat-sba-100-e",
-        "text": "Nuchal ligament",
+        "text": "Nuchal ligament of the posterior neck",
         "is_correct": false
       }
     ]
@@ -3988,6 +3988,310 @@ export const ANATOMY_QUESTIONS: MCQQuestion[] = [
         "id": "anat-sba-105-a",
         "text": "21 pairs of lateral triangular pial tooth-like extensions that anchor the spinal cord to the dura mater between the ventral and dorsal rootlets",
         "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "anat-lib-106",
+    "stem": "A 45-year-old male undergoes exploratory laparotomy for abdominal trauma. During the mobilization of the duodenum, the surgeon must be mindful of adjacent major vascular structures. Which of the following describes the correct anatomical relationship of the duodenum?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Anatomy",
+    "section": "Abdomen & Pelvis",
+    "programme": "both",
+    "explanation": "Ulcers or pathological processes on the posterior wall of the second part of the duodenum may erode the gastro-duodenal artery, which lies in close proximity. The duodenum is not entirely retroperitoneal, its superior pancreaticoduodenal vein drains directly into the portal vein, and the superior mesenteric vessels lie anterior to its third part.",
+    "reference": "PodGuide Library: ABDOMEN MCQs without answers.pdf",
+    "options": [
+      {
+        "id": "anat-lib-106-a",
+        "text": "Ulcers of the posterior wall of its second part may erode the gastro-duodenal artery",
+        "is_correct": true
+      },
+      {
+        "id": "anat-lib-106-b",
+        "text": "The superior mesenteric vessels lie posterior to the third part of the duodenum",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-106-c",
+        "text": "The entire length of the duodenum is classified as a strictly retroperitoneal structure",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-106-d",
+        "text": "The superior pancreaticoduodenal vein drains its deoxygenated blood directly into the inferior vena cava",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-106-e",
+        "text": "The first part of the duodenum is directly related anteriorly to the caudate lobe of the liver",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "anat-lib-107",
+    "stem": "During a radical nephrectomy, a surgical resident reviews the precise retroperitoneal relations of the kidneys. Which of the following anatomical statements regarding the left kidney is accurate?",
+    "question_type": "sba",
+    "difficulty": "hard",
+    "subject": "Anatomy",
+    "section": "Abdomen & Pelvis",
+    "programme": "both",
+    "explanation": "The left kidney is closely related to the splenic vessels as they pass towards the spleen. It is separated from the psoas major muscle by the quadratus lumborum muscle, is not crossed posteriorly by the body of the pancreas, and does not develop from the pronephros in a way that aligns with the other retroperitoneal structures.",
+    "reference": "PodGuide Library: ABDOMEN MCQs without answers.pdf",
+    "options": [
+      {
+        "id": "anat-lib-107-a",
+        "text": "It is closely related to the splenic vessels",
+        "is_correct": true
+      },
+      {
+        "id": "anat-lib-107-b",
+        "text": "It is separated from the psoas major muscle by the overlying rectus abdominis muscle",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-107-c",
+        "text": "It is crossed posteriorly by the entire length of the body of the pancreas",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-107-d",
+        "text": "It is lined predominantly by cuboidal epithelium with a prominent brush border in its distal tubules",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-107-e",
+        "text": "It is embryologically derived directly from the early pronephros structures",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "anat-lib-108",
+    "stem": "A 55-year-old female presents with acute cholecystitis requiring an open cholecystectomy. When identifying structures in the hepatoduodenal ligament, the surgeon recalls the anatomical features of the biliary system. Which of the following regarding the gallbladder is correct?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Anatomy",
+    "section": "Abdomen & Pelvis",
+    "programme": "both",
+    "explanation": "The gallbladder functions to concentrate and store bile. It lies behind the tip of the ninth costal cartilage rather than the seventh, possesses a spiral valve in the cystic duct, is supplied by the cystic artery, and is attached to the visceral surface of the liver by connective tissue rather than a complete peritoneal fold.",
+    "reference": "PodGuide Library: ABDOMEN MCQs without answers.pdf",
+    "options": [
+      {
+        "id": "anat-lib-108-a",
+        "text": "It concentrates and stores bile",
+        "is_correct": true
+      },
+      {
+        "id": "anat-lib-108-b",
+        "text": "It lies immediately behind the tip of the seventh costal cartilage",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-108-c",
+        "text": "It is attached to the visceral surface of the liver entirely by the peritoneum",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-108-d",
+        "text": "It lacks a spiral valve within its ductal system to regulate the flow of bile",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-108-e",
+        "text": "It receives its primary arterial blood supply directly from branches of the left hepatic artery",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "anat-lib-109",
+    "stem": "A 60-year-old male is evaluated for portal hypertension secondary to hepatic cirrhosis. The clinical team discusses the tributaries and formation of the hepatic portal system. Which of the following statements regarding the portal vein is correct?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Anatomy",
+    "section": "Abdomen & Pelvis",
+    "programme": "both",
+    "explanation": "The portal vein is closely related to the bile duct and common hepatic artery in the free margin of the lesser omentum (hepatoduodenal ligament) and is closely related to the neck of the pancreas. It does not drain the whole alimentary tract into the liver directly without exception, receives the splenic vein, and does not receive branches from the liver itself.",
+    "reference": "PodGuide Library: ABDOMEN MCQs without answers.pdf",
+    "options": [
+      {
+        "id": "anat-lib-109-a",
+        "text": "It is closely related to the neck of the pancreas",
+        "is_correct": true
+      },
+      {
+        "id": "anat-lib-109-b",
+        "text": "It receives direct venous branches from the functional parenchyma of the liver",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-109-c",
+        "text": "It is formed exclusively by the union of the splenic and renal veins",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-109-d",
+        "text": "It travels anterior to the first part of the duodenum during its ascending course",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-109-e",
+        "text": "It gains direct tributaries from the superficial veins of the anterior abdominal wall",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "anat-lib-110",
+    "stem": "During an anatomical dissection of the posterior abdominal wall, a medical student traces the course of the ureters. Which of the following statements concerning the ureters is correct?",
+    "question_type": "sba",
+    "difficulty": "hard",
+    "subject": "Anatomy",
+    "section": "Abdomen & Pelvis",
+    "programme": "both",
+    "explanation": "The ureters have a pelvic course which is different in each sex due to the presence of the uterus and broad ligament in females versus the ductus deferens in males. Their abdominal course is identical in both sexes, they lie anterior to branches of the lumbar plexus and posterior to the gonadal vessels, and they receive autonomic sensory nerve supply.",
+    "reference": "PodGuide Library: ABDOMEN MCQs without answers.pdf",
+    "options": [
+      {
+        "id": "anat-lib-110-a",
+        "text": "They have a pelvic course which is different in each sex",
+        "is_correct": true
+      },
+      {
+        "id": "anat-lib-110-b",
+        "text": "They have an abdominal course which is completely different in each sex",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-110-c",
+        "text": "They lie posterior to branches of the lumbar plexus and anterior to the testicular vessels",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-110-d",
+        "text": "They turn medially over the levator ani muscle at the level of the greater sciatic notch",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-110-e",
+        "text": "They gain their primary sensory nerve supply directly from the somatic spinal nerves",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "anat-lib-111",
+    "stem": "A 30-year-old man presents with acute appendicitis. During the surgical exploration, the surgeon identifies the vermiform appendix. Which of the following statements regarding the appendix is correct?",
+    "question_type": "sba",
+    "difficulty": "easy",
+    "subject": "Anatomy",
+    "section": "Abdomen & Pelvis",
+    "programme": "both",
+    "explanation": "The vermiform appendix is typically clothed in peritoneum and possesses a short mesentery (mesoappendix). It arises from the inferior aspect of the cecum, opens into the posteromedial aspect of the cecum, is rarely absent, and its tip most commonly lies in the retrocaecal position.",
+    "reference": "PodGuide Library: ABDOMEN MCQs without answers.pdf",
+    "options": [
+      {
+        "id": "anat-lib-111-a",
+        "text": "It has a complete peritoneal covering and a dedicated mesentery",
+        "is_correct": true
+      },
+      {
+        "id": "anat-lib-111-b",
+        "text": "It is completely devoid of any lymphatic tissue within its walls",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-111-c",
+        "text": "It averages approximately 20 centimeters in length in the adult population",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-111-d",
+        "text": "It typically opens directly into the first part of the ascending colon",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-111-e",
+        "text": "It arises consistently from the superior aspect of the cecum near the ileocecal valve",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "anat-lib-112",
+    "stem": "A 50-year-old female undergoes abdominal surgery, and the surgeon examines the peritoneal attachments of the transverse colon. Which of the following anatomical statements regarding the transverse colon is correct?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Anatomy",
+    "section": "Abdomen & Pelvis",
+    "programme": "both",
+    "explanation": "The transverse colon is suspended from the anterior border of the pancreas by the transverse mesocolon. It lies in the umbilical and hypochondriac regions rather than the epigastric region, is related posteriorly to the inferior surface of the pancreas and duodenum rather than the head of the pancreas directly, and is innervated by the vagus and pelvic splanchnic nerves.",
+    "reference": "PodGuide Library: ABDOMEN MCQs without answers.pdf",
+    "options": [
+      {
+        "id": "anat-lib-112-a",
+        "text": "It is suspended from the anterior border of the pancreas by the transverse mesocolon",
+        "is_correct": true
+      },
+      {
+        "id": "anat-lib-112-b",
+        "text": "It is located primarily within the superior epigastric region of the abdomen",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-112-c",
+        "text": "It is closely related posteriorly to the uncinated process and head of the pancreas",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-112-d",
+        "text": "It receives parasympathetic innervation solely from the lumbar sympathetic trunk",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-112-e",
+        "text": "It is known to have a high incidence of volvulus that predominantly affects young women",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "anat-lib-113",
+    "stem": "A surgical resident is revising the gross anatomy of the stomach for an upcoming board examination. Which of the following statements concerning the stomach is accurate?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Anatomy",
+    "section": "Abdomen & Pelvis",
+    "programme": "both",
+    "explanation": "Much of the stomach lies under cover of the lower ribs on the left side, shielding it from direct anterior trauma. The incisura angularis does not mark the lower level of the body, the transverse mesocolon and pancreas lie posterior to it, short gastric arteries pass in the gastrosplenic ligament to the fundus, and pain is referred to the epigastrium.",
+    "reference": "PodGuide Library: ABDOMEN MCQs without answers.pdf",
+    "options": [
+      {
+        "id": "anat-lib-113-a",
+        "text": "Much of the stomach lies under cover of the lower ribs",
+        "is_correct": true
+      },
+      {
+        "id": "anat-lib-113-b",
+        "text": "The incisura angularis marks the lowest level of the body of the stomach",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-113-c",
+        "text": "The short gastric arteries supply both the body and the pylorus of the stomach",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-113-d",
+        "text": "The transverse mesocolon and pancreas lie entirely anterior to the stomach",
+        "is_correct": false
+      },
+      {
+        "id": "anat-lib-113-e",
+        "text": "The sensation of visceral pain originating from the stomach is referred to the hypogastrium",
+        "is_correct": false
       }
     ]
   }

@@ -9,13 +9,13 @@ export const QUESTION_STATS: {
   byType: Record<string, number>
   byCourse: Record<string, CourseStat>
 } = {
-  "total": 1409,
+  "total": 1469,
   "byType": {
-    "sba": 1409
+    "sba": 1469
   },
   "byCourse": {
     "anatomy": {
-      "count": 105,
+      "count": 113,
       "sections": {
         "upper-limb": {
           "name": "Upper Limb",
@@ -35,7 +35,7 @@ export const QUESTION_STATS: {
         },
         "abdomen-and-pelvis": {
           "name": "Abdomen & Pelvis",
-          "count": 15
+          "count": 23
         },
         "neuroanatomy": {
           "name": "Neuroanatomy",
@@ -131,7 +131,7 @@ export const QUESTION_STATS: {
       }
     },
     "histology": {
-      "count": 108,
+      "count": 116,
       "sections": {
         "epithelium": {
           "name": "Epithelium",
@@ -139,7 +139,7 @@ export const QUESTION_STATS: {
         },
         "connective-tissue": {
           "name": "Connective Tissue",
-          "count": 18
+          "count": 22
         },
         "muscle-tissue": {
           "name": "Muscle Tissue",
@@ -156,11 +156,15 @@ export const QUESTION_STATS: {
         "urinary-histology": {
           "name": "Urinary Histology",
           "count": 18
+        },
+        "epithelial-tissue": {
+          "name": "Epithelial Tissue",
+          "count": 4
         }
       }
     },
     "histopathology": {
-      "count": 112,
+      "count": 120,
       "sections": {
         "cell-injury-and-death": {
           "name": "Cell Injury & Death",
@@ -193,11 +197,15 @@ export const QUESTION_STATS: {
         "renal-pathology": {
           "name": "Renal Pathology",
           "count": 14
+        },
+        "immunopathology": {
+          "name": "Immunopathology",
+          "count": 8
         }
       }
     },
     "internal-medicine": {
-      "count": 110,
+      "count": 118,
       "sections": {
         "cardiovascular": {
           "name": "Cardiovascular",
@@ -221,7 +229,7 @@ export const QUESTION_STATS: {
         },
         "haematology": {
           "name": "Haematology",
-          "count": 11
+          "count": 19
         },
         "neurology": {
           "name": "Neurology",
@@ -275,11 +283,11 @@ export const QUESTION_STATS: {
       }
     },
     "paediatrics": {
-      "count": 108,
+      "count": 118,
       "sections": {
         "neonatology": {
           "name": "Neonatology",
-          "count": 14
+          "count": 24
         },
         "nutrition-and-growth": {
           "name": "Nutrition & Growth",
@@ -312,7 +320,7 @@ export const QUESTION_STATS: {
       }
     },
     "pharmacology": {
-      "count": 108,
+      "count": 116,
       "sections": {
         "general-pharmacology": {
           "name": "General Pharmacology",
@@ -337,11 +345,15 @@ export const QUESTION_STATS: {
         "anti-inflammatory-drugs": {
           "name": "Anti-inflammatory Drugs",
           "count": 18
+        },
+        "cardiovascular-pharmacology": {
+          "name": "Cardiovascular Pharmacology",
+          "count": 8
         }
       }
     },
     "physiology": {
-      "count": 108,
+      "count": 118,
       "sections": {
         "cardiovascular-physiology": {
           "name": "Cardiovascular Physiology",
@@ -353,7 +365,7 @@ export const QUESTION_STATS: {
         },
         "renal-physiology": {
           "name": "Renal Physiology",
-          "count": 12
+          "count": 22
         },
         "gastrointestinal-physiology": {
           "name": "Gastrointestinal Physiology",

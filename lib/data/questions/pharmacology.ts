@@ -19,22 +19,22 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "pharm-sba-001-c",
-        "text": "The volume of distribution divided by clearance",
+        "text": "The calculated volume of distribution divided by the systemic clearance rate determined experimentally",
         "is_correct": false
       },
       {
         "id": "pharm-sba-001-d",
-        "text": "The time required for plasma concentration to halve",
+        "text": "The exact time required for the measured plasma concentration of a therapeutic agent to halve",
         "is_correct": false
       },
       {
         "id": "pharm-sba-001-e",
-        "text": "The percentage of drug bound to plasma albumin",
+        "text": "The overall percentage of circulating drug reversibly bound to plasma albumin and globulins",
         "is_correct": false
       },
       {
         "id": "pharm-sba-001-b",
-        "text": "The rate at which a drug is metabolized by liver enzymes",
+        "text": "The rate at which a administered drug is metabolized by hepatic cytochrome P450 enzymes",
         "is_correct": false
       }
     ]
@@ -52,27 +52,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-002-d",
-        "text": "Jejunostomy infusion",
+        "text": "Continuous jejunostomy tube infusion",
         "is_correct": false
       },
       {
         "id": "pharm-sba-002-a",
-        "text": "Sublingual, transdermal, and intravenous routes",
+        "text": "Sublingual, transdermal, and intravenous",
         "is_correct": true
       },
       {
         "id": "pharm-sba-002-c",
-        "text": "Gastrostomy enteral feeding tube",
+        "text": "Standard gastrostomy enteral feeding tube",
         "is_correct": false
       },
       {
         "id": "pharm-sba-002-b",
-        "text": "Oral swallowed tablets",
+        "text": "Conventional oral swallowed solid tablets",
         "is_correct": false
       },
       {
         "id": "pharm-sba-002-e",
-        "text": "Oral liquid elixirs",
+        "text": "Oral liquid pharmaceutical elixirs",
         "is_correct": false
       }
     ]
@@ -90,27 +90,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-003-d",
-        "text": "Zero penetration across the blood-brain barrier",
+        "text": "Complete absence of penetration across the intact blood-brain barrier",
         "is_correct": false
       },
       {
         "id": "pharm-sba-003-b",
-        "text": "A very small Volume of Distribution (<5 L)",
+        "text": "A remarkably small apparent volume of distribution below five liters",
         "is_correct": false
       },
       {
         "id": "pharm-sba-003-e",
-        "text": "Total restriction to the intravascular plasma compartment",
+        "text": "Total restriction exclusively to the intravascular plasma compartment",
         "is_correct": false
       },
       {
         "id": "pharm-sba-003-c",
-        "text": "Immediate instantaneous complete renal elimination",
+        "text": "Immediate instantaneous complete renal elimination without reabsorption",
         "is_correct": false
       },
       {
         "id": "pharm-sba-003-a",
-        "text": "A very large Apparent Volume of Distribution (Vd >> total body water, >50 L/70kg)",
+        "text": "A very large apparent volume of distribution",
         "is_correct": true
       }
     ]
@@ -128,27 +128,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-004-a",
-        "text": "Zero-order eliminates a constant AMOUNT of drug per unit time because elimination pathways are saturated, regardless of concentration",
+        "text": "Zero-order eliminates a constant amount of drug per unit time",
         "is_correct": true
       },
       {
         "id": "pharm-sba-004-e",
-        "text": "Zero-order only applies to inhaled gases",
+        "text": "Zero-order pharmacokinetics exclusively applies to volatile inhaled anesthetic gases",
         "is_correct": false
       },
       {
         "id": "pharm-sba-004-b",
-        "text": "Zero-order eliminates a constant percentage of drug per unit time",
+        "text": "Zero-order elimination removes a constant percentage of drug per unit time",
         "is_correct": false
       },
       {
         "id": "pharm-sba-004-c",
-        "text": "Zero-order has a constant half-life",
+        "text": "Zero-order elimination kinetics consistently demonstrates a constant pharmacological half-life",
         "is_correct": false
       },
       {
         "id": "pharm-sba-004-d",
-        "text": "Zero-order clearance is independent of dose",
+        "text": "Zero-order systemic clearance remains entirely independent of the administered dose",
         "is_correct": false
       }
     ]
@@ -166,27 +166,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-005-c",
-        "text": "The affinity of a ligand for its target receptor",
+        "text": "The specific binding affinity of a pharmacological ligand for its target receptor",
         "is_correct": false
       },
       {
         "id": "pharm-sba-005-d",
-        "text": "The degree of oral absorption across the intestinal mucosa",
+        "text": "The quantitative degree of oral absorption across the intestinal mucosal barrier",
         "is_correct": false
       },
       {
         "id": "pharm-sba-005-b",
-        "text": "The time required to reach steady-state plasma concentration",
+        "text": "The total time required to reach a stable steady-state plasma concentration",
         "is_correct": false
       },
       {
         "id": "pharm-sba-005-e",
-        "text": "The maximal efficacy achieved by a full agonist",
+        "text": "The maximal clinical efficacy achieved by administration of a full agonist",
         "is_correct": false
       },
       {
         "id": "pharm-sba-005-a",
-        "text": "The ratio of Median Toxic Dose to Median Effective Dose (TD50/ED50); a low TI indicates a narrow margin of safety requiring drug monitoring",
+        "text": "Ratio of median toxic dose to median effective dose",
         "is_correct": true
       }
     ]
@@ -204,27 +204,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-006-b",
-        "text": "Depresses the maximal response (Emax) without shifting EC50",
+        "text": "Depresses the maximal response without shifting the effective concentration fifty",
         "is_correct": false
       },
       {
         "id": "pharm-sba-006-e",
-        "text": "Converts the full agonist into an inverse agonist",
+        "text": "Converts the full agonist directly into an atypical inverse agonist",
         "is_correct": false
       },
       {
         "id": "pharm-sba-006-d",
-        "text": "Permanently abolishes all receptor activation",
+        "text": "Permanently abolishes all downstream cellular receptor activation pathways",
         "is_correct": false
       },
       {
         "id": "pharm-sba-006-c",
-        "text": "Shifts the curve to the left and increases Emax",
+        "text": "Shifts the concentration-response curve to the left and increases efficacy",
         "is_correct": false
       },
       {
         "id": "pharm-sba-006-a",
-        "text": "Shifts the curve to the RIGHT (increases EC50 / lowers potency) without reducing maximal efficacy (Emax can still be reached)",
+        "text": "Shifts the curve to the right without reducing maximal efficacy",
         "is_correct": true
       }
     ]
@@ -242,12 +242,12 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-007-d",
-        "text": "Fluconazole and Isoniazid",
+        "text": "Fluconazole and oral Isoniazid combination therapy",
         "is_correct": false
       },
       {
         "id": "pharm-sba-007-b",
-        "text": "Cimetidine, Ketoconazole, and Grapefruit juice",
+        "text": "Cimetidine, Ketoconazole, and fresh Grapefruit juice",
         "is_correct": false
       },
       {
@@ -257,12 +257,12 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "pharm-sba-007-e",
-        "text": "Amiodarone and Diltiazem",
+        "text": "Intravenous Amiodarone and oral Diltiazem hydrochloride",
         "is_correct": false
       },
       {
         "id": "pharm-sba-007-c",
-        "text": "Erythromycin and Clarithromycin",
+        "text": "Erythromycin base and clarithromycin macrolide antibiotics",
         "is_correct": false
       }
     ]
@@ -280,22 +280,22 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-008-d",
-        "text": "St John's wort",
+        "text": "Standard dietary botanical St John's wort extract supplements",
         "is_correct": false
       },
       {
         "id": "pharm-sba-008-c",
-        "text": "Chronic heavy tobacco smoking",
+        "text": "Chronic heavy tobacco cigarette smoking habits",
         "is_correct": false
       },
       {
         "id": "pharm-sba-008-e",
-        "text": "Ethanol in chronic alcoholics",
+        "text": "Ethanol consumption in chronic dependent alcoholics",
         "is_correct": false
       },
       {
         "id": "pharm-sba-008-b",
-        "text": "Rifampicin and Phenobarbital",
+        "text": "Systemic Rifampicin and long-acting Phenobarbital",
         "is_correct": false
       },
       {
@@ -356,27 +356,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-010-d",
-        "text": "Loading Dose = Bioavailability divided by GFR",
+        "text": "Loading Dose calculated as bioavailability divided by glomerular filtration rate",
         "is_correct": false
       },
       {
         "id": "pharm-sba-010-a",
-        "text": "Loading Dose = Target Plasma Concentration x Apparent Volume of Distribution (Vd)",
+        "text": "Target plasma concentration multiplied by volume of distribution",
         "is_correct": true
       },
       {
         "id": "pharm-sba-010-e",
-        "text": "Loading Dose = Half-life x Plasma protein binding",
+        "text": "Loading Dose estimated from elimination half-life and plasma protein binding percentage",
         "is_correct": false
       },
       {
         "id": "pharm-sba-010-b",
-        "text": "Loading Dose = Target Plasma Concentration x Clearance",
+        "text": "Loading Dose determined by target plasma concentration multiplied by systemic clearance",
         "is_correct": false
       },
       {
         "id": "pharm-sba-010-c",
-        "text": "Loading Dose = Clearance divided by Half-life",
+        "text": "Loading Dose calculated as total systemic clearance divided by drug half-life",
         "is_correct": false
       }
     ]
@@ -394,27 +394,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-011-a",
-        "text": "Maintenance Dose Rate = Target Plasma Concentration x Systemic Clearance (CL)",
+        "text": "Target plasma concentration multiplied by systemic clearance",
         "is_correct": true
       },
       {
         "id": "pharm-sba-011-b",
-        "text": "Maintenance Dose Rate = Target Plasma Concentration x Volume of Distribution",
+        "text": "Maintenance Dose Rate equals target plasma concentration multiplied by volume of distribution",
         "is_correct": false
       },
       {
         "id": "pharm-sba-011-e",
-        "text": "Maintenance Dose Rate = Bioavailability multiplied by GFR",
+        "text": "Maintenance Dose Rate calculated as oral bioavailability multiplied by glomerular filtration rate",
         "is_correct": false
       },
       {
         "id": "pharm-sba-011-c",
-        "text": "Maintenance Dose Rate = Vd divided by half-life",
+        "text": "Maintenance Dose Rate determined by volume of distribution divided by elimination half-life",
         "is_correct": false
       },
       {
         "id": "pharm-sba-011-d",
-        "text": "Maintenance Dose Rate = Dose divided by AUC",
+        "text": "Maintenance Dose Rate estimated as administered total dose divided by area under curve",
         "is_correct": false
       }
     ]
@@ -432,27 +432,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-012-a",
-        "text": "Oxidation, reduction, and hydrolysis reactions mediated predominantly by Cytochrome P450 enzymes to introduce functional polar groups",
+        "text": "Oxidation, reduction, and hydrolysis reactions",
         "is_correct": true
       },
       {
         "id": "pharm-sba-012-b",
-        "text": "Glucuronidation, sulfation, and glutathione conjugation (Phase II)",
+        "text": "Glucuronidation, sulfation, and glutathione conjugation reactions characteristic of phase two",
         "is_correct": false
       },
       {
         "id": "pharm-sba-012-c",
-        "text": "Acetylation and methylation of lipid stores",
+        "text": "Acetylation and methylation processes occurring within intracellular lipid stores",
         "is_correct": false
       },
       {
         "id": "pharm-sba-012-d",
-        "text": "Complete exocytosis into bile without chemical change",
+        "text": "Complete direct exocytosis into biliary canaliculi without any chemical alterations",
         "is_correct": false
       },
       {
         "id": "pharm-sba-012-e",
-        "text": "Polymerization into macromolecules",
+        "text": "Polymerization into larger pharmacologically inert circulating biological macromolecules",
         "is_correct": false
       }
     ]
@@ -470,27 +470,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-013-d",
-        "text": "Amlodipine",
+        "text": "Amlodipine besylate calcium channel blocker",
         "is_correct": false
       },
       {
         "id": "pharm-sba-013-e",
-        "text": "Losartan",
+        "text": "Losartan potassium angiotensin receptor antagonist",
         "is_correct": false
       },
       {
         "id": "pharm-sba-013-b",
-        "text": "Lisinopril (active parent molecule)",
+        "text": "Lisinopril active parent pharmaceutical molecule",
         "is_correct": false
       },
       {
         "id": "pharm-sba-013-c",
-        "text": "Captopril (active parent molecule)",
+        "text": "Captopril active parent pharmacological compound",
         "is_correct": false
       },
       {
         "id": "pharm-sba-013-a",
-        "text": "Enalapril (converted to Enalaprilat)",
+        "text": "Enalapril",
         "is_correct": true
       }
     ]
@@ -508,27 +508,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-014-a",
-        "text": "Efficacy refers to the maximal response (Emax) a drug can produce; Potency refers to the concentration (EC50) required to produce 50% of its maximal effect",
+        "text": "Efficacy is maximal response; potency is concentration for 50 percent effect",
         "is_correct": true
       },
       {
         "id": "pharm-sba-014-b",
-        "text": "Efficacy and potency are identical synonyms",
+        "text": "Efficacy and pharmacological potency represent completely identical interchangeable clinical synonyms",
         "is_correct": false
       },
       {
         "id": "pharm-sba-014-c",
-        "text": "Potency is the maximal response; efficacy is the dose",
+        "text": "Potency defines the maximal possible response whereas efficacy represents required dose",
         "is_correct": false
       },
       {
         "id": "pharm-sba-014-e",
-        "text": "Efficacy depends entirely on oral bioavailability",
+        "text": "Clinical efficacy depends entirely upon systemic gastrointestinal oral bioavailability parameters",
         "is_correct": false
       },
       {
         "id": "pharm-sba-014-d",
-        "text": "Potency is measured in percentage; efficacy is measured in milligrams",
+        "text": "Potency is measured as a percentage while efficacy is quantified in milligrams",
         "is_correct": false
       }
     ]
@@ -546,27 +546,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-015-a",
-        "text": "Stimulation of Adenylyl Cyclase, increasing intracellular Cyclic AMP (cAMP) and activating Protein Kinase A (PKA)",
+        "text": "Stimulation of adenylyl cyclase, increasing cyclic AMP and activating protein kinase A",
         "is_correct": true
       },
       {
         "id": "pharm-sba-015-d",
-        "text": "Opening of chloride channels causing hyperpolarization",
+        "text": "Opening of cellular chloride ion channels causing rapid membrane hyperpolarization",
         "is_correct": false
       },
       {
         "id": "pharm-sba-015-c",
-        "text": "Activation of Phospholipase C, generating IP3 and DAG (Gq-coupled)",
+        "text": "Activation of phospholipase C generating inositol trisphosphate and diacylglycerol",
         "is_correct": false
       },
       {
         "id": "pharm-sba-015-e",
-        "text": "Direct cleavage of receptor tyrosine kinase domains",
+        "text": "Direct enzymatic cleavage of intrinsic cell surface receptor tyrosine kinase domains",
         "is_correct": false
       },
       {
         "id": "pharm-sba-015-b",
-        "text": "Inhibition of adenylyl cyclase, lowering cAMP",
+        "text": "Inhibition of adenylyl cyclase enzyme activity resulting in lowered cyclic AMP",
         "is_correct": false
       }
     ]
@@ -622,27 +622,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-017-c",
-        "text": "Renal Plasma Flow (RPF, e.g. PAH clearance)",
+        "text": "Total effective renal plasma flow measured via para-aminohippuric acid clearance",
         "is_correct": false
       },
       {
         "id": "pharm-sba-017-d",
-        "text": "Zero clearance",
+        "text": "Zero net renal clearance across the entire urinary excretory tract",
         "is_correct": false
       },
       {
         "id": "pharm-sba-017-b",
-        "text": "Total Renal Blood Flow (RBF)",
+        "text": "Total estimated renal blood flow derived from indicator dilution curves",
         "is_correct": false
       },
       {
         "id": "pharm-sba-017-a",
-        "text": "Glomerular Filtration Rate (GFR, e.g. Inulin or accurate Creatinine clearance)",
+        "text": "Glomerular filtration rate",
         "is_correct": true
       },
       {
         "id": "pharm-sba-017-e",
-        "text": "Double the hepatic clearance rate",
+        "text": "Exactly double the calculated physiological hepatic drug clearance rate",
         "is_correct": false
       }
     ]
@@ -660,27 +660,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-018-d",
-        "text": "Complete conversion of the drug into an inactive prodrug",
+        "text": "Complete permanent conversion of the administered therapeutic agent into an inactive prodrug",
         "is_correct": false
       },
       {
         "id": "pharm-sba-018-c",
-        "text": "Immediate drop in drug excretion",
+        "text": "Immediate precipitous drop in overall renal and hepatic drug excretion rates",
         "is_correct": false
       },
       {
         "id": "pharm-sba-018-a",
-        "text": "Transient increase in free (unbound) pharmacologically active drug concentration, risking acute toxicity",
+        "text": "Transient increase in free active drug concentration, risking toxicity",
         "is_correct": true
       },
       {
         "id": "pharm-sba-018-e",
-        "text": "Zero change in any pharmacological effect",
+        "text": "Zero measurable change in any downstream physiological or pharmacological effect",
         "is_correct": false
       },
       {
         "id": "pharm-sba-018-b",
-        "text": "Permanent inactivation of the displaced drug",
+        "text": "Permanent chemical inactivation of the newly displaced therapeutic compound",
         "is_correct": false
       }
     ]
@@ -698,27 +698,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-019-a",
-        "text": "Reactivates acetylcholinesterase by hydrolyzing the organophosphate-enzyme bond before 'aging' occurs",
+        "text": "Reactivates acetylcholinesterase by hydrolyzing the organophosphate bond",
         "is_correct": true
       },
       {
         "id": "pharm-sba-019-b",
-        "text": "Competitively blocks muscarinic receptors (action of Atropine)",
+        "text": "Competitively blocks peripheral muscarinic acetylcholine receptors similar to atropine",
         "is_correct": false
       },
       {
         "id": "pharm-sba-019-c",
-        "text": "Directly stimulates adrenergic beta-2 receptors",
+        "text": "Directly stimulates smooth muscle and cardiac adrenergic beta-two receptors",
         "is_correct": false
       },
       {
         "id": "pharm-sba-019-d",
-        "text": "Inhibits presynaptic acetylcholine release",
+        "text": "Inhibits physiological presynaptic vesicle acetylcholine exocytosis and release",
         "is_correct": false
       },
       {
         "id": "pharm-sba-019-e",
-        "text": "Blocks nicotinic receptors permanently",
+        "text": "Permanently blocks postsynaptic nicotinic receptors at the neuromuscular junction",
         "is_correct": false
       }
     ]
@@ -736,27 +736,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-020-b",
-        "text": "Miosis, salivation, urination, diarrhea, and bradycardia",
+        "text": "Miosis, excessive salivation, frequent urination, watery diarrhea, and profound bradycardia",
         "is_correct": false
       },
       {
         "id": "pharm-sba-020-a",
-        "text": "'Blind as a bat (mydriasis), dry as a bone (anhidrosis), red as a beet (flushing), hot as a hare (hyperthermia), mad as a hatter (delirium)'",
+        "text": "Blind as a bat, dry as a bone, red as a beet, hot as a hare, mad as a hatter",
         "is_correct": true
       },
       {
         "id": "pharm-sba-020-e",
-        "text": "Profuse sweating, lacrimation, and bronchorrhea",
+        "text": "Profuse generalized sweating, spontaneous lacrimation, and severe pulmonary bronchorrhea",
         "is_correct": false
       },
       {
         "id": "pharm-sba-020-d",
-        "text": "Severe tremors, hyperreflexia, and diarrhea",
+        "text": "Severe muscular tremors, generalized hyperreflexia, and acute secretory diarrhea",
         "is_correct": false
       },
       {
         "id": "pharm-sba-020-c",
-        "text": "Hypothermia, pinpoint pupils, and respiratory depression",
+        "text": "Dangerous hypothermia, pinpoint pupils, and profound central respiratory depression",
         "is_correct": false
       }
     ]
@@ -774,27 +774,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-021-e",
-        "text": "It is administered as an inhaled gas",
+        "text": "It is routinely administered safely as a volatile compressed inhaled gas",
         "is_correct": false
       },
       {
         "id": "pharm-sba-021-b",
-        "text": "It has zero effect on nicotinic neuromuscular junctions",
+        "text": "It exhibits zero pharmacological effect on nicotinic neuromuscular junction receptors",
         "is_correct": false
       },
       {
         "id": "pharm-sba-021-c",
-        "text": "It crosses the blood-brain barrier rapidly to stimulate memory",
+        "text": "It readily crosses the blood-brain barrier rapidly to stimulate cognitive memory",
         "is_correct": false
       },
       {
         "id": "pharm-sba-021-a",
-        "text": "Its charged quaternary structure prevents it from crossing the blood-brain barrier, avoiding central nervous system toxicity",
+        "text": "Its charged structure prevents CNS entry",
         "is_correct": true
       },
       {
         "id": "pharm-sba-021-d",
-        "text": "It permanently destroys acetylcholinesterase enzymes",
+        "text": "It permanently destroys circulating acetylcholinesterase enzymes via covalent binding",
         "is_correct": false
       }
     ]
@@ -850,27 +850,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-023-a",
-        "text": "Intramuscular Adrenaline (Epinephrine 1:1,000, 0.5 mg in adults) into the anterolateral mid-thigh",
+        "text": "Intramuscular adrenaline into the anterolateral mid-thigh",
         "is_correct": true
       },
       {
         "id": "pharm-sba-023-b",
-        "text": "Intravenous Hydrocortisone 100 mg alone",
+        "text": "Intravenous hydrocortisone sodium succinate one hundred milligrams administered alone",
         "is_correct": false
       },
       {
         "id": "pharm-sba-023-c",
-        "text": "Oral Chlorphenamine 4 mg tablet",
+        "text": "Oral chlorphenamine maleate four milligram rapidly dissolving antihistamine tablet",
         "is_correct": false
       },
       {
         "id": "pharm-sba-023-d",
-        "text": "Inhaled Salbutamol alone without adrenaline",
+        "text": "Inhaled salbutamol nebulizer solution administered alone without concurrent adrenaline",
         "is_correct": false
       },
       {
         "id": "pharm-sba-023-e",
-        "text": "Intravenous broad-spectrum cephalosporins",
+        "text": "Intravenous broad-spectrum cephalosporin antibiotics for suspected infection",
         "is_correct": false
       }
     ]
@@ -908,7 +908,7 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "pharm-sba-024-a",
-        "text": "Selective antagonism of Alpha-1A adrenergic receptors in the prostate and bladder neck, improving urinary flow with minimal hypotension",
+        "text": "Selective antagonism of Alpha-1A adrenergic receptors",
         "is_correct": true
       }
     ]
@@ -953,7 +953,7 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "pharm-sba-026",
-    "stem": "In which of the following conditions is non-selective beta-blocker therapy (e.g. Propranolol) STRICTLY CONTRAINDICATED?",
+    "stem": "In which of the following conditions is non-selective beta-blocker therapy (e.g. Propranolol) strictly contraindicated?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Pharmacology",
@@ -979,7 +979,7 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "pharm-sba-026-a",
-        "text": "Severe bronchial asthma and second- or third-degree atrioventricular (AV) heart block",
+        "text": "Severe bronchial asthma and second- or third-degree atrioventricular heart block",
         "is_correct": true
       },
       {
@@ -1017,7 +1017,7 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "pharm-sba-027-a",
-        "text": "Centrally-acting Alpha-2 adrenergic receptor agonist in the medulla, reducing central sympathetic outflow",
+        "text": "Centrally-acting Alpha-2 adrenergic receptor agonist",
         "is_correct": true
       },
       {
@@ -1040,7 +1040,7 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-028-a",
-        "text": "Severe rebound hypertensive crisis due to massive sudden surge of endogenous catecholamines",
+        "text": "Severe rebound hypertensive crisis",
         "is_correct": true
       },
       {
@@ -1093,7 +1093,7 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "pharm-sba-029-a",
-        "text": "Inhaled muscarinic (M3) receptor antagonist that blocks parasympathetic vagal bronchoconstriction and reduces mucus secretion",
+        "text": "Inhaled muscarinic receptor antagonist",
         "is_correct": true
       },
       {
@@ -1116,28 +1116,28 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-030-e",
-        "text": "Loop diuretic that increases urine production",
-        "is_correct": false
+        "text": "Direct muscarinic agonist that stimulates detrusor muscle contraction",
+        "is_correct": true
       },
       {
         "id": "pharm-sba-030-d",
-        "text": "Anticholinergic agent that relaxes the bladder dome",
+        "text": "Loop diuretic agent that significantly increases renal tubular urine production",
         "is_correct": false
       },
       {
         "id": "pharm-sba-030-c",
-        "text": "Alpha-1 agonist that constricts the bladder neck",
+        "text": "Anticholinergic blocking agent that relaxes the bladder dome smooth musculature",
         "is_correct": false
       },
       {
         "id": "pharm-sba-030-b",
-        "text": "Nicotinic antagonist that paralyzes the urethral sphincter",
+        "text": "Alpha-1 adrenergic agonist that constricts the bladder neck and internal sphincter",
         "is_correct": false
       },
       {
         "id": "pharm-sba-030-a",
-        "text": "Direct muscarinic (M3) agonist that stimulates detrusor muscle contraction to promote bladder emptying",
-        "is_correct": true
+        "text": "Nicotinic competitive antagonist that paralyzes the urethral sphincter complex",
+        "is_correct": false
       }
     ]
   },
@@ -1154,34 +1154,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-031-b",
-        "text": "Paralyzes the ciliary muscle (cycloplegia) causing mydriasis",
-        "is_correct": false
-      },
-      {
-        "id": "pharm-sba-031-a",
-        "text": "Contracts the pupillary sphincter muscle (miosis) and ciliary muscle, pulling the iris away from the trabecular meshwork and opening the drainage angle",
+        "text": "Contracts the pupillary sphincter and ciliary muscle, opening the drainage angle",
         "is_correct": true
       },
       {
+        "id": "pharm-sba-031-a",
+        "text": "Paralyzes the ciliary muscle via strong cycloplegia causing significant mydriasis",
+        "is_correct": false
+      },
+      {
         "id": "pharm-sba-031-c",
-        "text": "Inhibits carbonic anhydrase in ciliary processes",
+        "text": "Inhibits carbonic anhydrase enzymes located within the active ciliary processes",
         "is_correct": false
       },
       {
         "id": "pharm-sba-031-d",
-        "text": "Reduces blood flow to the choroidal plexus",
+        "text": "Reduces regional blood flow to the choroidal vascular plexus and iris stroma",
         "is_correct": false
       },
       {
         "id": "pharm-sba-031-e",
-        "text": "Directly binds and destroys vitreous humor",
+        "text": "Directly binds and enzymatically destroys excess accumulated vitreous humor",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-032",
-    "stem": "What is the mechanism of action of Succinylcholine (Suxamethonium) as a depolarizing neuromuscular blocker?",
+    "stem": "What is the mechanism of action of Succinylcholine as a depolarizing neuromuscular blocker?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Pharmacology",
@@ -1192,34 +1192,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-032-e",
-        "text": "Permanent blockade of ryanodine receptors",
-        "is_correct": false
+        "text": "Persistent agonism of nicotinic receptors",
+        "is_correct": true
       },
       {
         "id": "pharm-sba-032-d",
-        "text": "Inhibition of acetylcholinesterase at the presynaptic terminal",
+        "text": "Competitive non-depolarizing antagonism of postsynaptic nicotinic receptors",
         "is_correct": false
       },
       {
         "id": "pharm-sba-032-c",
-        "text": "Direct inhibition of voltage-gated calcium channels in T-tubules",
+        "text": "Direct inhibition of voltage-gated calcium channels located within the T-tubules",
         "is_correct": false
       },
       {
         "id": "pharm-sba-032-b",
-        "text": "Competitive non-depolarizing antagonism of nicotinic receptors (action of Rocuronium)",
+        "text": "Inhibition of acetylcholinesterase enzymes at the presynaptic terminal junction",
         "is_correct": false
       },
       {
         "id": "pharm-sba-032-a",
-        "text": "Persistent agonism of nicotinic (Nm) receptors at the neuromuscular motor endplate, causing initial fasciculations followed by prolonged flaccid paralysis (Phase I block)",
-        "is_correct": true
+        "text": "Permanent blockade of ryanodine receptors on the sarcoplasmic reticulum membrane",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-033",
-    "stem": "Which anaesthetic combination triggers Malignant Hyperthermia (hyperpyrexia, muscle rigidity, hypercapnia), and what is the specific antidote?",
+    "stem": "Which anaesthetic combination triggers Malignant Hyperthermia, and what is the specific antidote?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -1230,34 +1230,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-033-a",
-        "text": "Volatile halogenated anaesthetics (halothane/isoflurane) + Succinylcholine; treated immediately with intravenous Dantrolene",
+        "text": "Volatile halogenated anaesthetics and succinylcholine; treated with dantrolene",
         "is_correct": true
       },
       {
         "id": "pharm-sba-033-b",
-        "text": "Propofol and Fentanyl; treated with Naloxone",
+        "text": "Propofol combined with intravenous fentanyl infusions; treated with naloxone",
         "is_correct": false
       },
       {
         "id": "pharm-sba-033-c",
-        "text": "Ketamine and Midazolam; treated with Flumazenil",
+        "text": "Ketamine combined with intravenous midazolam drips; treated with flumazenil",
         "is_correct": false
       },
       {
         "id": "pharm-sba-033-e",
-        "text": "Nitrous oxide alone; treated with Atropine",
+        "text": "Bupivacaine combined with systemic lidocaine toxicity; treated with intralipid",
         "is_correct": false
       },
       {
         "id": "pharm-sba-033-d",
-        "text": "Bupivacaine and Lignocaine; treated with Intralipid",
+        "text": "Nitrous oxide administered in high concentrations; treated with intravenous atropine",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-034",
-    "stem": "How is non-depolarizing neuromuscular blockade (e.g. Rocuronium or Vecuronium) pharmacologically reversed at the end of surgery?",
+    "stem": "How is non-depolarizing neuromuscular blockade pharmacologically reversed at the end of surgery?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Pharmacology",
@@ -1268,27 +1268,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-034-e",
-        "text": "Dantrolene sodium infusion",
-        "is_correct": false
-      },
-      {
-        "id": "pharm-sba-034-a",
-        "text": "Neostigmine (anticholinesterase to raise synaptic acetylcholine) co-administered with Atropine/Glycopyrrolate, or Sugammadex (direct encapsulating agent)",
+        "text": "Neostigmine with antimuscarinic or sugammadex encapsulation",
         "is_correct": true
       },
       {
+        "id": "pharm-sba-034-a",
+        "text": "Succinylcholine administration to stimulate remaining receptors",
+        "is_correct": false
+      },
+      {
         "id": "pharm-sba-034-b",
-        "text": "Succinylcholine administration to stimulate receptors",
+        "text": "High-dose intravenous magnesium sulfate infusion therapy",
         "is_correct": false
       },
       {
         "id": "pharm-sba-034-c",
-        "text": "High-dose intravenous magnesium sulfate",
+        "text": "Intravenous adrenaline bolus injection for cardiovascular support",
         "is_correct": false
       },
       {
         "id": "pharm-sba-034-d",
-        "text": "Intravenous adrenaline bolus",
+        "text": "Continuous dantrolene sodium infusion to relax skeletal muscle",
         "is_correct": false
       }
     ]
@@ -1306,34 +1306,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-035-a",
-        "text": "Potent Beta-1 adrenergic receptor agonist, increasing myocardial contractility (inotropy) with modest heart rate increase (chronotropy)",
+        "text": "Potent beta-1 adrenergic agonist increasing myocardial contractility",
         "is_correct": true
       },
       {
         "id": "pharm-sba-035-b",
-        "text": "Alpha-1 adrenergic agonist causing profound peripheral vasoconstriction",
+        "text": "Alpha-1 adrenergic agonist causing profound peripheral arterial vasoconstriction",
         "is_correct": false
       },
       {
         "id": "pharm-sba-035-c",
-        "text": "Dopamine D2 receptor antagonist in the renal vasculature",
+        "text": "Dopamine D2 receptor antagonist located within the renal vascular bed",
         "is_correct": false
       },
       {
         "id": "pharm-sba-035-e",
-        "text": "Beta-2 antagonist causing coronary vasoconstriction",
+        "text": "Muscarinic M2 receptor agonist causing a reduction in heart rate",
         "is_correct": false
       },
       {
         "id": "pharm-sba-035-d",
-        "text": "Muscarinic M2 receptor agonist",
+        "text": "Beta-2 receptor antagonist causing significant coronary artery vasoconstriction",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-036",
-    "stem": "Why is Noradrenaline (Norepinephrine) the first-line vasopressor of choice in distributive septic shock?",
+    "stem": "Why is Noradrenaline the first-line vasopressor of choice in distributive septic shock?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -1344,34 +1344,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-036-a",
-        "text": "Potent Alpha-1 receptor vasoconstriction restoring Systemic Vascular Resistance (SVR) combined with modest Beta-1 inotropic cardiac support",
+        "text": "Potent alpha-1 vasoconstriction",
         "is_correct": true
       },
       {
         "id": "pharm-sba-036-b",
-        "text": "Pure beta-2 receptor stimulation causing splanchnic vasodilation",
+        "text": "Pure beta-2 receptor stimulation causing profound splanchnic vasodilation",
         "is_correct": false
       },
       {
         "id": "pharm-sba-036-d",
-        "text": "Pure cholinergic stimulation of the vagus nerve",
+        "text": "Direct inhibition of circulating bacterial endotoxin release in blood",
         "is_correct": false
       },
       {
         "id": "pharm-sba-036-c",
-        "text": "Direct inhibition of bacterial endotoxin release",
+        "text": "Pure cholinergic stimulation of the efferent vagus nerve fibers",
         "is_correct": false
       },
       {
         "id": "pharm-sba-036-e",
-        "text": "Inhibition of nitric oxide synthases in the kidney alone",
+        "text": "Inhibition of inducible nitric oxide synthases within the renal parenchyma",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-037",
-    "stem": "In diabetic nephropathy with albuminuria, why are ACE Inhibitors (e.g. Ramipril) renoprotective beyond their blood pressure-lowering effect?",
+    "stem": "In diabetic nephropathy with albuminuria, why are ACE Inhibitors renoprotective beyond their blood pressure-lowering effect?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Pharmacology",
@@ -1382,27 +1382,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-037-d",
-        "text": "They increase renal tubular reabsorption of glucose",
-        "is_correct": false
-      },
-      {
-        "id": "pharm-sba-037-a",
-        "text": "They selectively dilate the efferent arteriole, reducing intraglomerular capillary hydrostatic pressure and decreasing proteinuria",
+        "text": "They selectively dilate the efferent arteriole",
         "is_correct": true
       },
       {
+        "id": "pharm-sba-037-a",
+        "text": "They constrict the afferent arteriole to collapse glomerular filtration entirely",
+        "is_correct": false
+      },
+      {
         "id": "pharm-sba-037-e",
-        "text": "They stimulate renin release to raise systemic pressure",
+        "text": "They permanently inhibit podocyte slit diaphragm structural proteins",
         "is_correct": false
       },
       {
         "id": "pharm-sba-037-b",
-        "text": "They constrict the afferent arteriole to collapse glomerular filtration",
+        "text": "They increase renal tubular reabsorption capacity for filtered glucose",
         "is_correct": false
       },
       {
         "id": "pharm-sba-037-c",
-        "text": "They permanently inhibit podocyte slit diaphragm proteins",
+        "text": "They stimulate systemic renin release to raise systemic perfusion pressure",
         "is_correct": false
       }
     ]
@@ -1420,34 +1420,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-038-d",
-        "text": "Leukotrienes C4 and D4",
-        "is_correct": false
-      },
-      {
-        "id": "pharm-sba-038-a",
-        "text": "Bradykinin and Substance P (which are normally degraded by ACE / kininase II)",
+        "text": "Bradykinin and substance P",
         "is_correct": true
       },
       {
+        "id": "pharm-sba-038-a",
+        "text": "Histamine released abnormally from pulmonary mucosal mast cell stores",
+        "is_correct": false
+      },
+      {
         "id": "pharm-sba-038-b",
-        "text": "Histamine released from pulmonary mast cells",
+        "text": "Angiotensin II overproduction leading to local bronchoconstrictor tone",
         "is_correct": false
       },
       {
         "id": "pharm-sba-038-e",
-        "text": "Prostaglandin I2 deficiency",
+        "text": "Leukotrienes C4 and D4 synthesized by airway inflammatory cells",
         "is_correct": false
       },
       {
         "id": "pharm-sba-038-c",
-        "text": "Angiotensin II overproduction",
+        "text": "Prostaglandin I2 deficiency causing localized airway hyperreactivity",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-039",
-    "stem": "Why are Angiotensin Receptor Blockers (ARBs, e.g. Losartan) an excellent alternative in patients who develop ACE inhibitor-induced cough?",
+    "stem": "Why are Angiotensin Receptor Blockers an excellent alternative in patients who develop ACE inhibitor-induced cough?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -1458,27 +1458,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-039-d",
-        "text": "They inhibit the renin enzyme upstream",
-        "is_correct": false
+        "text": "They block AT1 receptors without inhibiting kininase",
+        "is_correct": true
       },
       {
         "id": "pharm-sba-039-e",
-        "text": "They lack any effect on blood pressure",
+        "text": "They stimulate kininase II enzyme activity to destroy all circulating bradykinin",
         "is_correct": false
       },
       {
         "id": "pharm-sba-039-a",
-        "text": "They selectively block the AT1 receptor without inhibiting kininase II, preventing bradykinin accumulation while blocking Angiotensin II actions",
-        "is_correct": true
+        "text": "They directly bind and destroy histamine receptors in the respiratory tree",
+        "is_correct": false
       },
       {
         "id": "pharm-sba-039-c",
-        "text": "They directly bind and destroy histamine receptors",
+        "text": "They inhibit the renin enzyme upstream in the renin-angiotensin cascade",
         "is_correct": false
       },
       {
         "id": "pharm-sba-039-b",
-        "text": "They stimulate kininase II to destroy all bradykinin in the body",
+        "text": "They lack any physiological effect on systemic arterial blood pressure",
         "is_correct": false
       }
     ]
@@ -1496,27 +1496,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-040-a",
-        "text": "Inhibition of L-type voltage-gated calcium channels in vascular smooth muscle causing arteriolar vasodilation; peripheral ankle oedema",
+        "text": "Inhibition of L-type calcium channels",
         "is_correct": true
       },
       {
         "id": "pharm-sba-040-b",
-        "text": "Direct blockade of cardiac pacemaker channels; profound bronchospasm",
+        "text": "Direct blockade of cardiac pacemaker channels causing severe bronchospasm",
         "is_correct": false
       },
       {
         "id": "pharm-sba-040-d",
-        "text": "Direct stimulation of central alpha-2 receptors; sedation",
+        "text": "Inhibition of renal tubular sodium reabsorption causing severe hypercalcemia",
         "is_correct": false
       },
       {
         "id": "pharm-sba-040-c",
-        "text": "Inhibition of renal tubular sodium reabsorption; severe hypercalcaemia",
+        "text": "Direct stimulation of central alpha-2 receptors causing profound sedation",
         "is_correct": false
       },
       {
         "id": "pharm-sba-040-e",
-        "text": "Inhibition of aldosterone receptors; severe gynecomastia",
+        "text": "Inhibition of peripheral aldosterone receptors causing severe gynecomastia",
         "is_correct": false
       }
     ]
@@ -1534,34 +1534,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-041-e",
-        "text": "They cause irreversible hemolytic anemia",
-        "is_correct": false
+        "text": "Synergistic inotropic and chronotropic depression",
+        "is_correct": true
       },
       {
         "id": "pharm-sba-041-c",
-        "text": "They precipitate acute hypertensive crisis via alpha-1 stimulation",
+        "text": "They chemically neutralize each other when mixed together in the bloodstream",
         "is_correct": false
       },
       {
         "id": "pharm-sba-041-a",
-        "text": "Synergistic negative inotropic and chronotropic depression risks fatal complete heart block, severe bradycardia, and acute heart failure",
-        "is_correct": true
+        "text": "They precipitate acute hypertensive crisis via reflex alpha-1 stimulation",
+        "is_correct": false
       },
       {
         "id": "pharm-sba-041-b",
-        "text": "They chemically neutralize each other in the bloodstream",
+        "text": "They induce acute massive pulmonary thromboembolism from deep veins",
         "is_correct": false
       },
       {
         "id": "pharm-sba-041-d",
-        "text": "They induce acute massive pulmonary embolism",
+        "text": "They cause irreversible hemolytic anemia through immune-mediated hemolysis",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-042",
-    "stem": "In which segment of the nephron and on which transporter do Thiazide diuretics (e.g. Hydrochlorothiazide, Indapamide) exert their primary action?",
+    "stem": "In which segment of the nephron and on which transporter do Thiazide diuretics exert their primary action?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -1572,27 +1572,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-042-d",
-        "text": "Inhibition of carbonic anhydrase in the proximal convoluted tubule",
-        "is_correct": false
-      },
-      {
-        "id": "pharm-sba-042-a",
-        "text": "Inhibition of the Na+/Cl- cotransporter (NCCT) in the early Distal Convoluted Tubule",
+        "text": "Inhibition of the Na+/Cl- cotransporter in the early distal convoluted tubule",
         "is_correct": true
       },
       {
+        "id": "pharm-sba-042-a",
+        "text": "Inhibition of the Na+/K+/2Cl- cotransporter in the thick ascending limb",
+        "is_correct": false
+      },
+      {
         "id": "pharm-sba-042-e",
-        "text": "Antagonism of vasopressin V2 receptors in the medullary collecting duct",
+        "text": "Blockade of epithelial sodium channels located within the collecting duct",
         "is_correct": false
       },
       {
         "id": "pharm-sba-042-b",
-        "text": "Inhibition of the Na+/K+/2Cl- cotransporter (NKCC2) in the thick ascending limb",
+        "text": "Inhibition of carbonic anhydrase enzymes in the proximal convoluted tubule",
         "is_correct": false
       },
       {
         "id": "pharm-sba-042-c",
-        "text": "Blockade of epithelial sodium channels (ENaC) in the collecting duct",
+        "text": "Antagonism of vasopressin V2 receptors in the medullary collecting duct",
         "is_correct": false
       }
     ]
@@ -1610,27 +1610,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-043-a",
-        "text": "Inhibits the Na+/K+/2Cl- cotransporter (NKCC2) in the thick ascending limb of Henle's loop; Ototoxicity (tinnitus/hearing loss)",
+        "text": "Inhibits NKCC2 in the thick ascending limb of Henle's loop; ototoxicity",
         "is_correct": true
       },
       {
         "id": "pharm-sba-043-b",
-        "text": "Inhibits the sodium-glucose cotransporter (SGLT2); severe ketoacidosis",
+        "text": "Inhibits sodium-glucose cotransporter 2 in the proximal tubule; ketoacidosis",
         "is_correct": false
       },
       {
         "id": "pharm-sba-043-e",
-        "text": "Inhibits aquaporin-2 water channels; nephrogenic diabetes insipidus",
+        "text": "Inhibits epithelial sodium channels in the distal tubule; hyperkalemia",
         "is_correct": false
       },
       {
         "id": "pharm-sba-043-c",
-        "text": "Inhibits ENaC channels; severe hyperkalaemia",
+        "text": "Inhibits adrenal aldosterone synthesis in the zona glomerulosa; atrophy",
         "is_correct": false
       },
       {
         "id": "pharm-sba-043-d",
-        "text": "Inhibits aldosterone synthesis; adrenal atrophy",
+        "text": "Inhibits aquaporin-2 water channel insertion in the duct; diabetes insipidus",
         "is_correct": false
       }
     ]
@@ -1648,34 +1648,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-044-b",
-        "text": "Direct stimulator of estrogen synthesis in the liver",
-        "is_correct": false
-      },
-      {
-        "id": "pharm-sba-044-a",
-        "text": "Mineralocorticoid receptor antagonist; also acts as an androgen receptor antagonist and inhibits 17-hydroxylase (Eplerenone is more selective)",
+        "text": "Mineralocorticoid receptor antagonist; blocks androgen receptors and enzymes",
         "is_correct": true
       },
       {
+        "id": "pharm-sba-044-a",
+        "text": "Direct physiological stimulator of estrogen synthesis within the liver",
+        "is_correct": false
+      },
+      {
         "id": "pharm-sba-044-c",
-        "text": "Inhibitor of testosterone synthesis in the testes",
+        "text": "Direct inhibitor of testosterone synthesis within the testicular Leydig cells",
         "is_correct": false
       },
       {
         "id": "pharm-sba-044-d",
-        "text": "Direct agonist of prolactin receptors in breast tissue",
+        "text": "Direct agonist of prolactin receptors located within human breast tissue",
         "is_correct": false
       },
       {
         "id": "pharm-sba-044-e",
-        "text": "Inhibitor of hepatic estrogen conjugation",
+        "text": "Inhibitor of hepatic estrogen conjugation leading to systemic accumulation",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-045",
-    "stem": "What enzyme do Statins (e.g. Atorvastatin) competitively inhibit, and what serious muscle complication requires serum Creatine Kinase monitoring?",
+    "stem": "What enzyme do Statins competitively inhibit, and what serious muscle complication requires serum Creatine Kinase monitoring?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -1686,27 +1686,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-045-c",
-        "text": "Cholesterol ester transfer protein (CETP); acute hepatitis",
-        "is_correct": false
+        "text": "HMG-CoA reductase",
+        "is_correct": true
       },
       {
         "id": "pharm-sba-045-e",
-        "text": "Acyl-CoA cholesterol acyltransferase; osteomalacia",
+        "text": "Lipoprotein lipase enzyme pathway in capillary beds; acute pancreatitis",
         "is_correct": false
       },
       {
         "id": "pharm-sba-045-d",
-        "text": "PCSK9; severe thrombocytopenia",
+        "text": "Cholesterol ester transfer protein plasma carriers; acute hepatitis",
         "is_correct": false
       },
       {
         "id": "pharm-sba-045-a",
-        "text": "HMG-CoA Reductase (rate-limiting step in cholesterol biosynthesis); Rhabdomyolysis and Statin-Induced Myopathy",
-        "is_correct": true
+        "text": "Proprotein convertase subtilisin/kexin type 9; severe thrombocytopenia",
+        "is_correct": false
       },
       {
         "id": "pharm-sba-045-b",
-        "text": "Lipoprotein lipase; acute pancreatitis",
+        "text": "Acyl-CoA cholesterol acyltransferase in the gut wall; osteomalacia",
         "is_correct": false
       }
     ]
@@ -1724,34 +1724,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-046-b",
-        "text": "Inhibition of sarcoplasmic reticulum calcium release; Hypercalcaemia",
-        "is_correct": false
+        "text": "Inhibition of the Na+/K+-ATPase pump",
+        "is_correct": true
       },
       {
         "id": "pharm-sba-046-d",
-        "text": "Blockade of voltage-gated potassium channels; Hyponatraemia",
+        "text": "Inhibition of sarcoplasmic reticulum calcium release; severe hypercalcemia",
         "is_correct": false
       },
       {
         "id": "pharm-sba-046-e",
-        "text": "Inhibition of phosphodiesterase-3; Hypomagnesaemia alone",
+        "text": "Stimulation of myocardial beta-1 adrenergic receptors; severe hyperkalemia",
         "is_correct": false
       },
       {
         "id": "pharm-sba-046-a",
-        "text": "Inhibition of the sarcolemmal Na+/K+-ATPase pump; Hypokalaemia markedly increases toxicity",
-        "is_correct": true
+        "text": "Blockade of voltage-gated potassium channels; profound hyponatremia",
+        "is_correct": false
       },
       {
         "id": "pharm-sba-046-c",
-        "text": "Stimulation of beta-1 adrenergic receptors; Hyperkalaemia",
+        "text": "Inhibition of myocardial phosphodiesterase-3; isolated hypomagnesemia",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-047",
-    "stem": "What cellular mechanism explains the rapid development of pharmacological tolerance ('tachyphylaxis') to continuous organic nitrates (e.g. Nitroglycerin)?",
+    "stem": "What cellular mechanism explains the rapid development of pharmacological tolerance to continuous organic nitrates?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Pharmacology",
@@ -1762,28 +1762,28 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-047-c",
-        "text": "Rapid antibody formation against the nitrate molecule",
-        "is_correct": false
+        "text": "Depletion of intracellular sulfhydryl groups required for bioactivation",
+        "is_correct": true
       },
       {
         "id": "pharm-sba-047-e",
-        "text": "Exhaustion of extracellular calcium stores",
+        "text": "Permanent downregulation of vascular smooth muscle guanylyl cyclase",
         "is_correct": false
       },
       {
         "id": "pharm-sba-047-d",
-        "text": "Induction of Cytochrome P450 enzymes in the lungs",
+        "text": "Rapid neutralizing antibody formation directed against the nitrate molecule",
         "is_correct": false
       },
       {
         "id": "pharm-sba-047-b",
-        "text": "Permanent down-regulation of vascular smooth muscle guanylyl cyclase",
+        "text": "Induction of Cytochrome P450 metabolizing enzymes located in the lungs",
         "is_correct": false
       },
       {
         "id": "pharm-sba-047-a",
-        "text": "Depletion of intracellular sulfhydryl (-SH) groups required for enzymatic bioactivation to nitric oxide; requires a daily 8-12 hour nitrate-free interval",
-        "is_correct": true
+        "text": "Exhaustion of extracellular calcium stores in vascular smooth muscle",
+        "is_correct": false
       }
     ]
   },
@@ -1800,34 +1800,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-048-a",
-        "text": "Pulmonary fibrosis, Thyroid dysfunction (hypo- and hyper-thyroidism), Corneal microdeposits, and Blue-grey skin discoloration",
+        "text": "Pulmonary fibrosis, thyroid dysfunction, corneal deposits, and blue-grey skin",
         "is_correct": true
       },
       {
         "id": "pharm-sba-048-b",
-        "text": "Aplastic anaemia, acute pancreatitis, and osteoporosis",
+        "text": "Aplastic anemia, acute pancreatitis, and generalized skeletal osteoporosis",
         "is_correct": false
       },
       {
         "id": "pharm-sba-048-c",
-        "text": "Nephrotic syndrome, sensorineural deafness, and alopecia",
+        "text": "Nephrotic syndrome, bilateral sensorineural deafness, and patchy alopecia",
         "is_correct": false
       },
       {
         "id": "pharm-sba-048-e",
-        "text": "Type 1 diabetes mellitus and primary hypoadrenalism",
+        "text": "Severe ulcerative colitis and multiple distinct colonic stricture formations",
         "is_correct": false
       },
       {
         "id": "pharm-sba-048-d",
-        "text": "Severe ulcerative colitis and colonic strictures",
+        "text": "Type 1 diabetes mellitus and primary autoimmune hypoadrenalism conditions",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-049",
-    "stem": "What is the primary mechanism of SGLT2 inhibitors (e.g. Dapagliflozin, Empagliflozin) in reducing heart failure hospitalizations and CKD progression?",
+    "stem": "What is the primary mechanism of SGLT2 inhibitors in reducing heart failure hospitalizations and CKD progression?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Pharmacology",
@@ -1838,34 +1838,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-049-d",
-        "text": "Inhibition of myocardial sodium-hydrogen exchanger-1 alone",
-        "is_correct": false
+        "text": "Inhibition of SGLT2 in the proximal tubule promoting diuresis and feedback",
+        "is_correct": true
       },
       {
         "id": "pharm-sba-049-c",
-        "text": "Competitive antagonism of cardiac endothelin receptors",
+        "text": "Direct stimulation of myocardial beta-1 adrenergic receptors for inotropy",
         "is_correct": false
       },
       {
         "id": "pharm-sba-049-b",
-        "text": "Direct stimulation of myocardial beta-1 adrenergic receptors",
+        "text": "Competitive antagonism of cardiac endothelin receptors in the myocardium",
         "is_correct": false
       },
       {
         "id": "pharm-sba-049-e",
-        "text": "Direct stimulation of pancreatic insulin release",
+        "text": "Inhibition of myocardial sodium-hydrogen exchanger-1 to lower intracellular calcium",
         "is_correct": false
       },
       {
         "id": "pharm-sba-049-a",
-        "text": "Inhibition of sodium-glucose cotransporter-2 in the proximal tubule, promoting osmotic diuresis, natriuresis, and tubuloglomerular feedback",
-        "is_correct": true
+        "text": "Direct stimulation of pancreatic beta-cell insulin release and storage",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-050",
-    "stem": "What are the two complementary pharmacological mechanisms combined in Sacubitril/Valsartan (ARNI) for heart failure with reduced ejection fraction?",
+    "stem": "What are the two complementary pharmacological mechanisms combined in Sacubitril/Valsartan for heart failure with reduced ejection fraction?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Pharmacology",
@@ -1876,34 +1876,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-050-a",
-        "text": "Neprilysin inhibition (Sacubitril, preventing natriuretic peptide breakdown) plus Angiotensin II Type 1 receptor blockade (Valsartan)",
+        "text": "Neprilysin inhibition plus angiotensin II type 1 receptor blockade",
         "is_correct": true
       },
       {
         "id": "pharm-sba-050-b",
-        "text": "ACE inhibition plus Beta-blockade",
+        "text": "Angiotensin-converting enzyme inhibition plus selective beta-blockade",
         "is_correct": false
       },
       {
         "id": "pharm-sba-050-c",
-        "text": "Aldosterone antagonism plus Loop diuresis",
+        "text": "Mineralocorticoid receptor antagonism plus high-ceiling loop diuresis",
         "is_correct": false
       },
       {
         "id": "pharm-sba-050-d",
-        "text": "Direct renin inhibition plus Calcium channel blockade",
+        "text": "Direct renin enzyme inhibition plus L-type calcium channel blockade",
         "is_correct": false
       },
       {
         "id": "pharm-sba-050-e",
-        "text": "Phosphodiesterase-5 inhibition plus Endothelin antagonism",
+        "text": "Phosphodiesterase-5 inhibition plus selective endothelin receptor antagonism",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-051",
-    "stem": "What is the mechanism of action of Warfarin, and how does it differ from Direct Oral Anticoagulants (DOACs like Apixaban)?",
+    "stem": "What is the mechanism of action of Warfarin, and how does it differ from Direct Oral Anticoagulants like Apixaban?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -1914,27 +1914,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-051-d",
-        "text": "Warfarin lyses existing fibrin clots; Apixaban prevents platelet aggregation",
-        "is_correct": false
+        "text": "Warfarin inhibits VKORC1 to block clotting factors; apixaban inhibits factor Xa",
+        "is_correct": true
       },
       {
         "id": "pharm-sba-051-e",
-        "text": "Warfarin inhibits ADP P2Y12 receptors on platelets",
+        "text": "Warfarin directly inhibits factor Xa; apixaban inhibits thrombin directly",
         "is_correct": false
       },
       {
         "id": "pharm-sba-051-a",
-        "text": "Warfarin inhibits Vitamin K Epoxide Reductase (VKORC1), blocking synthesis of Factors II, VII, IX, X; Apixaban directly inhibits Factor Xa",
-        "is_correct": true
+        "text": "Warfarin binds circulating antithrombin III; apixaban activates protein C",
+        "is_correct": false
       },
       {
         "id": "pharm-sba-051-b",
-        "text": "Warfarin directly inhibits Factor Xa; Apixaban inhibits Thrombin directly",
+        "text": "Warfarin lyses existing fibrin thrombi; apixaban prevents platelet aggregation",
         "is_correct": false
       },
       {
         "id": "pharm-sba-051-c",
-        "text": "Warfarin binds Antithrombin III; Apixaban activates protein C",
+        "text": "Warfarin inhibits ADP P2Y12 receptors on platelets; apixaban inhibits VKORC1",
         "is_correct": false
       }
     ]
@@ -1952,34 +1952,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-052-a",
-        "text": "Rapid early depletion of Protein C and Protein S (which have much shorter half-lives than Factors II, IX, X)",
+        "text": "Rapid early depletion of protein C and protein S with shorter half-lives",
         "is_correct": true
       },
       {
         "id": "pharm-sba-052-b",
-        "text": "Direct cytotoxic damage to cutaneous capillary endothelial cells",
+        "text": "Direct cytotoxic damage mediated to cutaneous capillary endothelial cells",
         "is_correct": false
       },
       {
         "id": "pharm-sba-052-e",
-        "text": "Profound hypercalcemia inducing generalized intravascular clotting",
+        "text": "Immediate massive activation of circulating platelet aggregation pathways",
         "is_correct": false
       },
       {
         "id": "pharm-sba-052-d",
-        "text": "Sudden release of tissue factor from damaged keratinocytes",
+        "text": "Sudden release of tissue factor from damaged subcutaneous keratinocytes",
         "is_correct": false
       },
       {
         "id": "pharm-sba-052-c",
-        "text": "Immediate massive activation of platelet aggregation",
+        "text": "Profound systemic hypercalcemia inducing generalized intravascular clotting",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-053",
-    "stem": "Why do poor metabolizers of Cytochrome P450 2C19 (CYP2C19) or patients taking Omeprazole have reduced antiplatelet efficacy with Clopidogrel?",
+    "stem": "Why do poor metabolizers of Cytochrome P450 2C19 or patients taking Omeprazole have reduced antiplatelet efficacy with Clopidogrel?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Pharmacology",
@@ -1990,34 +1990,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-053-d",
-        "text": "CYP2C19 inhibits platelet ADP P2Y12 receptors directly",
-        "is_correct": false
-      },
-      {
-        "id": "pharm-sba-053-a",
-        "text": "Clopidogrel is an inactive prodrug requiring two-step hepatic CYP2C19 oxidation to generate its active thiol platelet-inhibiting metabolite",
+        "text": "Clopidogrel is a prodrug requiring hepatic CYP2C19 oxidation for activation",
         "is_correct": true
       },
       {
+        "id": "pharm-sba-053-a",
+        "text": "CYP2C19 directly degrades active clopidogrel into inactive toxic compounds",
+        "is_correct": false
+      },
+      {
         "id": "pharm-sba-053-b",
-        "text": "CYP2C19 directly degrades active clopidogrel into toxic compounds",
+        "text": "Omeprazole binds clopidogrel molecules in the stomach, preventing absorption",
         "is_correct": false
       },
       {
         "id": "pharm-sba-053-e",
-        "text": "Clopidogrel requires gastric acid for intestinal activation",
+        "text": "CYP2C19 directly inhibits platelet ADP P2Y12 receptors without metabolism",
         "is_correct": false
       },
       {
         "id": "pharm-sba-053-c",
-        "text": "Omeprazole binds clopidogrel in the stomach, preventing all absorption",
+        "text": "Clopidogrel requires normal gastric acid secretion for intestinal activation",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-054",
-    "stem": "What is the precise biochemical mechanism of tissue plasminogen activator (tPA, Alteplase) in the emergency management of ischemic stroke and STEMI?",
+    "stem": "What is the precise biochemical mechanism of tissue plasminogen activator in the emergency management of ischemic stroke and STEMI?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -2028,28 +2028,28 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-054-e",
-        "text": "Competitively inhibits vitamin K-dependent carboxylation",
-        "is_correct": false
+        "text": "Binds fibrin and converts trapped plasminogen into active plasmin for lysis",
+        "is_correct": true
       },
       {
         "id": "pharm-sba-054-d",
-        "text": "Directly cleaves the glycoprotein IIb/IIIa receptor complex",
+        "text": "Directly activates circulating antithrombin III to inhibit thrombin and factor Xa",
         "is_correct": false
       },
       {
         "id": "pharm-sba-054-c",
-        "text": "Irreversibly acetylates platelet Cyclooxygenase-1",
+        "text": "Irreversibly acetylates platelet cyclooxygenase-1 to stop thromboxane A2",
         "is_correct": false
       },
       {
         "id": "pharm-sba-054-b",
-        "text": "Directly activates Antithrombin III to inhibit Thrombin and Factor Xa",
+        "text": "Directly cleaves and blocks the glycoprotein IIb/IIIa surface receptor complex",
         "is_correct": false
       },
       {
         "id": "pharm-sba-054-a",
-        "text": "Binds to fibrin in a thrombus and converts trapped Plasminogen into active Plasmin, which degrades the fibrin clot matrix",
-        "is_correct": true
+        "text": "Competitively inhibits vitamin K-dependent carboxylation of clotting proteins",
+        "is_correct": false
       }
     ]
   },
@@ -2086,7 +2086,7 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "pharm-sba-055-a",
-        "text": "Penicillin-Binding Proteins (transpeptidases) that catalyze cross-linking of peptidoglycan strands in the bacterial cell wall",
+        "text": "Penicillin-Binding Proteins",
         "is_correct": true
       }
     ]
@@ -2114,7 +2114,7 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "pharm-sba-056-a",
-        "text": "They are suicide inhibitors of bacterial beta-lactamase enzymes, protecting the partner penicillin from enzymatic degradation",
+        "text": "They are suicide inhibitors of bacterial beta-lactamase enzymes",
         "is_correct": true
       },
       {
@@ -2152,7 +2152,7 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "pharm-sba-057-a",
-        "text": "Acquisition of the mecA gene encoding an altered Penicillin-Binding Protein (PBP2a) with low binding affinity for all beta-lactams",
+        "text": "Acquisition of the mecA gene encoding an altered Penicillin-Binding Protein",
         "is_correct": true
       },
       {
@@ -2169,7 +2169,7 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "pharm-sba-058",
-    "stem": "How does Vancomycin inhibit cell wall synthesis, and what infusion-related adverse reaction occurs with rapid intravenous administration?",
+    "stem": "Which mechanism describes the antibacterial action of Vancomycin and its characteristic infusion-related adverse reaction?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Pharmacology",
@@ -2180,27 +2180,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-058-d",
-        "text": "Inhibits topoisomerase IV; spontaneous Achilles tendon rupture",
+        "text": "Inhibits topoisomerase IV leading to spontaneous Achilles tendon rupture in elderly patients",
         "is_correct": false
       },
       {
         "id": "pharm-sba-058-a",
-        "text": "Binds directly to the D-Ala-D-Ala terminus of peptidoglycan precursors; 'Red Man Syndrome' (histamine-mediated flushing and pruritus)",
+        "text": "Binds directly to the D-Ala-D-Ala terminus of peptidoglycan precursors",
         "is_correct": true
       },
       {
         "id": "pharm-sba-058-e",
-        "text": "Inhibits fungal ergosterol synthesis; severe hypokalemia",
+        "text": "Inhibits fungal ergosterol synthesis leading to severe hypokalemia and metabolic acidosis",
         "is_correct": false
       },
       {
         "id": "pharm-sba-058-b",
-        "text": "Inhibits transpeptidases directly; severe aplastic anemia",
+        "text": "Inhibits transpeptidases directly and causes severe aplastic anemia during maintenance therapy",
         "is_correct": false
       },
       {
         "id": "pharm-sba-058-c",
-        "text": "Inhibits 50S ribosomes; irreversible gray baby syndrome",
+        "text": "Inhibits 50S ribosomal subunits leading to irreversible gray baby syndrome in pediatric patients",
         "is_correct": false
       }
     ]
@@ -2218,34 +2218,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-059-d",
-        "text": "Severe peripheral neuropathy and pancreatitis",
+        "text": "Severe peripheral neuropathy and acute necrotizing pancreatitis requiring surgical intervention",
         "is_correct": false
       },
       {
         "id": "pharm-sba-059-b",
-        "text": "Hepatotoxicity and severe pulmonary fibrosis",
+        "text": "Hepatotoxicity and severe pulmonary fibrosis associated with long-term cumulative exposure",
         "is_correct": false
       },
       {
         "id": "pharm-sba-059-a",
-        "text": "Nephrotoxicity (acute tubular necrosis) and Ototoxicity (irreversible auditory hair cell damage and vestibular dysfunction)",
+        "text": "Nephrotoxicity and ototoxicity",
         "is_correct": true
       },
       {
         "id": "pharm-sba-059-c",
-        "text": "Bone marrow aplasia and hemolytic anemia",
+        "text": "Bone marrow aplasia and Coombs-positive hemolytic anemia requiring immediate blood transfusion",
         "is_correct": false
       },
       {
         "id": "pharm-sba-059-e",
-        "text": "Hypothyroidism and blue-grey skin pigmentation",
+        "text": "Hypothyroidism and blue-grey skin pigmentation secondary to drug deposition in dermal tissues",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-060",
-    "stem": "Which ribosomal subunit do Macrolides (e.g. Azithromycin, Erythromycin) bind to, and why does Erythromycin stimulate gastrointestinal motility?",
+    "stem": "Which ribosomal subunit do Macrolides bind to, and why does Erythromycin stimulate gastrointestinal motility?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -2256,34 +2256,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-060-a",
-        "text": "Binds to the 50S ribosomal subunit inhibiting protein synthesis; acts as a direct agonist of gastrointestinal Motilin receptors",
+        "text": "Binds to the 50S ribosomal subunit",
         "is_correct": true
       },
       {
         "id": "pharm-sba-060-d",
-        "text": "Binds DNA topoisomerase; inhibits gastric gastrin release",
+        "text": "Binds DNA topoisomerase and inhibits gastric gastrin release through vagal nerve blockade",
         "is_correct": false
       },
       {
         "id": "pharm-sba-060-b",
-        "text": "Binds 30S ribosomal subunit; stimulates serotonin 5-HT3 receptors",
+        "text": "Binds 30S ribosomal subunit and strongly stimulates central serotonin 5-HT3 receptors",
         "is_correct": false
       },
       {
         "id": "pharm-sba-060-c",
-        "text": "Binds bacterial RNA polymerase; blocks muscarinic M3 receptors",
+        "text": "Binds bacterial RNA polymerase and blocks peripheral muscarinic M3 receptors in the gut",
         "is_correct": false
       },
       {
         "id": "pharm-sba-060-e",
-        "text": "Binds peptidoglycan monomers; stimulates secretin receptors",
+        "text": "Binds peptidoglycan monomers and directly stimulates pancreatic secretin receptors",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-061",
-    "stem": "What bacterial enzymes do Fluoroquinolones (e.g. Ciprofloxacin, Levofloxacin) inhibit, and what FDA black box musculoskeletal warning do they carry?",
+    "stem": "What bacterial enzymes do Fluoroquinolones inhibit, and what FDA black box musculoskeletal warning do they carry?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Pharmacology",
@@ -2294,34 +2294,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-061-a",
-        "text": "Inhibit bacterial DNA Gyrase (topoisomerase II) and Topoisomerase IV; risk of Tendinitis and spontaneous Achilles Tendon Rupture",
+        "text": "Inhibit bacterial DNA gyrase and topoisomerase IV",
         "is_correct": true
       },
       {
         "id": "pharm-sba-061-e",
-        "text": "Inhibit RNA polymerase; risk of avascular femoral head necrosis",
+        "text": "Inhibit human RNA polymerase enzymes and increase risk of avascular femoral head necrosis",
         "is_correct": false
       },
       {
         "id": "pharm-sba-061-b",
-        "text": "Inhibit 50S peptidyl transferase; risk of severe rhabdomyolysis",
+        "text": "Inhibit 50S peptidyl transferase enzymes and carry a severe risk of rhabdomyolysis",
         "is_correct": false
       },
       {
         "id": "pharm-sba-061-d",
-        "text": "Inhibit bacterial cell wall transpeptidase; risk of acute gout",
+        "text": "Inhibit bacterial cell wall transpeptidase enzymes and carry a high risk of acute gout",
         "is_correct": false
       },
       {
         "id": "pharm-sba-061-c",
-        "text": "Inhibit bacterial dihydrofolate reductase; risk of osteonecrosis of the jaw",
+        "text": "Inhibit bacterial dihydrofolate reductase enzymes and carry a risk of osteonecrosis",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-062",
-    "stem": "Why are Tetracyclines (e.g. Doxycycline) contraindicated in pregnant women and children under 8 years of age?",
+    "stem": "Why are Tetracyclines contraindicated in pregnant women and children under 8 years of age?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Pharmacology",
@@ -2332,34 +2332,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-062-b",
-        "text": "They cause acute maternal and fetal liver rupture",
+        "text": "They cause acute maternal and fetal liver rupture through mitochondrial toxicity pathways",
         "is_correct": false
       },
       {
         "id": "pharm-sba-062-a",
-        "text": "They chelate calcium and deposit in developing bones and teeth, causing permanent tooth discoloration (yellow-brown enamel dysplasia) and stunted bone growth",
+        "text": "They chelate calcium and deposit in developing bones and teeth",
         "is_correct": true
       },
       {
         "id": "pharm-sba-062-c",
-        "text": "They trigger severe congenital sensorineural deafness",
+        "text": "They trigger severe congenital sensorineural deafness via irreversible cochlear damage",
         "is_correct": false
       },
       {
         "id": "pharm-sba-062-d",
-        "text": "They induce neonatal aplastic anemia in 100% of cases",
+        "text": "They induce neonatal aplastic anemia in all exposed infants within the first week of life",
         "is_correct": false
       },
       {
         "id": "pharm-sba-062-e",
-        "text": "They cause premature closure of the fetal ductus arteriosus",
+        "text": "They cause premature closure of the fetal ductus arteriosus through prostaglandin inhibition",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-063",
-    "stem": "Why do neonates and premature infants develop fatal 'Gray Baby Syndrome' (cyanosis, ashen-grey skin, flaccidity, shock) when given Chloramphenicol?",
+    "stem": "Why do neonates and premature infants develop fatal Gray Baby Syndrome when given Chloramphenicol?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -2370,27 +2370,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-063-e",
-        "text": "Congenital absence of plasma pseudocholinesterase",
+        "text": "Congenital absence of plasma pseudocholinesterase causes prolonged systemic neuromuscular blockade",
         "is_correct": false
       },
       {
         "id": "pharm-sba-063-c",
-        "text": "Deficiency of glucose-6-phosphate dehydrogenase in erythrocytes",
+        "text": "Deficiency of glucose-6-phosphate dehydrogenase in erythrocytes triggers massive hemolysis",
         "is_correct": false
       },
       {
         "id": "pharm-sba-063-b",
-        "text": "Immediate direct destruction of neonatal bone marrow stem cells",
+        "text": "Immediate direct destruction of neonatal bone marrow stem cells leads to profound pancytopenia",
         "is_correct": false
       },
       {
         "id": "pharm-sba-063-d",
-        "text": "Inability of neonatal ribosomes to synthesize albumin",
+        "text": "Inability of neonatal ribosomes to synthesize circulating albumin causes severe fluid overload",
         "is_correct": false
       },
       {
         "id": "pharm-sba-063-a",
-        "text": "Deficiency of hepatic UDP-glucuronosyltransferase enzyme and immature renal clearance, leading to massive toxic drug accumulation",
+        "text": "Deficiency of hepatic UDP-glucuronosyltransferase and immature renal clearance",
         "is_correct": true
       }
     ]
@@ -2408,34 +2408,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-064-a",
-        "text": "Active against obligate Anaerobes and Protozoa (Entamoeba, Giardia, Trichomonas); Disulfiram-like reaction (nausea, flushing, tachycardia) with ethanol",
+        "text": "Active against obligate anaerobes and protozoa",
         "is_correct": true
       },
       {
         "id": "pharm-sba-064-c",
-        "text": "Active against all respiratory viral pathogens; acute renal failure",
+        "text": "Active against all respiratory viral pathogens and causes acute drug-induced renal failure",
         "is_correct": false
       },
       {
         "id": "pharm-sba-064-e",
-        "text": "Active against systemic fungi; severe hypoglycaemia",
+        "text": "Active against systemic fungal infections and causes severe symptomatic hypoglycaemia",
         "is_correct": false
       },
       {
         "id": "pharm-sba-064-b",
-        "text": "Active exclusively against aerobic Gram-positive bacilli; severe hyperthermia",
+        "text": "Active exclusively against aerobic Gram-positive bacilli and causes severe hyperthermia",
         "is_correct": false
       },
       {
         "id": "pharm-sba-064-d",
-        "text": "Active against atypical mycobacteria; severe agranulocytosis",
+        "text": "Active against atypical mycobacteria and causes severe drug-induced agranulocytosis",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-065",
-    "stem": "What is the pharmacological rationale for combining Trimethoprim and Sulfamethoxazole (Co-trimoxazole)?",
+    "stem": "What is the pharmacological rationale for combining Trimethoprim and Sulfamethoxazole?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Pharmacology",
@@ -2446,34 +2446,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-065-d",
-        "text": "Sulfamethoxazole activates Trimethoprim in the bloodstream",
+        "text": "Sulfamethoxazole activates Trimethoprim in the bloodstream through rapid enzymatic cleavage",
         "is_correct": false
       },
       {
         "id": "pharm-sba-065-a",
-        "text": "Synergistic sequential blockade of bacterial folate synthesis: Sulfamethoxazole inhibits dihydropteroate synthase; Trimethoprim inhibits dihydrofolate reductase",
+        "text": "Synergistic sequential blockade of bacterial folate synthesis",
         "is_correct": true
       },
       {
         "id": "pharm-sba-065-b",
-        "text": "Sulfamethoxazole opens cell wall pores to let Trimethoprim enter",
+        "text": "Sulfamethoxazole opens cell wall pores to facilitate intracellular Trimethoprim entry",
         "is_correct": false
       },
       {
         "id": "pharm-sba-065-e",
-        "text": "Trimethoprim protects Sulfamethoxazole from beta-lactamase degradation",
+        "text": "Trimethoprim protects Sulfamethoxazole from premature beta-lactamase enzymatic degradation",
         "is_correct": false
       },
       {
         "id": "pharm-sba-065-c",
-        "text": "Trimethoprim prevents renal excretion of Sulfamethoxazole",
+        "text": "Trimethoprim prevents rapid renal tubular excretion of active Sulfamethoxazole molecules",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-066",
-    "stem": "Which first-line anti-TB drug is correctly matched with its mechanism and characteristic adverse effect?",
+    "stem": "Which first-line anti-tuberculosis drug is correctly matched with its mechanism and characteristic adverse effect?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -2484,27 +2484,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-066-c",
-        "text": "Ethambutol (inhibits RNA polymerase) -> Orange-red discoloration of body fluids",
+        "text": "Ethambutol inhibits RNA polymerase and causes orange-red discoloration of body fluids",
         "is_correct": false
       },
       {
         "id": "pharm-sba-066-a",
-        "text": "Isoniazid (inhibits mycolic acid synthesis) -> Peripheral Neuropathy (prevented by Pyridoxine / Vitamin B6 co-administration)",
+        "text": "Isoniazid inhibits mycolic acid synthesis",
         "is_correct": true
       },
       {
         "id": "pharm-sba-066-b",
-        "text": "Rifampicin (inhibits arabinosyl transferase) -> Severe optic neuritis and red-green color blindness",
+        "text": "Rifampicin inhibits arabinosyl transferase and causes severe optic neuritis",
         "is_correct": false
       },
       {
         "id": "pharm-sba-066-e",
-        "text": "Streptomycin (inhibits cell wall) -> Gout and hyperuricaemia",
+        "text": "Streptomycin inhibits bacterial cell wall synthesis and causes gout and hyperuricaemia",
         "is_correct": false
       },
       {
         "id": "pharm-sba-066-d",
-        "text": "Pyrazinamide (inhibits folate synthesis) -> Severe ototoxicity and vestibular ataxia",
+        "text": "Pyrazinamide inhibits folate synthesis and causes severe ototoxicity and vestibular ataxia",
         "is_correct": false
       }
     ]
@@ -2537,7 +2537,7 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "pharm-sba-067-a",
-        "text": "Ethambutol (dose-dependent retrobulbar optic neuritis)",
+        "text": "Ethambutol",
         "is_correct": true
       },
       {
@@ -2549,7 +2549,7 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "pharm-sba-068",
-    "stem": "What is the cellular target of Amphotericin B compared to Azole antifungals (e.g. Fluconazole)?",
+    "stem": "What is the cellular target of Amphotericin B compared to Azole antifungals?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Pharmacology",
@@ -2560,34 +2560,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-068-e",
-        "text": "Amphotericin B binds chitin; Azoles destroy fungal ribosomes",
+        "text": "Amphotericin B binds chitin while azoles directly destroy fungal ribosomes",
         "is_correct": false
       },
       {
         "id": "pharm-sba-068-d",
-        "text": "Amphotericin B inhibits squalene epoxidase; Azoles form cell wall pores",
+        "text": "Amphotericin B inhibits squalene epoxidase while azoles form cell wall pores",
         "is_correct": false
       },
       {
         "id": "pharm-sba-068-c",
-        "text": "Amphotericin B inhibits fungal DNA replication; Azoles inhibit fungal microtubules",
+        "text": "Amphotericin B inhibits fungal DNA replication while azoles inhibit fungal microtubules",
         "is_correct": false
       },
       {
         "id": "pharm-sba-068-b",
-        "text": "Amphotericin B inhibits 14-alpha-demethylase; Azoles bind beta-glucan synthase",
+        "text": "Amphotericin B inhibits 14-alpha-demethylase while azoles bind beta-glucan synthase",
         "is_correct": false
       },
       {
         "id": "pharm-sba-068-a",
-        "text": "Amphotericin B binds to fungal Ergosterol, forming membrane pores and ion leakage; Azoles inhibit 14-alpha-demethylase, blocking ergosterol synthesis",
+        "text": "Amphotericin B binds to fungal ergosterol; azoles inhibit 14-alpha-demethylase",
         "is_correct": true
       }
     ]
   },
   {
     "id": "pharm-sba-069",
-    "stem": "What is the fungal cell wall target of the Echinocandin class of antifungals (Caspofungin, Anidulafungin)?",
+    "stem": "What is the fungal cell wall target of the Echinocandin class of antifungals?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -2598,34 +2598,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-069-d",
-        "text": "Inhibition of fungal squalene epoxidase in the cytoplasm",
+        "text": "Inhibition of fungal squalene epoxidase enzymes located in the cytoplasm",
         "is_correct": false
       },
       {
         "id": "pharm-sba-069-e",
-        "text": "Blockade of fungal RNA polymerase transcription",
+        "text": "Blockade of fungal RNA polymerase transcription during active cell division",
         "is_correct": false
       },
       {
         "id": "pharm-sba-069-c",
-        "text": "Direct binding to fungal ergosterol in the plasma membrane",
+        "text": "Direct binding to fungal ergosterol molecules embedded in the plasma membrane",
         "is_correct": false
       },
       {
         "id": "pharm-sba-069-b",
-        "text": "Inhibition of fungal Cytochrome P450 enzymes in the mitochondria",
+        "text": "Inhibition of fungal Cytochrome P450 enzymes located in the mitochondria",
         "is_correct": false
       },
       {
         "id": "pharm-sba-069-a",
-        "text": "Inhibition of Beta-(1,3)-D-glucan synthase, disrupting fungal cell wall integrity and causing osmotic lysis",
+        "text": "Inhibition of beta-(1,3)-D-glucan synthase",
         "is_correct": true
       }
     ]
   },
   {
     "id": "pharm-sba-070",
-    "stem": "Why does Acyclovir selectively kill Herpes Simplex Virus (HSV) and Varicella Zoster Virus (VZV) infected cells while sparing healthy host cells?",
+    "stem": "Why does Acyclovir selectively kill Herpes Simplex Virus and Varicella Zoster Virus infected cells while sparing healthy host cells?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Pharmacology",
@@ -2636,34 +2636,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-070-e",
-        "text": "Host cells have zero DNA polymerase enzymes",
+        "text": "Host cells lack all forms of intracellular DNA polymerase enzymes required for replication",
         "is_correct": false
       },
       {
         "id": "pharm-sba-070-c",
-        "text": "Healthy host cells possess enzymes that rapidly degrade acyclovir into water",
+        "text": "Healthy host cells possess enzymes that rapidly degrade acyclovir into inert water and salts",
         "is_correct": false
       },
       {
         "id": "pharm-sba-070-a",
-        "text": "It requires initial monophosphorylation by viral-specific Thymidine Kinase, which is absent in uninfected human host cells",
+        "text": "It requires initial monophosphorylation by viral-specific thymidine kinase",
         "is_correct": true
       },
       {
         "id": "pharm-sba-070-d",
-        "text": "It binds selectively to human cell membranes and repels viral entry",
+        "text": "It binds selectively to human cell membranes and actively repels viral entry",
         "is_correct": false
       },
       {
         "id": "pharm-sba-070-b",
-        "text": "It can only penetrate into viral capsids through specific viral pores",
+        "text": "It can only penetrate into viral capsids through specific viral envelope pores",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-071",
-    "stem": "Which antiretroviral medication belongs to the Integrase Strand Transfer Inhibitor (INSTI) class, recommended as a core component of first-line ART?",
+    "stem": "Which antiretroviral medication belongs to the Integrase Strand Transfer Inhibitor class recommended as a core component of first-line antiretroviral therapy?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Pharmacology",
@@ -2674,34 +2674,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-071-b",
-        "text": "Tenofovir and Emtricitabine (Nucleoside Reverse Transcriptase Inhibitors / NRTIs)",
+        "text": "Tenofovir and Emtricitabine",
         "is_correct": false
       },
       {
         "id": "pharm-sba-071-a",
-        "text": "Dolutegravir (or Bictegravir, Raltegravir)",
+        "text": "Dolutegravir",
         "is_correct": true
       },
       {
         "id": "pharm-sba-071-c",
-        "text": "Efavirenz and Nevirapine (Non-Nucleoside Reverse Transcriptase Inhibitors / NNRTIs)",
+        "text": "Efavirenz and Nevirapine",
         "is_correct": false
       },
       {
         "id": "pharm-sba-071-e",
-        "text": "Maraviroc (CCR5 co-receptor antagonist)",
+        "text": "Maraviroc",
         "is_correct": false
       },
       {
         "id": "pharm-sba-071-d",
-        "text": "Darunavir and Atazanavir (Protease Inhibitors / PIs)",
+        "text": "Darunavir and Atazanavir",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-072",
-    "stem": "What is the pharmacological rationale for combining an Artemisinin derivative (e.g. Artemether) with a long-acting partner antimalarial (e.g. Lumefantrine)?",
+    "stem": "What is the pharmacological rationale for combining an Artemisinin derivative with a long-acting partner antimalarial?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -2712,34 +2712,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-072-a",
-        "text": "The artemisinin derivative rapidly clears the vast majority of parasite biomass, while the long-acting partner eradicates residual parasites and prevents resistance",
+        "text": "Rapid parasite biomass clearance by artemisinin and residual parasite eradication by the partner drug",
         "is_correct": true
       },
       {
         "id": "pharm-sba-072-b",
-        "text": "Artemether protects lumefantrine from renal elimination",
+        "text": "Artemether protects lumefantrine from rapid renal elimination and hepatic breakdown",
         "is_correct": false
       },
       {
         "id": "pharm-sba-072-d",
-        "text": "Artemether is exclusively active against liver hypnozoites",
+        "text": "Artemether is exclusively active against dormant liver hypnozoites established by plasmodium",
         "is_correct": false
       },
       {
         "id": "pharm-sba-072-c",
-        "text": "Lumefantrine is an inactive prodrug that requires artemether to function",
+        "text": "Lumefantrine is an inactive prodrug that requires artemether to function as an antimalarial",
         "is_correct": false
       },
       {
         "id": "pharm-sba-072-e",
-        "text": "Lumefantrine acts as an antiemetic to prevent vomiting of artemether",
+        "text": "Lumefantrine acts as a potent antiemetic to prevent vomiting induced by artemisinin derivatives",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-073",
-    "stem": "How do Benzodiazepines (e.g. Diazepam, Lorazepam) exert their sedative, anxiolytic, and anticonvulsant effects at the GABA-A receptor?",
+    "stem": "How do Benzodiazepines exert their sedative, anxiolytic, and anticonvulsant effects at the GABA-A receptor?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Pharmacology",
@@ -2750,7 +2750,7 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-073-a",
-        "text": "Allosteric modulators that increase the FREQUENCY of chloride channel opening in the presence of GABA, enhancing hyperpolarization",
+        "text": "Increase the frequency of chloride channel opening in the presence of GABA",
         "is_correct": true
       },
       {
@@ -2760,17 +2760,17 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "pharm-sba-073-c",
-        "text": "Allosteric modulators that increase the DURATION of channel opening (action of Barbiturates)",
+        "text": "Increase the duration of channel opening through direct barbiturate-like binding sites",
         "is_correct": false
       },
       {
         "id": "pharm-sba-073-d",
-        "text": "Competitive antagonists of the excitatory NMDA glutamate receptor",
+        "text": "Competitive antagonists of the excitatory NMDA glutamate receptor complex",
         "is_correct": false
       },
       {
         "id": "pharm-sba-073-e",
-        "text": "Direct inhibitors of voltage-gated sodium channels",
+        "text": "Direct inhibitors of voltage-gated sodium channels located on inhibitory interneurons",
         "is_correct": false
       }
     ]
@@ -2788,34 +2788,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-074-a",
-        "text": "Flumazenil (competitive antagonist at the benzodiazepine binding site on GABA-A receptors)",
+        "text": "Flumazenil",
         "is_correct": true
       },
       {
         "id": "pharm-sba-074-b",
-        "text": "Naloxone (opioid receptor antagonist)",
+        "text": "Naloxone",
         "is_correct": false
       },
       {
         "id": "pharm-sba-074-c",
-        "text": "N-acetylcysteine (glutathione precursor)",
+        "text": "N-acetylcysteine",
         "is_correct": false
       },
       {
         "id": "pharm-sba-074-e",
-        "text": "Physostigmine (acetylcholinesterase inhibitor)",
+        "text": "Physostigmine",
         "is_correct": false
       },
       {
         "id": "pharm-sba-074-d",
-        "text": "Atropine sulfate (muscarinic antagonist)",
+        "text": "Atropine sulfate",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-075",
-    "stem": "What is the mechanism of action of SSRIs (e.g. Sertraline, Fluoxetine), and what is the typical therapeutic lag before clinical antidepressant onset?",
+    "stem": "What is the mechanism of action of SSRIs, and what is the typical therapeutic lag before clinical antidepressant onset?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -2826,34 +2826,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-075-d",
-        "text": "Selective inhibition of dopamine reuptake transporter (DAT); immediate onset",
+        "text": "Selective inhibition of dopamine reuptake transporter with immediate clinical symptom onset",
         "is_correct": false
       },
       {
         "id": "pharm-sba-075-e",
-        "text": "Blockade of vesicular monoamine transporter-2 (VMAT-2)",
+        "text": "Blockade of vesicular monoamine transporter-2 leading to rapid depletion of monoamines",
         "is_correct": false
       },
       {
         "id": "pharm-sba-075-a",
-        "text": "Selectively inhibit the presynaptic Serotonin Transporter (SERT); therapeutic response typically requires 2 to 4 weeks due to downstream receptor adaptation",
+        "text": "Selectively inhibit the presynaptic serotonin transporter",
         "is_correct": true
       },
       {
         "id": "pharm-sba-075-b",
-        "text": "Direct agonist at postsynaptic 5-HT1A receptors; instantaneous onset within 30 minutes",
+        "text": "Direct agonist at postsynaptic 5-HT1A receptors with instantaneous onset within 30 minutes",
         "is_correct": false
       },
       {
         "id": "pharm-sba-075-c",
-        "text": "Irreversible inhibition of Monoamine Oxidase-A; requires 6 months for onset",
+        "text": "Irreversible inhibition of monoamine oxidase-A requiring at least 6 months for initial onset",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-076",
-    "stem": "A patient taking Sertraline and Tramadol presents with agitation, hyperthermia, profuse diaphoresis, hyperreflexia, and inducible ocular and ankle clonus.",
+    "stem": "A patient taking Sertraline and Tramadol presents with agitation, hyperthermia, profuse diaphoresis, hyperreflexia, and inducible ocular and ankle clonus. What is the diagnosis and management?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Pharmacology",
@@ -2864,34 +2864,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-076-c",
-        "text": "Anticholinergic toxicity treated with Physostigmine",
+        "text": "Anticholinergic toxicity treated with Physostigmine and supportive cooling measures",
         "is_correct": false
       },
       {
         "id": "pharm-sba-076-d",
-        "text": "Malignant Hyperthermia treated with Dantrolene alone",
+        "text": "Malignant Hyperthermia treated with Dantrolene sodium alone and aggressive hydration",
         "is_correct": false
       },
       {
         "id": "pharm-sba-076-e",
-        "text": "Opioid withdrawal treated with Methadone",
+        "text": "Opioid withdrawal treated with Methadone maintenance and symptomatic antiemetics",
         "is_correct": false
       },
       {
         "id": "pharm-sba-076-b",
-        "text": "Neuroleptic Malignant Syndrome treated with Bromocriptine and Dantrolene",
+        "text": "Neuroleptic malignant syndrome treated with Bromocriptine and Dantrolene combination",
         "is_correct": false
       },
       {
         "id": "pharm-sba-076-a",
-        "text": "Serotonin Syndrome (5-HT toxicity); discontinue all serotonergic agents, supportive care, and administer Cyproheptadine (5-HT2A antagonist)",
+        "text": "Serotonin syndrome treated by discontinuing serotonergic agents and administering cyproheptadine",
         "is_correct": true
       }
     ]
   },
   {
     "id": "pharm-sba-077",
-    "stem": "In acute overdose of Tricyclic Antidepressants (e.g. Amitriptyline), what is the primary cause of fatal cardiac arrhythmias and widened QRS complexes on ECG?",
+    "stem": "In acute overdose of Tricyclic Antidepressants, what is the primary cause of fatal cardiac arrhythmias and widened QRS complexes on ECG?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Pharmacology",
@@ -2902,34 +2902,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-077-e",
-        "text": "Stimulation of potassium efflux channels treated with amiodarone",
+        "text": "Stimulation of potassium efflux channels treated successfully with intravenous amiodarone infusion",
         "is_correct": false
       },
       {
         "id": "pharm-sba-077-d",
-        "text": "Blockade of muscarinic receptors treated with high-dose atropine",
+        "text": "Blockade of muscarinic receptors treated effectively with high-dose intravenous atropine",
         "is_correct": false
       },
       {
         "id": "pharm-sba-077-b",
-        "text": "Blockade of L-type calcium channels treated with calcium chloride",
+        "text": "Blockade of L-type calcium channels treated effectively with intravenous calcium chloride",
         "is_correct": false
       },
       {
         "id": "pharm-sba-077-c",
-        "text": "Massive direct stimulation of cardiac beta-1 receptors treated with propranolol",
+        "text": "Massive direct stimulation of cardiac beta-1 receptors treated with intravenous propranolol",
         "is_correct": false
       },
       {
         "id": "pharm-sba-077-a",
-        "text": "Blockade of cardiac fast voltage-gated Sodium (Nav1.5) channels; treated with intravenous Sodium Bicarbonate (8.4%)",
+        "text": "Blockade of cardiac fast voltage-gated sodium channels",
         "is_correct": true
       }
     ]
   },
   {
     "id": "pharm-sba-078",
-    "stem": "What pharmacological receptor mechanism distinguishes Second-Generation (Atypical) Antipsychotics (e.g. Olanzapine, Risperidone) from First-Generation agents (Haloperidol)?",
+    "stem": "What pharmacological receptor mechanism distinguishes Second-Generation Antipsychotics from First-Generation agents?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -2940,7 +2940,7 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-078-a",
-        "text": "Combined potent Serotonin 5-HT2A receptor antagonism and moderate D2 receptor antagonism, offering lower risk of Extrapyramidal Side Effects (EPS)",
+        "text": "Combined potent Serotonin 5-HT2A and moderate D2 antagonism",
         "is_correct": true
       },
       {
@@ -2950,24 +2950,24 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "pharm-sba-078-c",
-        "text": "Direct permanent destruction of striatal dopaminergic tracts",
+        "text": "Direct permanent destruction of striatal dopaminergic projection tracts",
         "is_correct": false
       },
       {
         "id": "pharm-sba-078-d",
-        "text": "Exclusive inhibition of monoamine oxidase-B",
+        "text": "Exclusive and irreversible inhibition of central monoamine oxidase-B",
         "is_correct": false
       },
       {
         "id": "pharm-sba-078-e",
-        "text": "Pure GABA-A receptor allosteric agonism",
+        "text": "Pure GABA-A receptor allosteric agonism across all cortical circuits",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-079",
-    "stem": "A 22-year-old male develops painful involuntary spasm of the neck muscles (torticollis) and oculogyric crisis 24 hours after receiving intramuscular Haloperidol. What is the treatment?",
+    "stem": "A 22-year-old male develops painful involuntary spasm of the neck muscles and oculogyric crisis 24 hours after receiving intramuscular Haloperidol. What is the appropriate treatment?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Pharmacology",
@@ -2978,34 +2978,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-079-d",
-        "text": "Administer intravenous sodium bicarbonate",
+        "text": "Administer intravenous sodium bicarbonate and monitor closely",
         "is_correct": false
       },
       {
         "id": "pharm-sba-079-b",
-        "text": "Increase the haloperidol dose to suppress the spasm",
+        "text": "Increase the haloperidol dose immediately to suppress the spasm",
         "is_correct": false
       },
       {
         "id": "pharm-sba-079-e",
-        "text": "Immediate electroconvulsive therapy",
+        "text": "Perform immediate electroconvulsive therapy under general anesthesia",
         "is_correct": false
       },
       {
         "id": "pharm-sba-079-a",
-        "text": "Intravenous or intramuscular Anticholinergic agent (e.g., Benztropine or Procyclidine)",
+        "text": "Administer an intravenous or intramuscular anticholinergic agent",
         "is_correct": true
       },
       {
         "id": "pharm-sba-079-c",
-        "text": "Administer high-dose oral bromocriptine",
+        "text": "Administer high-dose oral bromocriptine to stimulate dopamine receptors",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-080",
-    "stem": "A patient on high-dose Haloperidol develops severe 'lead-pipe' muscle rigidity, hyperthermia (40.2°C), autonomic instability, altered consciousness, and elevated CK (15,000 U/L). What is the treatment?",
+    "stem": "A patient on high-dose Haloperidol develops severe 'lead-pipe' muscle rigidity, hyperthermia, autonomic instability, altered consciousness, and elevated CK. What is the treatment?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Pharmacology",
@@ -3016,7 +3016,7 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-080-c",
-        "text": "Administer oral cyproheptadine for serotonin excess",
+        "text": "Administer oral cyproheptadine for suspected serotonin excess",
         "is_correct": false
       },
       {
@@ -3026,24 +3026,24 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "pharm-sba-080-d",
-        "text": "Oral fluoxetine and paracetamol",
+        "text": "Administer oral fluoxetine and paracetamol for fever reduction",
         "is_correct": false
       },
       {
         "id": "pharm-sba-080-e",
-        "text": "Wait 7 days for spontaneous resolution",
+        "text": "Wait for seven days for spontaneous resolution of symptoms",
         "is_correct": false
       },
       {
         "id": "pharm-sba-080-a",
-        "text": "Stop antipsychotic immediately; supportive cooling, IV hydration, and Dopamine agonist (Bromocriptine) or Dantrolene",
+        "text": "Stop antipsychotic, provide supportive cooling, and administer dantrolene",
         "is_correct": true
       }
     ]
   },
   {
     "id": "pharm-sba-081",
-    "stem": "What unique therapeutic role does Clozapine hold in schizophrenia, and which life-threatening hematological adverse effect mandates mandatory regular blood count monitoring?",
+    "stem": "What unique therapeutic role does Clozapine hold in schizophrenia, and which life-threatening adverse effect mandates regular blood count monitoring?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -3059,7 +3059,7 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "pharm-sba-081-e",
-        "text": "Treatment for insomnia; severe hemolytic jaundice",
+        "text": "Treatment for treatment-resistant insomnia; severe hemolytic jaundice",
         "is_correct": false
       },
       {
@@ -3069,12 +3069,12 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "pharm-sba-081-b",
-        "text": "First-line for simple mild anxiety; severe aplastic anemia",
+        "text": "First-line agent for simple mild anxiety; severe aplastic anemia",
         "is_correct": false
       },
       {
         "id": "pharm-sba-081-a",
-        "text": "Gold-standard for Treatment-Resistant Schizophrenia; Agranulocytosis (absolute neutrophil count monitoring required)",
+        "text": "Gold-standard for resistant schizophrenia; agranulocytosis",
         "is_correct": true
       }
     ]
@@ -3092,27 +3092,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-082-d",
-        "text": "Thiazides inhibit blood-brain barrier transport of lithium",
+        "text": "Thiazides inhibit blood-brain barrier transport mechanisms of lithium",
         "is_correct": false
       },
       {
         "id": "pharm-sba-082-b",
-        "text": "Thiazides directly displace lithium from albumin binding sites",
+        "text": "Thiazides directly displace lithium from circulating plasma albumin binding sites",
         "is_correct": false
       },
       {
         "id": "pharm-sba-082-a",
-        "text": "Thiazide-induced sodium depletion in the distal tubule stimulates compensatory proximal tubular reabsorption of both Sodium and Lithium, causing toxic lithium accumulation",
+        "text": "Sodium depletion stimulates compensatory proximal tubular lithium reabsorption",
         "is_correct": true
       },
       {
         "id": "pharm-sba-082-c",
-        "text": "Thiazides stimulate hepatic CYP3A4 metabolism of lithium",
+        "text": "Thiazides stimulate hepatic cytochrome CYP3A4 metabolism of lithium",
         "is_correct": false
       },
       {
         "id": "pharm-sba-082-e",
-        "text": "Lithium directly binds and destroys thiazide molecules",
+        "text": "Lithium directly binds and destroys thiazide molecules in the nephron",
         "is_correct": false
       }
     ]
@@ -3130,27 +3130,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-083-d",
-        "text": "Inhibition of glutamate storage in synaptic vesicles",
+        "text": "Inhibition of glutamate storage in presynaptic neuronal vesicles",
         "is_correct": false
       },
       {
         "id": "pharm-sba-083-c",
-        "text": "Direct activation of central GABA-B receptors",
+        "text": "Direct activation of central inhibitory gamma-aminobutyric acid receptors",
         "is_correct": false
       },
       {
         "id": "pharm-sba-083-e",
-        "text": "Direct opening of potassium leak channels",
+        "text": "Direct opening of neuronal potassium leak channels across the membrane",
         "is_correct": false
       },
       {
         "id": "pharm-sba-083-b",
-        "text": "Blockade of T-type calcium channels in the thalamus",
+        "text": "Blockade of low-threshold T-type calcium channels in the thalamus",
         "is_correct": false
       },
       {
         "id": "pharm-sba-083-a",
-        "text": "Use-dependent prolongation of the inactivated state of voltage-gated Sodium (Nav) channels, suppressing high-frequency sustained repetitive firing",
+        "text": "Prolongation of inactivated state of voltage-gated sodium channels",
         "is_correct": true
       }
     ]
@@ -3168,34 +3168,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-084-a",
-        "text": "Neural Tube Defects (Spina Bifida, incidence up to 10%) and Valproate fetal syndrome with cognitive impairment",
+        "text": "Neural tube defects including spina bifida",
         "is_correct": true
       },
       {
         "id": "pharm-sba-084-b",
-        "text": "Transposition of the great arteries exclusively",
+        "text": "Transposition of the great cardiac arteries exclusively",
         "is_correct": false
       },
       {
         "id": "pharm-sba-084-d",
-        "text": "Agenesis of the corpus callosum with limb reduction",
+        "text": "Agenesis of the corpus callosum with severe limb reduction",
         "is_correct": false
       },
       {
         "id": "pharm-sba-084-e",
-        "text": "Cystic fibrosis in all exposed fetuses",
+        "text": "Severe generalized cystic fibrosis in all exposed fetuses",
         "is_correct": false
       },
       {
         "id": "pharm-sba-084-c",
-        "text": "Congenital cataracts and sensorineural deafness",
+        "text": "Congenital cataracts and bilateral sensorineural deafness",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-085",
-    "stem": "At which G-protein coupled receptor do full opioid agonists (Morphine, Fentanyl) act to produce analgesia, respiratory depression, and euphoria?",
+    "stem": "At which G-protein coupled receptor do full opioid agonists act to produce analgesia, respiratory depression, and euphoria?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Pharmacology",
@@ -3206,34 +3206,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-085-b",
-        "text": "Kappa (kappa) opioid receptors exclusively",
+        "text": "Kappa opioid receptors located throughout the central nervous system",
         "is_correct": false
       },
       {
         "id": "pharm-sba-085-d",
-        "text": "NMDA glutamate receptors",
+        "text": "NMDA glutamate receptors located on postsynaptic neuronal membranes",
         "is_correct": false
       },
       {
         "id": "pharm-sba-085-e",
-        "text": "Alpha-2 adrenergic receptors",
+        "text": "Alpha-2 adrenergic receptors located in the locus coeruleus",
         "is_correct": false
       },
       {
         "id": "pharm-sba-085-a",
-        "text": "Mu (micro) Opioid Receptors (coupled to Gi/Go, closing presynaptic voltage-gated Ca2+ channels and opening postsynaptic K+ channels)",
+        "text": "Mu opioid receptors coupled to inhibitory G-proteins",
         "is_correct": true
       },
       {
         "id": "pharm-sba-085-c",
-        "text": "Delta (delta) opioid receptors exclusively",
+        "text": "Delta opioid receptors located within the limbic pain pathways",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-086",
-    "stem": "A patient presents comatose with pinpoint pupils (miosis) and a respiratory rate of 4 breaths/minute following an overdose. What is the specific competitive antidote?",
+    "stem": "A patient presents comatose with pinpoint pupils and a respiratory rate of 4 breaths/minute following an overdose. What is the specific competitive antidote?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Pharmacology",
@@ -3244,34 +3244,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-086-e",
-        "text": "Intravenous Sodium Bicarbonate (sodium channel regenerator)",
+        "text": "Intravenous sodium bicarbonate acting as a cardiac membrane stabilizer",
         "is_correct": false
       },
       {
         "id": "pharm-sba-086-a",
-        "text": "Intravenous Naloxone (pure competitive antagonist at mu, kappa, and delta opioid receptors)",
+        "text": "Intravenous naloxone",
         "is_correct": true
       },
       {
         "id": "pharm-sba-086-d",
-        "text": "Oral N-acetylcysteine (glutathione donor)",
+        "text": "Oral N-acetylcysteine acting as a direct hepatic glutathione donor",
         "is_correct": false
       },
       {
         "id": "pharm-sba-086-c",
-        "text": "Intramuscular Neostigmine (anticholinesterase)",
+        "text": "Intramuscular neostigmine acting as a peripheral anticholinesterase",
         "is_correct": false
       },
       {
         "id": "pharm-sba-086-b",
-        "text": "Intravenous Flumazenil (benzodiazepine antagonist)",
+        "text": "Intravenous flumazenil acting as a specific competitive receptor antagonist",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-087",
-    "stem": "Why is Levodopa (L-DOPA) always co-administered with a peripheral Dopa-Decarboxylase Inhibitor such as Carbidopa or Benserazide?",
+    "stem": "Why is Levodopa always co-administered with a peripheral Dopa-Decarboxylase Inhibitor such as Carbidopa?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -3287,17 +3287,17 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "pharm-sba-087-b",
-        "text": "Carbidopa accelerates hepatic clearance of dopamine metabolites",
+        "text": "Carbidopa accelerates hepatic clearance of circulating dopamine metabolites",
         "is_correct": false
       },
       {
         "id": "pharm-sba-087-a",
-        "text": "Carbidopa does not cross the blood-brain barrier, preventing peripheral conversion of L-DOPA to Dopamine, which minimizes nausea and maximizes CNS bioavailability",
+        "text": "It prevents peripheral conversion of levodopa to dopamine",
         "is_correct": true
       },
       {
         "id": "pharm-sba-087-e",
-        "text": "Carbidopa acts as a powerful central dopaminergic receptor agonist",
+        "text": "Carbidopa acts as a powerful central dopaminergic receptor agonist drug",
         "is_correct": false
       },
       {
@@ -3309,7 +3309,7 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "pharm-sba-088",
-    "stem": "What is the pharmacological role of Catechol-O-Methyltransferase (COMT) inhibitors (e.g. Entacapone) in managing Parkinson's disease with motor fluctuations?",
+    "stem": "What is the pharmacological role of Catechol-O-Methyltransferase inhibitors in managing Parkinson's disease with motor fluctuations?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Pharmacology",
@@ -3320,34 +3320,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-088-a",
-        "text": "Inhibits peripheral COMT breakdown of Levodopa to 3-O-methyldopa, extending Levodopa plasma half-life and smoothing motor 'wearing-off' fluctuations",
+        "text": "Inhibits peripheral levodopa metabolism to extend its plasma half-life",
         "is_correct": true
       },
       {
         "id": "pharm-sba-088-b",
-        "text": "Directly stimulates central dopamine D2 receptors in the caudate",
+        "text": "Directly stimulates central dopamine D2 receptors located in the caudate nucleus",
         "is_correct": false
       },
       {
         "id": "pharm-sba-088-c",
-        "text": "Inhibits central acetylcholinesterase enzymes in the cortex",
+        "text": "Inhibits central acetylcholinesterase enzymes located throughout the cerebral cortex",
         "is_correct": false
       },
       {
         "id": "pharm-sba-088-d",
-        "text": "Blocks central NMDA glutamate receptors to prevent excitotoxicity",
+        "text": "Blocks central NMDA glutamate receptors to prevent neurotoxic excitotoxicity",
         "is_correct": false
       },
       {
         "id": "pharm-sba-088-e",
-        "text": "Reverses striatal Lewy body alpha-synuclein aggregation",
+        "text": "Reverses abnormal striatal Lewy body alpha-synuclein protein aggregation",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-089",
-    "stem": "What is the precise electrophysiological mechanism of action of Local Anaesthetics (e.g. Lidocaine, Bupivacaine)?",
+    "stem": "What is the precise electrophysiological mechanism of action of local anaesthetics?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Pharmacology",
@@ -3358,34 +3358,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-089-a",
-        "text": "Block voltage-gated Sodium (Nav) channels from the inside of the axonal membrane, preventing action potential generation and conduction in sensory nerve fibers",
+        "text": "Block voltage-gated sodium channels from inside the axonal membrane",
         "is_correct": true
       },
       {
         "id": "pharm-sba-089-b",
-        "text": "Open potassium leak channels causing permanent hyperpolarization",
+        "text": "Open potassium leak channels causing permanent neuronal hyperpolarization",
         "is_correct": false
       },
       {
         "id": "pharm-sba-089-d",
-        "text": "Inhibit acetylcholine synthesis in sensory Schwann cells",
+        "text": "Inhibit acetylcholine synthesis within sensory nerve supporting Schwann cells",
         "is_correct": false
       },
       {
         "id": "pharm-sba-089-e",
-        "text": "Block presynaptic calcium channels exclusively in motor neurons",
+        "text": "Block presynaptic calcium channels exclusively in somatic motor neurons",
         "is_correct": false
       },
       {
         "id": "pharm-sba-089-c",
-        "text": "Directly destroy the myelin sheath around sensory nerve fibers",
+        "text": "Directly destroy the lipid myelin sheath surrounding sensory nerve fibers",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-090",
-    "stem": "In inhalation general anaesthesia, what is the definition and significance of Minimum Alveolar Concentration (MAC)?",
+    "stem": "In inhalation general anaesthesia, what is the definition and significance of Minimum Alveolar Concentration?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -3396,34 +3396,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-090-a",
-        "text": "The alveolar concentration of an inhaled anaesthetic at 1 atmosphere that prevents movement in 50% of patients in response to a standard surgical incision; inversely related to potency",
+        "text": "Concentration preventing movement in 50% of patients",
         "is_correct": true
       },
       {
         "id": "pharm-sba-090-d",
-        "text": "The rate of hepatic metabolism of the inhaled gas per hour",
+        "text": "The rate of hepatic metabolism of the inhaled anesthetic gas per hour",
         "is_correct": false
       },
       {
         "id": "pharm-sba-090-b",
-        "text": "The maximum concentration that can be safely breathed without causing cardiac arrest",
+        "text": "The maximum concentration that can be safely breathed without cardiac arrest",
         "is_correct": false
       },
       {
         "id": "pharm-sba-090-c",
-        "text": "The concentration that causes 100% complete memory loss in all patients",
+        "text": "The concentration that causes complete and permanent memory loss in patients",
         "is_correct": false
       },
       {
         "id": "pharm-sba-090-e",
-        "text": "The concentration required to induce complete muscle relaxation",
+        "text": "The concentration required to induce complete peripheral muscle relaxation",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-091",
-    "stem": "What is the fundamental enzyme target of Non-Steroidal Anti-inflammatory Drugs (NSAIDs), and what mediates their anti-inflammatory vs ulcerogenic effects?",
+    "stem": "What is the fundamental enzyme target of Non-Steroidal Anti-inflammatory Drugs, and what mediates their anti-inflammatory versus ulcerogenic effects?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Pharmacology",
@@ -3434,34 +3434,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-091-a",
-        "text": "Inhibition of Cyclooxygenase (COX); anti-inflammatory effect via COX-2 inhibition; gastrointestinal ulceration and bleeding via COX-1 inhibition",
+        "text": "Cyclooxygenase inhibition; anti-inflammatory via COX-2 and ulcers via COX-1",
         "is_correct": true
       },
       {
         "id": "pharm-sba-091-e",
-        "text": "Direct inhibition of proton pump H+/K+-ATPase",
+        "text": "Direct inhibition of gastric mucosal proton pump H+/K+-ATPase",
         "is_correct": false
       },
       {
         "id": "pharm-sba-091-b",
-        "text": "Inhibition of 5-Lipoxygenase; anti-inflammatory via leukotriene suppression; ulcers via thromboxane",
+        "text": "Inhibition of 5-lipoxygenase; anti-inflammatory via leukotrienes and ulcers via thromboxane",
         "is_correct": false
       },
       {
         "id": "pharm-sba-091-d",
-        "text": "Competitive blockade of histamine H2 receptors in the stomach",
+        "text": "Competitive blockade of histamine H2 receptors located in the stomach lining",
         "is_correct": false
       },
       {
         "id": "pharm-sba-091-c",
-        "text": "Inhibition of Phospholipase A2; anti-inflammatory via arachidonate depletion",
+        "text": "Inhibition of cellular phospholipase A2; anti-inflammatory via arachidonate depletion",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-092",
-    "stem": "Why do Selective COX-2 Inhibitors (e.g. Celecoxib, Etoricoxib) carry an increased risk of myocardial infarction and thrombotic cardiovascular events?",
+    "stem": "Why do selective COX-2 inhibitors carry an increased risk of myocardial infarction and thrombotic cardiovascular events?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Pharmacology",
@@ -3472,17 +3472,17 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-092-a",
-        "text": "They selectively inhibit endothelial prostacyclin (PGI2, a vasodilator and platelet inhibitor) while leaving platelet thromboxane A2 (TXA2, a vasoconstrictor and aggregator) unopposed",
+        "text": "They suppress prostacyclin while leaving platelet thromboxane unopposed",
         "is_correct": true
       },
       {
         "id": "pharm-sba-092-b",
-        "text": "They directly bind and rupture coronary atherosclerotic plaques",
+        "text": "They directly bind and rupture vulnerable coronary atherosclerotic plaques",
         "is_correct": false
       },
       {
         "id": "pharm-sba-092-e",
-        "text": "They cause severe coronary vasospasm through muscarinic activation",
+        "text": "They cause severe coronary vasospasm through abnormal muscarinic receptor activation",
         "is_correct": false
       },
       {
@@ -3492,14 +3492,14 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "pharm-sba-092-d",
-        "text": "They permanently inactivate all nitric oxide synthases in the heart",
+        "text": "They permanently inactivate all endothelial nitric oxide synthases in the heart",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-093",
-    "stem": "How does low-dose Aspirin (75-100 mg/day) exert its permanent antiplatelet effect for the lifespan of the platelet (~7-10 days)?",
+    "stem": "How does low-dose aspirin exert its permanent antiplatelet effect for the lifespan of the circulating platelet?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -3510,34 +3510,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-093-c",
-        "text": "Irreversible blockade of the glycoprotein IIb/IIIa receptor complex",
+        "text": "Irreversible blockade of the glycoprotein IIb/IIIa receptor complex on platelets",
         "is_correct": false
       },
       {
         "id": "pharm-sba-093-e",
-        "text": "Direct proteolytic degradation of plasma fibrinogen",
+        "text": "Direct proteolytic degradation of circulating plasma fibrinogen molecules",
         "is_correct": false
       },
       {
         "id": "pharm-sba-093-a",
-        "text": "Irreversible covalent acetylation of a serine residue (Ser-529) in Cyclooxygenase-1 (COX-1), permanently abolishing Thromboxane A2 synthesis in anucleate platelets",
+        "text": "Irreversible acetylation of platelet cyclooxygenase-1 serine residue",
         "is_correct": true
       },
       {
         "id": "pharm-sba-093-b",
-        "text": "Reversible competitive inhibition of the ADP P2Y12 platelet receptor",
+        "text": "Reversible competitive inhibition of the adenosine diphosphate P2Y12 receptor",
         "is_correct": false
       },
       {
         "id": "pharm-sba-093-d",
-        "text": "Stimulation of prostacyclin synthesis in vascular endothelial cells",
+        "text": "Stimulation of protective prostacyclin synthesis in vascular endothelial cells",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-094",
-    "stem": "What is the molecular mechanism by which Glucocorticoids (e.g. Dexamethasone, Prednisolone) exert their profound anti-inflammatory and immunosuppressive actions?",
+    "stem": "What is the molecular mechanism by which glucocorticoids exert their profound anti-inflammatory and immunosuppressive actions?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Pharmacology",
@@ -3548,34 +3548,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-094-d",
-        "text": "Stimulate the synthesis of arachidonic acid from membrane phospholipids",
+        "text": "Stimulate the rapid synthesis of arachidonic acid from membrane phospholipids",
         "is_correct": false
       },
       {
         "id": "pharm-sba-094-a",
-        "text": "Bind intracellular cytoplasmic receptors, translocate to the nucleus, and transrepress pro-inflammatory transcription factors (NF-kappaB and AP-1) while inducing Lipocortin-1 (annexin A1)",
+        "text": "Transrepress pro-inflammatory transcription factors and induce lipocortin-1",
         "is_correct": true
       },
       {
         "id": "pharm-sba-094-c",
-        "text": "Inhibit voltage-gated calcium channels in T-lymphocytes",
+        "text": "Inhibit voltage-gated calcium channels located on the surface of T-lymphocytes",
         "is_correct": false
       },
       {
         "id": "pharm-sba-094-e",
-        "text": "Permanently destroy circulating CD4+ helper T-cells within 1 hour",
+        "text": "Permanently destroy circulating CD4+ helper T-cells within one hour of dosing",
         "is_correct": false
       },
       {
         "id": "pharm-sba-094-b",
-        "text": "Directly bind and neutralize circulating cytokines in the bloodstream",
+        "text": "Directly bind and neutralize circulating pro-inflammatory cytokines in blood",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-095",
-    "stem": "Why must systemic corticosteroid therapy taken for >3 weeks NEVER be abruptly discontinued?",
+    "stem": "Why must systemic corticosteroid therapy taken for more than three weeks never be abruptly discontinued?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Pharmacology",
@@ -3586,34 +3586,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-095-d",
-        "text": "Abrupt withdrawal permanently paralyzes the gastrointestinal tract",
+        "text": "Abrupt withdrawal permanently paralyzes the smooth muscle of the gastrointestinal tract",
         "is_correct": false
       },
       {
         "id": "pharm-sba-095-e",
-        "text": "Abrupt withdrawal causes spontaneous rupture of the spleen",
+        "text": "Abrupt withdrawal causes spontaneous and catastrophic rupture of the splenic capsule",
         "is_correct": false
       },
       {
         "id": "pharm-sba-095-a",
-        "text": "Prolonged exogenous steroids suppress the Hypothalamic-Pituitary-Adrenal (HPA) axis; abrupt withdrawal precipitates life-threatening Acute Adrenal Crisis",
+        "text": "It suppresses the hypothalamic-pituitary-adrenal axis",
         "is_correct": true
       },
       {
         "id": "pharm-sba-095-c",
-        "text": "Abrupt withdrawal triggers massive immediate osteoporosis within 24 hours",
+        "text": "Abrupt withdrawal triggers massive immediate osteoporosis within twenty-four hours",
         "is_correct": false
       },
       {
         "id": "pharm-sba-095-b",
-        "text": "Abrupt withdrawal causes immediate irreversible toxic liver failure",
+        "text": "Abrupt withdrawal causes immediate and irreversible toxic liver failure",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-096",
-    "stem": "What is the mechanism of low-dose weekly Methotrexate as the anchor conventional synthetic DMARD in Rheumatoid Arthritis?",
+    "stem": "What is the mechanism of low-dose weekly methotrexate as the anchor conventional synthetic disease-modifying antirheumatic drug in rheumatoid arthritis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -3624,34 +3624,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-096-a",
-        "text": "Inhibition of aminoimidazolecarboxamide ribonucleotide (AICAR) transformylase and thymidylate synthase, leading to extracellular Adenosine accumulation (anti-inflammatory)",
+        "text": "Inhibition of enzymes leading to extracellular adenosine accumulation",
         "is_correct": true
       },
       {
         "id": "pharm-sba-096-b",
-        "text": "Direct competitive blockade of TNF-alpha cell surface receptors",
+        "text": "Direct competitive blockade of tumor necrosis factor-alpha cell surface receptors",
         "is_correct": false
       },
       {
         "id": "pharm-sba-096-e",
-        "text": "Direct inhibition of cyclooxygenase-1 in synovial joints",
+        "text": "Direct inhibition of cyclooxygenase-1 enzymes located within synovial joint spaces",
         "is_correct": false
       },
       {
         "id": "pharm-sba-096-c",
-        "text": "Complete permanent ablation of bone marrow B-lymphocyte precursors",
+        "text": "Complete and permanent ablation of bone marrow B-lymphocyte precursor cells",
         "is_correct": false
       },
       {
         "id": "pharm-sba-096-d",
-        "text": "Inhibition of bacterial protein synthesis in the gut microbiome",
+        "text": "Inhibition of bacterial protein synthesis within the gastrointestinal microbiome",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-097",
-    "stem": "Which of the following biological agents is a chimeric monoclonal antibody that binds and neutralizes both soluble and transmembrane Tumour Necrosis Factor-alpha (TNF-alpha)?",
+    "stem": "Which of the following biological agents is a monoclonal antibody that binds and neutralizes both soluble and transmembrane tumour necrosis factor-alpha?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Pharmacology",
@@ -3662,34 +3662,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-097-e",
-        "text": "Abatacept (CTLA-4 fusion protein blocking T-cell co-stimulation)",
+        "text": "Abatacept acting as a fusion protein blocking T-cell co-stimulation pathways",
         "is_correct": false
       },
       {
         "id": "pharm-sba-097-c",
-        "text": "Tocilizumab (targeting the Interleukin-6 receptor)",
+        "text": "Tocilizumab acting by targeting and blocking the interleukin-6 receptor",
         "is_correct": false
       },
       {
         "id": "pharm-sba-097-d",
-        "text": "Anakinra (recombinant Interleukin-1 receptor antagonist)",
+        "text": "Anakinra acting as a recombinant interleukin-1 receptor antagonist protein",
         "is_correct": false
       },
       {
         "id": "pharm-sba-097-b",
-        "text": "Rituximab (targeting the CD20 antigen on B-cells)",
+        "text": "Rituximab acting by targeting the CD20 cell surface antigen on B-cells",
         "is_correct": false
       },
       {
         "id": "pharm-sba-097-a",
-        "text": "Infliximab (or Adalimumab, Golimumab)",
+        "text": "Infliximab",
         "is_correct": true
       }
     ]
   },
   {
     "id": "pharm-sba-098",
-    "stem": "Why MUST all patients undergo screening for Latent Tuberculosis (via Tuberculin Skin Test or Interferon-Gamma Release Assay / IGRA) prior to initiating Anti-TNF therapy?",
+    "stem": "Why must all patients undergo screening for latent tuberculosis prior to initiating anti-TNF therapy?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Pharmacology",
@@ -3700,34 +3700,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-098-d",
-        "text": "Anti-TNF agents cause severe hypersensitivity reactions in the presence of BCG",
+        "text": "Anti-TNF agents cause severe hypersensitivity reactions in the presence of BCG vaccination histories and prior exposure",
         "is_correct": false
       },
       {
         "id": "pharm-sba-098-a",
-        "text": "TNF-alpha is critical for the maintenance and structural integrity of granulomas; its blockade can cause catastrophic reactivation of dormant mycobacteria",
+        "text": "TNF-alpha is critical for granuloma integrity and its blockade causes reactivation of dormant mycobacteria",
         "is_correct": true
       },
       {
         "id": "pharm-sba-098-b",
-        "text": "Anti-TNF agents directly stimulate the growth of Mycobacterium tuberculosis",
+        "text": "Anti-TNF agents directly stimulate the intracellular replication and rapid growth of Mycobacterium tuberculosis organisms",
         "is_correct": false
       },
       {
         "id": "pharm-sba-098-e",
-        "text": "Anti-TNF agents are chemically synthesized from live tuberculosis cultures",
+        "text": "Anti-TNF agents are chemically synthesized directly from live tuberculosis cultures used in commercial pharmaceutical production",
         "is_correct": false
       },
       {
         "id": "pharm-sba-098-c",
-        "text": "Anti-TNF agents neutralize all circulating antituberculous antibodies",
+        "text": "Anti-TNF agents neutralize all circulating antituberculous antibodies required for the suppression of latent infection reservoirs",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-099",
-    "stem": "What is the molecular target and mechanism of Rituximab in autoimmune disorders and B-cell lymphomas?",
+    "stem": "What is the molecular target and mechanism of rituximab in autoimmune disorders and B-cell lymphomas?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -3738,34 +3738,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-099-b",
-        "text": "Targeting the CD3 complex on T-lymphocytes causing T-cell apoptosis",
+        "text": "Targeting the CD3 complex on T-lymphocytes causing rapid T-cell apoptosis and profound peripheral immunosuppression",
         "is_correct": false
       },
       {
         "id": "pharm-sba-099-a",
-        "text": "Chimeric monoclonal antibody targeting the CD20 antigen on mature B-lymphocytes, inducing cell lysis via complement and antibody-dependent cytotoxicity",
+        "text": "Chimeric monoclonal antibody targeting the CD20 antigen on mature B-lymphocytes",
         "is_correct": true
       },
       {
         "id": "pharm-sba-099-c",
-        "text": "Targeting the CD4 coreceptor preventing viral attachment",
+        "text": "Targeting the CD4 coreceptor preventing viral attachment and subsequent host cell entry during active infection",
         "is_correct": false
       },
       {
         "id": "pharm-sba-099-e",
-        "text": "Targeting the HER2/neu epidermal growth factor receptor",
+        "text": "Targeting the HER2/neu epidermal growth factor receptor to inhibit downstream signaling pathways in malignant cells",
         "is_correct": false
       },
       {
         "id": "pharm-sba-099-d",
-        "text": "Targeting the CD117 (c-KIT) tyrosine kinase receptor",
+        "text": "Targeting the CD117 (c-KIT) tyrosine kinase receptor to downregulate aberrant cellular proliferation in stromal tissues",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-100",
-    "stem": "How does Colchicine relieve pain and inflammation in acute gouty arthritis?",
+    "stem": "How does colchicine relieve pain and inflammation in acute gouty arthritis?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Pharmacology",
@@ -3776,34 +3776,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-100-e",
-        "text": "Directly antagonizes peripheral opioid receptors in joints",
+        "text": "Directly antagonizes peripheral opioid receptors located within the affected synovial joints to reduce local pain signaling",
         "is_correct": false
       },
       {
         "id": "pharm-sba-100-d",
-        "text": "Inhibits xanthine oxidase, blocking uric acid synthesis",
+        "text": "Inhibits xanthine oxidase enzymes throughout the body, effectively blocking the hepatic synthesis of uric acid crystals",
         "is_correct": false
       },
       {
         "id": "pharm-sba-100-c",
-        "text": "Inhibits renal tubular reabsorption of uric acid (uricosuric action)",
+        "text": "Inhibits renal tubular reabsorption of uric acid to produce a profound uricosuric action and lower serum concentrations",
         "is_correct": false
       },
       {
         "id": "pharm-sba-100-b",
-        "text": "Directly dissolves monosodium urate crystals in synovial fluid",
+        "text": "Directly dissolves monosodium urate crystals accumulated within the synovial fluid of the inflamed articular cavity",
         "is_correct": false
       },
       {
         "id": "pharm-sba-100-a",
-        "text": "Binds to tubulin and prevents microtubule polymerization, inhibiting neutrophil chemotaxis, motility, and inflammasome activation (NLRP3)",
+        "text": "Binds tubulin and prevents microtubule polymerization",
         "is_correct": true
       }
     ]
   },
   {
     "id": "pharm-sba-101",
-    "stem": "What is the enzymatic target of Allopurinol and Febuxostat in the long-term chronic management of hyperuricaemia and tophaceous gout?",
+    "stem": "What is the enzymatic target of allopurinol and febuxostat in the long-term management of hyperuricaemia?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Pharmacology",
@@ -3814,27 +3814,27 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-101-d",
-        "text": "Inhibition of purine biosynthesis in bone marrow cells",
+        "text": "Inhibition of purine biosynthesis pathways occurring within rapidly dividing bone marrow and lymphoid progenitor cells",
         "is_correct": false
       },
       {
         "id": "pharm-sba-101-a",
-        "text": "Inhibition of Xanthine Oxidase, blocking the conversion of hypoxanthine to xanthine and xanthine to uric acid",
+        "text": "Inhibition of xanthine oxidase",
         "is_correct": true
       },
       {
         "id": "pharm-sba-101-e",
-        "text": "Direct stimulation of intestinal uric acid excretion",
+        "text": "Direct stimulation of intestinal uric acid excretion pathways to reduce the total systemic body burden of urate",
         "is_correct": false
       },
       {
         "id": "pharm-sba-101-b",
-        "text": "Inhibition of renal URAT1 uric acid transporters",
+        "text": "Inhibition of specific renal URAT1 uric acid transporters located along the apical membrane of proximal tubular cells",
         "is_correct": false
       },
       {
         "id": "pharm-sba-101-c",
-        "text": "Enzymatic degradation of uric acid into allantoin (action of Rasburicase)",
+        "text": "Enzymatic degradation of circulating uric acid into soluble allantoin via the exogenous administration of rasburicase",
         "is_correct": false
       }
     ]
@@ -3879,7 +3879,7 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "pharm-sba-103",
-    "stem": "How does Probenecid lower serum uric acid in chronic gout, and why is adequate fluid intake mandatory during its use?",
+    "stem": "How does probenecid lower serum uric acid in chronic gout, and why is adequate fluid intake mandatory?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Pharmacology",
@@ -3890,34 +3890,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-103-b",
-        "text": "Inhibits xanthine oxidase; fluids accelerate hepatic clearance",
+        "text": "Inhibits hepatic xanthine oxidase while high fluid intake significantly accelerates the overall metabolic clearance rates",
         "is_correct": false
       },
       {
         "id": "pharm-sba-103-c",
-        "text": "Stimulates renal calcium excretion; fluids prevent hypocalcaemia",
+        "text": "Stimulates renal calcium excretion while aggressive fluid replacement successfully prevents dangerous systemic hypocalcaemia",
         "is_correct": false
       },
       {
         "id": "pharm-sba-103-a",
-        "text": "Inhibits URAT1 transporters in the proximal tubule, blocking uric acid reabsorption and promoting uricosuria; high fluids prevent renal uric acid stone precipitation",
+        "text": "Inhibits URAT1 transporters in the proximal tubule",
         "is_correct": true
       },
       {
         "id": "pharm-sba-103-e",
-        "text": "Directly binds circulating uric acid molecules in the blood",
+        "text": "Directly binds circulating uric acid molecules in the bloodstream, allowing high fluid intake to flush them rapidly",
         "is_correct": false
       },
       {
         "id": "pharm-sba-103-d",
-        "text": "Inhibits intestinal purine absorption; fluids improve bioavailability",
+        "text": "Inhibits intestinal purine absorption while increased fluid consumption improves the overall systemic drug bioavailability",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-104",
-    "stem": "What is the biochemical mechanism of severe hepatocellular necrosis following toxic Paracetamol (Acetaminophen) overdose?",
+    "stem": "What is the biochemical mechanism of severe hepatocellular necrosis following toxic paracetamol overdose?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Pharmacology",
@@ -3928,34 +3928,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-104-e",
-        "text": "Direct inhibition of mitochondrial oxidative phosphorylation in skeletal muscle",
+        "text": "Direct inhibition of mitochondrial oxidative phosphorylation enzymes located within skeletal muscle and hepatic tissues",
         "is_correct": false
       },
       {
         "id": "pharm-sba-104-a",
-        "text": "Saturation of normal glucuronide/sulfate pathways shunts metabolism to CYP2E1, producing toxic NAPQI which depletes glutathione and binds hepatic macromolecules",
+        "text": "Saturation of normal pathways shunts metabolism to CYP2E1",
         "is_correct": true
       },
       {
         "id": "pharm-sba-104-c",
-        "text": "Immediate massive inhibition of renal cyclooxygenase enzymes",
+        "text": "Immediate and massive inhibition of renal cyclooxygenase enzymes leading to acute tubular injury and secondary failure",
         "is_correct": false
       },
       {
         "id": "pharm-sba-104-b",
-        "text": "Direct chemical acid burn to the gastric mucosa causing perforation",
+        "text": "Direct chemical acid burn applied to the gastric mucosa causing extensive tissue destruction and subsequent perforation",
         "is_correct": false
       },
       {
         "id": "pharm-sba-104-d",
-        "text": "Metabolism of paracetamol into concentrated hydrochloric acid in bile",
+        "text": "Metabolism of paracetamol into concentrated hydrochloric acid within the biliary tree causing chemical cholangitis",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-105",
-    "stem": "What is the mechanism of N-Acetylcysteine (NAC) as the specific antidote for acute Paracetamol overdose?",
+    "stem": "What is the mechanism of N-acetylcysteine as the specific antidote for acute paracetamol overdose?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -3966,34 +3966,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-105-a",
-        "text": "Acts as a sulfhydryl donor and precursor for the synthesis of Glutathione, detoxifying NAPQI into non-toxic mercapturic acid conjugates",
+        "text": "Acts as a sulfhydryl donor and glutathione precursor",
         "is_correct": true
       },
       {
         "id": "pharm-sba-105-b",
-        "text": "Competitively inhibits Cytochrome P450 2E1 to stop all metabolism",
+        "text": "Competitively inhibits cytochrome P450 2E1 enzymes in hepatocytes to completely stop all downstream hepatic drug metabolism",
         "is_correct": false
       },
       {
         "id": "pharm-sba-105-c",
-        "text": "Directly binds and neutralizes unmetabolized paracetamol in the stomach",
+        "text": "Directly binds and neutralizes unmetabolized paracetamol molecules remaining inside the lumen of the upper gastrointestinal tract",
         "is_correct": false
       },
       {
         "id": "pharm-sba-105-d",
-        "text": "Stimulates renal tubular secretion of paracetamol into urine",
+        "text": "Stimulates active renal tubular secretion of unmetabolized paracetamol into the collecting system for rapid elimination",
         "is_correct": false
       },
       {
         "id": "pharm-sba-105-e",
-        "text": "Inactivates gastric parietal cell proton pumps",
+        "text": "Inactivates gastric parietal cell proton pumps to reduce acid production and prevent secondary upper gastrointestinal bleeding",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-106",
-    "stem": "What mandatory annual baseline and long-term screening is required for patients taking Hydroxychloroquine for systemic lupus erythematosus or rheumatoid arthritis?",
+    "stem": "What mandatory screening is required for patients taking long-term hydroxychloroquine?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Pharmacology",
@@ -4004,34 +4004,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-106-d",
-        "text": "Annual liver biopsy for toxic cirrhosis",
+        "text": "Annual diagnostic liver biopsy procedures to monitor for the development of drug-induced toxic hepatic cirrhosis",
         "is_correct": false
       },
       {
         "id": "pharm-sba-106-b",
-        "text": "Annual bone marrow aspiration for myelofibrosis",
+        "text": "Annual bone marrow aspiration studies to rule out the onset of secondary medication-induced drug-related myelofibrosis",
         "is_correct": false
       },
       {
         "id": "pharm-sba-106-e",
-        "text": "Annual cranial CT for intracranial calcifications",
+        "text": "Annual cranial computed tomography scans to evaluate for asymptomatic intracranial calcifications and vascular changes",
         "is_correct": false
       },
       {
         "id": "pharm-sba-106-a",
-        "text": "Automated Visual Field testing and Optical Coherence Tomography (OCT) to detect early Hydroxychloroquine Retinopathy ('bull's-eye maculopathy')",
+        "text": "Automated visual field testing and optical coherence tomography",
         "is_correct": true
       },
       {
         "id": "pharm-sba-106-c",
-        "text": "Continuous 24-hour Holter monitoring for ventricular arrhythmias",
+        "text": "Continuous 24-hour ambulatory Holter monitoring sessions to detect dangerous asymptomatic ventricular rhythm disturbances",
         "is_correct": false
       }
     ]
   },
   {
     "id": "pharm-sba-107",
-    "stem": "What is the biochemical target of Leflunomide, a conventional synthetic DMARD used in the treatment of active rheumatoid arthritis?",
+    "stem": "What is the biochemical target of leflunomide in the treatment of active rheumatoid arthritis?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Pharmacology",
@@ -4042,34 +4042,34 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-107-b",
-        "text": "Inhibition of bacterial cell wall peptidoglycan transpeptidase",
+        "text": "Inhibition of bacterial cell wall peptidoglycan transpeptidase enzymes responsible for cross-linking structural peptides",
         "is_correct": false
       },
       {
         "id": "pharm-sba-107-c",
-        "text": "Blockade of inosine monophosphate dehydrogenase in purine synthesis",
+        "text": "Blockade of inosine monophosphate dehydrogenase enzymes involved in the critical intracellular pathways of purine synthesis",
         "is_correct": false
       },
       {
         "id": "pharm-sba-107-d",
-        "text": "Direct inhibition of topoisomerase II in synovial macrophages",
+        "text": "Direct inhibition of topoisomerase II enzymes located within activated synovial macrophages and infiltrating immune cells",
         "is_correct": false
       },
       {
         "id": "pharm-sba-107-e",
-        "text": "Irreversible inhibition of cyclooxygenase-2 in chondrocytes",
+        "text": "Irreversible inhibition of cyclooxygenase-2 inflammatory enzymes expressed by resident articular cartilage chondrocytes",
         "is_correct": false
       },
       {
         "id": "pharm-sba-107-a",
-        "text": "Reversible inhibition of Dihydroorotate Dehydrogenase (DHODH), blocking de novo pyrimidine synthesis in proliferating lymphocytes",
+        "text": "Reversible inhibition of dihydroorotate dehydrogenase",
         "is_correct": true
       }
     ]
   },
   {
     "id": "pharm-sba-108",
-    "stem": "What is the intracellular target of targeted synthetic DMARDs such as Tofacitinib and Baricitinib in rheumatoid arthritis?",
+    "stem": "What is the intracellular target of targeted synthetic DMARDs such as tofacitinib and baricitinib?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Pharmacology",
@@ -4080,27 +4080,331 @@ export const PHARMACOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "pharm-sba-108-b",
-        "text": "Extracellular neutralization of circulating Interleukin-1 beta",
+        "text": "Extracellular neutralization of circulating interleukin-1 beta inflammatory cytokines using engineered monoclonal proteins",
         "is_correct": false
       },
       {
         "id": "pharm-sba-108-a",
-        "text": "Inhibition of Janus Kinases (JAK1, JAK2, JAK3, TYK2), blocking the JAK-STAT cytokine signaling cascade downstream of multiple pro-inflammatory receptors",
+        "text": "Inhibition of Janus kinases",
         "is_correct": true
       },
       {
         "id": "pharm-sba-108-d",
-        "text": "Blockade of nuclear factor of activated T-cells (NFAT)",
+        "text": "Blockade of the nuclear factor of activated T-cells transcription factors required for cytokine gene expression programs",
         "is_correct": false
       },
       {
         "id": "pharm-sba-108-c",
-        "text": "Direct inhibition of intracellular protein kinase C",
+        "text": "Direct inhibition of intracellular protein kinase C pathways that regulate diverse intracellular activation cascades",
         "is_correct": false
       },
       {
         "id": "pharm-sba-108-e",
-        "text": "Direct antagonism of platelet-derived growth factor receptors",
+        "text": "Direct antagonism of platelet-derived growth factor receptors involved in synovial fibroblast proliferation and pannus",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "phar-lib-109",
+    "stem": "A 58-year-old man with a history of myocardial infarction develops a sustained ventricular tachycardia. He is administered an intravenous antiarrhythmic agent that acts primarily as a Class IB sodium channel blocker, known for suppressing ectopic automaticity and being given by slow IV to prevent ventricular fibrillation. Which drug was most likely administered?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Pharmacology",
+    "section": "Cardiovascular Pharmacology",
+    "programme": "both",
+    "explanation": "Lidocaine is a Class IB sodium channel blocker administered via slow IV to suppress ventricular tachycardia and prevent ventricular fibrillation, particularly in emergency settings such as post-myocardial infarction arrhythmias.",
+    "reference": "PodGuide Library: Arrythmia Pharmacology.pdf",
+    "options": [
+      {
+        "id": "phar-lib-109-a",
+        "text": "Lidocaine",
+        "is_correct": true
+      },
+      {
+        "id": "phar-lib-109-b",
+        "text": "Flecainide",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-109-c",
+        "text": "Verapamil",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-109-d",
+        "text": "Amiodarone",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-109-e",
+        "text": "Quinidine",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "phar-lib-110",
+    "stem": "A 67-year-old woman being treated for a chronic cardiac arrhythmia presents with progressive fatigue, weight changes, a dry cough, and elevated liver function tests. She has been on a lipophilic, iodine-containing medication that possesses Class I, II, III, and IV antiarrhythmic properties. Which medication is the most likely cause of her multi-system toxicities?",
+    "question_type": "sba",
+    "difficulty": "hard",
+    "subject": "Pharmacology",
+    "section": "Cardiovascular Pharmacology",
+    "programme": "both",
+    "explanation": "Amiodarone is an iodine-containing, highly lipophilic long-acting antiarrhythmic agent with multiple actions (Class I, II, III, and IV) associated with pulmonary fibrosis, hepatotoxicity, and thyroid abnormalities such as hypothyroidism or hyperthyroidism.",
+    "reference": "PodGuide Library: Arrythmia Pharmacology.pdf",
+    "options": [
+      {
+        "id": "phar-lib-110-a",
+        "text": "Quinidine",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-110-b",
+        "text": "Amiodarone",
+        "is_correct": true
+      },
+      {
+        "id": "phar-lib-110-c",
+        "text": "Verapamil",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-110-d",
+        "text": "Procainamide",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-110-e",
+        "text": "Disopyramide",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "phar-lib-111",
+    "stem": "A 45-year-old man with paroxysmal supraventricular tachycardia (PSVT) arriving from the AV node is given an ultra-short-acting endogenous purine signal molecule via rapid intravenous injection. This agent acts on A1 G-protein-coupled receptors to cause membrane hyperpolarization by activating acetylcholine-sensitive potassium channels. Which drug was administered?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Pharmacology",
+    "section": "Cardiovascular Pharmacology",
+    "programme": "both",
+    "explanation": "Adenosine is an ultra-short-acting endogenous purine signal molecule that activates Ach-sensitive K+ channels to accentuate inward rectifier K+ current, causing membrane hyperpolarization and terminating episodes of PSVT arriving from the AV node.",
+    "reference": "PodGuide Library: Arrythmia Pharmacology.pdf",
+    "options": [
+      {
+        "id": "phar-lib-111-a",
+        "text": "Esmolol",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-111-b",
+        "text": "Adenosine",
+        "is_correct": true
+      },
+      {
+        "id": "phar-lib-111-c",
+        "text": "Diltiazem",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-111-d",
+        "text": "Verapamil",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-111-e",
+        "text": "Atropine",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "phar-lib-112",
+    "stem": "A 52-year-old man receiving long-term antiarrhythmic therapy develops a clinical syndrome characterized by arthralgias, fever, and pleuritic chest pain, along with positive anti-nuclear antibodies. The drug responsible is a Class IA agent known to cause drug-induced systemic lupus erythematosus. Which drug is this?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Pharmacology",
+    "section": "Cardiovascular Pharmacology",
+    "programme": "both",
+    "explanation": "Procainamide is a Class IA antiarrhythmic agent that can cause drug-induced systemic lupus erythematosus as a well-documented adverse effect.",
+    "reference": "PodGuide Library: Arrythmia Pharmacology.pdf",
+    "options": [
+      {
+        "id": "phar-lib-112-a",
+        "text": "Procainamide",
+        "is_correct": true
+      },
+      {
+        "id": "phar-lib-112-b",
+        "text": "Lidocaine",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-112-c",
+        "text": "Propranolol",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-112-d",
+        "text": "Mexiletine",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-112-e",
+        "text": "Verapamil",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "phar-lib-113",
+    "stem": "A patient with digitalis-induced supraventricular tachyarrhythmias is evaluated for treatment. Which of the following medications is specifically indicated for the management of digitalis-induced arrhythmias?",
+    "question_type": "sba",
+    "difficulty": "hard",
+    "subject": "Pharmacology",
+    "section": "Cardiovascular Pharmacology",
+    "programme": "both",
+    "explanation": "Phenytoin is used to treat grand mal epilepsy and is commonly indicated for digitalis-induced arrhythmias, specifically supraventricular tachycardias caused by digitalis toxicity.",
+    "reference": "PodGuide Library: Arrythmia Pharmacology.pdf",
+    "options": [
+      {
+        "id": "phar-lib-113-a",
+        "text": "Quinidine",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-113-b",
+        "text": "Phenytoin",
+        "is_correct": true
+      },
+      {
+        "id": "phar-lib-113-c",
+        "text": "Amiodarone",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-113-d",
+        "text": "Flecainide",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-113-e",
+        "text": "Ibutilide",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "phar-lib-114",
+    "stem": "A 65-year-old woman prescribed a Class IA antiarrhythmic agent for atrial fibrillation develops symptoms including blurred vision, ringing in the ears, headache, and sweaty skin, a constellation of findings known as cinchonism. Which drug was she most likely taking?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Pharmacology",
+    "section": "Cardiovascular Pharmacology",
+    "programme": "both",
+    "explanation": "Quinidine is a Class IA antiarrhythmic agent derived from cinchona bark that can cause cinchonism, characterized by symptoms like tinnitus (hearing loss), blurred vision, headache, and gastrointestinal disturbances.",
+    "reference": "PodGuide Library: Arrythmia Pharmacology.pdf",
+    "options": [
+      {
+        "id": "phar-lib-114-a",
+        "text": "Mexiletine",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-114-b",
+        "text": "Disopyramide",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-114-c",
+        "text": "Quinidine",
+        "is_correct": true
+      },
+      {
+        "id": "phar-lib-114-d",
+        "text": "Procainamide",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-114-e",
+        "text": "Bretylium",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "phar-lib-115",
+    "stem": "A 35-year-old man presents with severe cholinergic side effects including dry mouth, constipation, urinary retention, and blurred vision after starting a Class IA antiarrhythmic drug prescribed as a second-line agent for the prevention of ventricular arrhythmia recurrence. Which drug is the most likely culprit?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Pharmacology",
+    "section": "Cardiovascular Pharmacology",
+    "programme": "both",
+    "explanation": "Disopyramide is a Class IA antiarrhythmic agent noted for prominent anticholinergic side effects, including dry mouth, constipation, urinary retention, and blurred vision.",
+    "reference": "PodGuide Library: Arrythmia Pharmacology.pdf",
+    "options": [
+      {
+        "id": "phar-lib-115-a",
+        "text": "Lidocaine",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-115-b",
+        "text": "Quinidine",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-115-c",
+        "text": "Disopyramide",
+        "is_correct": true
+      },
+      {
+        "id": "phar-lib-115-d",
+        "text": "Procainamide",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-115-e",
+        "text": "Amiodarone",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "phar-lib-116",
+    "stem": "A hospitalized patient experiences a rapid form of polymorphic ventricular tachycardia associated with delayed ventricular repolarization, prolonged QT interval, and characteristic twisting of QRS complexes around the baseline (Torsades de Pointes). Which intervention or agent is classified as a primary cause or contributor to this specific rhythm abnormality based on the pharmacology text?",
+    "question_type": "sba",
+    "difficulty": "hard",
+    "subject": "Pharmacology",
+    "section": "Cardiovascular Pharmacology",
+    "programme": "both",
+    "explanation": "Torsades de Pointes (TdP) is a rapid form of polymorphic VT associated with delayed ventricular repolarization due to blockade of potassium conductance, and can be precipitated or caused by drugs such as Quinidine (via Class IA/III actions and QT prolongation).",
+    "reference": "PodGuide Library: Arrythmia Pharmacology.pdf",
+    "options": [
+      {
+        "id": "phar-lib-116-a",
+        "text": "Quinidine",
+        "is_correct": true
+      },
+      {
+        "id": "phar-lib-116-b",
+        "text": "Lidocaine",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-116-c",
+        "text": "Phenytoin",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-116-d",
+        "text": "Mexiletine",
+        "is_correct": false
+      },
+      {
+        "id": "phar-lib-116-e",
+        "text": "Adenosine",
         "is_correct": false
       }
     ]

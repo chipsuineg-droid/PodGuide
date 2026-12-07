@@ -14,34 +14,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-001-d",
+        "text": "Incidence measures new cases; Prevalence measures total existing cases",
+        "is_correct": true
+      },
+      {
+        "id": "comm-sba-001-c",
         "text": "Incidence includes disease duration; Prevalence is independent of duration",
         "is_correct": false
       },
       {
-        "id": "comm-sba-001-c",
-        "text": "Incidence is expressed as a proportion; Prevalence is always a true rate with time units",
-        "is_correct": false
-      },
-      {
         "id": "comm-sba-001-b",
-        "text": "Incidence measures existing cases; Prevalence measures new cases",
+        "text": "Incidence is expressed as a proportion; Prevalence is always a true rate",
         "is_correct": false
       },
       {
         "id": "comm-sba-001-e",
-        "text": "Incidence only applies to chronic non-communicable diseases",
+        "text": "Incidence measures existing cases; Prevalence measures new cases",
         "is_correct": false
       },
       {
         "id": "comm-sba-001-a",
-        "text": "Incidence measures the number of NEW cases occurring in a population at risk during a specified time period; Prevalence measures the TOTAL number of existing cases at a given point or period in time",
-        "is_correct": true
+        "text": "Incidence only applies to chronic non-communicable diseases",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-002",
-    "stem": "In an analytical epidemiological study, which study design is BEST suited for investigating rare diseases or conditions with long latency periods?",
+    "stem": "Which epidemiological study design is best suited for investigating rare diseases or conditions with long latency periods?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -52,27 +52,27 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-002-c",
-        "text": "Cross-Sectional (Prevalence) Survey",
+        "text": "Cross-sectional prevalence survey design",
         "is_correct": false
       },
       {
         "id": "comm-sba-002-e",
-        "text": "Randomized Controlled Trial",
+        "text": "Randomized controlled clinical trial design",
         "is_correct": false
       },
       {
         "id": "comm-sba-002-b",
-        "text": "Prospective Cohort Study (calculates Relative Risk)",
+        "text": "Prospective cohort follow-up study design",
         "is_correct": false
       },
       {
         "id": "comm-sba-002-a",
-        "text": "Case-Control Study (calculates Odds Ratio)",
+        "text": "Retrospective case-control study design",
         "is_correct": true
       },
       {
         "id": "comm-sba-002-d",
-        "text": "Ecological / Correlational Study",
+        "text": "Ecological population correlation study design",
         "is_correct": false
       }
     ]
@@ -90,34 +90,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-003-a",
-        "text": "Relative Risk (Risk Ratio, RR = Incidence in exposed / Incidence in unexposed)",
+        "text": "Relative risk",
         "is_correct": true
       },
       {
         "id": "comm-sba-003-d",
-        "text": "Attributable Fraction in the population alone",
+        "text": "Attributable fraction in the population alone",
         "is_correct": false
       },
       {
         "id": "comm-sba-003-e",
-        "text": "Correlation coefficient (r)",
+        "text": "Bivariate Pearson correlation coefficient",
         "is_correct": false
       },
       {
         "id": "comm-sba-003-b",
-        "text": "Odds Ratio (OR)",
+        "text": "Odds ratio derived from logistic regression",
         "is_correct": false
       },
       {
         "id": "comm-sba-003-c",
-        "text": "Prevalence Ratio",
+        "text": "Prevalence ratio comparing cross groups",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-004",
-    "stem": "Selection Bias in a case-control study where hospitalized controls do not represent the general population exposure rate is known as:",
+    "stem": "What is the term for selection bias in a case-control study where hospitalized controls do not represent the general population exposure rate?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -128,34 +128,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-004-a",
-        "text": "Berkson's Bias (Berkson's fallacy / admission rate bias)",
+        "text": "Berkson admission rate selection bias",
         "is_correct": true
       },
       {
         "id": "comm-sba-004-b",
-        "text": "Hawthorne effect (observer bias)",
+        "text": "Hawthorne behavioral observer bias",
         "is_correct": false
       },
       {
         "id": "comm-sba-004-e",
-        "text": "Healthy worker effect",
+        "text": "Healthy worker survival selection bias",
         "is_correct": false
       },
       {
         "id": "comm-sba-004-c",
-        "text": "Recall bias",
+        "text": "Differential exposure recall memory bias",
         "is_correct": false
       },
       {
         "id": "comm-sba-004-d",
-        "text": "Lead time bias",
+        "text": "Screening test lead time survival bias",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-005",
-    "stem": "What is Confounding in epidemiological research?",
+    "stem": "What defines confounding in epidemiological research?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -166,34 +166,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-005-a",
-        "text": "A distortion of an association between an exposure and an outcome caused by a third variable that is independently associated with the exposure and is a risk factor for the outcome (not on the causal pathway)",
+        "text": "Distortion of exposure-outcome association by a third variable",
         "is_correct": true
       },
       {
         "id": "comm-sba-005-d",
-        "text": "Random misclassification of disease status across all groups",
+        "text": "Random misclassification of disease status across study groups",
         "is_correct": false
       },
       {
         "id": "comm-sba-005-b",
-        "text": "An error in measuring exposure due to faulty equipment",
+        "text": "Systematic measurement error from uncalibrated clinical equipment",
         "is_correct": false
       },
       {
         "id": "comm-sba-005-c",
-        "text": "Selective loss of high-risk patients to follow-up in a clinical trial",
+        "text": "Selective loss of high-risk patients during trial follow-up",
         "is_correct": false
       },
       {
         "id": "comm-sba-005-e",
-        "text": "The conscious falsification of survey responses by study participants",
+        "text": "Conscious falsification of survey responses by study participants",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-006",
-    "stem": "Which method can be used at the DESIGN stage of an epidemiological study to control for confounding?",
+    "stem": "Which method can be used at the design stage of an epidemiological study to control for confounding?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -204,34 +204,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-006-a",
-        "text": "Randomization, Restriction (matching criteria), and Matching",
+        "text": "Randomization, restriction, and subject matching",
         "is_correct": true
       },
       {
         "id": "comm-sba-006-b",
-        "text": "Stratification and multivariable regression analysis (done at analysis stage)",
+        "text": "Stratification and multivariable regression analysis",
         "is_correct": false
       },
       {
         "id": "comm-sba-006-e",
-        "text": "Post-hoc power calculation",
+        "text": "Post-hoc statistical power calculation tests",
         "is_correct": false
       },
       {
         "id": "comm-sba-006-c",
-        "text": "Increasing the sample size tenfold",
+        "text": "Increasing the total sample size tenfold",
         "is_correct": false
       },
       {
         "id": "comm-sba-006-d",
-        "text": "Blinding of outcome assessors",
+        "text": "Blinding of all clinical outcome assessors",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-007",
-    "stem": "What is Attributable Risk (Risk Difference, AR)?",
+    "stem": "What does Attributable Risk represent in clinical epidemiology?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -242,27 +242,27 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-007-b",
-        "text": "The ratio of incidence in exposed to unexposed",
-        "is_correct": false
+        "text": "Absolute difference in disease incidence",
+        "is_correct": true
       },
       {
         "id": "comm-sba-007-d",
-        "text": "The percentage of healthy subjects who remain disease-free over five years",
+        "text": "Ratio of disease incidence in exposed to unexposed",
         "is_correct": false
       },
       {
         "id": "comm-sba-007-a",
-        "text": "The difference in incidence of disease between the exposed group and the unexposed group (AR = I_exposed - I_unexposed), representing the excess disease risk attributable to the exposure",
-        "is_correct": true
+        "text": "Percentage of healthy subjects remaining disease-free",
+        "is_correct": false
       },
       {
         "id": "comm-sba-007-c",
-        "text": "The probability of developing disease given a positive screening test",
+        "text": "Probability of disease given a positive screening test",
         "is_correct": false
       },
       {
         "id": "comm-sba-007-e",
-        "text": "The number of patients needed to treat to prevent one death",
+        "text": "Number needed to treat to prevent one bad outcome",
         "is_correct": false
       }
     ]
@@ -307,7 +307,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "comm-sba-009",
-    "stem": "What is Herd Immunity in communicable disease epidemiology?",
+    "stem": "What is the primary mechanism of herd immunity in communicable disease populations?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -318,34 +318,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-009-a",
-        "text": "The indirect protection of susceptible individuals in a population when a sufficiently high proportion of individuals are immune, reducing pathogen transmission chains",
+        "text": "Indirect protection of susceptibles via population thresholds",
         "is_correct": true
       },
       {
         "id": "comm-sba-009-b",
-        "text": "The immunity acquired by ingesting colostrum within 24 hours of birth",
+        "text": "Passive immunity acquired by ingesting maternal colostrum",
         "is_correct": false
       },
       {
         "id": "comm-sba-009-e",
-        "text": "The genetic resistance of an entire species to zoonotic pathogens",
+        "text": "Innate genetic resistance of an entire species to pathogens",
         "is_correct": false
       },
       {
         "id": "comm-sba-009-c",
-        "text": "Passive immunity conferred by intravenous immunoglobulin administration",
+        "text": "Artificial passive immunity conferred by immunoglobulin shots",
         "is_correct": false
       },
       {
         "id": "comm-sba-009-d",
-        "text": "Lifelong immunity acquired after suffering a severe wild-type infection",
+        "text": "Lifelong natural immunity acquired after severe wild infection",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-010",
-    "stem": "The Herd Immunity Threshold (HIT) is mathematically related to the Basic Reproduction Number (R0) by which formula?",
+    "stem": "Which formula mathematically relates the herd immunity threshold to the basic reproduction number?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -356,34 +356,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-010-b",
-        "text": "HIT = R0 / (1 + R0)",
-        "is_correct": false
-      },
-      {
-        "id": "comm-sba-010-a",
-        "text": "HIT = 1 - (1 / R0)",
+        "text": "One minus the inverse reproduction number",
         "is_correct": true
       },
       {
+        "id": "comm-sba-010-a",
+        "text": "Reproduction number divided by sum",
+        "is_correct": false
+      },
+      {
         "id": "comm-sba-010-d",
-        "text": "HIT = 1 / (R0)^2",
+        "text": "Inverse squared reproduction number",
         "is_correct": false
       },
       {
         "id": "comm-sba-010-e",
-        "text": "HIT = (R0 - 1) × 100",
+        "text": "Scaled reproduction number minus one",
         "is_correct": false
       },
       {
         "id": "comm-sba-010-c",
-        "text": "HIT = R0 × Attack Rate",
+        "text": "Reproduction times attack rate",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-011",
-    "stem": "The Basic Reproduction Number (R0) of an infectious disease is defined as:",
+    "stem": "How is the basic reproduction number of an infectious disease defined?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -394,34 +394,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-011-d",
-        "text": "The time interval between infection and onset of symptoms",
+        "text": "The time interval between infection and symptom onset",
         "is_correct": false
       },
       {
         "id": "comm-sba-011-c",
-        "text": "The number of new cases diagnosed per 100,000 population per year",
+        "text": "The number of new cases diagnosed per year per capita",
         "is_correct": false
       },
       {
         "id": "comm-sba-011-e",
-        "text": "The number of days an infected individual remains contagious",
+        "text": "The duration of days an infected person remains contagious",
         "is_correct": false
       },
       {
         "id": "comm-sba-011-b",
-        "text": "The percentage of infected individuals who die from the disease",
+        "text": "The percentage of infected individuals who die from disease",
         "is_correct": false
       },
       {
         "id": "comm-sba-011-a",
-        "text": "The average number of secondary cases produced by one infected individual in a COMPLETELY SUSCEPTIBLE population",
+        "text": "Secondary cases produced by one case in a naive population",
         "is_correct": true
       }
     ]
   },
   {
     "id": "comm-sba-012",
-    "stem": "What constitutes an Endemic disease in epidemiology?",
+    "stem": "What characterizes an endemic disease within a population?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -432,34 +432,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-012-d",
-        "text": "A disease transmitted exclusively from animals to humans",
-        "is_correct": false
+        "text": "Constant baseline presence in a geographic area",
+        "is_correct": true
       },
       {
         "id": "comm-sba-012-c",
-        "text": "A global disease outbreak affecting multiple continents simultaneously",
+        "text": "Pathogen transmitted exclusively from animals to humans",
         "is_correct": false
       },
       {
         "id": "comm-sba-012-b",
-        "text": "A sudden, unexpected increase in cases above what is normally expected",
+        "text": "Global outbreak affecting multiple continents at once",
         "is_correct": false
       },
       {
         "id": "comm-sba-012-a",
-        "text": "The constant, habitual, or expected baseline presence of a disease or infectious agent within a given geographic area or population group",
-        "is_correct": true
+        "text": "Sudden unexpected surge in cases above baseline",
+        "is_correct": false
       },
       {
         "id": "comm-sba-012-e",
-        "text": "An infection that is completely eradicated from the human population",
+        "text": "Infection completely eradicated from human hosts",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-013",
-    "stem": "An Epidemic Curve characterized by a sharp, rapid rise to a single prominent peak followed by a relatively rapid decline indicates which type of outbreak?",
+    "stem": "What type of outbreak is indicated by an epidemic curve with a sharp rise to a single peak and rapid decline?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -470,34 +470,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-013-d",
-        "text": "Intermittent common source outbreak",
+        "text": "Intermittent common source exposure outbreak profile",
         "is_correct": false
       },
       {
         "id": "comm-sba-013-c",
-        "text": "Continuous common source outbreak",
+        "text": "Continuous common source exposure outbreak profile",
         "is_correct": false
       },
       {
         "id": "comm-sba-013-b",
-        "text": "Propagated (person-to-person) outbreak (such as seasonal influenza or measles)",
+        "text": "Propagated person-to-person transmission outbreak",
         "is_correct": false
       },
       {
         "id": "comm-sba-013-a",
-        "text": "Point Source (Common Source) outbreak (such as food poisoning from a single contaminated catered meal)",
+        "text": "Point source common exposure outbreak profile",
         "is_correct": true
       },
       {
         "id": "comm-sba-013-e",
-        "text": "Endemic stable transmission",
+        "text": "Endemic stable transmission plateau profile",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-014",
-    "stem": "In an outbreak investigation, what is the Attack Rate?",
+    "stem": "How is the attack rate calculated during an infectious disease outbreak investigation?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -508,12 +508,12 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-014-d",
-        "text": "The speed at which a pathogen multiplies within the bloodstream",
+        "text": "The speed at which a pathogen multiplies in blood",
         "is_correct": false
       },
       {
         "id": "comm-sba-014-e",
-        "text": "The percentage of cultures that grow pathogenic organisms",
+        "text": "The percentage of cultures growing pathogenic bacteria",
         "is_correct": false
       },
       {
@@ -523,19 +523,19 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "comm-sba-014-b",
-        "text": "The proportion of diseased individuals who die from the disease",
+        "text": "The proportion of diseased individuals who die",
         "is_correct": false
       },
       {
         "id": "comm-sba-014-a",
-        "text": "The cumulative incidence of new cases during a defined outbreak period, calculated as: (Number of new cases / Total population at risk) × 100",
+        "text": "New cases divided by total population at risk",
         "is_correct": true
       }
     ]
   },
   {
     "id": "comm-sba-015",
-    "stem": "Case Fatality Rate (CFR) measures:",
+    "stem": "What does the case fatality rate measure in clinical epidemiology?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -546,34 +546,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-015-a",
-        "text": "The proportion of individuals diagnosed with a specific disease who DIE from that disease within a designated time period, reflecting disease virulence",
+        "text": "Proportion of diagnosed individuals who die",
         "is_correct": true
       },
       {
         "id": "comm-sba-015-d",
-        "text": "The number of infant deaths per 1,000 live births",
+        "text": "Number of infant deaths per thousand live births",
         "is_correct": false
       },
       {
         "id": "comm-sba-015-e",
-        "text": "The expected lifespan of a patient after contracting an infection",
+        "text": "Expected lifespan of patient after infection onset",
         "is_correct": false
       },
       {
         "id": "comm-sba-015-b",
-        "text": "The total number of deaths from a disease per 100,000 general population per year (Cause-specific mortality rate)",
+        "text": "Total disease deaths per year per general population",
         "is_correct": false
       },
       {
         "id": "comm-sba-015-c",
-        "text": "The proportion of all deaths in a community attributable to that disease (Proportional mortality rate)",
+        "text": "Proportion of all community deaths from a disease",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-016",
-    "stem": "What is Surveillance in public health, and what distinguishes Active Surveillance from Passive Surveillance?",
+    "stem": "What is the primary difference between active and passive public health surveillance systems?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -584,27 +584,27 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-016-e",
-        "text": "Active surveillance relies entirely on citizen mobile phone apps",
-        "is_correct": false
-      },
-      {
-        "id": "comm-sba-016-a",
-        "text": "Active surveillance involves health department staff proactively contacting clinics/labs to solicit disease reports; Passive surveillance relies on routine voluntary reporting by healthcare providers",
+        "text": "Active solicits reports; passive relies on routine reporting",
         "is_correct": true
       },
       {
+        "id": "comm-sba-016-a",
+        "text": "Active surveillance relies entirely on citizen apps",
+        "is_correct": false
+      },
+      {
         "id": "comm-sba-016-d",
-        "text": "Active surveillance uses only electronic death certificates; Passive surveillance uses surveys",
+        "text": "Active uses death certificates; passive uses surveys",
         "is_correct": false
       },
       {
         "id": "comm-sba-016-c",
-        "text": "Active surveillance is illegal under WHO regulations; Passive surveillance is mandatory",
+        "text": "Active surveillance is illegal; passive is mandatory",
         "is_correct": false
       },
       {
         "id": "comm-sba-016-b",
-        "text": "Active surveillance is continuous; Passive surveillance is only conducted during wars",
+        "text": "Active surveillance is continuous; passive is wartime",
         "is_correct": false
       }
     ]
@@ -632,7 +632,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "comm-sba-017-a",
-        "text": "Recall Bias (a form of Information / Measurement Bias)",
+        "text": "Recall bias",
         "is_correct": true
       },
       {
@@ -649,7 +649,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "comm-sba-018",
-    "stem": "In the evaluation of screening tests, Lead Time Bias refers to:",
+    "stem": "In the evaluation of screening tests, Lead Time Bias refers to what phenomenon?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -660,34 +660,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-018-a",
-        "text": "An artificial inflation of apparent survival time due to diagnosing a disease earlier in its preclinical course without actually altering the ultimate clinical outcome or life expectancy",
+        "text": "Apparent survival inflation from early diagnosis",
         "is_correct": true
       },
       {
         "id": "comm-sba-018-e",
-        "text": "The psychological relief experienced by patients with false-positive results",
+        "text": "Psychological relief from false-positive results",
         "is_correct": false
       },
       {
         "id": "comm-sba-018-d",
-        "text": "The delay between ordering a test and receiving results from the laboratory",
+        "text": "Operational delay in receiving laboratory results",
         "is_correct": false
       },
       {
         "id": "comm-sba-018-b",
-        "text": "The tendency of screening to detect slowly progressive, indolent cases (Length time bias)",
+        "text": "Tendency to detect slowly progressive disease",
         "is_correct": false
       },
       {
         "id": "comm-sba-018-c",
-        "text": "The failure of laboratory technicians to calibrate diagnostic equipment on time",
+        "text": "Failure of technicians to calibrate equipment",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-019",
-    "stem": "In a medical diagnostic test, Sensitivity is defined as:",
+    "stem": "In a medical diagnostic test, Sensitivity is defined as what statistical measure?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -698,34 +698,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-019-d",
-        "text": "The probability that a patient with a negative test is disease-free [NPV]",
+        "text": "The probability that a patient with a negative test result is completely free of the disease",
         "is_correct": false
       },
       {
         "id": "comm-sba-019-c",
-        "text": "The probability that a patient with a positive test actually has the disease [PPV]",
+        "text": "The probability that a patient with a positive test result actually has the target disease",
         "is_correct": false
       },
       {
         "id": "comm-sba-019-b",
-        "text": "The probability that the test is negative in a patient without disease [Specificity]",
+        "text": "The probability that the test result is negative in a patient without the target disease",
         "is_correct": false
       },
       {
         "id": "comm-sba-019-a",
-        "text": "The probability that the test is positive in a patient who HAS the disease [True Positives / (True Positives + False Negatives)]",
+        "text": "The probability that the test is positive in a patient who currently has the target disease",
         "is_correct": true
       },
       {
         "id": "comm-sba-019-e",
-        "text": "The proportion of all test results that are correct [Accuracy]",
+        "text": "The overall proportion of all diagnostic test results that are correctly classified",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-020",
-    "stem": "In a clinical screening test, Specificity is defined as:",
+    "stem": "In a clinical screening test, Specificity is defined as what statistical measure?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -736,34 +736,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-020-c",
-        "text": "The likelihood of having a complication from the screening procedure",
-        "is_correct": false
+        "text": "Probability of a negative test in healthy persons",
+        "is_correct": true
       },
       {
         "id": "comm-sba-020-e",
-        "text": "The stability of the test result upon repeat testing",
+        "text": "Likelihood of complication from the procedure",
         "is_correct": false
       },
       {
         "id": "comm-sba-020-a",
-        "text": "The probability that the test is negative in a person who DOES NOT have the disease [True Negatives / (True Negatives + False Positives)]",
-        "is_correct": true
+        "text": "Analytical stability upon repeated testing",
+        "is_correct": false
       },
       {
         "id": "comm-sba-020-b",
-        "text": "The percentage of diseased individuals identified by the test",
+        "text": "Percentage of diseased individuals identified",
         "is_correct": false
       },
       {
         "id": "comm-sba-020-d",
-        "text": "The ratio of false positives to true positives",
+        "text": "Mathematical ratio of false to true positives",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-021",
-    "stem": "How do Positive Predictive Value (PPV) and Negative Predictive Value (NPV) change when the Prevalence of a disease INCREASES in the tested population?",
+    "stem": "How do Positive Predictive Value and Negative Predictive Value change when disease prevalence increases?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -774,34 +774,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-021-a",
-        "text": "PPV increases; NPV decreases (while Sensitivity and Specificity remain unchanged as intrinsic test properties)",
+        "text": "PPV increases and NPV decreases while parameters stay constant",
         "is_correct": true
       },
       {
         "id": "comm-sba-021-b",
-        "text": "PPV decreases; NPV increases",
+        "text": "PPV decreases and NPV increases while parameters fluctuate",
         "is_correct": false
       },
       {
         "id": "comm-sba-021-d",
-        "text": "Both PPV and NPV decrease simultaneously",
+        "text": "Both predictive values decrease while parameters stay constant",
         "is_correct": false
       },
       {
         "id": "comm-sba-021-c",
-        "text": "Both PPV and NPV increase simultaneously",
+        "text": "Both predictive values increase while parameters stay constant",
         "is_correct": false
       },
       {
         "id": "comm-sba-021-e",
-        "text": "PPV and NPV remain constant regardless of disease prevalence",
+        "text": "Both predictive values remain constant regardless of prevalence",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-022",
-    "stem": "A Type I Error (Alpha error) in statistical hypothesis testing occurs when:",
+    "stem": "A Type I Error in statistical hypothesis testing occurs under which circumstance?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -812,34 +812,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-022-d",
-        "text": "The p-value is calculated using an incorrect degrees of freedom",
+        "text": "The calculated p-value is determined using an incorrect number of degrees of freedom",
         "is_correct": false
       },
       {
         "id": "comm-sba-022-a",
-        "text": "The researcher rejects the null hypothesis (H0) when the null hypothesis is actually true (False Positive conclusion)",
+        "text": "The researcher rejects the null hypothesis when the null hypothesis is actually true",
         "is_correct": true
       },
       {
         "id": "comm-sba-022-b",
-        "text": "The researcher fails to reject the null hypothesis when the alternative hypothesis is true (False Negative conclusion / Beta error)",
+        "text": "The researcher fails to reject the null hypothesis when the alternative hypothesis is true",
         "is_correct": false
       },
       {
         "id": "comm-sba-022-e",
-        "text": "The standard deviation exceeds the sample mean",
+        "text": "The calculated standard deviation exceeds the sample mean in the study population",
         "is_correct": false
       },
       {
         "id": "comm-sba-022-c",
-        "text": "The sample size is too large to detect a true difference",
+        "text": "The chosen sample size is too large to detect a true clinical difference reliably",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-023",
-    "stem": "A Type II Error (Beta error) in hypothesis testing occurs when:",
+    "stem": "A Type II Error in statistical hypothesis testing occurs under which circumstance?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -850,34 +850,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-023-c",
-        "text": "The alpha level is set to 0.01 instead of 0.05",
-        "is_correct": false
+        "text": "Failing to reject the false null hypothesis",
+        "is_correct": true
       },
       {
         "id": "comm-sba-023-b",
-        "text": "The null hypothesis is rejected when it is true (Type I error)",
+        "text": "Chosen alpha significance level set to 0.01",
         "is_correct": false
       },
       {
         "id": "comm-sba-023-e",
-        "text": "The study achieves statistical significance by pure chance",
+        "text": "Rejecting the null hypothesis when true",
         "is_correct": false
       },
       {
         "id": "comm-sba-023-d",
-        "text": "The confidence interval excludes zero",
+        "text": "Achieving statistical significance by chance",
         "is_correct": false
       },
       {
         "id": "comm-sba-023-a",
-        "text": "The researcher fails to reject the null hypothesis when the null hypothesis is false (False Negative conclusion)",
-        "is_correct": true
+        "text": "Confidence interval excluding zero entirely",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-024",
-    "stem": "Statistical Power of a clinical trial is mathematically defined as:",
+    "stem": "Statistical Power of a clinical trial is mathematically defined by which expression?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -888,34 +888,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-024-c",
-        "text": "Alpha / Beta",
+        "text": "The alpha significance level divided by the beta error probability value",
         "is_correct": false
       },
       {
         "id": "comm-sba-024-d",
-        "text": "The p-value multiplied by the sample size",
+        "text": "The calculated p-value multiplied directly by the total study sample size",
         "is_correct": false
       },
       {
         "id": "comm-sba-024-e",
-        "text": "The width of the 95% confidence interval",
+        "text": "The total width of the calculated 95 percent confidence interval range",
         "is_correct": false
       },
       {
         "id": "comm-sba-024-b",
-        "text": "1 - Alpha",
+        "text": "The mathematical difference of one minus the alpha significance level value",
         "is_correct": false
       },
       {
         "id": "comm-sba-024-a",
-        "text": "1 - Beta (the probability of correctly rejecting the null hypothesis when a true effect exists)",
+        "text": "The mathematical difference of one minus the beta error probability value",
         "is_correct": true
       }
     ]
   },
   {
     "id": "comm-sba-025",
-    "stem": "In a positively skewed (right-skewed) distribution of continuous data, what is the mathematical relationship between the Mean, Median, and Mode?",
+    "stem": "In a positively skewed distribution of continuous data, what is the relationship between measures of central tendency?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -926,34 +926,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-025-d",
-        "text": "Median > Mean > Mode",
+        "text": "The median value is greater than the mean value which exceeds the mode",
         "is_correct": false
       },
       {
         "id": "comm-sba-025-b",
-        "text": "Mode > Median > Mean",
+        "text": "The mode value is greater than the median value which exceeds the mean",
         "is_correct": false
       },
       {
         "id": "comm-sba-025-e",
-        "text": "The mean and mode are identical while the median is zero",
+        "text": "The mean and mode values are identical while the median value is zero",
         "is_correct": false
       },
       {
         "id": "comm-sba-025-c",
-        "text": "Mean = Median = Mode (normal distribution)",
+        "text": "The mean, median, and mode values are all equal in a normal distribution",
         "is_correct": false
       },
       {
         "id": "comm-sba-025-a",
-        "text": "Mean > Median > Mode (the mean is pulled toward the long right tail)",
+        "text": "The mean value is greater than the median value which exceeds the mode",
         "is_correct": true
       }
     ]
   },
   {
     "id": "comm-sba-026",
-    "stem": "Which measure of central tendency and measure of dispersion are MOST appropriate for describing non-normally distributed (skewed) continuous data?",
+    "stem": "Which measures are most appropriate for describing non-normally distributed continuous data?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -964,34 +964,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-026-a",
-        "text": "Median and Interquartile Range (IQR = 75th percentile - 25th percentile)",
+        "text": "Median and interquartile range",
         "is_correct": true
       },
       {
         "id": "comm-sba-026-e",
-        "text": "Range alone",
+        "text": "Total range value without central tendency",
         "is_correct": false
       },
       {
         "id": "comm-sba-026-d",
-        "text": "Geometric mean and standard error of the mean (SEM)",
+        "text": "Geometric mean and standard error of mean",
         "is_correct": false
       },
       {
         "id": "comm-sba-026-b",
-        "text": "Mean and Standard Deviation (SD)",
+        "text": "Arithmetic mean and standard deviation",
         "is_correct": false
       },
       {
         "id": "comm-sba-026-c",
-        "text": "Mode and Variance",
+        "text": "Mode value and mathematical variance",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-027",
-    "stem": "In a standard Normal (Gaussian) Distribution, what percentage of observations lie within plus or minus TWO Standard Deviations (±2 SD) of the mean?",
+    "stem": "What percentage of observations lie within plus or minus two standard deviations of the mean in a normal distribution?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -1002,34 +1002,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-027-c",
-        "text": "99.7% (±3 SD)",
-        "is_correct": false
+        "text": "Approximately 95.4 percent of observations",
+        "is_correct": true
       },
       {
         "id": "comm-sba-027-b",
-        "text": "68.2% (±1 SD)",
+        "text": "Approximately 99.7 percent of observations",
         "is_correct": false
       },
       {
         "id": "comm-sba-027-e",
-        "text": "80.0%",
+        "text": "Approximately 68.2 percent of observations",
         "is_correct": false
       },
       {
         "id": "comm-sba-027-d",
-        "text": "50.0%",
+        "text": "Exactly 80.0 percent of sample observations",
         "is_correct": false
       },
       {
         "id": "comm-sba-027-a",
-        "text": "Approximately 95.4% (95%)",
-        "is_correct": true
+        "text": "Exactly 50.0 percent of sample observations",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-028",
-    "stem": "What is the difference between Standard Deviation (SD) and Standard Error of the Mean (SEM)?",
+    "stem": "What is the primary difference between standard deviation and standard error of the mean?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -1040,28 +1040,28 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-028-e",
-        "text": "There is no mathematical difference; the terms are completely interchangeable",
-        "is_correct": false
+        "text": "Deviation quantifies dispersion; error quantifies precision",
+        "is_correct": true
       },
       {
         "id": "comm-sba-028-d",
-        "text": "SD is only used for categorical data; SEM is for continuous data",
+        "text": "There is no mathematical difference between terms",
         "is_correct": false
       },
       {
         "id": "comm-sba-028-c",
-        "text": "SEM is always larger than SD",
+        "text": "Deviation is for categorical; error is continuous",
         "is_correct": false
       },
       {
         "id": "comm-sba-028-b",
-        "text": "SD measures sample size; SEM measures test sensitivity",
+        "text": "Standard error is always larger than deviation",
         "is_correct": false
       },
       {
         "id": "comm-sba-028-a",
-        "text": "SD quantifies the variability/dispersion of individual data values within a sample; SEM quantifies the precision of the sample mean estimating the true population mean (SEM = SD / sqrt(n))",
-        "is_correct": true
+        "text": "Deviation measures sample size and error power",
+        "is_correct": false
       }
     ]
   },
@@ -1143,7 +1143,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "comm-sba-031",
-    "stem": "Which statistical test is used to evaluate the association between TWO Categorical variables presented in a contingency table (e.g. smoking [yes/no] vs lung cancer [yes/no])?",
+    "stem": "Which statistical test evaluates the association between two categorical variables in a contingency table?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -1154,34 +1154,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-031-c",
-        "text": "Pearson correlation coefficient",
+        "text": "Pearson correlation coefficient test for measuring linear association",
         "is_correct": false
       },
       {
         "id": "comm-sba-031-e",
-        "text": "Kruskal-Wallis test",
+        "text": "Kruskal-Wallis non-parametric test for multiple independent groups",
         "is_correct": false
       },
       {
         "id": "comm-sba-031-b",
-        "text": "Student's t-test",
+        "text": "Student t-test for comparing continuous means between two groups",
         "is_correct": false
       },
       {
         "id": "comm-sba-031-a",
-        "text": "Chi-Square (χ²) Test of Independence (or Fisher's Exact Test if expected cell counts are < 5)",
+        "text": "Chi-Square test of independence for evaluating categorical variables",
         "is_correct": true
       },
       {
         "id": "comm-sba-031-d",
-        "text": "Linear regression analysis",
+        "text": "Linear regression analysis for predicting continuous outcome values",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-032",
-    "stem": "If the 95% Confidence Interval for a Relative Risk (RR) or Odds Ratio (OR) includes the number 1.0 (e.g. 95% CI: 0.85 to 1.45), what does this indicate?",
+    "stem": "What does it indicate if the 95 percent confidence interval for a relative risk includes the number 1.0?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -1192,34 +1192,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-032-b",
-        "text": "The association is highly statistically significant (p < 0.001)",
+        "text": "The observed association is highly statistically significant at the p < 0.001 level",
         "is_correct": false
       },
       {
         "id": "comm-sba-032-a",
-        "text": "The association is NOT statistically significant at the p < 0.05 level (fails to reject the null hypothesis of no difference)",
+        "text": "The observed association is not statistically significant at the p < 0.05 level",
         "is_correct": true
       },
       {
         "id": "comm-sba-032-c",
-        "text": "The study had excessive statistical power",
+        "text": "The clinical research study suffered from excessive statistical power issues",
         "is_correct": false
       },
       {
         "id": "comm-sba-032-d",
-        "text": "The exposure causes complete protection from disease",
+        "text": "The evaluated exposure provides complete clinical protection from the disease",
         "is_correct": false
       },
       {
         "id": "comm-sba-032-e",
-        "text": "The relative risk is exactly 1.0 in all sub-populations",
+        "text": "The calculated relative risk is exactly 1.0 across all study sub-populations",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-033",
-    "stem": "If the 95% Confidence Interval for the DIFFERENCE between two means includes ZERO (e.g. 95% CI: -1.2 to +3.4 mmHg), what does this indicate?",
+    "stem": "What does it indicate if the 95 percent confidence interval for the difference between two means includes zero?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -1230,34 +1230,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-033-a",
-        "text": "The difference between the two group means is NOT statistically significant at the p < 0.05 level",
+        "text": "Difference is not statistically significant",
         "is_correct": true
       },
       {
         "id": "comm-sba-033-b",
-        "text": "The treatment was proven to be 100% effective",
+        "text": "Medical treatment proven 100 percent effective",
         "is_correct": false
       },
       {
         "id": "comm-sba-033-d",
-        "text": "The p-value is less than 0.01",
+        "text": "Calculated study p-value is less than 0.01",
         "is_correct": false
       },
       {
         "id": "comm-sba-033-c",
-        "text": "The two group means are perfectly identical",
+        "text": "Calculated group mean values are identical",
         "is_correct": false
       },
       {
         "id": "comm-sba-033-e",
-        "text": "The test statistic must be recalculated using ANOVA",
+        "text": "Test statistic must be recalculated using ANOVA",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-034",
-    "stem": "What does the Pearson Correlation Coefficient (r) measure?",
+    "stem": "What does the Pearson Correlation Coefficient measure?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -1268,27 +1268,27 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-034-a",
-        "text": "The strength and direction of a LINEAR relationship between two continuous variables (ranging from -1.0 to +1.0)",
+        "text": "Strength and direction of a linear relationship",
         "is_correct": true
       },
       {
         "id": "comm-sba-034-e",
-        "text": "The probability of a Type I error",
+        "text": "Exact causal effect of one variable on another",
         "is_correct": false
       },
       {
         "id": "comm-sba-034-b",
-        "text": "The exact causal effect of one variable on another",
+        "text": "Difference between two population medians",
         "is_correct": false
       },
       {
         "id": "comm-sba-034-c",
-        "text": "The difference between two population medians",
+        "text": "Proportion of total variance explained",
         "is_correct": false
       },
       {
         "id": "comm-sba-034-d",
-        "text": "The proportion of total variance explained by the model (R-squared)",
+        "text": "Probability of a Type I error occurring",
         "is_correct": false
       }
     ]
@@ -1333,7 +1333,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "comm-sba-036",
-    "stem": "What is Number Needed to Treat (NNT)?",
+    "stem": "What does Number Needed to Treat represent?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -1344,34 +1344,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-036-a",
-        "text": "The number of patients who need to receive an intervention to prevent ONE additional adverse outcome, calculated as: NNT = 1 / Absolute Risk Reduction (ARR)",
+        "text": "Patients treated to prevent one adverse outcome",
         "is_correct": true
       },
       {
         "id": "comm-sba-036-e",
-        "text": "The reciprocal of the Odds Ratio",
+        "text": "Total number of patients enrolled in trials",
         "is_correct": false
       },
       {
         "id": "comm-sba-036-d",
-        "text": "The number of patients who suffer an adverse drug reaction",
+        "text": "Reciprocal value of relative risk reduction",
         "is_correct": false
       },
       {
         "id": "comm-sba-036-b",
-        "text": "The total number of patients enrolled in a phase III randomized trial",
+        "text": "Patients suffering adverse reactions",
         "is_correct": false
       },
       {
         "id": "comm-sba-036-c",
-        "text": "1 / Relative Risk Reduction",
+        "text": "Reciprocal value of calculated odds ratio",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-037",
-    "stem": "According to the Ottawa Charter for Health Promotion (WHO 1986), what are the five key action areas for health promotion?",
+    "stem": "What are the five key action areas for health promotion defined by the Ottawa Charter?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -1382,27 +1382,27 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-037-b",
-        "text": "Vaccination, Quarantine, Hospital expansion, Drug subsidization, and Medical education",
-        "is_correct": false
-      },
-      {
-        "id": "comm-sba-037-a",
-        "text": "Building healthy public policy, Creating supportive environments, Strengthening community actions, Developing personal skills, and Reorienting health services",
+        "text": "Building policy, environments, community, skills, and services",
         "is_correct": true
       },
       {
+        "id": "comm-sba-037-a",
+        "text": "Vaccination administration, quarantine enforcement, hospital expansion, drug subsidization, and medical education reform",
+        "is_correct": false
+      },
+      {
         "id": "comm-sba-037-c",
-        "text": "Screening, Diagnosis, Treatment, Rehabilitation, and Palliative care",
+        "text": "Screening implementation, clinical diagnosis, active treatment, physical rehabilitation, and specialized palliative care",
         "is_correct": false
       },
       {
         "id": "comm-sba-037-d",
-        "text": "Legislation, Taxation, Incarceration, Rationing, and Isolation",
+        "text": "Legislative restriction, taxation policy, population incarceration, resource rationing, and environmental isolation",
         "is_correct": false
       },
       {
         "id": "comm-sba-037-e",
-        "text": "Nutrition, Hygiene, Sanitation, Clean water, and Insect control only",
+        "text": "Nutritional planning, hygiene promotion, sanitation management, clean water supply, and insect vector control",
         "is_correct": false
       }
     ]
@@ -1420,34 +1420,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-038-d",
-        "text": "Biological prevention, Chemical prevention, and Physical prevention",
-        "is_correct": false
+        "text": "Primary prevention, secondary prevention, and tertiary prevention",
+        "is_correct": true
       },
       {
         "id": "comm-sba-038-c",
-        "text": "Individual prevention, Family prevention, and National prevention",
+        "text": "Inpatient prevention, outpatient prevention, and home health prevention",
         "is_correct": false
       },
       {
         "id": "comm-sba-038-b",
-        "text": "Inpatient prevention, Outpatient prevention, and Home health prevention",
+        "text": "Individual prevention, family prevention, and national prevention",
         "is_correct": false
       },
       {
         "id": "comm-sba-038-e",
-        "text": "Acute prevention, Subacute prevention, and Chronic prevention",
+        "text": "Biological prevention, chemical prevention, and physical prevention",
         "is_correct": false
       },
       {
         "id": "comm-sba-038-a",
-        "text": "Primary prevention (preventing disease onset), Secondary prevention (early detection/screening), and Tertiary prevention (reducing disability/rehabilitation)",
-        "is_correct": true
+        "text": "Acute prevention, subacute prevention, and chronic prevention",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-039",
-    "stem": "What is Primordial Prevention?",
+    "stem": "What is the primary definition of Primordial Prevention?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -1458,34 +1458,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-039-a",
-        "text": "Preventing the emergence and establishment of social, economic, and environmental risk factors (e.g. national legislation banning trans-fats, urban planning promoting walking)",
+        "text": "Preventing the emergence and establishment of social and environmental risk factors",
         "is_correct": true
       },
       {
         "id": "comm-sba-039-b",
-        "text": "Treating patients in intensive care units with mechanical ventilation",
+        "text": "Treating patients in intensive care units with invasive mechanical ventilation",
         "is_correct": false
       },
       {
         "id": "comm-sba-039-c",
-        "text": "Screening neonates for phenylketonuria",
+        "text": "Screening neonates routinely for inherited metabolic disorders",
         "is_correct": false
       },
       {
         "id": "comm-sba-039-e",
-        "text": "Performing coronary artery bypass graft surgery",
+        "text": "Administering prophylactic antibiotics to contacts of infectious disease cases",
         "is_correct": false
       },
       {
         "id": "comm-sba-039-d",
-        "text": "Administering antibiotics to contacts of meningococcal disease",
+        "text": "Performing surgical coronary artery bypass grafting for symptomatic ischemia",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-040",
-    "stem": "Under Wilson and Jungner's WHO screening criteria, which requirement must be met for a disease screening program to be ethically justified?",
+    "stem": "According to Wilson and Jungner's criteria, which requirement must be met for a screening program?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -1496,27 +1496,27 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-040-e",
-        "text": "The screening program must generate commercial revenue for the hospital",
-        "is_correct": false
+        "text": "The condition should be an important health problem with an available effective treatment",
+        "is_correct": true
       },
       {
         "id": "comm-sba-040-b",
-        "text": "The screening test should have 100% sensitivity and 100% specificity with zero cost",
+        "text": "The screening test must demonstrate perfect sensitivity and specificity at zero cost",
         "is_correct": false
       },
       {
         "id": "comm-sba-040-a",
-        "text": "The condition should be an important health problem, have a recognizable latent or early asymptomatic stage, and an acceptable, effective treatment must be available",
-        "is_correct": true
+        "text": "The targeted disease must be an infectious illness caused by an airborne pathogen",
+        "is_correct": false
       },
       {
         "id": "comm-sba-040-c",
-        "text": "The disease must be an infectious illness caused by an airborne virus",
+        "text": "Every positive screening result must be immediately managed with surgical excision",
         "is_correct": false
       },
       {
         "id": "comm-sba-040-d",
-        "text": "Every positive screen must be immediately treated with surgical excision",
+        "text": "The screening program must generate sustainable commercial revenue for the hospital",
         "is_correct": false
       }
     ]
@@ -1561,7 +1561,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "comm-sba-042",
-    "stem": "The 'High-Risk Strategy' vs 'Population Strategy' of prevention, formulated by Geoffrey Rose, states that:",
+    "stem": "What does Geoffrey Rose's High-Risk Strategy versus Population Strategy propose?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -1572,34 +1572,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-042-a",
-        "text": "A large number of people exposed to a small risk may generate more total cases of disease than a small number of people exposed to a high risk (the Prevention Paradox)",
+        "text": "A large number of people at small risk generate more cases than few at high risk",
         "is_correct": true
       },
       {
         "id": "comm-sba-042-e",
-        "text": "Universal vaccination is inferior to treating hospitalized patients",
+        "text": "Screening programs should be restricted only to individuals with private health insurance",
         "is_correct": false
       },
       {
         "id": "comm-sba-042-b",
-        "text": "Screening should be restricted only to millionaires who can afford private therapy",
+        "text": "Targeting high-risk individuals completely eliminates all disease in a community",
         "is_correct": false
       },
       {
         "id": "comm-sba-042-d",
-        "text": "Population-wide interventions always have higher individual motivation",
+        "text": "Population-wide interventions always demonstrate higher individual patient motivation",
         "is_correct": false
       },
       {
         "id": "comm-sba-042-c",
-        "text": "Targeting high-risk individuals eliminates all disease in a community",
+        "text": "Universal vaccination programs are clinically inferior to treating hospitalized patients",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-043",
-    "stem": "What is Health Literacy as defined by public health organizations?",
+    "stem": "How is Health Literacy defined by public health organizations?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -1610,7 +1610,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-043-a",
-        "text": "The degree to which individuals have the capacity to obtain, process, understand, and apply basic health information and services needed to make appropriate health decisions",
+        "text": "The capacity to obtain, process, understand, and apply basic health information",
         "is_correct": true
       },
       {
@@ -1620,24 +1620,24 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "comm-sba-043-c",
-        "text": "Holding a university degree in biology or clinical medicine",
+        "text": "Holding an advanced university degree in biological sciences or medicine",
         "is_correct": false
       },
       {
         "id": "comm-sba-043-d",
-        "text": "The percentage of citizens with personal internet access",
+        "text": "The percentage of citizens with personal broadband internet access at home",
         "is_correct": false
       },
       {
         "id": "comm-sba-043-e",
-        "text": "Knowledge of pharmaceutical patent expiration dates",
+        "text": "Detailed knowledge of pharmaceutical patent expiration dates and regulations",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-044",
-    "stem": "The Social Determinants of Health (SDOH) identified by the WHO Commission include:",
+    "stem": "What do the Social Determinants of Health identified by the WHO Commission include?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -1648,34 +1648,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-044-a",
-        "text": "Socioeconomic status, education level, physical environment, employment, social support networks, and access to healthcare services",
+        "text": "Socioeconomic status, education, physical environment, and healthcare access",
         "is_correct": true
       },
       {
         "id": "comm-sba-044-b",
-        "text": "Single nucleotide polymorphisms exclusively",
+        "text": "Single nucleotide polymorphisms identified through genetic screening tests",
         "is_correct": false
       },
       {
         "id": "comm-sba-044-e",
-        "text": "Hospital bed occupancy rates on weekends alone",
+        "text": "Mitochondrial DNA mutations inherited exclusively from the maternal lineage",
         "is_correct": false
       },
       {
         "id": "comm-sba-044-d",
-        "text": "The brand of pharmaceutical drugs stocked in private clinics",
+        "text": "The brand of pharmaceutical drugs stocked in private outpatient clinics",
         "is_correct": false
       },
       {
         "id": "comm-sba-044-c",
-        "text": "Mitochondrial DNA mutations inherited from the maternal lineage",
+        "text": "Hospital bed occupancy rates recorded exclusively during weekend shifts",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-045",
-    "stem": "What is the primary objective of Harm Reduction strategies in public health (such as needle exchange programs or methadone maintenance)?",
+    "stem": "What is the primary objective of Harm Reduction strategies in public health?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -1686,34 +1686,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-045-e",
-        "text": "To prosecute medical staff who administer naloxone",
-        "is_correct": false
+        "text": "To minimize negative health impacts associated with high-risk behaviors",
+        "is_correct": true
       },
       {
         "id": "comm-sba-045-c",
-        "text": "To completely eliminate the global production of illicit substances within 30 days",
+        "text": "To incarcerate substance users in mandatory state rehabilitation camps",
         "is_correct": false
       },
       {
         "id": "comm-sba-045-d",
-        "text": "To encourage the initiation of drug use among non-users",
+        "text": "To completely eliminate global production of illicit substances rapidly",
         "is_correct": false
       },
       {
         "id": "comm-sba-045-b",
-        "text": "To incarcerate substance users in compulsory rehabilitation camps",
+        "text": "To encourage the initiation of substance use among vulnerable non-users",
         "is_correct": false
       },
       {
         "id": "comm-sba-045-a",
-        "text": "To minimize the negative health, social, and legal impacts associated with high-risk behaviors without necessarily requiring immediate total abstinence",
-        "is_correct": true
+        "text": "To prosecute medical staff who administer emergency reversal agents",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-046",
-    "stem": "In health economics, what is a Quality-Adjusted Life Year (QALY)?",
+    "stem": "In health economics, what does a Quality-Adjusted Life Year represent?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -1724,22 +1724,22 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-046-a",
-        "text": "A measure of disease burden and health outcomes that combines both the QUANTITY (length) and QUALITY of life lived, where 1 QALY equals one year in perfect health",
+        "text": "A measure combining the quantity and quality of life lived by an individual",
         "is_correct": true
       },
       {
         "id": "comm-sba-046-d",
-        "text": "The monetary value of an individual's future economic tax contributions",
-        "is_correct": false
-      },
-      {
-        "id": "comm-sba-046-b",
         "text": "The total financial cost of hospitalization divided by patient age",
         "is_correct": false
       },
       {
-        "id": "comm-sba-046-c",
+        "id": "comm-sba-046-b",
         "text": "The number of calendar years a patient survives with metastatic cancer",
+        "is_correct": false
+      },
+      {
+        "id": "comm-sba-046-c",
+        "text": "The estimated monetary value of an individual's future tax contributions",
         "is_correct": false
       },
       {
@@ -1751,7 +1751,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "comm-sba-047",
-    "stem": "What is the WHO 'MPOWER' package designed to combat?",
+    "stem": "What is the WHO MPOWER package designed to combat?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -1762,34 +1762,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-047-a",
-        "text": "The global Tobacco epidemic (Monitor, Protect from smoke, Offer help to quit, Warn about dangers, Enforce advertising bans, Raise taxes)",
+        "text": "The global tobacco epidemic through monitoring and policy enforcement",
         "is_correct": true
       },
       {
         "id": "comm-sba-047-b",
-        "text": "Maternal mortality in sub-Saharan Africa",
+        "text": "High rates of maternal mortality across developing nations in Africa",
         "is_correct": false
       },
       {
         "id": "comm-sba-047-c",
-        "text": "Malaria drug resistance in Southeast Asia",
+        "text": "Emerging malaria drug resistance throughout regions of Southeast Asia",
         "is_correct": false
       },
       {
         "id": "comm-sba-047-e",
-        "text": "Multidrug-resistant tuberculosis in prisons",
+        "text": "The rising prevalence of childhood obesity and type 2 diabetes mellitus",
         "is_correct": false
       },
       {
         "id": "comm-sba-047-d",
-        "text": "Childhood obesity and type 2 diabetes",
+        "text": "Multidrug-resistant tuberculosis outbreaks within correctional facilities",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-048",
-    "stem": "What is Motivational Interviewing in health promotion?",
+    "stem": "How is Motivational Interviewing characterized in health promotion?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -1800,34 +1800,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-048-d",
-        "text": "A legal deposition taken prior to enrolling in addiction treatment",
-        "is_correct": false
+        "text": "A collaborative counseling style eliciting intrinsic motivation for behavior change",
+        "is_correct": true
       },
       {
         "id": "comm-sba-048-c",
-        "text": "A standardized lecture delivering dietary instructions without discussion",
-        "is_correct": false
-      },
-      {
-        "id": "comm-sba-048-b",
         "text": "A confrontational disciplinary interrogation used to shame non-compliant patients",
         "is_correct": false
       },
       {
+        "id": "comm-sba-048-b",
+        "text": "A standardized lecture delivering dietary instructions without clinical discussion",
+        "is_correct": false
+      },
+      {
         "id": "comm-sba-048-e",
-        "text": "Hypnotherapy performed while the patient is asleep",
+        "text": "A formal legal deposition taken prior to enrolling in addiction treatment",
         "is_correct": false
       },
       {
         "id": "comm-sba-048-a",
-        "text": "A collaborative, client-centered counseling style for eliciting and strengthening an individual's OWN intrinsic motivation and commitment to change unhealthy behaviors",
-        "is_correct": true
+        "text": "A therapeutic hypnotherapy session performed while the patient is asleep",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-049",
-    "stem": "Fluoridation of public water supplies to a concentration of 0.7 mg/L is an example of which level of prevention?",
+    "stem": "Fluoridation of public water supplies represents which level of disease prevention?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -1838,34 +1838,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-049-d",
-        "text": "Quaternary prevention",
-        "is_correct": false
-      },
-      {
-        "id": "comm-sba-049-a",
-        "text": "Primary prevention (population-level intervention preventing dental caries)",
+        "text": "Primary prevention",
         "is_correct": true
       },
       {
-        "id": "comm-sba-049-e",
-        "text": "Rehabilitative prevention",
-        "is_correct": false
-      },
-      {
-        "id": "comm-sba-049-b",
+        "id": "comm-sba-049-a",
         "text": "Secondary prevention",
         "is_correct": false
       },
       {
-        "id": "comm-sba-049-c",
+        "id": "comm-sba-049-e",
         "text": "Tertiary prevention",
+        "is_correct": false
+      },
+      {
+        "id": "comm-sba-049-b",
+        "text": "Quaternary prevention",
+        "is_correct": false
+      },
+      {
+        "id": "comm-sba-049-c",
+        "text": "Rehabilitative prevention",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-050",
-    "stem": "What is Quaternary Prevention in modern healthcare?",
+    "stem": "What is the primary focus of Quaternary Prevention in modern healthcare?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -1876,34 +1876,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-050-a",
-        "text": "Action taken to protect patients from medical over-intervention, over-medicalization, over-diagnosis, and unnecessary iatrogenic harm",
+        "text": "Action taken to protect patients from medical over-intervention and iatrogenic harm",
         "is_correct": true
       },
       {
         "id": "comm-sba-050-b",
-        "text": "Prevention of catastrophic global nuclear conflicts",
+        "text": "Prevention of catastrophic global conflicts involving nuclear weapons",
         "is_correct": false
       },
       {
         "id": "comm-sba-050-c",
-        "text": "Terminal hospice care during the final 48 hours of life",
+        "text": "Terminal hospice care delivered during the final hours of human life",
         "is_correct": false
       },
       {
         "id": "comm-sba-050-d",
-        "text": "Sterilization of surgical instruments using high-pressure autoclaves",
+        "text": "Sterilization of surgical instruments using high-pressure medical autoclaves",
         "is_correct": false
       },
       {
         "id": "comm-sba-050-e",
-        "text": "Universal quarantine during infectious disease emergencies",
+        "text": "Universal community quarantine during infectious disease public emergencies",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-051",
-    "stem": "What is the primary purpose of an Occupational Health Pre-placement (pre-employment) Medical Examination?",
+    "stem": "What is the primary purpose of an occupational health pre-placement medical examination?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -1914,34 +1914,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-051-d",
-        "text": "To determine the employee's political and trade union affiliations",
+        "text": "To document employee political and trade union affiliations",
         "is_correct": false
       },
       {
         "id": "comm-sba-051-a",
-        "text": "To ensure that a prospective worker is physically and mentally fit to perform the specific essential duties of the job safely without endangering themselves or coworkers",
+        "text": "To assess if a prospective worker is physically and mentally fit for the job",
         "is_correct": true
       },
       {
         "id": "comm-sba-051-e",
-        "text": "To guarantee that the worker will never take sick leave",
+        "text": "To guarantee that the worker will never request paid sick leave",
         "is_correct": false
       },
       {
         "id": "comm-sba-051-b",
-        "text": "To disqualify all candidates who carry recessive genetic traits",
+        "text": "To screen and disqualify candidates who carry recessive genetic traits",
         "is_correct": false
       },
       {
         "id": "comm-sba-051-c",
-        "text": "To test workers for non-work-related chronic illnesses to deny health insurance",
+        "text": "To test workers for non-work-related chronic illnesses for insurers",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-052",
-    "stem": "The concept of 'Health In All Policies' (HiAP) means that:",
+    "stem": "What is the primary objective of the 'Health in All Policies' (HiAP) approach?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -1952,34 +1952,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-052-a",
-        "text": "Public policies across all government sectors (transport, housing, agriculture, education) systematically consider health implications and avoid unintended health harms",
+        "text": "To integrate health considerations across all public sector policymaking",
         "is_correct": true
       },
       {
         "id": "comm-sba-052-b",
-        "text": "The Ministry of Health must control all federal spending and taxation",
+        "text": "To empower the ministry of health to control federal taxation",
         "is_correct": false
       },
       {
         "id": "comm-sba-052-c",
-        "text": "Every citizen must purchase private commercial health insurance",
+        "text": "To mandate that every citizen purchase commercial health insurance",
         "is_correct": false
       },
       {
         "id": "comm-sba-052-e",
-        "text": "Hospitals must be constructed in every municipal neighborhood",
+        "text": "To construct community hospitals in every municipal neighborhood",
         "is_correct": false
       },
       {
         "id": "comm-sba-052-d",
-        "text": "All clinical trials must be funded by international charities",
+        "text": "To ensure that all clinical trials receive international charity funding",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-053",
-    "stem": "Which health promotion initiative has proven to be the MOST cost-effective single measure for reducing the global burden of Non-Communicable Diseases?",
+    "stem": "Which intervention is considered the most cost-effective measure for reducing non-communicable diseases?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -1990,17 +1990,17 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-053-d",
-        "text": "Publishing full-page dietary advice in print newspapers",
+        "text": "Publishing dietary advice columns in national print newspapers",
         "is_correct": false
       },
       {
         "id": "comm-sba-053-b",
-        "text": "Distributing free fitness tracking watches to all citizens",
+        "text": "Distributing complimentary fitness tracking watches to citizens",
         "is_correct": false
       },
       {
         "id": "comm-sba-053-c",
-        "text": "Building specialized tertiary cardiac surgical centers",
+        "text": "Constructing specialized tertiary cardiac surgical care centers",
         "is_correct": false
       },
       {
@@ -2010,14 +2010,14 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "comm-sba-053-a",
-        "text": "Raising excise taxes and prices on tobacco, alcohol, and sugar-sweetened beverages ('sin taxes')",
+        "text": "Raising excise taxes on tobacco, alcohol, and sugary beverages",
         "is_correct": true
       }
     ]
   },
   {
     "id": "comm-sba-054",
-    "stem": "The 'Precautionary Principle' in environmental and public health states that:",
+    "stem": "What does the precautionary principle dictate in environmental and public health?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -2028,34 +2028,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-054-a",
-        "text": "When an activity raises threats of harm to human health or the environment, precautionary measures should be taken even if some cause-and-effect relationships are not fully established scientifically",
+        "text": "Precautionary measures should be taken despite scientific uncertainty",
         "is_correct": true
       },
       {
         "id": "comm-sba-054-b",
-        "text": "No public health regulation should ever be enacted without 100% scientific certainty",
+        "text": "No public health regulation should ever lack absolute certainty",
         "is_correct": false
       },
       {
         "id": "comm-sba-054-c",
-        "text": "Industrial chemicals are presumed completely safe until dozens of human fatalities occur",
+        "text": "Industrial chemicals are presumed safe until fatalities occur",
         "is_correct": false
       },
       {
         "id": "comm-sba-054-d",
-        "text": "Public health officers must obtain judicial warrants before inspecting restaurants",
+        "text": "Officers must obtain formal judicial warrants before inspections",
         "is_correct": false
       },
       {
         "id": "comm-sba-054-e",
-        "text": "Quarantine can only be imposed after an epidemic has infected >50% of the population",
+        "text": "Quarantine can only be applied after epidemic infection peaks",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-055",
-    "stem": "What are the six links in the Epidemiological 'Chain of Infection'?",
+    "stem": "What are the six essential components of the epidemiological chain of infection?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -2066,34 +2066,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-055-d",
-        "text": "Fever, Rash, Cough, Diarrhea, Vomiting, and Sepsis",
+        "text": "Fever, rash, cough, diarrhea, vomiting, and systemic sepsis",
         "is_correct": false
       },
       {
         "id": "comm-sba-055-b",
-        "text": "Bacteria, Virus, Fungus, Protozoa, Prion, and Helminth",
+        "text": "Bacteria, virus, fungus, protozoa, prion, and helminth",
         "is_correct": false
       },
       {
         "id": "comm-sba-055-a",
-        "text": "Infectious Agent, Reservoir, Portal of Exit, Mode of Transmission, Portal of Entry, and Susceptible Host",
+        "text": "Agent, reservoir, exit portal, transmission, entry portal, host",
         "is_correct": true
       },
       {
         "id": "comm-sba-055-c",
-        "text": "Incubation, Prodrome, Illness, Decline, Convalescence, and Resolution",
+        "text": "Incubation, prodrome, illness, decline, convalescence, resolution",
         "is_correct": false
       },
       {
         "id": "comm-sba-055-e",
-        "text": "Isolation, Quarantine, Treatment, Vaccination, Contact tracing, and Vector control",
+        "text": "Isolation, quarantine, treatment, vaccination, tracing, vector",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-056",
-    "stem": "What is the key epidemiological distinction between Isolation and Quarantine?",
+    "stem": "What is the primary epidemiological distinction between isolation and quarantine?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -2104,34 +2104,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-056-a",
-        "text": "Isolation separates SICK, infected individuals from others; Quarantine restricts the movement of WELL individuals who were EXPOSED to an infection during the incubation period",
+        "text": "Isolation separates the sick; quarantine restricts exposed well persons",
         "is_correct": true
       },
       {
         "id": "comm-sba-056-d",
-        "text": "Isolation lasts 40 days; Quarantine lasts 7 days",
+        "text": "Isolation lasts forty days; quarantine lasts exactly seven days",
         "is_correct": false
       },
       {
         "id": "comm-sba-056-e",
-        "text": "Isolation applies only to airborne viruses; Quarantine is for foodborne toxins",
+        "text": "Isolation targets airborne viruses; quarantine targets toxins",
         "is_correct": false
       },
       {
         "id": "comm-sba-056-b",
-        "text": "Isolation is for animals; Quarantine is for humans",
+        "text": "Isolation is applied to animals; quarantine is for humans only",
         "is_correct": false
       },
       {
         "id": "comm-sba-056-c",
-        "text": "Isolation is voluntary; Quarantine is always forced by armed forces",
+        "text": "Isolation is completely voluntary; quarantine is always forced",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-057",
-    "stem": "Which disease is the ONLY infectious human disease to be officially declared completely Eradicated from the globe by the World Health Assembly (in 1980)?",
+    "stem": "Which infectious human disease was officially declared eradicated in 1980?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -2142,34 +2142,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-057-c",
-        "text": "Measles",
+        "text": "Measles virus infection",
         "is_correct": false
       },
       {
         "id": "comm-sba-057-a",
-        "text": "Smallpox (Variola virus)",
+        "text": "Smallpox variola virus",
         "is_correct": true
       },
       {
         "id": "comm-sba-057-b",
-        "text": "Poliomyelitis",
+        "text": "Poliomyelitis infection",
         "is_correct": false
       },
       {
         "id": "comm-sba-057-d",
-        "text": "Dracunculiasis (Guinea worm disease)",
+        "text": "Dracunculiasis disease",
         "is_correct": false
       },
       {
         "id": "comm-sba-057-e",
-        "text": "Yellow Fever",
+        "text": "Yellow fever infection",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-058",
-    "stem": "Why was Smallpox amenable to complete biological eradication, unlike influenza or rabies?",
+    "stem": "Why was smallpox successfully eradicated unlike influenza or rabies?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -2180,34 +2180,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-058-a",
-        "text": "Exclusive human reservoir (no animal host), obvious clinical presentation (no subclinical carrier state), stable virus with no antigenic drift, and an effective, thermostable vaccine providing lifelong immunity",
+        "text": "Human reservoir, lack of carriers, stable virus, effective vaccine",
         "is_correct": true
       },
       {
         "id": "comm-sba-058-d",
-        "text": "Treatment with penicillin cured all cases within 24 hours",
+        "text": "Penicillin treatment cured all cases within twenty-four hours",
         "is_correct": false
       },
       {
         "id": "comm-sba-058-e",
-        "text": "It was transmitted by a single mosquito vector that was eradicated",
+        "text": "Transmission occurred via a single eradicated mosquito vector",
         "is_correct": false
       },
       {
         "id": "comm-sba-058-b",
-        "text": "Transmission occurred exclusively via contaminated drinking water",
+        "text": "Infection was transmitted exclusively through drinking water",
         "is_correct": false
       },
       {
         "id": "comm-sba-058-c",
-        "text": "It had an exceptionally low R0 of less than 0.5",
+        "text": "It possessed an exceptionally low reproduction rate below 0.5",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-059",
-    "stem": "Directly Observed Therapy, Short-course (DOTS) is the internationally recommended strategy for controlling which major infectious disease?",
+    "stem": "What is the primary infectious disease managed using the DOTS strategy?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -2218,27 +2218,27 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-059-e",
-        "text": "Leprosy",
+        "text": "Leprosy bacterial infection",
         "is_correct": false
       },
       {
         "id": "comm-sba-059-d",
-        "text": "Schistosomiasis",
+        "text": "Schistosomiasis infection",
         "is_correct": false
       },
       {
         "id": "comm-sba-059-b",
-        "text": "Human Immunodeficiency Virus (HIV)",
+        "text": "Human immunodeficiency virus",
         "is_correct": false
       },
       {
         "id": "comm-sba-059-c",
-        "text": "Hepatitis C",
+        "text": "Hepatitis C virus infection",
         "is_correct": false
       },
       {
         "id": "comm-sba-059-a",
-        "text": "Tuberculosis (Mycobacterium tuberculosis)",
+        "text": "Tuberculosis lung infection",
         "is_correct": true
       }
     ]
@@ -2283,7 +2283,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "comm-sba-061",
-    "stem": "Long-Lasting Insecticidal Nets (LLINs) protect against malaria through which two mechanisms?",
+    "stem": "Through which two main mechanisms do long-lasting insecticidal nets protect against malaria?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -2294,34 +2294,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-061-e",
-        "text": "Vaccinating sleeping individuals through transdermal absorption",
+        "text": "Vaccinating sleepers via transdermal absorption of proteins",
         "is_correct": false
       },
       {
         "id": "comm-sba-061-a",
-        "text": "Physical barrier preventing mosquito contact, and chemical killing/repelling of mosquitoes with pyrethroid insecticides",
+        "text": "Physical barrier and chemical killing of vector mosquitoes",
         "is_correct": true
       },
       {
         "id": "comm-sba-061-b",
-        "text": "Purifying ambient bedroom air via ionic discharge",
+        "text": "Purifying ambient bedroom air via high ionic discharge",
         "is_correct": false
       },
       {
         "id": "comm-sba-061-c",
-        "text": "Attracting mosquitoes into a lethal electrical grid",
+        "text": "Attracting vector mosquitoes into a lethal electrical grid",
         "is_correct": false
       },
       {
         "id": "comm-sba-061-d",
-        "text": "Releasing sterile male mosquitoes into the household",
+        "text": "Releasing sterile male mosquitoes into the sleeping area",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-062",
-    "stem": "The Expanded Programme on Immunization (EPI), launched by WHO in 1974, initially targeted which six childhood infectious diseases?",
+    "stem": "Which six childhood infectious diseases were initially targeted by the EPI in 1974?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -2332,34 +2332,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-062-c",
-        "text": "Smallpox, Rabies, Rubella, Mumps, Varicella, and Meningitis",
+        "text": "Smallpox, rabies, rubella, mumps, varicella, and meningitis",
         "is_correct": false
       },
       {
         "id": "comm-sba-062-b",
-        "text": "HIV, Hepatitis B, Rotavirus, Malaria, Cholera, and Typhoid",
+        "text": "HIV, hepatitis B, rotavirus, malaria, cholera, and typhoid",
         "is_correct": false
       },
       {
         "id": "comm-sba-062-e",
-        "text": "Pneumococcal pneumonia, HPV, Influenza, COVID-19, RSV, and Hepatitis A",
+        "text": "Pneumococcus, HPV, influenza, COVID-19, RSV, and hepatitis A",
         "is_correct": false
       },
       {
         "id": "comm-sba-062-a",
-        "text": "Tuberculosis, Diphtheria, Pertussis, Tetanus, Poliomyelitis, and Measles",
+        "text": "Tuberculosis, diphtheria, pertussis, tetanus, polio, measles",
         "is_correct": true
       },
       {
         "id": "comm-sba-062-d",
-        "text": "Yellow fever, Dengue, Japanese encephalitis, Plague, Anthrax, and Typhus",
+        "text": "Yellow fever, dengue, Japanese encephalitis, plague, typhus",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-063",
-    "stem": "Cold Chain in immunization logistics is defined as:",
+    "stem": "What is the primary purpose of the cold chain in immunization logistics?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -2385,19 +2385,19 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "comm-sba-063-b",
-        "text": "Storing vaccines in liquid nitrogen at -196°C indefinitely",
+        "text": "Storing vaccines in liquid nitrogen at cryogenic levels safely",
         "is_correct": false
       },
       {
         "id": "comm-sba-063-a",
-        "text": "A temperature-controlled supply chain (typically +2°C to +8°C) that maintains vaccine potency from manufacturing to administration",
+        "text": "Maintaining required storage temperatures to preserve potency",
         "is_correct": true
       }
     ]
   },
   {
     "id": "comm-sba-064",
-    "stem": "Which childhood vaccine is a LIVE ATTENUATED bacterial vaccine administered intradermally at birth?",
+    "stem": "Which childhood vaccine consists of a live attenuated bacterial strain administered at birth?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -2408,27 +2408,27 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-064-c",
-        "text": "Hepatitis B vaccine",
+        "text": "Hepatitis B recombinant vaccine",
         "is_correct": false
       },
       {
         "id": "comm-sba-064-b",
-        "text": "DTP (Diphtheria-Tetanus-Pertussis)",
+        "text": "Diphtheria tetanus pertussis vaccine",
         "is_correct": false
       },
       {
         "id": "comm-sba-064-e",
-        "text": "Pneumococcal Conjugate Vaccine (PCV)",
+        "text": "Pneumococcal conjugate vaccine",
         "is_correct": false
       },
       {
         "id": "comm-sba-064-d",
-        "text": "Haemophilus influenzae type b (Hib) vaccine",
+        "text": "Haemophilus influenzae b vaccine",
         "is_correct": false
       },
       {
         "id": "comm-sba-064-a",
-        "text": "BCG (Bacille Calmette-Guérin for Tuberculosis prevention)",
+        "text": "Bacille Calmette-Guérin vaccine",
         "is_correct": true
       }
     ]
@@ -2473,7 +2473,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "comm-sba-066",
-    "stem": "Post-Exposure Prophylaxis (PEP) for Rabies after a Category III animal bite (transdermal bite or scratch) requires:",
+    "stem": "What is required for post-exposure prophylaxis following a category III rabid animal bite?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -2484,34 +2484,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-066-b",
-        "text": "Oral amoxicillin-clavulanate alone for 7 days",
+        "text": "Oral amoxicillin-clavulanate therapy alone for seven days",
         "is_correct": false
       },
       {
         "id": "comm-sba-066-c",
-        "text": "Immediate cauterization of the wound with silver nitrate without vaccination",
+        "text": "Immediate wound cauterization with silver nitrate crystals",
         "is_correct": false
       },
       {
         "id": "comm-sba-066-e",
-        "text": "Administering intravenous acyclovir within 4 hours",
+        "text": "Administering intravenous acyclovir within four hours",
         "is_correct": false
       },
       {
         "id": "comm-sba-066-a",
-        "text": "Immediate thorough wound washing with soap and water for 15 minutes, administration of Rabies Immunoglobulin (RIG) infiltrated around the wound, and a complete course of Rabies Vaccine",
+        "text": "Wound washing, rabies immunoglobulin, and vaccine course",
         "is_correct": true
       },
       {
         "id": "comm-sba-066-d",
-        "text": "Suturing the wound tightly immediately and observation for 10 days",
+        "text": "Tight wound suturing and observation for ten days",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-067",
-    "stem": "In cholera epidemics (Vibrio cholerae), what is the single most important life-saving emergency intervention?",
+    "stem": "What is the single most important life-saving intervention during a cholera outbreak?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -2522,34 +2522,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-067-d",
-        "text": "Total closure of all agricultural produce markets",
+        "text": "Total closure of all regional agricultural produce markets",
         "is_correct": false
       },
       {
         "id": "comm-sba-067-c",
-        "text": "Mass parenteral vaccination with whole-cell killed vaccines",
+        "text": "Mass parenteral vaccination using whole-cell killed vaccines",
         "is_correct": false
       },
       {
         "id": "comm-sba-067-e",
-        "text": "Surgical diversion of sewage into nearby river channels",
+        "text": "Surgical diversion of municipal sewage into river channels",
         "is_correct": false
       },
       {
         "id": "comm-sba-067-b",
-        "text": "Immediate administration of broad-spectrum cephalosporins to every resident",
+        "text": "Immediate administration of broad-spectrum cephalosporins",
         "is_correct": false
       },
       {
         "id": "comm-sba-067-a",
-        "text": "Prompt and vigorous rehydration therapy using Oral Rehydration Salts (ORS) and IV Ringer's Lactate for severe dehydration",
+        "text": "Prompt rehydration therapy using oral salts and IV fluids",
         "is_correct": true
       }
     ]
   },
   {
     "id": "comm-sba-068",
-    "stem": "How is Trachoma (the leading infectious cause of blindness worldwide, caused by Chlamydia trachomatis) controlled using the WHO 'SAFE' strategy?",
+    "stem": "How is Trachoma controlled using the WHO 'SAFE' strategy?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -2560,34 +2560,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-068-a",
-        "text": "Surgery for trichiasis, Antibiotics (azithromycin), Facial cleanliness, and Environmental improvement (sanitation)",
+        "text": "Surgery, antibiotics, facial cleanliness, and environmental improvement",
         "is_correct": true
       },
       {
         "id": "comm-sba-068-b",
-        "text": "Screening, Antivirals, Fumigation, and Education",
+        "text": "Screening, antivirals, fumigation, and health education programs",
         "is_correct": false
       },
       {
         "id": "comm-sba-068-c",
-        "text": "Sanitation, Anthelminthics, Fogging, and Eye drops",
+        "text": "Sanitation, anthelminthics, fogging, and topical eye drops",
         "is_correct": false
       },
       {
         "id": "comm-sba-068-d",
-        "text": "Supplements, Air filtration, Fly catching, and Enucleation",
+        "text": "Supplements, air filtration, vector trapping, and enucleation",
         "is_correct": false
       },
       {
         "id": "comm-sba-068-e",
-        "text": "Sterilization, Antibiotics, Face masks, and Evacuation",
+        "text": "Sterilization, antibiotics, face masks, and surgical evacuation",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-069",
-    "stem": "Mass Drug Administration (MDA) of Ivermectin is the cornerstone of the global campaign to eliminate which Neglected Tropical Disease (NTD)?",
+    "stem": "Mass Drug Administration of Ivermectin is the cornerstone of the global campaign to eliminate which Neglected Tropical Disease?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -2598,34 +2598,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-069-e",
-        "text": "Dracunculiasis",
+        "text": "Dracunculiasis caused by Guinea worm",
         "is_correct": false
       },
       {
         "id": "comm-sba-069-d",
-        "text": "Chagas Disease",
+        "text": "Chagas disease caused by trypanosomes",
         "is_correct": false
       },
       {
         "id": "comm-sba-069-c",
-        "text": "Visceral Leishmaniasis",
+        "text": "Visceral leishmaniasis caused by parasites",
         "is_correct": false
       },
       {
         "id": "comm-sba-069-b",
-        "text": "African Trypanosomiasis",
+        "text": "African trypanosomiasis transmitted by flies",
         "is_correct": false
       },
       {
         "id": "comm-sba-069-a",
-        "text": "Onchocerciasis (River Blindness, transmitted by Simulium blackflies)",
+        "text": "Onchocerciasis transmitted by blackflies",
         "is_correct": true
       }
     ]
   },
   {
     "id": "comm-sba-070",
-    "stem": "Antimicrobial Stewardship programs in healthcare facilities are designed to:",
+    "stem": "What is the primary objective of Antimicrobial Stewardship programs in healthcare facilities?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -2636,17 +2636,17 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-070-c",
-        "text": "Require laboratory culture confirmation before administering any empirical therapy in septic shock",
+        "text": "Require laboratory culture confirmation before administering empirical therapy",
         "is_correct": false
       },
       {
         "id": "comm-sba-070-a",
-        "text": "Optimize the selection, dosing, duration, and route of antimicrobial therapy to cure infections, minimize toxicity, and prevent the emergence of antimicrobial resistance (AMR)",
+        "text": "Optimize selection, dosing, duration, and route of antimicrobial therapy",
         "is_correct": true
       },
       {
         "id": "comm-sba-070-e",
-        "text": "Substitute homeopathic preparations for all surgical prophylaxis",
+        "text": "Substitute homeopathic preparations for all surgical prophylaxis regimens",
         "is_correct": false
       },
       {
@@ -2663,7 +2663,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "comm-sba-071",
-    "stem": "The '95-95-95' global targets established by UNAIDS for HIV control by 2025 aim for:",
+    "stem": "What do the '95-95-95' global targets established by UNAIDS for HIV control aim to achieve?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -2674,34 +2674,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-071-a",
-        "text": "95% of people living with HIV know their status; 95% of diagnosed individuals receive antiretroviral therapy (ART); 95% of those on ART achieve viral suppression",
+        "text": "95% diagnosed, 95% on antiretroviral therapy, and 95% virally suppressed",
         "is_correct": true
       },
       {
         "id": "comm-sba-071-d",
-        "text": "95% of patients tested monthly, 95% compliance with vitamins, 95% survival to age 95",
+        "text": "95% tested monthly, 95% vitamin compliance, and 95% survival rates",
         "is_correct": false
       },
       {
         "id": "comm-sba-071-c",
-        "text": "95% abstinence rate among adolescents, 95% marriage rate, 95% circumcision",
+        "text": "95% adolescent abstinence, 95% marriage rate, and 95% circumcision",
         "is_correct": false
       },
       {
         "id": "comm-sba-071-e",
-        "text": "95% of funding from domestic sources, 95% generic drugs, 95% rural clinics",
+        "text": "95% domestic funding, 95% generic procurement, and 95% rural clinics",
         "is_correct": false
       },
       {
         "id": "comm-sba-071-b",
-        "text": "95% reduction in condom costs, 95% clinic attendance, 95% cure rate",
+        "text": "95% condom cost reduction, 95% clinic attendance, and 95% cure rate",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-072",
-    "stem": "Which international legal agreement establishes binding obligations on 196 countries to detect, assess, and report Public Health Emergencies of International Concern (PHEIC)?",
+    "stem": "Which international legal agreement establishes binding obligations on member countries to detect, assess, and report public health emergencies?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -2712,7 +2712,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-072-a",
-        "text": "International Health Regulations (IHR 2005)",
+        "text": "International Health Regulations",
         "is_correct": true
       },
       {
@@ -2739,7 +2739,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "comm-sba-073",
-    "stem": "According to the World Health Organization, what four disease groups account for over 80% of all premature Non-Communicable Disease (NCD) deaths globally?",
+    "stem": "According to the World Health Organization, what four disease groups account for over 80% of all premature non-communicable disease deaths globally?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -2750,27 +2750,27 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-073-d",
-        "text": "Obesity, Gout, Gallstones, and Peptic ulcer disease",
+        "text": "Obesity, gout, gallstones, and peptic ulcer disease",
         "is_correct": false
       },
       {
         "id": "comm-sba-073-a",
-        "text": "Cardiovascular Diseases, Cancers, Chronic Respiratory Diseases, and Diabetes",
+        "text": "Cardiovascular diseases, cancers, chronic respiratory diseases, and diabetes",
         "is_correct": true
       },
       {
         "id": "comm-sba-073-b",
-        "text": "Alzheimer's disease, Osteoarthritis, Cirrhosis, and Renal failure",
+        "text": "Alzheimer disease, osteoarthritis, cirrhosis, and renal failure",
         "is_correct": false
       },
       {
         "id": "comm-sba-073-e",
-        "text": "Cataracts, Glaucoma, Hearing loss, and Macular degeneration",
+        "text": "Cataracts, glaucoma, hearing loss, and macular degeneration",
         "is_correct": false
       },
       {
         "id": "comm-sba-073-c",
-        "text": "Depression, Schizophrenia, Bipolar disorder, and Anxiety",
+        "text": "Depression, schizophrenia, bipolar disorder, and generalized anxiety",
         "is_correct": false
       }
     ]
@@ -2864,7 +2864,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-076-a",
-        "text": "DASH Diet (Dietary Approaches to Stop Hypertension: rich in fruits, vegetables, whole grains, low-fat dairy; low in saturated fat and sodium < 2g/day)",
+        "text": "Dietary Approaches to Stop Hypertension diet",
         "is_correct": true
       },
       {
@@ -2874,24 +2874,24 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "comm-sba-076-e",
-        "text": "Intermittent fasting without sodium restriction",
+        "text": "Intermittent fasting protocol without sodium restriction",
         "is_correct": false
       },
       {
         "id": "comm-sba-076-b",
-        "text": "Strict ketogenic diet (high fat, low carbohydrate)",
+        "text": "Strict ketogenic diet high in fat and low in carbs",
         "is_correct": false
       },
       {
         "id": "comm-sba-076-c",
-        "text": "Pure carnivore diet",
+        "text": "Pure carnivore diet consisting only of animal products",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-077",
-    "stem": "According to WHO criteria, what fasting plasma glucose (FPG) and glycated hemoglobin (HbA1c) thresholds define Diabetes Mellitus?",
+    "stem": "According to WHO criteria, what fasting plasma glucose and glycated hemoglobin thresholds define diabetes mellitus?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -2902,34 +2902,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-077-c",
-        "text": "FPG >= 11.1 mmol/L or HbA1c >= 8.0%",
+        "text": "Fasting glucose >= 11.1 mmol/L or glycated hemoglobin >= 8.0%",
         "is_correct": false
       },
       {
         "id": "comm-sba-077-b",
-        "text": "FPG >= 6.1 mmol/L or HbA1c >= 6.0%",
+        "text": "Fasting glucose >= 6.1 mmol/L or glycated hemoglobin >= 6.0%",
         "is_correct": false
       },
       {
         "id": "comm-sba-077-a",
-        "text": "Fasting Plasma Glucose >= 7.0 mmol/L (126 mg/dL) or HbA1c >= 6.5% (48 mmol/mol)",
+        "text": "Fasting glucose >= 7.0 mmol/L or glycated hemoglobin >= 6.5%",
         "is_correct": true
       },
       {
         "id": "comm-sba-077-e",
-        "text": "2-hour post-load glucose >= 7.8 mmol/L",
+        "text": "Post-load glucose >= 7.8 mmol/L and normal fasting levels",
         "is_correct": false
       },
       {
         "id": "comm-sba-077-d",
-        "text": "FPG >= 5.6 mmol/L or HbA1c >= 5.7%",
+        "text": "Fasting glucose >= 5.6 mmol/L or glycated hemoglobin >= 5.7%",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-078",
-    "stem": "Metabolic Syndrome, which confers a five-fold increased risk of type 2 diabetes and a three-fold increased risk of cardiovascular disease, is characterized by:",
+    "stem": "Which combination of clinical findings characterizes metabolic syndrome?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -2940,34 +2940,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-078-c",
-        "text": "Elevated LDL cholesterol and elevated total cholesterol alone",
+        "text": "Elevated low-density and total cholesterol levels alone",
         "is_correct": false
       },
       {
         "id": "comm-sba-078-a",
-        "text": "Abdominal (central) obesity, Elevated triglycerides, Reduced HDL cholesterol, Elevated blood pressure, and Elevated fasting blood glucose",
+        "text": "Central obesity, high triglycerides, low high-density lipids, and high glucose",
         "is_correct": true
       },
       {
         "id": "comm-sba-078-e",
-        "text": "Elevated serum uric acid and recurrent renal calculi",
+        "text": "Elevated serum uric acid and recurrent renal stone formation",
         "is_correct": false
       },
       {
         "id": "comm-sba-078-d",
-        "text": "Hypotension with recurrent hypoglycemia and weight loss",
+        "text": "Hypotension associated with recurrent hypoglycemia and weight loss",
         "is_correct": false
       },
       {
         "id": "comm-sba-078-b",
-        "text": "Generalized subcutaneous obesity with normal lipid profiles",
+        "text": "Generalized subcutaneous obesity with completely normal lipid profiles",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-079",
-    "stem": "What is the leading cause of preventable Cancer deaths worldwide, accounting for over 85% of all lung cancer cases?",
+    "stem": "What is the leading cause of preventable cancer deaths worldwide, accounting for over 85% of all lung cancer cases?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -2978,34 +2978,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-079-d",
-        "text": "Occupational asbestos inhalation alone",
+        "text": "Occupational asbestos inhalation in industrial workers",
         "is_correct": false
       },
       {
         "id": "comm-sba-079-a",
-        "text": "Cigarette smoking (and secondhand tobacco smoke exposure)",
+        "text": "Cigarette smoking and secondhand tobacco smoke exposure",
         "is_correct": true
       },
       {
         "id": "comm-sba-079-b",
-        "text": "Radon gas exposure in basements",
+        "text": "Radon gas exposure in poorly ventilated basements",
         "is_correct": false
       },
       {
         "id": "comm-sba-079-e",
-        "text": "Air pollution and fine particulate matter (PM2.5)",
+        "text": "Air pollution and fine particulate matter inhalation",
         "is_correct": false
       },
       {
         "id": "comm-sba-079-c",
-        "text": "Dietary consumption of processed red meat",
+        "text": "Dietary consumption of heavily processed red meat",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-080",
-    "stem": "Which human virus is the primary causative agent of Cervical Cancer, and what preventive measure has revolutionized its global control?",
+    "stem": "Which human virus is the primary causative agent of cervical cancer, and what preventive measure has revolutionized its global control?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -3016,34 +3016,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-080-c",
-        "text": "Human T-cell Lymphotropic Virus (HTLV-1); prevented by avoiding breastfeeding",
+        "text": "Human T-cell lymphotropic virus prevented by avoiding breastfeeding",
         "is_correct": false
       },
       {
         "id": "comm-sba-080-a",
-        "text": "Human Papillomavirus (HPV types 16 and 18); prevented by prophylactic HPV Vaccination of adolescent girls (and boys)",
+        "text": "Human papillomavirus prevented by prophylactic adolescent vaccination",
         "is_correct": true
       },
       {
         "id": "comm-sba-080-e",
-        "text": "Hepatitis C Virus; prevented by interferon injections",
+        "text": "Hepatitis C virus prevented by routine interferon injections",
         "is_correct": false
       },
       {
         "id": "comm-sba-080-b",
-        "text": "Herpes Simplex Virus type 2; prevented by oral valacyclovir",
+        "text": "Herpes simplex virus type 2 prevented by oral valacyclovir",
         "is_correct": false
       },
       {
         "id": "comm-sba-080-d",
-        "text": "Epstein-Barr Virus (EBV); prevented by childhood tonsillectomy",
+        "text": "Epstein-Barr virus prevented by routine childhood tonsillectomy",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-081",
-    "stem": "What is the recommended screening method for Breast Cancer that has been demonstrated to reduce breast cancer mortality in women aged 50 to 69?",
+    "stem": "What is the recommended screening method for breast cancer that has been demonstrated to reduce mortality in women aged 50 to 69?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -3054,34 +3054,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-081-a",
-        "text": "Biennial (every 2 years) Screening Mammography",
+        "text": "Biennial screening mammography examinations",
         "is_correct": true
       },
       {
         "id": "comm-sba-081-d",
-        "text": "Annual screening breast MRI for all average-risk women",
+        "text": "Annual screening breast magnetic resonance imaging",
         "is_correct": false
       },
       {
         "id": "comm-sba-081-b",
-        "text": "Monthly routine clinical breast examination by a physician alone",
+        "text": "Monthly routine clinical breast examination by a physician",
         "is_correct": false
       },
       {
         "id": "comm-sba-081-e",
-        "text": "Routine serum measurement of CA 15-3 and CEA",
+        "text": "Routine serum measurement of tumor markers CA 15-3 and CEA",
         "is_correct": false
       },
       {
         "id": "comm-sba-081-c",
-        "text": "Daily self-breast examination in the shower",
+        "text": "Daily self-breast examination performed in the shower",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-082",
-    "stem": "Colorectal cancer screening in average-risk individuals beginning at age 45-50 can be achieved using:",
+    "stem": "Which modalities can be used for colorectal cancer screening in average-risk individuals beginning at age 45 to 50?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -3097,22 +3097,22 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "comm-sba-082-a",
-        "text": "Annual or biennial Fecal Immunochemical Testing (FIT) or Screening Colonoscopy every 10 years",
+        "text": "Fecal immunochemical testing or screening colonoscopy",
         "is_correct": true
       },
       {
         "id": "comm-sba-082-b",
-        "text": "Annual abdominal ultrasound examinations",
+        "text": "Annual diagnostic abdominal ultrasound examinations",
         "is_correct": false
       },
       {
         "id": "comm-sba-082-e",
-        "text": "Barium enema radiography annually",
+        "text": "Barium enema radiography performed on an annual basis",
         "is_correct": false
       },
       {
         "id": "comm-sba-082-c",
-        "text": "Serum Carcinoembryonic Antigen (CEA) testing every 6 months",
+        "text": "Serum carcinoembryonic antigen testing every 6 months",
         "is_correct": false
       }
     ]
@@ -3157,7 +3157,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "comm-sba-084",
-    "stem": "In developing countries, exposure to Household Air Pollution (HAP) from burning solid fuels (wood, dung, charcoal) in unvented indoor cookstoves is a major risk factor for:",
+    "stem": "In developing countries, exposure to household air pollution from burning solid fuels in unvented indoor cookstoves is a major risk factor for which conditions?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -3168,12 +3168,12 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-084-d",
-        "text": "Malignant melanoma of the skin",
+        "text": "Malignant melanoma of the cutaneous skin",
         "is_correct": false
       },
       {
         "id": "comm-sba-084-c",
-        "text": "Colorectal adenocarcinoma",
+        "text": "Primary colorectal adenocarcinoma",
         "is_correct": false
       },
       {
@@ -3183,12 +3183,12 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "comm-sba-084-e",
-        "text": "Appendicitis in young adults",
+        "text": "Acute appendicitis in young adult patients",
         "is_correct": false
       },
       {
         "id": "comm-sba-084-a",
-        "text": "Chronic Obstructive Pulmonary Disease, acute lower respiratory infections in children, cataracts, and low birth weight",
+        "text": "Chronic obstructive pulmonary disease and lower respiratory infections",
         "is_correct": true
       }
     ]
@@ -3233,7 +3233,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "comm-sba-086",
-    "stem": "What is the leading cause of preventable adult Chronic Kidney Disease (CKD) worldwide?",
+    "stem": "What is the leading cause of preventable adult chronic kidney disease worldwide?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -3244,17 +3244,17 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-086-a",
-        "text": "Diabetic Nephropathy and Hypertensive Nephrosclerosis",
+        "text": "Diabetic nephropathy and hypertensive nephrosclerosis",
         "is_correct": true
       },
       {
         "id": "comm-sba-086-c",
-        "text": "Recurrent nephrolithiasis with staghorn calculi",
+        "text": "Recurrent nephrolithiasis with bilateral staghorn calculi",
         "is_correct": false
       },
       {
         "id": "comm-sba-086-d",
-        "text": "Drug-induced acute interstitial nephritis",
+        "text": "Drug-induced acute interstitial nephritis and toxicity",
         "is_correct": false
       },
       {
@@ -3264,14 +3264,14 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "comm-sba-086-e",
-        "text": "Congenital posterior urethral valves",
+        "text": "Congenital anomalies involving posterior urethral valves",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-087",
-    "stem": "The Global Burden of Disease (GBD) study measures overall disease burden using Disability-Adjusted Life Years (DALYs). A DALY is calculated as:",
+    "stem": "How is a Disability-Adjusted Life Year (DALY) calculated in the Global Burden of Disease study?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -3282,34 +3282,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-087-a",
-        "text": "Years of Life Lost due to premature mortality (YLL) + Years Lived with Disability (YLD)",
+        "text": "Sum of years of life lost and years lived with disability",
         "is_correct": true
       },
       {
         "id": "comm-sba-087-c",
-        "text": "Life expectancy at birth minus current age",
+        "text": "Life expectancy at birth minus the current age of the patient",
         "is_correct": false
       },
       {
         "id": "comm-sba-087-b",
-        "text": "Quality-Adjusted Life Years (QALY) divided by GDP per capita",
+        "text": "Quality-adjusted life years divided by gross domestic product",
         "is_correct": false
       },
       {
         "id": "comm-sba-087-d",
-        "text": "The total healthcare expenditures spent during a patient's final year of life",
+        "text": "Total healthcare expenditures spent during final year of life",
         "is_correct": false
       },
       {
         "id": "comm-sba-087-e",
-        "text": "The hospital readmission rate multiplied by average length of stay",
+        "text": "Hospital readmission rate multiplied by average length of stay",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-088",
-    "stem": "What is the primary public health strategy to combat Iodine Deficiency Disorders (IDD) globally?",
+    "stem": "What is the primary public health strategy utilized to combat iodine deficiency disorders globally?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -3320,7 +3320,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-088-a",
-        "text": "Universal Salt Iodization (potassium iodate added to all edible salt at 20-40 mg/kg)",
+        "text": "Universal salt iodization programs across all domestic retail markets",
         "is_correct": true
       },
       {
@@ -3330,24 +3330,24 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "comm-sba-088-c",
-        "text": "Iodinating communal water reservoirs annually",
+        "text": "Adding concentrated iodine solutions to communal water reservoirs annually",
         "is_correct": false
       },
       {
         "id": "comm-sba-088-b",
-        "text": "Distributing daily multivitamin tablets to schoolchildren",
+        "text": "Distributing daily multivitamin tablets to schoolchildren in endemic zones",
         "is_correct": false
       },
       {
         "id": "comm-sba-088-d",
-        "text": "Promoting exclusive consumption of marine seafood",
+        "text": "Promoting exclusive consumption of marine seafood within coastal regions",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-089",
-    "stem": "What public health measure has successfully reduced the incidence of Neural Tube Defects (NTDs) at the population level in over 80 countries?",
+    "stem": "Which public health intervention has successfully reduced the population incidence of neural tube defects?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -3358,34 +3358,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-089-d",
-        "text": "Encouraging pregnant women to avoid sunlight",
+        "text": "Encouraging pregnant women to avoid direct sunlight during the first trimester",
         "is_correct": false
       },
       {
         "id": "comm-sba-089-c",
-        "text": "Screening all pregnant women with amniocentesis at 8 weeks",
+        "text": "Screening all pregnant women via routine amniocentesis at eight weeks",
         "is_correct": false
       },
       {
         "id": "comm-sba-089-b",
-        "text": "Adding vitamin B12 to public drinking water",
+        "text": "Supplementing municipal public drinking water systems with vitamin B12",
         "is_correct": false
       },
       {
         "id": "comm-sba-089-e",
-        "text": "Banning the use of paracetamol during the first trimester",
+        "text": "Enforcing strict bans against the use of paracetamol during gestation",
         "is_correct": false
       },
       {
         "id": "comm-sba-089-a",
-        "text": "Mandatory fortification of staple wheat flour and cereal grains with Folic Acid",
+        "text": "Mandatory fortification of staple wheat flour and cereal grains with folic acid",
         "is_correct": true
       }
     ]
   },
   {
     "id": "comm-sba-090",
-    "stem": "The 'Cardiovascular Risk Score' approach (such as WHO/ISH risk charts or Framingham Risk Score) estimates:",
+    "stem": "What does a standardized cardiovascular risk scoring tool estimate for a patient?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -3396,34 +3396,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-090-d",
-        "text": "The likelihood of surviving sudden cardiac arrest without CPR",
+        "text": "The likelihood of surviving sudden cardiac arrest without bystander CPR",
         "is_correct": false
       },
       {
         "id": "comm-sba-090-e",
-        "text": "The exact age at which a patient will require a pacemaker",
+        "text": "The exact age at which a patient will require permanent pacemaker insertion",
         "is_correct": false
       },
       {
         "id": "comm-sba-090-c",
-        "text": "The probability of finding coronary artery stenosis > 70% on cardiac catheterization",
+        "text": "The probability of finding coronary artery stenosis exceeding seventy percent",
         "is_correct": false
       },
       {
         "id": "comm-sba-090-b",
-        "text": "The lifetime risk of developing essential hypertension alone",
+        "text": "The lifetime cumulative risk of developing essential hypertension alone",
         "is_correct": false
       },
       {
         "id": "comm-sba-090-a",
-        "text": "The 10-year probability of experiencing a fatal or non-fatal major cardiovascular event (myocardial infarction or stroke) based on combined risk factors",
+        "text": "The ten-year probability of experiencing a major cardiovascular event",
         "is_correct": true
       }
     ]
   },
   {
     "id": "comm-sba-091",
-    "stem": "What is the official WHO definition of Maternal Mortality Ratio (MMR)?",
+    "stem": "What is the official World Health Organization definition of the maternal mortality ratio?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -3434,34 +3434,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-091-b",
-        "text": "The number of maternal deaths per 1,000 women of reproductive age (15-49 years)",
+        "text": "The number of maternal deaths per one thousand women of reproductive age",
         "is_correct": false
       },
       {
         "id": "comm-sba-091-c",
-        "text": "The proportion of all deaths in women caused by pregnancy complications",
+        "text": "The proportion of all deaths in adult women caused by pregnancy complications",
         "is_correct": false
       },
       {
         "id": "comm-sba-091-a",
-        "text": "The number of maternal deaths per 100,000 Live Births during a given time period",
+        "text": "The number of maternal deaths per one hundred thousand live births",
         "is_correct": true
       },
       {
         "id": "comm-sba-091-e",
-        "text": "The number of maternal deaths per 10,000 hospital deliveries",
+        "text": "The number of maternal deaths recorded per ten thousand hospital deliveries",
         "is_correct": false
       },
       {
         "id": "comm-sba-091-d",
-        "text": "The number of stillbirths per 1,000 total births",
+        "text": "The total number of stillbirths per one thousand total births recorded",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-092",
-    "stem": "According to the ICD, a Maternal Death is defined as:",
+    "stem": "How is a maternal death officially defined according to the International Classification of Diseases?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -3472,27 +3472,27 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-092-e",
-        "text": "The death of a fetus before complete expulsion from the mother",
+        "text": "The death of a fetus before complete expulsion or extraction from the mother",
         "is_correct": false
       },
       {
         "id": "comm-sba-092-d",
-        "text": "The death of a mother occurring between 43 days and 1 year post-partum",
+        "text": "The death of a mother occurring between forty-three days and one year postpartum",
         "is_correct": false
       },
       {
         "id": "comm-sba-092-c",
-        "text": "The death of a pregnant woman in a motor vehicle collision",
+        "text": "The death of a pregnant woman resulting from a motor vehicle collision",
         "is_correct": false
       },
       {
         "id": "comm-sba-092-b",
-        "text": "The death of any woman of reproductive age regardless of cause",
+        "text": "The death of any woman of reproductive age regardless of the underlying cause",
         "is_correct": false
       },
       {
         "id": "comm-sba-092-a",
-        "text": "The death of a woman while pregnant or within 42 days of termination of pregnancy, from any cause related to or aggravated by pregnancy or its management, but NOT from accidental or incidental causes",
+        "text": "Death of a woman during pregnancy or shortly after from related complications",
         "is_correct": true
       }
     ]
@@ -3537,7 +3537,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "comm-sba-094",
-    "stem": "What routine prophylactic intervention is the gold standard for Active Management of the Third Stage of Labor (AMTSL) to prevent postpartum hemorrhage?",
+    "stem": "Which prophylactic intervention represents the gold standard for active management of the third stage of labor?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -3548,34 +3548,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-094-d",
-        "text": "Continuous intravenous infusion of heparin",
+        "text": "Continuous intravenous infusion of unfractionated heparin to prevent stasis",
         "is_correct": false
       },
       {
         "id": "comm-sba-094-e",
-        "text": "Application of high-force fundal pressure (Kristeller maneuver)",
+        "text": "Application of high-force fundal pressure using the Kristeller maneuver",
         "is_correct": false
       },
       {
         "id": "comm-sba-094-a",
-        "text": "Administration of a prophylactic uterotonic drug (Oxytocin 10 IU IM or IV) immediately following the birth of the baby",
+        "text": "Administration of a prophylactic uterotonic drug immediately following delivery",
         "is_correct": true
       },
       {
         "id": "comm-sba-094-b",
-        "text": "Routine manual exploration of the uterine cavity",
+        "text": "Routine manual exploration of the uterine cavity following placental expulsion",
         "is_correct": false
       },
       {
         "id": "comm-sba-094-c",
-        "text": "Immediate clamping and cutting of the umbilical cord within 5 seconds",
+        "text": "Immediate clamping and cutting of the umbilical cord within five seconds",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-095",
-    "stem": "Under WHO guidelines (2016), what is the minimum recommended number of Antenatal Care (ANC) contacts during pregnancy?",
+    "stem": "What is the minimum recommended number of antenatal care contacts during a normal pregnancy?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -3586,27 +3586,27 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-095-d",
-        "text": "Monthly visits after delivery only",
+        "text": "Monthly clinical visits scheduled exclusively after delivery has occurred",
         "is_correct": false
       },
       {
         "id": "comm-sba-095-c",
-        "text": "Weekly visits beginning from the 4th week of gestation",
+        "text": "Weekly clinical visits beginning strictly from the fourth week of gestation",
         "is_correct": false
       },
       {
         "id": "comm-sba-095-b",
-        "text": "At least 2 visits",
+        "text": "At least two clinical visits scheduled during the third trimester of pregnancy",
         "is_correct": false
       },
       {
         "id": "comm-sba-095-a",
-        "text": "At least 8 contacts (previously 4 visits in the Focused Antenatal Care model)",
+        "text": "At least eight scheduled clinical contacts throughout the gestational period",
         "is_correct": true
       },
       {
         "id": "comm-sba-095-e",
-        "text": "One comprehensive visit at the time of onset of labor",
+        "text": "One comprehensive clinical visit conducted at the exact onset of true labor",
         "is_correct": false
       }
     ]
@@ -3651,7 +3651,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "comm-sba-097",
-    "stem": "Neonatal Mortality refers to infant deaths occurring during which specific critical time window?",
+    "stem": "During which specific time window do infant deaths define neonatal mortality?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -3662,34 +3662,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-097-e",
-        "text": "Exclusively during the first 24 hours after birth",
+        "text": "Exclusively during the first twenty-four hours following live birth",
         "is_correct": false
       },
       {
         "id": "comm-sba-097-a",
-        "text": "Within the first 28 days of life (days 0 to 27)",
+        "text": "Within the first twenty-eight completed days of an infant's life",
         "is_correct": true
       },
       {
         "id": "comm-sba-097-d",
-        "text": "During the second year of life",
+        "text": "Throughout the duration of the second year of an infant's life",
         "is_correct": false
       },
       {
         "id": "comm-sba-097-b",
-        "text": "Within the first 7 days of life only (Early neonatal mortality)",
+        "text": "Within the first seven completed days of life to measure early mortality",
         "is_correct": false
       },
       {
         "id": "comm-sba-097-c",
-        "text": "Between 28 days and 1 year of age (Post-neonatal mortality)",
+        "text": "Between twenty-eight days and one full year of age to track late deaths",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-098",
-    "stem": "What are the three leading causes of Neonatal Death worldwide?",
+    "stem": "What are the three leading causes of neonatal death worldwide?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -3700,34 +3700,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-098-b",
-        "text": "Congenital heart disease, Leukemia, and Sudden infant death syndrome",
+        "text": "Congenital heart disease, childhood leukemia, and sudden infant death syndrome",
         "is_correct": false
       },
       {
         "id": "comm-sba-098-e",
-        "text": "Protein-energy malnutrition, Scurvy, and Rickets",
+        "text": "Severe protein-energy malnutrition, clinical scurvy, and infantile rickets",
         "is_correct": false
       },
       {
         "id": "comm-sba-098-a",
-        "text": "Preterm birth complications, Intrapartum-related events (Birth Asphyxia), and Severe neonatal infections (sepsis/pneumonia)",
+        "text": "Preterm birth complications, intrapartum events, and neonatal infections",
         "is_correct": true
       },
       {
         "id": "comm-sba-098-c",
-        "text": "Gastroenteritis, Malaria, and Measles",
+        "text": "Acute viral gastroenteritis, acute malaria, and severe measles infection",
         "is_correct": false
       },
       {
         "id": "comm-sba-098-d",
-        "text": "Accidental trauma, Poisoning, and Drowning",
+        "text": "Accidental physical trauma, accidental poisoning, and accidental drowning",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-099",
-    "stem": "What is the WHO recommendation for Exclusive Breastfeeding?",
+    "stem": "What is the current World Health Organization recommendation regarding exclusive breastfeeding?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -3738,12 +3738,12 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-099-d",
-        "text": "Introducing solid cereal porridge at 2 months of age",
+        "text": "Introducing solid cereal porridge alongside breast milk at two months",
         "is_correct": false
       },
       {
         "id": "comm-sba-099-c",
-        "text": "Alternating breast milk and formula from day 1 to increase caloric intake",
+        "text": "Alternating breast milk and commercial formula from day one of life",
         "is_correct": false
       },
       {
@@ -3753,19 +3753,19 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "comm-sba-099-b",
-        "text": "Exclusive breastfeeding for 2 weeks followed by immediate transition to cow's milk",
+        "text": "Exclusive breastfeeding for two weeks followed by transition to cow milk",
         "is_correct": false
       },
       {
         "id": "comm-sba-099-a",
-        "text": "Exclusive breastfeeding for the first 6 months of life (no other foods or liquids, not even water), followed by continued breastfeeding with complementary foods up to 2 years or beyond",
+        "text": "Exclusive breastfeeding for the first six months with continued feeding",
         "is_correct": true
       }
     ]
   },
   {
     "id": "comm-sba-100",
-    "stem": "Kangaroo Mother Care (KMC) for low-birth-weight (<2,000g) and preterm infants consists of:",
+    "stem": "What core clinical components constitute Kangaroo Mother Care for vulnerable infants?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -3781,12 +3781,12 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "comm-sba-100-a",
-        "text": "Continuous skin-to-skin contact between mother and infant, exclusive breastfeeding, and early hospital discharge with supportive follow-up",
+        "text": "Skin-to-skin contact, exclusive breastfeeding, and early discharge",
         "is_correct": true
       },
       {
         "id": "comm-sba-100-b",
-        "text": "Placing the infant in a closed radiant warmer incubator for 30 consecutive days",
+        "text": "Placing the infant in a closed radiant warmer incubator for thirty days",
         "is_correct": false
       },
       {
@@ -3796,14 +3796,14 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "comm-sba-100-d",
-        "text": "Immediate transfer to a tertiary neonatal ICU in a foreign country",
+        "text": "Immediate transfer to a specialized tertiary neonatal intensive care unit",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-101",
-    "stem": "What is the Partograph (or Partogram) used for in intrapartum obstetric care?",
+    "stem": "What is the primary clinical purpose of a partograph during intrapartum obstetric care?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -3814,22 +3814,22 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-101-b",
-        "text": "A genetic pedigree chart tracking inherited maternal disorders",
+        "text": "A genetic pedigree chart tracking inherited maternal metabolic disorders",
         "is_correct": false
       },
       {
         "id": "comm-sba-101-d",
-        "text": "A financial ledger itemizing hospital delivery charges",
+        "text": "A financial ledger itemizing hospital delivery charges for billing",
         "is_correct": false
       },
       {
         "id": "comm-sba-101-c",
-        "text": "An ultrasound report documenting fetal biparietal diameter",
+        "text": "An ultrasound report documenting fetal biparietal diameter measurements",
         "is_correct": false
       },
       {
         "id": "comm-sba-101-a",
-        "text": "A standardized graphical record of cervical dilatation, fetal head descent, uterine contractions, and maternal/fetal vital signs against time during active labor, featuring 'Alert' and 'Action' lines to detect obstructed labor",
+        "text": "A graphical record of labor progress to detect obstructed labor early",
         "is_correct": true
       },
       {
@@ -3841,7 +3841,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "comm-sba-102",
-    "stem": "Integrated Management of Childhood Illness (IMCI) is a holistic strategy developed by WHO and UNICEF that focuses on:",
+    "stem": "What is the core clinical focus of the Integrated Management of Childhood Illness strategy?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -3852,22 +3852,22 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-102-a",
-        "text": "Assessing, classifying, and treating the most common childhood killers (pneumonia, diarrhea, malaria, measles, and malnutrition) combined with promoting immunization and nutrition",
+        "text": "Treating common childhood killers combined with immunization and nutrition",
         "is_correct": true
       },
       {
         "id": "comm-sba-102-b",
-        "text": "Treating pediatric rare genetic metabolic syndromes in tertiary referral centers",
+        "text": "Treating pediatric rare genetic metabolic syndromes in referral centers",
         "is_correct": false
       },
       {
         "id": "comm-sba-102-c",
-        "text": "Providing free pediatric open-heart surgery for all congenital heart defects",
+        "text": "Providing free pediatric open-heart surgery for congenital heart defects",
         "is_correct": false
       },
       {
         "id": "comm-sba-102-e",
-        "text": "Inpatient admission of all children with mild upper respiratory viral symptoms",
+        "text": "Inpatient admission of all children presenting with mild viral symptoms",
         "is_correct": false
       },
       {
@@ -3879,7 +3879,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "comm-sba-103",
-    "stem": "Mid-Upper Arm Circumference (MUAC) is an anthropometric screening tool used to detect Severe Acute Malnutrition (SAM) in children aged 6 to 59 months. What cut-off defines SAM?",
+    "stem": "What specific anthropometric cut-off defines severe acute malnutrition using mid-upper arm circumference?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -3890,27 +3890,27 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-103-b",
-        "text": "MUAC < 125 mm (indicates Moderate Acute Malnutrition, MAM)",
+        "text": "A measured circumference below one hundred twenty-five millimeters",
         "is_correct": false
       },
       {
         "id": "comm-sba-103-e",
-        "text": "MUAC < 150 mm in female infants",
+        "text": "A measured circumference below one hundred fifty millimeters in females",
         "is_correct": false
       },
       {
         "id": "comm-sba-103-c",
-        "text": "MUAC < 135 mm",
+        "text": "A measured circumference below one hundred thirty-five millimeters",
         "is_correct": false
       },
       {
         "id": "comm-sba-103-d",
-        "text": "MUAC < 100 mm with normal weight-for-height",
+        "text": "A measured circumference below one hundred millimeters with normal weight",
         "is_correct": false
       },
       {
         "id": "comm-sba-103-a",
-        "text": "MUAC < 115 mm (11.5 cm) or the presence of bilateral nutritional edema",
+        "text": "A measured circumference below one hundred fifteen millimeters or edema",
         "is_correct": true
       }
     ]
@@ -3928,17 +3928,17 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-104-a",
-        "text": "Lifelong combination Antiretroviral Therapy (ART) for all pregnant and breastfeeding women living with HIV, regardless of CD4 count or clinical stage (Option B+)",
+        "text": "Lifelong combination antiretroviral therapy for all affected women",
         "is_correct": true
       },
       {
         "id": "comm-sba-104-b",
-        "text": "Elective cesarean section alone without maternal antiretroviral drugs",
+        "text": "Elective cesarean section alone without maternal antiretroviral drug administration",
         "is_correct": false
       },
       {
         "id": "comm-sba-104-e",
-        "text": "Inducing labor at 34 weeks of gestation",
+        "text": "Inducing labor at 34 weeks of gestation without prior drug therapy",
         "is_correct": false
       },
       {
@@ -3948,14 +3948,14 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "comm-sba-104-d",
-        "text": "Single-dose nevirapine given only at the time of delivery",
+        "text": "Single-dose nevirapine given only at the time of delivery to the mother",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-105",
-    "stem": "The Emergency Obstetric and Newborn Care (EmONC) 'Signal Functions' that distinguish Comprehensive EmONC (CEmONC) from Basic EmONC (BEmONC) are:",
+    "stem": "Which specific Emergency Obstetric and Newborn Care signal functions distinguish Comprehensive EmONC from Basic EmONC?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -3966,7 +3966,7 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-105-a",
-        "text": "Cesarean Delivery (surgical capability) and Blood Transfusion services",
+        "text": "Cesarean delivery and blood transfusion services",
         "is_correct": true
       },
       {
@@ -3976,24 +3976,24 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "comm-sba-105-d",
-        "text": "Manual removal of the placenta and removal of retained products",
+        "text": "Manual removal of placenta and retained products",
         "is_correct": false
       },
       {
         "id": "comm-sba-105-e",
-        "text": "Assisted vaginal delivery (vacuum extraction) and neonatal resuscitation",
+        "text": "Assisted vaginal delivery and neonatal resuscitation",
         "is_correct": false
       },
       {
         "id": "comm-sba-105-c",
-        "text": "Parenteral anticonvulsants (magnesium sulfate) for preeclampsia",
+        "text": "Parenteral anticonvulsants for severe preeclampsia",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-106",
-    "stem": "Administration of Magnesium Sulfate (MgSO4) is the anticonvulsant of choice for which obstetric emergency?",
+    "stem": "Administration of magnesium sulfate is the anticonvulsant of choice for which obstetric emergency?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Community Medicine",
@@ -4004,12 +4004,12 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-106-a",
-        "text": "Prevention and treatment of Eclamptic seizures in women with severe preeclampsia and eclampsia",
+        "text": "Prevention and treatment of eclamptic seizures",
         "is_correct": true
       },
       {
         "id": "comm-sba-106-d",
-        "text": "Relaxing uterine tetanic contractions during precipitous labor",
+        "text": "Relaxing uterine tetanic contractions during labor",
         "is_correct": false
       },
       {
@@ -4019,19 +4019,19 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "comm-sba-106-e",
-        "text": "Treating postpartum depression with psychotic features",
+        "text": "Treating postpartum depression with psychosis",
         "is_correct": false
       },
       {
         "id": "comm-sba-106-b",
-        "text": "Termination of status epilepticus in idiopathic generalized epilepsy",
+        "text": "Termination of status epilepticus in epilepsy",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-107",
-    "stem": "What are the 'Three Delays' in the Three Delays Model of maternal mortality (Thaddeus and Maine)?",
+    "stem": "What are the three components of the Three Delays Model of maternal mortality by Thaddeus and Maine?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Community Medicine",
@@ -4042,34 +4042,34 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "comm-sba-107-c",
-        "text": "Delay in ambulance dispatch, Delay in surgery, and Delay in autopsy",
+        "text": "Delay in ambulance dispatch, surgical intervention, and postmortem autopsy",
         "is_correct": false
       },
       {
         "id": "comm-sba-107-a",
-        "text": "Delay in deciding to seek care, Delay in reaching an adequate healthcare facility, and Delay in receiving adequate and appropriate care at the facility",
+        "text": "Delay in seeking care, reaching facility, and receiving care",
         "is_correct": true
       },
       {
         "id": "comm-sba-107-e",
-        "text": "Delay in paying hospital bills, Delay in discharge, and Delay in registration",
+        "text": "Delay in paying medical bills, hospital discharge, and administrative registration",
         "is_correct": false
       },
       {
         "id": "comm-sba-107-b",
-        "text": "Delay in marriage, Delay in conception, and Delay in delivery",
+        "text": "Delay in marriage arrangement, subsequent conception, and eventual delivery",
         "is_correct": false
       },
       {
         "id": "comm-sba-107-d",
-        "text": "Delay in ovulation, Delay in implantation, and Delay in placentation",
+        "text": "Delay in physiological ovulation, embryonic implantation, and proper placentation",
         "is_correct": false
       }
     ]
   },
   {
     "id": "comm-sba-108",
-    "stem": "Tetanus Toxoid (TT / Td) vaccination of pregnant women is a vital antenatal intervention specifically designed to eliminate:",
+    "stem": "Tetanus toxoid vaccination of pregnant women is a vital antenatal intervention specifically designed to eliminate which condition?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Community Medicine",
@@ -4085,22 +4085,22 @@ export const COMMUNITY_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "comm-sba-108-a",
-        "text": "Maternal and Neonatal Tetanus (caused by contamination of the umbilical cord stump during non-sterile home deliveries)",
+        "text": "Maternal and neonatal tetanus infection",
         "is_correct": true
       },
       {
         "id": "comm-sba-108-e",
-        "text": "Maternal puerperal mastitis",
+        "text": "Maternal puerperal breast mastitis",
         "is_correct": false
       },
       {
         "id": "comm-sba-108-b",
-        "text": "Congenital syphilis infection",
+        "text": "Congenital primary syphilis infection",
         "is_correct": false
       },
       {
         "id": "comm-sba-108-d",
-        "text": "Streptococcus agalactiae (Group B strep) sepsis",
+        "text": "Streptococcus agalactiae sepsis",
         "is_correct": false
       }
     ]

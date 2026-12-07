@@ -3,7 +3,7 @@ import type { MCQQuestion } from "../mcq-bank"
 export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
   {
     "id": "paed-sba-001",
-    "stem": "A 28-week preterm infant develops grunting, retractions, and cyanosis. Chest X-ray shows diffuse ground-glass opacities and air bronchograms.",
+    "stem": "A 28-week preterm infant develops grunting, retractions, and cyanosis. Chest X-ray shows diffuse ground-glass opacities and air bronchograms. What is the primary underlying cause of this condition?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -14,7 +14,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-001-a",
-        "text": "Surfactant deficiency synthesized by type II pneumocytes",
+        "text": "Surfactant deficiency",
         "is_correct": true
       },
       {
@@ -24,7 +24,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-001-c",
-        "text": "Meconium aspiration",
+        "text": "Meconium aspiration syndrome",
         "is_correct": false
       },
       {
@@ -34,14 +34,14 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-001-e",
-        "text": "Pneumococcal pneumonia",
+        "text": "Pneumococcal pulmonary infection",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-002",
-    "stem": "A 3-day-old term breastfed neonate has mild jaundice. Bilirubin is 150 umol/L (predominantly unconjugated). The baby feeds vigorously with normal stools.",
+    "stem": "A 3-day-old term breastfed neonate has mild jaundice. Bilirubin is 150 umol/L (predominantly unconjugated). The baby feeds vigorously with normal stools. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -57,29 +57,29 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-002-b",
-        "text": "Biliary atresia",
+        "text": "Extrahepatic biliary atresia",
         "is_correct": false
       },
       {
         "id": "paed-sba-002-c",
-        "text": "ABO incompatibility hemolysis",
+        "text": "Immune ABO incompatibility hemolysis",
         "is_correct": false
       },
       {
         "id": "paed-sba-002-d",
-        "text": "Galactosaemia",
+        "text": "Hereditary galactosaemia",
         "is_correct": false
       },
       {
         "id": "paed-sba-002-e",
-        "text": "Congenital CMV infection",
+        "text": "Congenital cytomegalovirus infection",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-003",
-    "stem": "A neonate develops deep jaundice within 8 hours of birth. What does this immediate onset mandate?",
+    "stem": "A neonate develops deep jaundice within 8 hours of birth. What is the most appropriate immediate management?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -90,34 +90,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-003-a",
-        "text": "Immediate evaluation for pathological hemolysis (Rh/ABO) and urgent phototherapy or exchange transfusion",
+        "text": "Evaluation for pathological hemolysis and urgent phototherapy",
         "is_correct": true
       },
       {
         "id": "paed-sba-003-e",
-        "text": "Withhold all feeds for 48 hours",
+        "text": "Withholding all oral feeds for 48 hours and continuous monitoring",
         "is_correct": false
       },
       {
         "id": "paed-sba-003-b",
-        "text": "Discharge home with window sunlight",
+        "text": "Discharge home with advice on natural window sunlight exposure",
         "is_correct": false
       },
       {
         "id": "paed-sba-003-c",
-        "text": "Reassurance as normal adaptation",
+        "text": "Reassurance of normal physiological adaptation and follow-up",
         "is_correct": false
       },
       {
         "id": "paed-sba-003-d",
-        "text": "Oral phenobarbital without testing",
+        "text": "Administration of oral phenobarbital therapy without testing",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-004",
-    "stem": "A preterm neonate on formula feeds develops abdominal distension, bloody stools, and pneumatosis intestinalis on X-ray.",
+    "stem": "A preterm neonate on formula feeds develops abdominal distension, bloody stools, and pneumatosis intestinalis on X-ray. What is the most appropriate initial management?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -128,27 +128,27 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-004-b",
-        "text": "Duodenal atresia requiring surgery",
+        "text": "Immediate laparotomy with surgical resection of obstruction",
         "is_correct": false
       },
       {
         "id": "paed-sba-004-c",
-        "text": "Meconium ileus requiring gastrografin",
+        "text": "Therapeutic gastrografin enema administration for meconium ileus",
         "is_correct": false
       },
       {
         "id": "paed-sba-004-d",
-        "text": "Hirschsprung disease",
+        "text": "Diagnostic rectal biopsy and surgical diversion for Hirschsprung",
         "is_correct": false
       },
       {
         "id": "paed-sba-004-e",
-        "text": "Pyloric stenosis",
+        "text": "Ramstedt pyloromyotomy and aggressive intravenous rehydration",
         "is_correct": false
       },
       {
         "id": "paed-sba-004-a",
-        "text": "Necrotizing Enterocolitis; stop feeds, decompress with NG tube, IV fluids, and broad-spectrum antibiotics",
+        "text": "Bowel rest, nasogastric decompression, and IV antibiotics",
         "is_correct": true
       }
     ]
@@ -166,34 +166,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-005-d",
-        "text": "Intravenous hypertonic saline",
+        "text": "Intravenous hypertonic saline administration",
         "is_correct": false
       },
       {
         "id": "paed-sba-005-e",
-        "text": "Continuous phototherapy alone",
+        "text": "Continuous phototherapy and exchange transfusion",
         "is_correct": false
       },
       {
         "id": "paed-sba-005-c",
-        "text": "Rapid active warming to 39°C",
+        "text": "Rapid active rewarming to body temperature of 39°C",
         "is_correct": false
       },
       {
         "id": "paed-sba-005-b",
-        "text": "High-dose systemic corticosteroids",
+        "text": "High-dose systemic corticosteroid therapy regimen",
         "is_correct": false
       },
       {
         "id": "paed-sba-005-a",
-        "text": "Therapeutic Hypothermia (33.5°C to 34.5°C for 72 hours) initiated within 6 hours of birth",
+        "text": "Therapeutic hypothermia within six hours of birth",
         "is_correct": true
       }
     ]
   },
   {
     "id": "paed-sba-006",
-    "stem": "A newborn has a fluctuant swelling over the parietal bone strictly limited by cranial suture lines.",
+    "stem": "A newborn has a fluctuant swelling over the parietal bone strictly limited by cranial suture lines. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -204,22 +204,22 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-006-e",
-        "text": "Depressed skull fracture",
+        "text": "Depressed parietal skull fracture",
         "is_correct": false
       },
       {
         "id": "paed-sba-006-b",
-        "text": "Caput succedaneum crossing sutures",
+        "text": "Diffuse caput succedaneum",
         "is_correct": false
       },
       {
         "id": "paed-sba-006-d",
-        "text": "Encephalocele",
+        "text": "Congenital parieto-occipital encephalocele",
         "is_correct": false
       },
       {
         "id": "paed-sba-006-a",
-        "text": "Cephalhematoma (subperiosteal hemorrhage)",
+        "text": "Cephalhematoma",
         "is_correct": true
       },
       {
@@ -231,7 +231,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "paed-sba-007",
-    "stem": "A 26-week preterm infant has bounding pulses, wide pulse pressure, and a continuous machinery murmur at the left infraclavicular area.",
+    "stem": "A 26-week preterm infant has bounding pulses, wide pulse pressure, and a continuous machinery murmur at the left infraclavicular area. What is the most appropriate pharmacological treatment?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -242,34 +242,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-007-e",
-        "text": "Inhaled nitric oxide alone",
+        "text": "Inhaled nitric oxide therapy",
         "is_correct": false
       },
       {
         "id": "paed-sba-007-b",
-        "text": "Intravenous Alprostadil (PGE1)",
+        "text": "Intravenous alprostadil infusion",
         "is_correct": false
       },
       {
         "id": "paed-sba-007-a",
-        "text": "Intravenous Ibuprofen or Indomethacin (COX inhibitors promoting ductal closure)",
+        "text": "Intravenous ibuprofen",
         "is_correct": true
       },
       {
         "id": "paed-sba-007-c",
-        "text": "High-dose loop diuretics alone",
+        "text": "High-dose loop diuretic therapy",
         "is_correct": false
       },
       {
         "id": "paed-sba-007-d",
-        "text": "Immediate surgical ligation",
+        "text": "Immediate surgical ductal ligation",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-008",
-    "stem": "A cyanotic newborn shows no increase in PaO2 when breathing 100% oxygen (negative hyperoxia test). What is suspected?",
+    "stem": "A cyanotic newborn shows no increase in PaO2 when breathing 100% oxygen (negative hyperoxia test). What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -280,22 +280,22 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-008-a",
-        "text": "Cyanotic congenital heart disease with anatomical right-to-left shunting",
+        "text": "Cyanotic congenital heart disease",
         "is_correct": true
       },
       {
         "id": "paed-sba-008-d",
-        "text": "Neonatal bacterial pneumonia",
+        "text": "Severe neonatal bacterial pneumonia",
         "is_correct": false
       },
       {
         "id": "paed-sba-008-b",
-        "text": "Primary surfactant deficiency",
+        "text": "Primary surfactant deficiency syndrome",
         "is_correct": false
       },
       {
         "id": "paed-sba-008-e",
-        "text": "Meconium aspiration syndrome",
+        "text": "Severe meconium aspiration syndrome",
         "is_correct": false
       },
       {
@@ -307,7 +307,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "paed-sba-009",
-    "stem": "An infant of a diabetic mother is large for gestational age (4.6 kg). At 2 hours of life, the baby is jittery and hypotonic.",
+    "stem": "An infant of a diabetic mother is large for gestational age (4.6 kg). At 2 hours of life, the baby is jittery and hypotonic. What is the most appropriate immediate diagnostic investigation?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -318,34 +318,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-009-a",
-        "text": "Bedside blood glucose measurement to detect neonatal hypoglycaemia (<2.6 mmol/L)",
+        "text": "Bedside blood glucose measurement",
         "is_correct": true
       },
       {
         "id": "paed-sba-009-d",
-        "text": "EEG for neonatal seizures",
+        "text": "Electroencephalogram for seizure activity",
         "is_correct": false
       },
       {
         "id": "paed-sba-009-b",
-        "text": "Serum bilirubin for kernicterus",
+        "text": "Serum total bilirubin level determination",
         "is_correct": false
       },
       {
         "id": "paed-sba-009-e",
-        "text": "Urine toxicology screen",
+        "text": "Comprehensive urine toxicology screen",
         "is_correct": false
       },
       {
         "id": "paed-sba-009-c",
-        "text": "Serum TSH level",
+        "text": "Serum thyroid-stimulating hormone level",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-010",
-    "stem": "A premature infant on prolonged high inspired oxygen develops retinal vascular tortuosity and peripheral neovascularization.",
+    "stem": "A premature infant on prolonged high inspired oxygen develops retinal vascular tortuosity and peripheral neovascularization. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -356,34 +356,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-010-b",
-        "text": "Congenital cataracts",
+        "text": "Congenital bilateral cataracts",
         "is_correct": false
       },
       {
         "id": "paed-sba-010-c",
-        "text": "CMV chorioretinitis",
+        "text": "Cytomegalovirus chorioretinitis",
         "is_correct": false
       },
       {
         "id": "paed-sba-010-e",
-        "text": "Retinoblastoma",
+        "text": "Familial bilateral retinoblastoma",
         "is_correct": false
       },
       {
         "id": "paed-sba-010-d",
-        "text": "Congenital glaucoma",
+        "text": "Congenital infantile glaucoma",
         "is_correct": false
       },
       {
         "id": "paed-sba-010-a",
-        "text": "Retinopathy of Prematurity (ROP) driven by aberrant VEGF neovascularization",
+        "text": "Retinopathy of prematurity",
         "is_correct": true
       }
     ]
   },
   {
     "id": "paed-sba-011",
-    "stem": "A 4-week-old infant has persistent jaundice, pale acholic stools, dark urine, and direct bilirubin 90 umol/L.",
+    "stem": "A 4-week-old infant has persistent jaundice, pale acholic stools, dark urine, and direct bilirubin 90 umol/L. What is the most appropriate definitive management?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -394,17 +394,17 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-011-a",
-        "text": "Kasai portoenterostomy performed before 60 days of life",
+        "text": "Kasai portoenterostomy",
         "is_correct": true
       },
       {
         "id": "paed-sba-011-b",
-        "text": "Phototherapy until 1 year",
+        "text": "Continuous home phototherapy",
         "is_correct": false
       },
       {
         "id": "paed-sba-011-c",
-        "text": "Oral ursodeoxycholic acid alone",
+        "text": "Oral ursodeoxycholic acid therapy",
         "is_correct": false
       },
       {
@@ -414,14 +414,14 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-011-d",
-        "text": "Total pancreatectomy",
+        "text": "Total surgical pancreatectomy",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-012",
-    "stem": "A term infant delivered via elective C-section without labor develops mild tachypnoea (RR 75/min) and fluid in the horizontal interlobar fissure on X-ray.",
+    "stem": "A term infant delivered via elective C-section without labor develops mild tachypnoea (RR 75/min) and fluid in the horizontal interlobar fissure on X-ray. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -432,34 +432,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-012-a",
-        "text": "Transient Tachypnoea of the Newborn (delayed clearance of fetal alveolar lung fluid); supportive care with rapid resolution within 24-72 hours",
+        "text": "Transient tachypnoea of the newborn",
         "is_correct": true
       },
       {
         "id": "paed-sba-012-d",
-        "text": "Congenital lobar emphysema",
+        "text": "Congenital lobar emphysema of the lung",
         "is_correct": false
       },
       {
         "id": "paed-sba-012-e",
-        "text": "Pneumococcal sepsis",
+        "text": "Early-onset neonatal pneumococcal sepsis",
         "is_correct": false
       },
       {
         "id": "paed-sba-012-b",
-        "text": "Surfactant deficiency syndrome",
+        "text": "Primary surfactant deficiency syndrome",
         "is_correct": false
       },
       {
         "id": "paed-sba-012-c",
-        "text": "Meconium aspiration syndrome",
+        "text": "Severe meconium aspiration syndrome",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-013",
-    "stem": "A 12-hour-old term infant born to a mother with prolonged rupture of membranes develops temperature instability, lethargy, and grunting.",
+    "stem": "A 12-hour-old term infant born to a mother with prolonged rupture of membranes develops temperature instability, lethargy, and grunting. What is the most appropriate initial management?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -470,34 +470,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-013-c",
-        "text": "Intravenous Vancomycin alone",
+        "text": "Intravenous vancomycin regimen monotherapy",
         "is_correct": false
       },
       {
         "id": "paed-sba-013-b",
-        "text": "Oral amoxicillin suspension",
+        "text": "Oral amoxicillin suspension monotherapy",
         "is_correct": false
       },
       {
         "id": "paed-sba-013-d",
-        "text": "Intramuscular Penicillin G single dose",
+        "text": "Intramuscular penicillin G single dose",
         "is_correct": false
       },
       {
         "id": "paed-sba-013-e",
-        "text": "Wait for blood culture results",
+        "text": "Observation until blood culture results",
         "is_correct": false
       },
       {
         "id": "paed-sba-013-a",
-        "text": "Empirical intravenous Ampicillin plus Gentamicin targeting Group B Streptococcus (GBS) and E. coli",
+        "text": "Intravenous ampicillin and gentamicin",
         "is_correct": true
       }
     ]
   },
   {
     "id": "paed-sba-014",
-    "stem": "Which inborn errors of metabolism and endocrine disorders are universally detected on newborn dried blood spot (Guthrie card)?",
+    "stem": "Which conditions are routinely screened for using the newborn dried blood spot test?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -508,34 +508,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-014-d",
-        "text": "Type 1 diabetes and asthma",
+        "text": "Type 1 diabetes mellitus, bronchial asthma, and chronic allergic rhinitis",
         "is_correct": false
       },
       {
         "id": "paed-sba-014-a",
-        "text": "Congenital Hypothyroidism, Phenylketonuria (PKU), and Cystic Fibrosis",
+        "text": "Congenital hypothyroidism, phenylketonuria, and cystic fibrosis",
         "is_correct": true
       },
       {
         "id": "paed-sba-014-b",
-        "text": "Down syndrome and Turner syndrome",
+        "text": "Down syndrome, Turner syndrome, and Klinefelter syndrome disorders",
         "is_correct": false
       },
       {
         "id": "paed-sba-014-e",
-        "text": "Iron deficiency anemia",
+        "text": "Iron deficiency anemia, vitamin D deficiency, and lead toxicity",
         "is_correct": false
       },
       {
         "id": "paed-sba-014-c",
-        "text": "Cerebral palsy and autism",
+        "text": "Cerebral palsy, autism spectrum disorder, and developmental delay disorders",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-015",
-    "stem": "A 2-year-old child presents with bilateral pitting pedal edema, apathy, muscle wasting, and flaky-paint dermatosis.",
+    "stem": "A 2-year-old child presents with bilateral pitting pedal edema, apathy, muscle wasting, and flaky-paint dermatosis. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -546,34 +546,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-015-d",
-        "text": "Nephrotic syndrome",
+        "text": "Idiopathic nephrotic syndrome",
         "is_correct": false
       },
       {
         "id": "paed-sba-015-e",
-        "text": "Storage disease",
+        "text": "Inborn glycogen storage disease",
         "is_correct": false
       },
       {
         "id": "paed-sba-015-c",
-        "text": "Congestive heart failure",
+        "text": "Pediatric congestive heart failure",
         "is_correct": false
       },
       {
         "id": "paed-sba-015-b",
-        "text": "Marasmus without edema",
+        "text": "Non-edematous marasmus",
         "is_correct": false
       },
       {
         "id": "paed-sba-015-a",
-        "text": "Kwashiorkor (edematous severe acute malnutrition caused by qualitative protein deficiency)",
+        "text": "Kwashiorkor",
         "is_correct": true
       }
     ]
   },
   {
     "id": "paed-sba-016",
-    "stem": "An 18-month-old child has profound wasting, loss of buccal fat ('old man facies'), 'baggy pants' skin folds, and weight-for-height < -3 Z-scores without edema.",
+    "stem": "An 18-month-old child has profound wasting, loss of buccal fat, skin folds, and weight-for-height below -3 Z-scores without edema. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -584,34 +584,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-016-a",
-        "text": "Marasmus (severe acute malnutrition caused by profound calorie and protein starvation)",
+        "text": "Marasmus",
         "is_correct": true
       },
       {
         "id": "paed-sba-016-d",
-        "text": "Cystic fibrosis alone",
+        "text": "Atypical cystic fibrosis",
         "is_correct": false
       },
       {
         "id": "paed-sba-016-b",
-        "text": "Kwashiorkor with hidden edema",
+        "text": "Kwashiorkor malnutrition",
         "is_correct": false
       },
       {
         "id": "paed-sba-016-c",
-        "text": "Celiac disease with malabsorption",
+        "text": "Severe celiac enteropathy",
         "is_correct": false
       },
       {
         "id": "paed-sba-016-e",
-        "text": "Anorexia nervosa",
+        "text": "Infantile anorexia nervosa",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-017",
-    "stem": "Why must high-protein feeds (F-100) and oral iron NOT be given during the initial stabilization phase of Severe Acute Malnutrition?",
+    "stem": "Why must high-protein feeds and oral iron be avoided during the initial stabilization phase of severe acute malnutrition?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -622,34 +622,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-017-b",
-        "text": "Because malnourished children cannot swallow",
+        "text": "Impaired swallowing reflexes in severely malnourished infants",
         "is_correct": false
       },
       {
         "id": "paed-sba-017-e",
-        "text": "Because feeds are forbidden in malnutrition",
+        "text": "Contraindication to enteral feeding during initial resuscitation",
         "is_correct": false
       },
       {
         "id": "paed-sba-017-c",
-        "text": "Because iron has zero role in hemoglobin synthesis",
+        "text": "Lack of iron requirement in pediatric hemoglobin synthesis",
         "is_correct": false
       },
       {
         "id": "paed-sba-017-d",
-        "text": "Because F-100 contains no calories",
+        "text": "Inadequate caloric density of high-protein formula feeds",
         "is_correct": false
       },
       {
         "id": "paed-sba-017-a",
-        "text": "To prevent fatal Refeeding Syndrome (hypophosphataemia) and free-iron bacterial sepsis",
+        "text": "Risk of refeeding syndrome and free-iron bacterial sepsis",
         "is_correct": true
       }
     ]
   },
   {
     "id": "paed-sba-018",
-    "stem": "A 14-month-old toddler presents with delayed walking, wrist widening, frontal bossing, craniotabes, and rachitic rosary.",
+    "stem": "A 14-month-old toddler presents with delayed walking, wrist widening, frontal bossing, craniotabes, and rachitic rosary. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -660,34 +660,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-018-c",
-        "text": "Achondroplasia with FGFR3 mutation",
+        "text": "Heterozygous achondroplasia",
         "is_correct": false
       },
       {
         "id": "paed-sba-018-a",
-        "text": "Nutritional Rickets due to Vitamin D deficiency and inadequate calcium mineralization",
+        "text": "Nutritional rickets",
         "is_correct": true
       },
       {
         "id": "paed-sba-018-b",
-        "text": "Scurvy with subperiosteal bleeds",
+        "text": "Severe infantile scurvy",
         "is_correct": false
       },
       {
         "id": "paed-sba-018-e",
-        "text": "Congenital syphilis",
+        "text": "Early congenital syphilis",
         "is_correct": false
       },
       {
         "id": "paed-sba-018-d",
-        "text": "Osteogenesis imperfecta",
+        "text": "Type I osteogenesis imperfecta",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-019",
-    "stem": "A 2-year-old fed exclusively on boiled cow's milk develops bleeding swollen gums, perifollicular petechiae, and painful subperiosteal hematomas.",
+    "stem": "A 2-year-old fed exclusively on boiled cow's milk develops bleeding swollen gums, perifollicular petechiae, and painful subperiosteal hematomas. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -698,12 +698,12 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-019-a",
-        "text": "Scurvy (Vitamin C / Ascorbic Acid deficiency)",
+        "text": "Scurvy",
         "is_correct": true
       },
       {
         "id": "paed-sba-019-e",
-        "text": "Leukemia blast crisis",
+        "text": "Acute lymphoblastic leukemia",
         "is_correct": false
       },
       {
@@ -718,14 +718,14 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-019-c",
-        "text": "Hemophilia A with hemarthrosis",
+        "text": "Severe hemophilia A",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-020",
-    "stem": "What growth parameter defines child 'stunting' according to WHO standards?",
+    "stem": "Which growth parameter defines child stunting according to World Health Organization standards?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -736,34 +736,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-020-a",
-        "text": "Height-for-age < -2 standard deviations below the median, indicating chronic undernutrition",
+        "text": "Height-for-age below -2 standard deviations",
         "is_correct": true
       },
       {
         "id": "paed-sba-020-c",
-        "text": "Weight-for-age < -2 SD (underweight)",
+        "text": "Weight-for-age below -2 standard deviations",
         "is_correct": false
       },
       {
         "id": "paed-sba-020-e",
-        "text": "BMI > +2 SD",
+        "text": "Body mass index above +2 standard deviations",
         "is_correct": false
       },
       {
         "id": "paed-sba-020-d",
-        "text": "MUAC < 11.5 cm",
+        "text": "Mid-upper arm circumference below 11.5 cm",
         "is_correct": false
       },
       {
         "id": "paed-sba-020-b",
-        "text": "Weight-for-height < -2 SD (wasting)",
+        "text": "Weight-for-height below -2 standard deviations",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-021",
-    "stem": "What Mid-Upper Arm Circumference (MUAC) threshold defines Severe Acute Malnutrition in children 6-59 months?",
+    "stem": "Which Mid-Upper Arm Circumference (MUAC) threshold defines severe acute malnutrition in children aged 6 to 59 months?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -774,34 +774,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-021-e",
-        "text": "MUAC < 20.0 cm",
+        "text": "MUAC less than 20.0 cm approximately",
         "is_correct": false
       },
       {
         "id": "paed-sba-021-a",
-        "text": "MUAC < 11.5 cm (red color zone on tape)",
+        "text": "MUAC less than 11.5 cm",
         "is_correct": true
       },
       {
         "id": "paed-sba-021-d",
-        "text": "MUAC < 8.0 cm",
+        "text": "MUAC less than 8.0 cm definitively",
         "is_correct": false
       },
       {
         "id": "paed-sba-021-b",
-        "text": "MUAC < 13.5 cm (yellow zone)",
+        "text": "MUAC less than 13.5 cm persistently",
         "is_correct": false
       },
       {
         "id": "paed-sba-021-c",
-        "text": "MUAC < 16.0 cm (green zone)",
+        "text": "MUAC less than 16.0 cm standardly",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-022",
-    "stem": "Why is Zinc supplemented for 10-14 days in children with acute dehydrating diarrhoea?",
+    "stem": "Why is zinc supplementation administered for 10 to 14 days in children with acute dehydrating diarrhea?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -812,34 +812,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-022-a",
-        "text": "Accelerates mucosal enterocyte regeneration, reduces stool volume, and prevents future diarrhea episodes",
+        "text": "Accelerates mucosal enterocyte regeneration",
         "is_correct": true
       },
       {
         "id": "paed-sba-022-e",
-        "text": "Replaces intravenous fluids entirely",
+        "text": "Replaces intravenous electrolyte fluid losses",
         "is_correct": false
       },
       {
         "id": "paed-sba-022-b",
-        "text": "Directly kills intestinal amoebae",
+        "text": "Directly eradicates pathogenic intestinal protozoa",
         "is_correct": false
       },
       {
         "id": "paed-sba-022-c",
-        "text": "Increases gastric hydrochloric acid",
+        "text": "Increases gastric hydrochloric acid secretion",
         "is_correct": false
       },
       {
         "id": "paed-sba-022-d",
-        "text": "Paralyzes colonic peristalsis",
+        "text": "Paralyzes colonic smooth muscle peristalsis",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-023",
-    "stem": "At what ages does a healthy term infant double and triple its birthweight?",
+    "stem": "At what ages does a healthy term infant typically double and triple its birth weight?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -855,7 +855,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-023-e",
-        "text": "Doubles by 1 month; triples by 6 months",
+        "text": "Doubles by 1 month of age; triples by 6 months",
         "is_correct": false
       },
       {
@@ -865,19 +865,19 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-023-b",
-        "text": "Doubles by 2 months; triples by 6 months",
+        "text": "Doubles by 2 months of age; triples by 6 months",
         "is_correct": false
       },
       {
         "id": "paed-sba-023-a",
-        "text": "Doubles by 4-5 months; triples by 12 months (1 year)",
+        "text": "Doubles by 5 months; triples by 12 months",
         "is_correct": true
       }
     ]
   },
   {
     "id": "paed-sba-024",
-    "stem": "What duration of exclusive breastfeeding is recommended by the WHO?",
+    "stem": "What duration of exclusive breastfeeding is recommended by the World Health Organization?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -888,34 +888,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-024-c",
-        "text": "First 3 months",
+        "text": "First 3 months of life",
         "is_correct": false
       },
       {
         "id": "paed-sba-024-e",
-        "text": "First 2 years without complementary feeds",
+        "text": "First 24 months of life",
         "is_correct": false
       },
       {
         "id": "paed-sba-024-d",
-        "text": "First 12 months without solids",
+        "text": "First 12 months of life",
         "is_correct": false
       },
       {
         "id": "paed-sba-024-b",
-        "text": "First 2 weeks only",
+        "text": "First 2 weeks of postnatal life",
         "is_correct": false
       },
       {
         "id": "paed-sba-024-a",
-        "text": "First 6 months of life (180 days)",
+        "text": "First 6 months of life",
         "is_correct": true
       }
     ]
   },
   {
     "id": "paed-sba-025",
-    "stem": "Why do exclusively breastfed infants become prone to iron deficiency anaemia around 6 months of age?",
+    "stem": "Why do exclusively breastfed infants become prone to iron deficiency anemia around six months of age?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -926,34 +926,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-025-d",
-        "text": "Severe hemolysis triggered by breast milk",
+        "text": "Severe hemolysis induced by human breast milk proteins",
         "is_correct": false
       },
       {
         "id": "paed-sba-025-b",
-        "text": "Congenital absence of transferrin",
+        "text": "Congenital absence of circulating transferrin proteins",
         "is_correct": false
       },
       {
         "id": "paed-sba-025-a",
-        "text": "Depletion of maternal transplacental iron stores accumulated during gestation",
+        "text": "Depletion of natal transplacental iron reserves",
         "is_correct": true
       },
       {
         "id": "paed-sba-025-c",
-        "text": "Sudden destruction of all bone marrow erythroid cells",
+        "text": "Sudden destruction of bone marrow erythroid progenitor cells",
         "is_correct": false
       },
       {
         "id": "paed-sba-025-e",
-        "text": "Celiac disease triggered by breast milk",
+        "text": "Malabsorption caused by chronic human milk enteropathy",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-026",
-    "stem": "A 3-year-old child presents with night blindness, dry conjunctiva, Bitot's spots, and corneal melting (keratomalacia). What deficiency is present?",
+    "stem": "Which vitamin deficiency is present in a 3-year-old child who presents with night blindness, dry conjunctiva, Bitot's spots, and corneal melting?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -964,34 +964,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-026-d",
-        "text": "Vitamin E deficiency",
-        "is_correct": false
+        "text": "Vitamin A deficiency",
+        "is_correct": true
       },
       {
         "id": "paed-sba-026-c",
-        "text": "Vitamin B3 deficiency",
+        "text": "Thiamine pyrophosphate deficiency",
         "is_correct": false
       },
       {
         "id": "paed-sba-026-b",
-        "text": "Vitamin B1 deficiency",
+        "text": "Niacin metabolic deficiency state",
         "is_correct": false
       },
       {
         "id": "paed-sba-026-e",
-        "text": "Vitamin K deficiency",
+        "text": "Alpha-tocopherol deficiency syndrome",
         "is_correct": false
       },
       {
         "id": "paed-sba-026-a",
-        "text": "Vitamin A (Retinol) deficiency",
-        "is_correct": true
+        "text": "Phylloquinone absorption deficiency",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-027",
-    "stem": "A child with failure to thrive and recurrent chest infections has sweat chloride 78 mmol/L. What is the genetic cause?",
+    "stem": "What is the genetic cause in a child with failure to thrive and recurrent chest infections who has a sweat chloride level of 78 mmol/L?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -1002,34 +1002,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-027-c",
-        "text": "X-linked recessive dystrophin deletion",
-        "is_correct": false
+        "text": "Autosomal recessive CFTR gene mutation",
+        "is_correct": true
       },
       {
         "id": "paed-sba-027-d",
-        "text": "Trisomy 21 non-disjunction",
+        "text": "Autosomal dominant mutation in the APC gene",
         "is_correct": false
       },
       {
         "id": "paed-sba-027-e",
-        "text": "Fragile X expansion",
+        "text": "X-linked recessive dystrophin gene deletion",
         "is_correct": false
       },
       {
         "id": "paed-sba-027-b",
-        "text": "Autosomal dominant mutation in APC",
+        "text": "Trisomy 21 chromosomal non-disjunction event",
         "is_correct": false
       },
       {
         "id": "paed-sba-027-a",
-        "text": "Autosomal recessive mutation in the CFTR chloride channel gene on chromosome 7",
-        "is_correct": true
+        "text": "Fragile X trinucleotide repeat expansion",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-028",
-    "stem": "An 8-month-old infant's weight crosses down across two major percentile lines. What is the most common cause of non-organic Failure to Thrive?",
+    "stem": "What is the most common cause of non-organic failure to thrive in an 8-month-old infant whose weight crosses down across two major percentile lines?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -1040,34 +1040,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-028-e",
-        "text": "Intestinal malrotation",
-        "is_correct": false
+        "text": "Inadequate caloric intake from psychosocial deprivation",
+        "is_correct": true
       },
       {
         "id": "paed-sba-028-c",
-        "text": "Congenital hypopituitarism",
-        "is_correct": false
-      },
-      {
-        "id": "paed-sba-028-b",
         "text": "Rare inborn error of carbohydrate metabolism",
         "is_correct": false
       },
       {
+        "id": "paed-sba-028-b",
+        "text": "Congenital isolated hypopituitarism hormone disorder",
+        "is_correct": false
+      },
+      {
         "id": "paed-sba-028-a",
-        "text": "Inadequate caloric intake due to poverty, feeding difficulties, or psychosocial deprivation",
-        "is_correct": true
+        "text": "Severe primary combined immunodeficiency syndrome",
+        "is_correct": false
       },
       {
         "id": "paed-sba-028-d",
-        "text": "Severe primary immunodeficiency",
+        "text": "Congenital intestinal malrotation structural anomaly",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-029",
-    "stem": "A 4-month-old infant presents in winter with tachypnoea, retractions, and bilateral expiratory wheezes with fine crackles.",
+    "stem": "What is the underlying pathogen in a 4-month-old infant who presents in winter with tachypnoea, retractions, and bilateral expiratory wheezes with fine crackles?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -1078,27 +1078,27 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-029-a",
-        "text": "Respiratory Syncytial Virus (RSV) causing acute bronchiolitis",
+        "text": "Respiratory Syncytial Virus",
         "is_correct": true
       },
       {
         "id": "paed-sba-029-d",
-        "text": "Mycobacterium tuberculosis",
+        "text": "Bordetella pertussis bacterium",
         "is_correct": false
       },
       {
         "id": "paed-sba-029-b",
-        "text": "Bordetella pertussis",
+        "text": "Streptococcus pneumoniae organism",
         "is_correct": false
       },
       {
         "id": "paed-sba-029-e",
-        "text": "Haemophilus influenzae type b",
+        "text": "Mycobacterium tuberculosis bacillus",
         "is_correct": false
       },
       {
         "id": "paed-sba-029-c",
-        "text": "Streptococcus pneumoniae",
+        "text": "Haemophilus influenzae type b",
         "is_correct": false
       }
     ]
@@ -1116,34 +1116,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-030-b",
+        "text": "Supportive care with oxygen and hydration",
+        "is_correct": true
+      },
+      {
+        "id": "paed-sba-030-a",
         "text": "Routine oral amoxicillin and systemic corticosteroids",
         "is_correct": false
       },
       {
-        "id": "paed-sba-030-a",
-        "text": "Supportive care with humidified oxygen (if SpO2 <92%) and maintenance of hydration via feeds",
-        "is_correct": true
-      },
-      {
         "id": "paed-sba-030-c",
-        "text": "Routine nebulized salbutamol, adrenaline, and hypertonic saline",
+        "text": "Routine nebulized salbutamol and hypertonic saline",
         "is_correct": false
       },
       {
         "id": "paed-sba-030-d",
-        "text": "Immediate prophylactic intubation",
+        "text": "Immediate prophylactic endotracheal intubation",
         "is_correct": false
       },
       {
         "id": "paed-sba-030-e",
-        "text": "Chest percussion physiotherapy",
+        "text": "Aggressive chest percussion physiotherapy",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-031",
-    "stem": "An 18-month-old toddler presents at night with barking cough, hoarseness, inspiratory stridor, and steeple sign on neck X-ray.",
+    "stem": "What is the appropriate initial management for an 18-month-old toddler who presents at night with barking cough, hoarseness, inspiratory stridor, and steeple sign on neck X-ray?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -1154,34 +1154,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-031-a",
-        "text": "Single-dose oral Dexamethasone (0.15 mg/kg) plus nebulized adrenaline for stridor at rest",
+        "text": "Oral dexamethasone and nebulized adrenaline",
         "is_correct": true
       },
       {
         "id": "paed-sba-031-d",
-        "text": "Immediate rigid bronchoscopy",
+        "text": "Intravenous ampicillin and flucloxacillin coverage",
         "is_correct": false
       },
       {
         "id": "paed-sba-031-b",
-        "text": "Intravenous ampicillin plus flucloxacillin",
+        "text": "Continuous warm steam inhalation therapy sessions",
         "is_correct": false
       },
       {
         "id": "paed-sba-031-c",
-        "text": "Warm steam inhalation over boiling water",
+        "text": "Immediate rigid diagnostic bronchoscopy procedure",
         "is_correct": false
       },
       {
         "id": "paed-sba-031-e",
-        "text": "Oral codeine cough syrup",
+        "text": "Prescription oral codeine antitussive syrup formulation",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-032",
-    "stem": "A 4-year-old unimmunized child presents with high fever, sore throat, drooling, and sitting in tripod position. What must NEVER be done?",
+    "stem": "What clinical action must NEVER be performed in a 4-year-old unimmunized child who presents with high fever, sore throat, drooling, and sitting in a tripod position?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -1192,34 +1192,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-032-e",
-        "text": "Do not allow parent to accompany child",
-        "is_correct": false
-      },
-      {
-        "id": "paed-sba-032-a",
-        "text": "DO NOT examine the pharynx with a tongue depressor; transfer immediately to theatre with an anaesthetist for airway securing",
+        "text": "Examining the pharynx",
         "is_correct": true
       },
       {
+        "id": "paed-sba-032-a",
+        "text": "Administering humidified supplemental oxygen masks",
+        "is_correct": false
+      },
+      {
         "id": "paed-sba-032-d",
-        "text": "Do not give intravenous cephalosporins once airway is secured",
+        "text": "Establishing intravenous access inside the operating theatre",
         "is_correct": false
       },
       {
         "id": "paed-sba-032-b",
-        "text": "Do not administer supplemental oxygen",
+        "text": "Prescribing intravenous cephalosporin antibiotic therapy",
         "is_correct": false
       },
       {
         "id": "paed-sba-032-c",
-        "text": "Do not start intravenous access in theatre",
+        "text": "Allowing a parent to accompany the child closely",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-033",
-    "stem": "A 2-year-old child presents with sudden choking while eating peanuts, followed by unilateral wheezing and decreased breath sounds.",
+    "stem": "What is the most likely diagnosis in a 2-year-old child who presents with sudden choking while eating peanuts, followed by unilateral wheezing and decreased breath sounds?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -1230,34 +1230,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-033-e",
-        "text": "Pneumococcal pneumonia",
-        "is_correct": false
-      },
-      {
-        "id": "paed-sba-033-a",
-        "text": "Foreign body aspiration into the right main bronchus; confirm and remove via rigid bronchoscopy",
+        "text": "Foreign body aspiration into the bronchus",
         "is_correct": true
       },
       {
+        "id": "paed-sba-033-a",
+        "text": "Acute severe allergic asthma exacerbation",
+        "is_correct": false
+      },
+      {
         "id": "paed-sba-033-b",
-        "text": "Acute asthma exacerbation",
+        "text": "Viral croup with severe subglottic narrowing",
         "is_correct": false
       },
       {
         "id": "paed-sba-033-d",
-        "text": "Congenital lobar emphysema",
+        "text": "Congenital lobar pulmonary emphysema",
         "is_correct": false
       },
       {
         "id": "paed-sba-033-c",
-        "text": "Viral croup with subglottic narrowing",
+        "text": "Primary pneumococcal lobar pneumonia",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-034",
-    "stem": "An unimmunized infant presents with severe paroxysmal coughing followed by inspiratory 'whoop' and post-tussive vomiting with marked lymphocytosis.",
+    "stem": "What is the causative organism in an unimmunized infant who presents with severe paroxysmal coughing followed by an inspiratory whoop, post-tussive vomiting, and marked lymphocytosis?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -1268,34 +1268,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-034-d",
-        "text": "Corynebacterium diphtheriae",
-        "is_correct": false
-      },
-      {
-        "id": "paed-sba-034-a",
-        "text": "Bordetella pertussis; treat with Macrolides (Azithromycin) and close contact prophylaxis",
+        "text": "Bordetella pertussis infection",
         "is_correct": true
       },
       {
+        "id": "paed-sba-034-a",
+        "text": "Respiratory syncytial virus illness",
+        "is_correct": false
+      },
+      {
         "id": "paed-sba-034-b",
-        "text": "Respiratory syncytial virus",
+        "text": "Mycoplasma pneumoniae bacterium",
         "is_correct": false
       },
       {
         "id": "paed-sba-034-c",
-        "text": "Mycoplasma pneumoniae",
+        "text": "Corynebacterium diphtheriae toxin",
         "is_correct": false
       },
       {
         "id": "paed-sba-034-e",
-        "text": "Streptococcus pyogenes",
+        "text": "Streptococcus pyogenes pathogen",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-035",
-    "stem": "A 5-year-old child presents with fever, tachypnoea, right lower zone dullness, and bronchial breathing. What is the commonest bacterial cause?",
+    "stem": "What is the commonest bacterial cause in a 5-year-old child who presents with fever, tachypnoea, right lower zone dullness, and bronchial breathing?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -1306,34 +1306,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-035-a",
-        "text": "Streptococcus pneumoniae (Pneumococcus)",
+        "text": "Streptococcus pneumoniae",
         "is_correct": true
       },
       {
         "id": "paed-sba-035-e",
-        "text": "Legionella pneumophila",
+        "text": "Staphylococcus aureus strain",
         "is_correct": false
       },
       {
         "id": "paed-sba-035-b",
-        "text": "Staphylococcus aureus",
+        "text": "Pseudomonas aeruginosa species",
         "is_correct": false
       },
       {
         "id": "paed-sba-035-c",
-        "text": "Pseudomonas aeruginosa",
+        "text": "Klebsiella pneumoniae bacillus",
         "is_correct": false
       },
       {
         "id": "paed-sba-035-d",
-        "text": "Klebsiella pneumoniae",
+        "text": "Legionella pneumophila infection",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-036",
-    "stem": "A 7-year-old child with asthma has acute wheeze and cannot complete sentences. Peak flow is 40% predicted. What is first line?",
+    "stem": "What is the first-line treatment for a 7-year-old child with asthma who has an acute wheeze, cannot complete sentences, and has a peak flow of 40% predicted?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -1344,8 +1344,8 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-036-d",
-        "text": "Intravenous broad-spectrum antibiotics",
-        "is_correct": false
+        "text": "Inhaled salbutamol and oral prednisolone",
+        "is_correct": true
       },
       {
         "id": "paed-sba-036-b",
@@ -1354,24 +1354,24 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-036-c",
-        "text": "Inhaled salmeterol monotherapy",
+        "text": "Inhaled salmeterol monotherapy inhaler",
         "is_correct": false
       },
       {
         "id": "paed-sba-036-a",
-        "text": "Inhaled short-acting beta-2 agonist (Salbutamol via spacer) plus oral Prednisolone (1-2 mg/kg)",
-        "is_correct": true
+        "text": "Intravenous broad-spectrum antibiotics",
+        "is_correct": false
       },
       {
         "id": "paed-sba-036-e",
-        "text": "Subcutaneous adrenaline injection",
+        "text": "Subcutaneous adrenaline hydrochloride injection",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-037",
-    "stem": "A child treated for pneumonia has persistent fever and respiratory distress. Chest X-ray shows large effusion; pleural fluid is purulent with pH 6.9.",
+    "stem": "What is the appropriate management for a child treated for pneumonia who develops persistent fever, respiratory distress, a large pleural effusion, and purulent pleural fluid with a pH of 6.9?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -1382,34 +1382,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-037-b",
-        "text": "Continue oral antibiotics for 2 weeks",
-        "is_correct": false
+        "text": "Chest tube insertion and debridement",
+        "is_correct": true
       },
       {
         "id": "paed-sba-037-d",
-        "text": "Immediate pneumonectomy",
+        "text": "Continue oral antibiotics for two weeks",
         "is_correct": false
       },
       {
         "id": "paed-sba-037-a",
-        "text": "Empyema thoracis; chest tube (intercostal drain) insertion with fibrinolytics or VATS debridement",
-        "is_correct": true
+        "text": "Repeated blind needle aspiration procedures",
+        "is_correct": false
       },
       {
         "id": "paed-sba-037-c",
-        "text": "Repeated blind needle aspiration without drain",
+        "text": "Immediate surgical lung pneumonectomy",
         "is_correct": false
       },
       {
         "id": "paed-sba-037-e",
-        "text": "Oral steroid therapy alone",
+        "text": "Oral corticosteroid monotherapy course",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-038",
-    "stem": "A 9-year-old child has persistent dry cough for 3 weeks, low fever, and bilateral diffuse interstitial infiltrates on X-ray. What is the treatment?",
+    "stem": "What is the appropriate treatment for a 9-year-old child who has a persistent dry cough for 3 weeks, low-grade fever, and bilateral diffuse interstitial infiltrates on X-ray?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -1420,34 +1420,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-038-a",
-        "text": "Macrolide antibiotic (Azithromycin) targeting Mycoplasma pneumoniae",
+        "text": "Macrolide antibiotic therapy",
         "is_correct": true
       },
       {
         "id": "paed-sba-038-d",
-        "text": "Inhaled tobramycin",
+        "text": "Oral amoxicillin suspension course",
         "is_correct": false
       },
       {
         "id": "paed-sba-038-b",
-        "text": "Oral amoxicillin targeting peptidoglycan",
+        "text": "Intravenous amphotericin B infusion",
         "is_correct": false
       },
       {
         "id": "paed-sba-038-c",
-        "text": "Intravenous amphotericin B",
+        "text": "Inhaled tobramycin solution therapy",
         "is_correct": false
       },
       {
         "id": "paed-sba-038-e",
-        "text": "Oral acyclovir",
+        "text": "Oral acyclovir antiviral treatment",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-039",
-    "stem": "A child with CF and failure to thrive has sweat chloride 72 mmol/L. What vitamins must be supplemented lifelong?",
+    "stem": "Which nutritional supplements must be given lifelong to a child with cystic fibrosis and failure to thrive who has a sweat chloride level of 72 mmol/L?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -1458,34 +1458,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-039-a",
-        "text": "Fat-soluble vitamins (A, D, E, K) along with pancreatic enzyme replacement (PERT)",
+        "text": "Fat-soluble vitamins and enzymes",
         "is_correct": true
       },
       {
         "id": "paed-sba-039-b",
-        "text": "Water-soluble vitamins (B and C) alone",
+        "text": "Water-soluble B and C vitamin supplements",
         "is_correct": false
       },
       {
         "id": "paed-sba-039-c",
-        "text": "Vitamin B12 and folate alone",
+        "text": "Therapeutic vitamin B12 and folate tablets",
         "is_correct": false
       },
       {
         "id": "paed-sba-039-e",
-        "text": "Vitamin C megadoses",
+        "text": "Comprehensive sodium and potassium replacement supplements",
         "is_correct": false
       },
       {
         "id": "paed-sba-039-d",
-        "text": "Sodium and potassium alone",
+        "text": "High-dose intravenous ascorbic acid therapy courses",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-040",
-    "stem": "A neonate has scaphoid abdomen, severe respiratory distress, and bowel sounds heard over the left hemithorax.",
+    "stem": "What is the most likely diagnosis in a neonate presenting with a scaphoid abdomen, severe respiratory distress, and bowel sounds heard over the left hemithorax?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -1496,34 +1496,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-040-c",
-        "text": "Tracheo-oesophageal fistula",
-        "is_correct": false
+        "text": "Congenital diaphragmatic hernia",
+        "is_correct": true
       },
       {
         "id": "paed-sba-040-d",
-        "text": "Tracheal agenesis",
+        "text": "Congenital lobar emphysema anomaly",
         "is_correct": false
       },
       {
         "id": "paed-sba-040-e",
-        "text": "Spontaneous pneumothorax",
+        "text": "Tracheo-oesophageal fistula defect",
         "is_correct": false
       },
       {
         "id": "paed-sba-040-b",
-        "text": "Congenital lobar emphysema",
+        "text": "Primary congenital tracheal agenesis",
         "is_correct": false
       },
       {
         "id": "paed-sba-040-a",
-        "text": "Congenital Diaphragmatic Hernia (Bochdalek hernia through posterolateral pleuroperitoneal canal)",
-        "is_correct": true
+        "text": "Spontaneous neonatal pneumothorax",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-041",
-    "stem": "What is the recommended device for administering inhaled salbutamol to a 3-year-old child?",
+    "stem": "What is the recommended device for administering inhaled salbutamol to a cooperative 3-year-old child?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -1534,17 +1534,17 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-041-a",
-        "text": "Pressurized Metered-Dose Inhaler (pMDI) with a Valved Holding Chamber (spacer) and facemask",
+        "text": "Metered-dose inhaler with spacer",
         "is_correct": true
       },
       {
         "id": "paed-sba-041-b",
-        "text": "Dry powder inhaler (DPI)",
+        "text": "Dry powder inhaler device",
         "is_correct": false
       },
       {
         "id": "paed-sba-041-c",
-        "text": "Direct pMDI spray without spacer",
+        "text": "Direct metered-dose spray without spacer",
         "is_correct": false
       },
       {
@@ -1554,14 +1554,14 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-041-e",
-        "text": "Nebulizer is mandatory in all children",
+        "text": "Standard electric nebulizer machine",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-042",
-    "stem": "A 3-year-old unvaccinated boy presents with fever, 3 Cs (cough, coryza, conjunctivitis), and Koplik spots on buccal mucosa.",
+    "stem": "What is the diagnosis in a 3-year-old unvaccinated boy who presents with fever, the three Cs (cough, coryza, conjunctivitis), and Koplik spots on the buccal mucosa?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -1572,13 +1572,13 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-042-b",
-        "text": "Rubella with Forchheimer spots",
-        "is_correct": false
+        "text": "Measles paramyxovirus infection",
+        "is_correct": true
       },
       {
         "id": "paed-sba-042-a",
-        "text": "Measles virus (Paramyxovirus); high-dose Vitamin A supplementation reduces mortality",
-        "is_correct": true
+        "text": "Rubella virus with Forchheimer spots",
+        "is_correct": false
       },
       {
         "id": "paed-sba-042-c",
@@ -1587,19 +1587,19 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-042-d",
-        "text": "HHV-6 with roseola",
+        "text": "Human herpesvirus 6 roseola rash",
         "is_correct": false
       },
       {
         "id": "paed-sba-042-e",
-        "text": "Coxsackievirus with hand-foot-mouth",
+        "text": "Coxsackievirus hand-foot-mouth disease",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-043",
-    "stem": "A 5-year-old child presents with fever and a polymorphic itchy rash ('dewdrops on rose petals') with lesions in all stages on the trunk.",
+    "stem": "What is the diagnosis in a 5-year-old child who presents with fever and a polymorphic itchy rash described as dewdrops on rose petals with lesions in all stages on the trunk?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -1610,8 +1610,8 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-043-e",
-        "text": "Impetigo with golden crusts",
-        "is_correct": false
+        "text": "Varicella zoster virus infection",
+        "is_correct": true
       },
       {
         "id": "paed-sba-043-b",
@@ -1620,24 +1620,24 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-043-a",
-        "text": "Varicella Zoster Virus (Chickenpox)",
-        "is_correct": true
+        "text": "HSV-1 with acute gingivostomatitis",
+        "is_correct": false
       },
       {
         "id": "paed-sba-043-d",
-        "text": "Molluscum contagiosum",
+        "text": "Molluscum contagiosum skin condition",
         "is_correct": false
       },
       {
         "id": "paed-sba-043-c",
-        "text": "HSV-1 with gingivostomatitis",
+        "text": "Impetigo with golden crusting lesions",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-044",
-    "stem": "A 6-year-old girl develops bilateral painful parotid swelling and fever. What common aseptic complication can occur?",
+    "stem": "What common aseptic complication can occur in a 6-year-old girl who develops bilateral painful parotid gland swelling and fever?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -1648,34 +1648,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-044-d",
-        "text": "Aplastic anemia",
-        "is_correct": false
+        "text": "Aseptic mumps meningitis syndrome",
+        "is_correct": true
       },
       {
         "id": "paed-sba-044-c",
-        "text": "Acute hepatic failure",
-        "is_correct": false
-      },
-      {
-        "id": "paed-sba-044-b",
         "text": "Bilateral sensorineural blindness",
         "is_correct": false
       },
       {
+        "id": "paed-sba-044-b",
+        "text": "Acute hepatic failure syndrome",
+        "is_correct": false
+      },
+      {
         "id": "paed-sba-044-e",
-        "text": "Fulminant glomerulonephritis",
+        "text": "Severe acquired aplastic anaemia",
         "is_correct": false
       },
       {
         "id": "paed-sba-044-a",
-        "text": "Aseptic Mumps Meningitis (headache, photophobia, lymphocytic CSF pleocytosis)",
-        "is_correct": true
+        "text": "Fulminant acute glomerulonephritis",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-045",
-    "stem": "A 2-year-old has high fever for 3 days with no focal signs. The fever resolves abruptly, immediately followed by a rose-pink rash on the trunk.",
+    "stem": "What is the diagnosis for a 2-year-old child who has high fever for 3 days with no focal signs, after which the fever resolves abruptly and is immediately followed by a rose-pink rash on the trunk?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -1686,34 +1686,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-045-d",
-        "text": "Meningococcal septicaemia",
-        "is_correct": false
+        "text": "Roseola infantum viral infection",
+        "is_correct": true
       },
       {
         "id": "paed-sba-045-e",
-        "text": "Kawasaki disease",
+        "text": "Erythema infectiosum parvovirus",
         "is_correct": false
       },
       {
         "id": "paed-sba-045-c",
-        "text": "Scarlet fever (S. pyogenes)",
+        "text": "Scarlet fever streptococcal illness",
         "is_correct": false
       },
       {
         "id": "paed-sba-045-b",
-        "text": "Fifth disease (Parvovirus B19)",
+        "text": "Fulminant meningococcal sepsis",
         "is_correct": false
       },
       {
         "id": "paed-sba-045-a",
-        "text": "Roseola Infantum (Exanthema Subitum / HHV-6)",
-        "is_correct": true
+        "text": "Systemic Kawasaki disease vasculitis",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-046",
-    "stem": "A 7-year-old child presents with bright red 'slapped cheeks' followed by a lacy, reticular rash on the arms and trunk.",
+    "stem": "What is the diagnosis in a 7-year-old child who presents with bright red slapped cheeks followed by a lacy, reticular rash on the arms and trunk?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -1724,34 +1724,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-046-a",
-        "text": "Erythema Infectiosum (Fifth Disease) caused by Parvovirus B19",
+        "text": "Erythema infectiosum",
         "is_correct": true
       },
       {
         "id": "paed-sba-046-d",
-        "text": "Scarlet fever with pastia lines",
+        "text": "Systemic lupus erythematosus acute flare presentation",
         "is_correct": false
       },
       {
         "id": "paed-sba-046-c",
-        "text": "Atopic dermatitis flare",
+        "text": "Atopic dermatitis inflammatory skin flare-up",
         "is_correct": false
       },
       {
         "id": "paed-sba-046-e",
-        "text": "Tinea corporis",
+        "text": "Scarlet fever presentation featuring pastia lines",
         "is_correct": false
       },
       {
         "id": "paed-sba-046-b",
-        "text": "Systemic lupus erythematosus",
+        "text": "Disseminated tinea corporis fungal skin infection",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-047",
-    "stem": "A 4-year-old has fever, strawberry tongue, circumoral pallor, and a diffuse sandpaper-like rash with Pastia's lines in skin creases.",
+    "stem": "What is the causative agent in a 4-year-old child who has fever, strawberry tongue, circumoral pallor, and a diffuse sandpaper-like rash with Pastia's lines in skin creases?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -1762,34 +1762,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-047-a",
-        "text": "Streptococcus pyogenes producing erythrogenic pyrogenic exotoxins; treat with Penicillin V",
+        "text": "Streptococcus pyogenes exotoxins",
         "is_correct": true
       },
       {
         "id": "paed-sba-047-b",
-        "text": "S. aureus toxic shock toxin-1",
+        "text": "Staphylococcus aureus toxin-1",
         "is_correct": false
       },
       {
         "id": "paed-sba-047-c",
-        "text": "C. diphtheriae toxin",
+        "text": "Corynebacterium diphtheriae toxin",
         "is_correct": false
       },
       {
         "id": "paed-sba-047-d",
-        "text": "C. perfringens alpha toxin",
+        "text": "Clostridium perfringens alpha toxin",
         "is_correct": false
       },
       {
         "id": "paed-sba-047-e",
-        "text": "Listeria monocytogenes",
+        "text": "Listeria monocytogenes organism",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-048",
-    "stem": "A 2-year-old has fever for 6 days, bilateral conjunctivitis, strawberry tongue, cracked lips, rash, and cervical adenopathy. What prevents coronary aneurysms?",
+    "stem": "What intervention prevents coronary artery aneurysms in a 2-year-old child who has had a fever for 6 days, bilateral conjunctivitis, strawberry tongue, cracked lips, rash, and cervical adenopathy?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -1800,34 +1800,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-048-c",
-        "text": "Heparin and thrombolysis",
-        "is_correct": false
+        "text": "Intravenous immunoglobulin and aspirin",
+        "is_correct": true
       },
       {
         "id": "paed-sba-048-e",
-        "text": "Plasma exchange",
+        "text": "Oral penicillin V administered for ten days",
         "is_correct": false
       },
       {
         "id": "paed-sba-048-b",
-        "text": "Oral Penicillin V for 10 days",
+        "text": "Systemic heparin anticoagulation and thrombolysis therapy",
         "is_correct": false
       },
       {
         "id": "paed-sba-048-d",
-        "text": "Prednisolone monotherapy",
+        "text": "High-dose oral prednisolone monotherapy treatment regimen",
         "is_correct": false
       },
       {
         "id": "paed-sba-048-a",
-        "text": "High-dose Intravenous Immunoglobulin (IVIG 2 g/kg) plus high-dose Aspirin",
-        "is_correct": true
+        "text": "Therapeutic plasma exchange apheresis management procedure",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-049",
-    "stem": "A 6-month-old infant has fever, bulging fontanelle, and cloudy CSF with 1,800 neutrophils/uL. What is the empiric antibiotic regimen?",
+    "stem": "What is the appropriate empiric antibiotic regimen for a 6-month-old infant who has a fever, bulging fontanelle, and cloudy cerebrospinal fluid containing 1,800 neutrophils/uL?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -1838,34 +1838,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-049-a",
-        "text": "Intravenous Ceftriaxone (or Cefotaxime) plus Vancomycin, with Dexamethasone",
+        "text": "Ceftriaxone, vancomycin, and dexamethasone",
         "is_correct": true
       },
       {
         "id": "paed-sba-049-b",
-        "text": "Oral amoxicillin suspension",
+        "text": "Standard oral amoxicillin suspension treatment course",
         "is_correct": false
       },
       {
         "id": "paed-sba-049-e",
-        "text": "Intrathecal gentamycin",
+        "text": "Single intramuscular injection of benzathine penicillin",
         "is_correct": false
       },
       {
         "id": "paed-sba-049-c",
-        "text": "IM Penicillin G single dose",
+        "text": "Intravenous ganciclovir and systemic fluconazole therapy",
         "is_correct": false
       },
       {
         "id": "paed-sba-049-d",
-        "text": "IV Ganciclovir and fluconazole",
+        "text": "Targeted intrathecal gentamycin antimicrobial injection",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-050",
-    "stem": "A 5-year-old child presents with sudden profuse 'rice-water stool' leading rapidly to severe hypovolaemic shock. What is the pathogen?",
+    "stem": "What is the causative pathogen in a 5-year-old child who presents with sudden profuse rice-water stool leading rapidly to severe hypovolaemic shock?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -1876,27 +1876,27 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-050-b",
-        "text": "Shigella dysenteriae",
-        "is_correct": false
+        "text": "Vibrio cholerae",
+        "is_correct": true
       },
       {
         "id": "paed-sba-050-c",
-        "text": "Campylobacter jejuni",
+        "text": "Shigella dysenteriae invasive bacterial species",
         "is_correct": false
       },
       {
         "id": "paed-sba-050-e",
-        "text": "Rotavirus",
+        "text": "Campylobacter jejuni enteric bacterial organism",
         "is_correct": false
       },
       {
         "id": "paed-sba-050-a",
-        "text": "Vibrio cholerae producing cholera enterotoxin (CTX)",
-        "is_correct": true
+        "text": "Giardia lamblia flagellated intestinal parasite",
+        "is_correct": false
       },
       {
         "id": "paed-sba-050-d",
-        "text": "Giardia lamblia",
+        "text": "Rotavirus acute pediatric gastroenteritis virus",
         "is_correct": false
       }
     ]
@@ -1914,34 +1914,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-051-c",
-        "text": "Hepatitis B vaccine",
+        "text": "Hepatitis B surface antigen vaccine",
         "is_correct": false
       },
       {
         "id": "paed-sba-051-d",
-        "text": "Pneumococcal Conjugate Vaccine",
+        "text": "Pneumococcal conjugate vaccine",
         "is_correct": false
       },
       {
         "id": "paed-sba-051-b",
-        "text": "Oral Polio Vaccine",
+        "text": "Live attenuated rotavirus vaccine",
         "is_correct": false
       },
       {
         "id": "paed-sba-051-e",
-        "text": "Inactivated Polio Vaccine",
+        "text": "Inactivated poliovirus vaccine",
         "is_correct": false
       },
       {
         "id": "paed-sba-051-a",
-        "text": "Bacillus Calmette-Guérin (BCG) vaccine",
+        "text": "Bacillus Calmette-Guérin vaccine",
         "is_correct": true
       }
     ]
   },
   {
     "id": "paed-sba-052",
-    "stem": "An unimmunized infant develops lockjaw (trismus), risus sardonicus, and painful spasms after unhygienic umbilical cord cutting.",
+    "stem": "What is the most likely diagnosis for an unimmunized infant who develops lockjaw, risus sardonicus, and painful muscle spasms following unhygienic umbilical cord care?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -1952,17 +1952,17 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-052-a",
-        "text": "Neonatal Tetanus (Clostridium tetani producing tetanospasmin neurotoxin)",
+        "text": "Neonatal tetanus",
         "is_correct": true
       },
       {
         "id": "paed-sba-052-b",
-        "text": "Hypocalcaemic tetany",
+        "text": "Hypocalcaemic tetany syndrome",
         "is_correct": false
       },
       {
         "id": "paed-sba-052-d",
-        "text": "Drug withdrawal syndrome",
+        "text": "Neonatal opioid withdrawal syndrome",
         "is_correct": false
       },
       {
@@ -1972,14 +1972,14 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-052-c",
-        "text": "Kernicterus encephalopathy",
+        "text": "Bilirubin encephalopathy",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-053",
-    "stem": "A 3-year-old child has fever, greyish-white tonsillar pseudomembrane that bleeds when scraped, and 'bull-neck' adenopathy.",
+    "stem": "What is the most likely causative pathogen in a 3-year-old child with fever, a greyish-white tonsillar pseudomembrane that bleeds when scraped, and bull-neck adenopathy?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -1990,34 +1990,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-053-d",
-        "text": "Candida albicans",
+        "text": "Candida albicans infection",
         "is_correct": false
       },
       {
         "id": "paed-sba-053-c",
-        "text": "Epstein-Barr virus",
+        "text": "Epstein-Barr virus infection",
         "is_correct": false
       },
       {
         "id": "paed-sba-053-e",
-        "text": "Herpes simplex virus",
+        "text": "Herpes simplex virus infection",
         "is_correct": false
       },
       {
         "id": "paed-sba-053-b",
-        "text": "Streptococcus pyogenes",
+        "text": "Streptococcus pyogenes infection",
         "is_correct": false
       },
       {
         "id": "paed-sba-053-a",
-        "text": "Corynebacterium diphtheriae; treated with Diphtheria Antitoxin (DAT) and Erythromycin",
+        "text": "Corynebacterium diphtheriae",
         "is_correct": true
       }
     ]
   },
   {
     "id": "paed-sba-054",
-    "stem": "A 10-year-old child presents with migratory polyarthritis, carditis, nodules, and chorea. What infection preceded this by 2-4 weeks?",
+    "stem": "A 10-year-old child presents with migratory polyarthritis, carditis, nodules, and chorea. What infection preceded this condition 2-4 weeks prior?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -2033,22 +2033,22 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-054-a",
-        "text": "Group A Beta-Hemolytic Streptococcal (Streptococcus pyogenes) pharyngitis",
+        "text": "Group A streptococcal pharyngitis",
         "is_correct": true
       },
       {
         "id": "paed-sba-054-d",
-        "text": "E. coli urinary infection",
+        "text": "Escherichia coli urinary tract infection",
         "is_correct": false
       },
       {
         "id": "paed-sba-054-e",
-        "text": "Mycoplasma chest infection",
+        "text": "Mycoplasma pneumoniae respiratory infection",
         "is_correct": false
       },
       {
         "id": "paed-sba-054-b",
-        "text": "Staphylococcus aureus osteomyelitis",
+        "text": "Staphylococcus aureus osteomyelitis infection",
         "is_correct": false
       }
     ]
@@ -2066,22 +2066,22 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-055-c",
-        "text": "12 to 14 months",
+        "text": "12 to 14 months of age",
         "is_correct": false
       },
       {
         "id": "paed-sba-055-d",
-        "text": "18 to 20 months",
+        "text": "18 to 20 months of age",
         "is_correct": false
       },
       {
         "id": "paed-sba-055-b",
-        "text": "2 to 3 months",
+        "text": "2 to 3 months of age",
         "is_correct": false
       },
       {
         "id": "paed-sba-055-e",
-        "text": "24 months",
+        "text": "24 to 30 months of age",
         "is_correct": false
       },
       {
@@ -2104,7 +2104,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-056-d",
-        "text": "24 months",
+        "text": "24 to 30 months of age",
         "is_correct": false
       },
       {
@@ -2114,24 +2114,24 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-056-e",
-        "text": "36 months",
+        "text": "36 to 48 months of age",
         "is_correct": false
       },
       {
         "id": "paed-sba-056-c",
-        "text": "8 months",
+        "text": "8 to 10 months of age typically",
         "is_correct": false
       },
       {
         "id": "paed-sba-056-b",
-        "text": "6 months",
+        "text": "4 to 6 months of age early",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-057",
-    "stem": "An 18-month-old toddler has a 2-minute generalized seizure during fever of 39.4°C from otitis media, with rapid full recovery.",
+    "stem": "What is the most likely diagnosis for an 18-month-old toddler who experiences a single 2-minute generalized tonic-clonic seizure during a fever of 39.4°C and rapidly recovers?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -2142,34 +2142,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-057-b",
-        "text": "Bacterial meningitis requiring craniotomy",
+        "text": "Acute bacterial meningitis",
         "is_correct": false
       },
       {
         "id": "paed-sba-057-c",
-        "text": "Epilepsy requiring lifelong valproate",
+        "text": "Generalized epilepsy disorder",
         "is_correct": false
       },
       {
         "id": "paed-sba-057-a",
-        "text": "Simple Febrile Convulsion; reassure parents and manage fever (benign prognosis)",
+        "text": "Simple febrile seizure",
         "is_correct": true
       },
       {
         "id": "paed-sba-057-e",
-        "text": "Acute ischemic stroke",
+        "text": "Acute ischemic cerebral stroke",
         "is_correct": false
       },
       {
         "id": "paed-sba-057-d",
-        "text": "Brain abscess requiring aspiration",
+        "text": "Subdural brain abscess",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-058",
-    "stem": "A 4-year-old boy has difficulty climbing stairs, calf pseudohypertrophy, and climbs up his thighs to stand (Gowers' sign).",
+    "stem": "What is the most likely diagnosis in a 4-year-old boy presenting with progressive difficulty climbing stairs, bilateral calf pseudohypertrophy, and a positive Gowers sign?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -2190,7 +2190,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-058-b",
-        "text": "Becker muscular dystrophy with in-frame deletion",
+        "text": "Becker muscular dystrophy",
         "is_correct": false
       },
       {
@@ -2200,14 +2200,14 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-058-a",
-        "text": "Duchenne Muscular Dystrophy (X-linked recessive frameshift mutation in Dystrophin gene)",
+        "text": "Duchenne muscular dystrophy",
         "is_correct": true
       }
     ]
   },
   {
     "id": "paed-sba-059",
-    "stem": "A 3-year-old boy shows social communication deficits, absent eye contact, no joint attention, and repetitive hand flapping.",
+    "stem": "What is the most likely diagnosis for a 3-year-old boy with social communication deficits, absent eye contact, lack of joint attention, and repetitive hand flapping?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -2218,34 +2218,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-059-e",
-        "text": "Selective Mutism",
+        "text": "Selective mutism disorder",
         "is_correct": false
       },
       {
         "id": "paed-sba-059-d",
-        "text": "Conduct Disorder",
+        "text": "Childhood conduct disorder",
         "is_correct": false
       },
       {
         "id": "paed-sba-059-c",
-        "text": "Absence Epilepsy",
+        "text": "Absence epilepsy syndrome",
         "is_correct": false
       },
       {
         "id": "paed-sba-059-b",
-        "text": "ADHD",
+        "text": "Attention-deficit/hyperactivity disorder",
         "is_correct": false
       },
       {
         "id": "paed-sba-059-a",
-        "text": "Autism Spectrum Disorder (ASD)",
+        "text": "Autism spectrum disorder",
         "is_correct": true
       }
     ]
   },
   {
     "id": "paed-sba-060",
-    "stem": "A 7-year-old child has brief 5-10 second staring spells occurring 20 times daily with 3 Hz spike-and-wave discharges on EEG.",
+    "stem": "What is the most likely diagnosis in a 7-year-old child presenting with brief staring spells lasting 5–10 seconds and 3 Hz spike-and-wave discharges on electroencephalogram?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -2256,7 +2256,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-060-c",
-        "text": "Juvenile myoclonic epilepsy treated with phenobarbital",
+        "text": "Juvenile myoclonic epilepsy",
         "is_correct": false
       },
       {
@@ -2266,24 +2266,24 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-060-e",
-        "text": "Normal daydreaming",
+        "text": "Normal physiological daydreaming",
         "is_correct": false
       },
       {
         "id": "paed-sba-060-b",
-        "text": "Temporal lobe focal epilepsy treated with carbamazepine",
+        "text": "Temporal lobe focal epilepsy",
         "is_correct": false
       },
       {
         "id": "paed-sba-060-a",
-        "text": "Childhood Absence Epilepsy; first-line treatment is Ethosuximide",
+        "text": "Childhood absence epilepsy",
         "is_correct": true
       }
     ]
   },
   {
     "id": "paed-sba-061",
-    "stem": "A preterm infant born at 30 weeks has bilateral lower limb spasticity, scissoring gait, and hyperreflexia.",
+    "stem": "What type of cerebral palsy is most likely in a preterm infant born at 30 weeks who presents with bilateral lower limb spasticity, scissoring gait, and hyperreflexia?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -2294,12 +2294,12 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-061-a",
-        "text": "Spastic Diplegia (associated with Periventricular Leukomalacia / PVL in preterm infants)",
+        "text": "Spastic diplegia",
         "is_correct": true
       },
       {
         "id": "paed-sba-061-b",
-        "text": "Spastic hemiplegia from MCA infarct",
+        "text": "Spastic hemiplegia",
         "is_correct": false
       },
       {
@@ -2309,7 +2309,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-061-c",
-        "text": "Dyskinetic cerebral palsy from kernicterus",
+        "text": "Dyskinetic cerebral palsy",
         "is_correct": false
       },
       {
@@ -2321,7 +2321,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "paed-sba-062",
-    "stem": "A 6-month-old infant has rapidly increasing head circumference, bulging fontanelle, and sunsetting eyes.",
+    "stem": "What is the most likely diagnosis in a 6-month-old infant presenting with rapidly increasing head circumference, a bulging anterior fontanelle, and sunsetting eyes?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -2332,7 +2332,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-062-a",
-        "text": "Hydrocephalus; requires neurosurgical ventriculoperitoneal (VP) shunt or third ventriculostomy",
+        "text": "Hydrocephalus",
         "is_correct": true
       },
       {
@@ -2342,24 +2342,24 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-062-c",
-        "text": "Microcephaly secondary to Zika",
+        "text": "Intrauterine microcephaly",
         "is_correct": false
       },
       {
         "id": "paed-sba-062-d",
-        "text": "Craniosynostosis",
+        "text": "Sagittal craniosynostosis",
         "is_correct": false
       },
       {
         "id": "paed-sba-062-e",
-        "text": "Subdural empyema",
+        "text": "Subdural empyema collection",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-063",
-    "stem": "A newborn has flat facies, upslanting palpebral fissures, epicanthic folds, simian crease, and hypotonia.",
+    "stem": "What is the most likely diagnosis in a newborn with flat facial profile, upslanting palpebral fissures, epicanthic folds, a single transverse palmar crease, and hypotonia?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -2370,27 +2370,27 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-063-a",
-        "text": "Trisomy 21 (Down Syndrome); high risk of atrioventricular septal defects (AVSD) and duodenal atresia",
+        "text": "Trisomy 21",
         "is_correct": true
       },
       {
         "id": "paed-sba-063-b",
-        "text": "Trisomy 18 (Edwards Syndrome)",
+        "text": "Trisomy 18 syndrome",
         "is_correct": false
       },
       {
         "id": "paed-sba-063-d",
-        "text": "45,X (Turner Syndrome)",
+        "text": "45,X Turner syndrome",
         "is_correct": false
       },
       {
         "id": "paed-sba-063-e",
-        "text": "47,XXY (Klinefelter Syndrome)",
+        "text": "47,XXY Klinefelter syndrome",
         "is_correct": false
       },
       {
         "id": "paed-sba-063-c",
-        "text": "Trisomy 13 (Patau Syndrome)",
+        "text": "Trisomy 13 syndrome",
         "is_correct": false
       }
     ]
@@ -2408,34 +2408,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-064-a",
-        "text": "Moro Reflex (normally disappears by 4 to 6 months of age)",
+        "text": "Moro reflex",
         "is_correct": true
       },
       {
         "id": "paed-sba-064-b",
-        "text": "Tonic Neck Reflex",
+        "text": "Asymmetric tonic neck reflex",
         "is_correct": false
       },
       {
         "id": "paed-sba-064-c",
-        "text": "Palmar Grasp Reflex",
+        "text": "Palmar grasp reflex",
         "is_correct": false
       },
       {
         "id": "paed-sba-064-d",
-        "text": "Rooting Reflex",
+        "text": "Rooting reflex",
         "is_correct": false
       },
       {
         "id": "paed-sba-064-e",
-        "text": "Stepping Reflex",
+        "text": "Stepping reflex",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-065",
-    "stem": "A 15-month-old child has no babbling, cannot speak single words, and ignores spoken names. What mandatory test is required?",
+    "stem": "A 15-month-old child has no babbling, cannot speak single words, and ignores spoken names. What initial diagnostic evaluation is most appropriate?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -2446,34 +2446,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-065-e",
-        "text": "Sweat chloride test",
+        "text": "Sweat chloride concentration test",
         "is_correct": false
       },
       {
         "id": "paed-sba-065-d",
-        "text": "Brain MRI under anaesthesia",
+        "text": "Brain magnetic resonance imaging",
         "is_correct": false
       },
       {
         "id": "paed-sba-065-b",
-        "text": "Diagnostic lumbar puncture",
+        "text": "Diagnostic lumbar puncture study",
         "is_correct": false
       },
       {
         "id": "paed-sba-065-c",
-        "text": "Whole-exome sequencing first",
+        "text": "Whole-exome genetic sequencing",
         "is_correct": false
       },
       {
         "id": "paed-sba-065-a",
-        "text": "Formal Audiological Hearing Assessment (e.g., Otoacoustic Emissions / BERA)",
+        "text": "Formal audiological assessment",
         "is_correct": true
       }
     ]
   },
   {
     "id": "paed-sba-066",
-    "stem": "A 4-month-old infant has flexor spasm clusters, developmental regression, and hypsarrhythmia on EEG.",
+    "stem": "What is the most likely diagnosis in a 4-month-old infant presenting with clusters of flexor spasms, developmental regression, and hypsarrhythmia on electroencephalogram?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -2484,7 +2484,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-066-e",
-        "text": "Otahara syndrome",
+        "text": "Ohtahara syndrome",
         "is_correct": false
       },
       {
@@ -2504,14 +2504,14 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-066-a",
-        "text": "West Syndrome (Infantile Spasms); treated with ACTH or Vigabatrin (especially in Tuberous Sclerosis)",
+        "text": "West syndrome",
         "is_correct": true
       }
     ]
   },
   {
     "id": "paed-sba-067",
-    "stem": "A 5-year-old boy has intellectual disability, long face, large prominent ears, and CGG trinucleotide expansion in FMR1.",
+    "stem": "What is the most likely diagnosis in a 5-year-old boy presenting with intellectual disability, a long narrow face, large prominent ears, and a CGG trinucleotide repeat expansion in FMR1?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -2522,34 +2522,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-067-b",
-        "text": "Rett syndrome (MECP2 mutation)",
+        "text": "Rett neurodevelopmental syndrome",
         "is_correct": false
       },
       {
         "id": "paed-sba-067-d",
-        "text": "Angelman syndrome",
+        "text": "Angelman neurogenetic syndrome",
         "is_correct": false
       },
       {
         "id": "paed-sba-067-c",
-        "text": "Prader-Willi syndrome",
+        "text": "Prader-Willi genetic syndrome",
         "is_correct": false
       },
       {
         "id": "paed-sba-067-e",
-        "text": "Williams syndrome",
+        "text": "Williams neurogenetic syndrome",
         "is_correct": false
       },
       {
         "id": "paed-sba-067-a",
-        "text": "Fragile X Syndrome (most common inherited cause of intellectual disability and autism)",
+        "text": "Fragile X syndrome",
         "is_correct": true
       }
     ]
   },
   {
     "id": "paed-sba-068",
-    "stem": "A 6-week-old infant presents with feeding diaphoresis, poor growth, and a harsh holosystolic murmur at left lower sternal border.",
+    "stem": "What is the most likely diagnosis in a 6-week-old infant who presents with diaphoresis during feeding, failure to thrive, and a harsh holosystolic murmur at the left lower sternal border?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -2565,29 +2565,29 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-068-a",
-        "text": "Ventricular Septal Defect (VSD); the most common congenital heart lesion",
+        "text": "Ventricular septal defect",
         "is_correct": true
       },
       {
         "id": "paed-sba-068-c",
-        "text": "Coarctation of the aorta",
+        "text": "Severe coarctation of the aorta",
         "is_correct": false
       },
       {
         "id": "paed-sba-068-d",
-        "text": "Patent Ductus Arteriosus",
+        "text": "Large patent ductus arteriosus",
         "is_correct": false
       },
       {
         "id": "paed-sba-068-e",
-        "text": "Transposition of Great Arteries",
+        "text": "Transposition of the great arteries",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-069",
-    "stem": "A 2-year-old child with TOF turns blue while crying and squats down ('tet spell'). Why does squatting help?",
+    "stem": "A 2-year-old child with Tetralogy of Fallot turns cyanotic while crying and instinctively squats. What is the mechanism by which squatting improves oxygenation during this hypercyanotic episode?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -2598,34 +2598,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-069-d",
-        "text": "Squatting bypasses aortic coarctation",
+        "text": "Decreases systemic venous return, relieving right ventricular overload",
         "is_correct": false
       },
       {
         "id": "paed-sba-069-b",
-        "text": "Squatting opens the ductus arteriosus",
+        "text": "Promotes closure of the arterial duct, decreasing systemic desaturation",
         "is_correct": false
       },
       {
         "id": "paed-sba-069-a",
-        "text": "Squatting increases Systemic Vascular Resistance (SVR), reducing right-to-left shunt and improving pulmonary flow",
+        "text": "Increases systemic vascular resistance, reducing right-to-left shunting",
         "is_correct": true
       },
       {
         "id": "paed-sba-069-e",
-        "text": "Squatting decompresses the right atrium",
+        "text": "Decreases pulmonary vascular resistance, increasing pulmonary circulation",
         "is_correct": false
       },
       {
         "id": "paed-sba-069-c",
-        "text": "Squatting closes the ventricular septal defect",
+        "text": "Transiently closes the ventricular septal defect to equalize pressures",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-070",
-    "stem": "A 2-week-old infant has strong radial pulses but absent or delayed femoral pulses (radio-femoral delay).",
+    "stem": "What is the most likely diagnosis in a 2-week-old infant who has strong radial pulses but absent or delayed femoral pulses?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -2636,12 +2636,12 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-070-c",
-        "text": "Aortic valve stenosis",
+        "text": "Severe aortic valve stenosis",
         "is_correct": false
       },
       {
         "id": "paed-sba-070-e",
-        "text": "Truncus arteriosus",
+        "text": "Persistent truncus arteriosus",
         "is_correct": false
       },
       {
@@ -2651,7 +2651,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-070-a",
-        "text": "Coarctation of the Aorta (narrowing distal to left subclavian artery origin)",
+        "text": "Coarctation of the aorta",
         "is_correct": true
       },
       {
@@ -2663,7 +2663,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "paed-sba-071",
-    "stem": "A newborn has profound cyanosis at birth unresponsive to 100% O2. Chest X-ray shows an 'egg-on-a-string' heart.",
+    "stem": "What is the most likely diagnosis in a newborn presenting with profound cyanosis unresponsive to 100% oxygen and a cardiac silhouette showing an 'egg-on-a-string' appearance on chest radiography?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -2674,34 +2674,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-071-a",
-        "text": "Transposition of the Great Arteries (TGA); infuse Prostaglandin E1 to maintain ductal mixing, then arterial switch (Jatene)",
+        "text": "Transposition of the great arteries",
         "is_correct": true
       },
       {
         "id": "paed-sba-071-c",
-        "text": "Total anomalous pulmonary drainage",
+        "text": "Total anomalous pulmonary venous connection",
         "is_correct": false
       },
       {
         "id": "paed-sba-071-e",
-        "text": "Truncus arteriosus",
+        "text": "Persistent truncus arteriosus syndrome",
         "is_correct": false
       },
       {
         "id": "paed-sba-071-d",
-        "text": "Tricuspid atresia",
+        "text": "Congenital tricuspid atresia anomaly",
         "is_correct": false
       },
       {
         "id": "paed-sba-071-b",
-        "text": "Tetralogy of Fallot",
+        "text": "Severe tetralogy of Fallot malformation",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-072",
-    "stem": "A premature infant has bounding peripheral pulses, wide pulse pressure, and a continuous machinery murmur at left infraclavicular area.",
+    "stem": "What is the most likely diagnosis in a premature infant presenting with bounding peripheral pulses, a wide pulse pressure, and a continuous machinery-like murmur at the left infraclavicular area?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -2712,34 +2712,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-072-d",
-        "text": "Aortic Stenosis",
+        "text": "Congenital aortic stenosis",
         "is_correct": false
       },
       {
         "id": "paed-sba-072-b",
-        "text": "Atrial Septal Defect",
+        "text": "Secundum atrial septal defect",
         "is_correct": false
       },
       {
         "id": "paed-sba-072-c",
-        "text": "Ventricular Septal Defect",
+        "text": "Membranous ventricular septal defect",
         "is_correct": false
       },
       {
         "id": "paed-sba-072-a",
-        "text": "Patent Ductus Arteriosus (PDA)",
+        "text": "Patent ductus arteriosus",
         "is_correct": true
       },
       {
         "id": "paed-sba-072-e",
-        "text": "Pulmonary Atresia",
+        "text": "Pulmonary atresia with intact septum",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-073",
-    "stem": "A 4-year-old asymptomatic child has a soft ejection systolic murmur and a widely split, fixed (non-respiratory) S2.",
+    "stem": "What is the most likely diagnosis in an asymptomatic 4-year-old child found to have a soft ejection systolic murmur and a widely split, fixed second heart sound?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -2750,22 +2750,22 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-073-d",
-        "text": "Patent Ductus Arteriosus",
+        "text": "Patent ductus arteriosus",
         "is_correct": false
       },
       {
         "id": "paed-sba-073-b",
-        "text": "Ventricular Septal Defect",
+        "text": "Ventricular septal defect",
         "is_correct": false
       },
       {
         "id": "paed-sba-073-a",
-        "text": "Atrial Septal Defect (ASD, most commonly ostium secundum)",
+        "text": "Atrial septal defect",
         "is_correct": true
       },
       {
         "id": "paed-sba-073-e",
-        "text": "Aortic Coarctation",
+        "text": "Coarctation of the aorta",
         "is_correct": false
       },
       {
@@ -2777,7 +2777,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "paed-sba-074",
-    "stem": "Chest radiograph in a cyanotic infant shows a classic 'boot-shaped' heart (coeur en sabot) with decreased pulmonary vascular markings.",
+    "stem": "What is the most likely diagnosis in a cyanotic infant whose chest radiograph shows a classic boot-shaped heart with decreased pulmonary vascular markings?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -2788,34 +2788,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-074-c",
-        "text": "Total Anomalous Drainage",
+        "text": "Total anomalous pulmonary venous connection",
         "is_correct": false
       },
       {
         "id": "paed-sba-074-b",
-        "text": "Transposition of Great Arteries",
+        "text": "Transposition of the great arteries",
         "is_correct": false
       },
       {
         "id": "paed-sba-074-e",
-        "text": "Pericardial effusion",
+        "text": "Large acute pericardial effusion",
         "is_correct": false
       },
       {
         "id": "paed-sba-074-d",
-        "text": "Cardiomegaly in endocardial fibroelastosis",
+        "text": "Endocardial fibroelastosis",
         "is_correct": false
       },
       {
         "id": "paed-sba-074-a",
-        "text": "Tetralogy of Fallot (due to RV hypertrophy and concavity of the pulmonary artery segment)",
+        "text": "Tetralogy of Fallot",
         "is_correct": true
       }
     ]
   },
   {
     "id": "paed-sba-075",
-    "stem": "Which IV infusion must be started immediately in a neonate with a duct-dependent congenital cardiac anomaly?",
+    "stem": "Which intravenous infusion must be started immediately in a neonate with a duct-dependent congenital cardiac anomaly?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -2826,34 +2826,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-075-c",
-        "text": "High-dose intravenous Furosemide",
+        "text": "High-dose intravenous furosemide",
         "is_correct": false
       },
       {
         "id": "paed-sba-075-d",
-        "text": "Oral Spironolactone",
+        "text": "Oral spironolactone solution",
         "is_correct": false
       },
       {
         "id": "paed-sba-075-e",
-        "text": "Aspirin 300 mg",
+        "text": "Intravenous aspirin infusion",
         "is_correct": false
       },
       {
         "id": "paed-sba-075-b",
-        "text": "Indomethacin or Ibuprofen",
+        "text": "Intravenous indomethacin therapy",
         "is_correct": false
       },
       {
         "id": "paed-sba-075-a",
-        "text": "Prostaglandin E1 (Alprostadil) to maintain patency of the ductus arteriosus",
+        "text": "Prostaglandin E1 infusion",
         "is_correct": true
       }
     ]
   },
   {
     "id": "paed-sba-076",
-    "stem": "A 9-year-old child presents with carditis, polyarthritis, chorea, and elevated ASO titre. What diagnostic criteria are applied?",
+    "stem": "A 9-year-old child presents with carditis, polyarthritis, chorea, and elevated ASO titre. Which diagnostic criteria should be applied to establish the diagnosis?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -2864,7 +2864,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-076-a",
-        "text": "Revised Jones Criteria (streptococcal infection proof + 2 major or 1 major + 2 minor criteria)",
+        "text": "Revised Jones criteria",
         "is_correct": true
       },
       {
@@ -2874,7 +2874,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-076-c",
-        "text": "Centor criteria for culture",
+        "text": "Centor criteria for pharyngitis",
         "is_correct": false
       },
       {
@@ -2884,14 +2884,14 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-076-e",
-        "text": "Light's criteria for exudates",
+        "text": "Light criteria for pleural exudates",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-077",
-    "stem": "A child with confirmed rheumatic carditis requires monthly intramuscular Benzathine Penicillin G for how long?",
+    "stem": "What is the recommended duration of monthly intramuscular Benzathine Penicillin G secondary prophylaxis for a child with confirmed rheumatic carditis?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -2902,34 +2902,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-077-c",
-        "text": "For 6 weeks until ESR normalizes",
+        "text": "For 6 weeks until blood inflammatory markers normalize",
         "is_correct": false
       },
       {
         "id": "paed-sba-077-d",
-        "text": "Secondary prophylaxis is never indicated",
+        "text": "Until complete resolution of clinical symptoms",
         "is_correct": false
       },
       {
         "id": "paed-sba-077-a",
-        "text": "For 10 years or until age 21 years (whichever is longer), or lifelong if severe valvular disease persists",
+        "text": "At least 10 years or until age 21 years",
         "is_correct": true
       },
       {
         "id": "paed-sba-077-e",
-        "text": "Until the 16th birthday only",
+        "text": "Until reaching 16 years of age",
         "is_correct": false
       },
       {
         "id": "paed-sba-077-b",
-        "text": "For 5 days only during the fever",
+        "text": "For 5 days during acute fever",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-078",
-    "stem": "A 3-week-old infant presents with sudden tachycardia of 260 bpm with narrow QRS complexes and normal blood pressure.",
+    "stem": "A 3-week-old infant presents with sudden tachycardia of 260 bpm with narrow QRS complexes and normal blood pressure. What is the most appropriate initial management step?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -2940,34 +2940,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-078-d",
-        "text": "Oral digoxin infusion over 24 hours",
+        "text": "Intravenous digoxin infusion over twenty-four hours",
         "is_correct": false
       },
       {
         "id": "paed-sba-078-a",
-        "text": "Vagal maneuvers (ice-bag to face) followed by rapid IV Adenosine (0.1 mg/kg) if unsuccessful",
+        "text": "Vagal maneuvers followed by intravenous adenosine",
         "is_correct": true
       },
       {
         "id": "paed-sba-078-b",
-        "text": "Immediate unsynchronized defibrillation at 4 J/kg",
+        "text": "Immediate unsynchronized cardioversion at 4 J/kg",
         "is_correct": false
       },
       {
         "id": "paed-sba-078-e",
-        "text": "Immediate carotid massage",
+        "text": "Carotid sinus massage and intravenous verapamil",
         "is_correct": false
       },
       {
         "id": "paed-sba-078-c",
-        "text": "High-dose oral amiodarone crushed in milk",
+        "text": "Oral amiodarone loading dose over twenty-four hours",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-079",
-    "stem": "An infant with Down syndrome has heart failure. Echo shows a primum ASD, common AV valve, and inlet VSD.",
+    "stem": "An infant with Down syndrome presents with heart failure. Echocardiogram reveals an ostium primum ASD, a common AV valve, and an inlet VSD. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -2978,34 +2978,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-079-d",
-        "text": "Tetralogy of Fallot",
+        "text": "Tetralogy of Fallot with pulmonary atresia",
         "is_correct": false
       },
       {
         "id": "paed-sba-079-c",
-        "text": "Isolated ostium secundum ASD",
+        "text": "Isolated ostium secundum atrial septal defect",
         "is_correct": false
       },
       {
         "id": "paed-sba-079-b",
-        "text": "Isolated muscular VSD",
+        "text": "Isolated ventricular septal defect",
         "is_correct": false
       },
       {
         "id": "paed-sba-079-e",
-        "text": "Ebstein's anomaly",
+        "text": "Ebstein anomaly of the tricuspid valve",
         "is_correct": false
       },
       {
         "id": "paed-sba-079-a",
-        "text": "Complete Atrioventricular Septal Defect (AVSD / Endocardial Cushion Defect)",
+        "text": "Complete atrioventricular septal defect",
         "is_correct": true
       }
     ]
   },
   {
     "id": "paed-sba-080",
-    "stem": "A tall, slender 14-year-old boy with arachnodactyly, pectus excavatum, and ectopia lentis requires echocardiographic surveillance for what?",
+    "stem": "A tall, slender 14-year-old boy with arachnodactyly, pectus excavatum, and ectopia lentis requires echocardiographic surveillance for which complication?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -3016,34 +3016,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-080-d",
-        "text": "Mitral atresia",
+        "text": "Mitral valve atresia and hypoplasia",
         "is_correct": false
       },
       {
         "id": "paed-sba-080-a",
-        "text": "Progressive ascending aortic root dilatation, aneurysm, and fatal aortic dissection (Marfan Syndrome)",
+        "text": "Ascending aortic root dilation",
         "is_correct": true
       },
       {
         "id": "paed-sba-080-b",
-        "text": "Pulmonary vein stenosis",
+        "text": "Congenital pulmonary vein stenosis",
         "is_correct": false
       },
       {
         "id": "paed-sba-080-c",
-        "text": "Ebstein's anomaly of tricuspid valve",
+        "text": "Ebstein anomaly of tricuspid valve",
         "is_correct": false
       },
       {
         "id": "paed-sba-080-e",
-        "text": "Myocardial iron overload",
+        "text": "Progressive myocardial iron overload",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-081",
-    "stem": "A 4-year-old child presents with widespread petechiae 2 weeks after viral illness. Platelets are 12,000/uL with normal Hb and WBC.",
+    "stem": "A 4-year-old child presents with widespread petechiae 2 weeks after a viral illness. Platelets are 12,000/uL with normal Hb and WBC count. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -3054,7 +3054,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-081-a",
-        "text": "Acute Immune Thrombocytopenia (ITP); managed with observation or oral Corticosteroids / IVIG for active bleeding",
+        "text": "Immune thrombocytopenia",
         "is_correct": true
       },
       {
@@ -3069,19 +3069,19 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-081-d",
-        "text": "DIC with prolonged PT/aPTT",
+        "text": "Disseminated intravascular coagulation with prolonged PT",
         "is_correct": false
       },
       {
         "id": "paed-sba-081-e",
-        "text": "Henoch-Schönlein purpura",
+        "text": "Henoch-Schönlein purpura with normal platelets",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-082",
-    "stem": "A 5-year-old child develops acute pallor, jaundice, and dark urine after taking Cotrimoxazole. Blood smear shows 'bite cells' and Heinz bodies.",
+    "stem": "A 5-year-old child develops acute pallor, jaundice, and dark urine after taking cotrimoxazole. Blood smear shows bite cells and Heinz bodies. What is the most likely underlying condition?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -3092,34 +3092,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-082-a",
-        "text": "Glucose-6-Phosphate Dehydrogenase (G6PD deficiency, X-linked recessive)",
+        "text": "Glucose-6-phosphate dehydrogenase deficiency",
         "is_correct": true
       },
       {
         "id": "paed-sba-082-b",
-        "text": "Pyruvate kinase deficiency",
+        "text": "Pyruvate kinase deficiency in red blood cells",
         "is_correct": false
       },
       {
         "id": "paed-sba-082-c",
-        "text": "Sickle cell anemia",
+        "text": "Sickle cell anemia with acute chest syndrome",
         "is_correct": false
       },
       {
         "id": "paed-sba-082-e",
-        "text": "Hereditary spherocytosis",
+        "text": "Hereditary spherocytosis with aplastic crisis",
         "is_correct": false
       },
       {
         "id": "paed-sba-082-d",
-        "text": "Beta-thalassemia major",
+        "text": "Beta-thalassemia major with severe hemolysis",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-083",
-    "stem": "A 7-year-old boy presents with pallor, splenomegaly, negative Coombs test, and spherocytes with high MCHC on blood film.",
+    "stem": "A 7-year-old boy presents with pallor, splenomegaly, a negative direct Coombs test, and spherocytes with an elevated MCHC on blood film. Which diagnostic test is most appropriate to confirm the diagnosis?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -3130,34 +3130,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-083-d",
-        "text": "Serum lead level",
+        "text": "Serum lead level determination test",
         "is_correct": false
       },
       {
         "id": "paed-sba-083-c",
-        "text": "Bone marrow biopsy",
+        "text": "Bone marrow aspiration and biopsy",
         "is_correct": false
       },
       {
         "id": "paed-sba-083-e",
-        "text": "Serum ferritin and TIBC",
+        "text": "Serum ferritin and total iron-binding capacity",
         "is_correct": false
       },
       {
         "id": "paed-sba-083-b",
-        "text": "Hemoglobin electrophoresis",
+        "text": "Hemoglobin electrophoresis analysis",
         "is_correct": false
       },
       {
         "id": "paed-sba-083-a",
-        "text": "Osmotic Fragility Test (or Eosin-5-maleimide / EMA binding test by flow cytometry)",
+        "text": "Eosin-5-maleimide binding test",
         "is_correct": true
       }
     ]
   },
   {
     "id": "paed-sba-084",
-    "stem": "An 8-month-old infant has severe microcytic anaemia (Hb 4.8 g/dL), hepatosplenomegaly, and 'hair-on-end' skull on X-ray. HbF is >90% with absent HbA.",
+    "stem": "An 8-month-old infant presents with severe microcytic anemia (Hb 4.8 g/dL), hepatosplenomegaly, and 'hair-on-end' skull appearance on X-ray. Hemoglobin electrophoresis shows HbF >90% with absent HbA. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -3168,34 +3168,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-084-e",
-        "text": "Aplastic anemia",
+        "text": "Aplastic anemia secondary to bone marrow suppression",
         "is_correct": false
       },
       {
         "id": "paed-sba-084-d",
-        "text": "Sickle cell trait",
+        "text": "Sickle cell trait with concurrent infection",
         "is_correct": false
       },
       {
         "id": "paed-sba-084-c",
-        "text": "Alpha-thalassemia trait",
+        "text": "Alpha-thalassemia trait with microcytosis",
         "is_correct": false
       },
       {
         "id": "paed-sba-084-b",
-        "text": "Severe nutritional iron deficiency",
+        "text": "Severe nutritional iron deficiency anemia",
         "is_correct": false
       },
       {
         "id": "paed-sba-084-a",
-        "text": "Beta-Thalassaemia Major; requires regular blood transfusions and Iron Chelation Therapy (Deferasirox)",
+        "text": "Beta-thalassemia major",
         "is_correct": true
       }
     ]
   },
   {
     "id": "paed-sba-085",
-    "stem": "A 6-year-old boy presents with fever, bone pain, pallor, hepatosplenomegaly, and 65% lymphoblasts in bone marrow (TdT positive).",
+    "stem": "A 6-year-old boy presents with fever, bone pain, pallor, hepatosplenomegaly, and 65% lymphoblasts in bone marrow (TdT positive). What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -3206,22 +3206,22 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-085-d",
-        "text": "Juvenile idiopathic arthritis",
+        "text": "Juvenile idiopathic arthritis with systemic onset",
         "is_correct": false
       },
       {
         "id": "paed-sba-085-a",
-        "text": "Acute Lymphoblastic Leukaemia (ALL); the most common childhood malignancy",
+        "text": "Acute lymphoblastic leukemia",
         "is_correct": true
       },
       {
         "id": "paed-sba-085-e",
-        "text": "Neuroblastoma with metastases",
+        "text": "Neuroblastoma with extensive bone marrow metastases",
         "is_correct": false
       },
       {
         "id": "paed-sba-085-b",
-        "text": "Acute Myeloid Leukaemia with Auer rods",
+        "text": "Acute myeloid leukemia with Auer rods",
         "is_correct": false
       },
       {
@@ -3233,7 +3233,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "paed-sba-086",
-    "stem": "A 3-year-old develops bloody diarrhoea, followed 5 days later by pallor, oliguria, thrombocytopenia, and microangiopathic hemolytic anaemia.",
+    "stem": "A 3-year-old child develops bloody diarrhea, followed 5 days later by pallor, oliguria, thrombocytopenia, and microangiopathic hemolytic anemia. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -3244,7 +3244,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-086-a",
-        "text": "Haemolytic Uraemic Syndrome (HUS) caused by Shiga toxin-producing E. coli (STEC O157:H7)",
+        "text": "Hemolytic uremic syndrome",
         "is_correct": true
       },
       {
@@ -3254,24 +3254,24 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-086-b",
-        "text": "Thrombotic thrombocytopenic purpura (ADAMTS13 deficiency)",
+        "text": "Thrombotic thrombocytopenic purpura",
         "is_correct": false
       },
       {
         "id": "paed-sba-086-c",
-        "text": "Henoch-Schönlein purpura",
+        "text": "Henoch-Schönlein purpura with renal involvement",
         "is_correct": false
       },
       {
         "id": "paed-sba-086-e",
-        "text": "Minimal change disease",
+        "text": "Minimal change disease with acute kidney injury",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-087",
-    "stem": "A 2-year-old child presents with microcytic anaemia, basophilic stippling on blood smear, abdominal colic, and dense metaphyseal bands on X-ray.",
+    "stem": "A 2-year-old child presents with microcytic anemia, basophilic stippling on blood smear, abdominal colic, and dense metaphyseal bands on X-ray. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -3282,12 +3282,12 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-087-a",
-        "text": "Chronic Lead Poisoning (Plumbism); treat with environmental removal and Chelation therapy (DMSA / EDTA)",
+        "text": "Lead poisoning",
         "is_correct": true
       },
       {
         "id": "paed-sba-087-d",
-        "text": "Vitamin A toxicity",
+        "text": "Vitamin A toxicity with bone changes",
         "is_correct": false
       },
       {
@@ -3297,19 +3297,19 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-087-c",
-        "text": "Sideroblastic anemia",
+        "text": "Sideroblastic anemia due to enzyme defect",
         "is_correct": false
       },
       {
         "id": "paed-sba-087-e",
-        "text": "Osteopetrosis",
+        "text": "Osteopetrosis causing marrow expansion",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-088",
-    "stem": "A 6-year-old child with sickle cell disease has a sudden drop in Hb from 8.5 to 3.2 g/dL with reticulocyte count 0.1% after fever.",
+    "stem": "A 6-year-old child with sickle cell disease presents with a sudden drop in Hb from 8.5 to 3.2 g/dL and a reticulocyte count of 0.1% following a febrile illness. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -3320,7 +3320,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-088-c",
-        "text": "Hyperhemolytic crisis",
+        "text": "Hyperhemolytic crisis with jaundice",
         "is_correct": false
       },
       {
@@ -3330,24 +3330,24 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-088-a",
-        "text": "Transient Aplastic Crisis precipitated by Parvovirus B19 infection",
+        "text": "Transient aplastic crisis",
         "is_correct": true
       },
       {
         "id": "paed-sba-088-d",
-        "text": "Vaso-occlusive painful crisis",
+        "text": "Vaso-occlusive painful bone crisis",
         "is_correct": false
       },
       {
         "id": "paed-sba-088-e",
-        "text": "G6PD oxidative crisis",
+        "text": "Acute chest syndrome with hypoxemia",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-089",
-    "stem": "A 14-month-old infant with sickle cell disease presents with sudden profound pallor, hypovolaemic shock, and massive rapid spleen enlargement.",
+    "stem": "A 14-month-old infant with sickle cell disease presents with sudden profound pallor, hypovolemic shock, and massive rapid splenic enlargement. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -3358,34 +3358,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-089-a",
-        "text": "Acute Splenic Sequestration Crisis; immediate volume resuscitation with cautious blood transfusion",
+        "text": "Acute splenic sequestration crisis",
         "is_correct": true
       },
       {
         "id": "paed-sba-089-b",
-        "text": "Aplastic crisis with low reticulocytes",
+        "text": "Transient aplastic crisis due to parvovirus",
         "is_correct": false
       },
       {
         "id": "paed-sba-089-d",
-        "text": "Acute chest syndrome",
+        "text": "Acute chest syndrome with pulmonary infiltrates",
         "is_correct": false
       },
       {
         "id": "paed-sba-089-c",
-        "text": "Pneumococcal sepsis",
+        "text": "Pneumococcal sepsis with septic shock",
         "is_correct": false
       },
       {
         "id": "paed-sba-089-e",
-        "text": "Intussusception",
+        "text": "Intussusception with intestinal ischemia",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-090",
-    "stem": "A 10-year-old boy presents with hemarthrosis. Maternal uncles also bleed into joints. PT is normal; aPTT is 75 seconds. Factor IX activity is 2%.",
+    "stem": "A 10-year-old boy presents with hemarthrosis. Maternal uncles also have a history of joint bleeding. Prothrombin time (PT) is normal, activated partial thromboplastin time (aPTT) is 75 seconds, and Factor IX activity is 2%. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -3401,7 +3401,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-090-a",
-        "text": "Haemophilia B (Christmas Disease, X-linked Factor IX deficiency)",
+        "text": "Hemophilia B",
         "is_correct": true
       },
       {
@@ -3411,7 +3411,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-090-b",
-        "text": "Haemophilia A (Factor VIII deficiency)",
+        "text": "Hemophilia A",
         "is_correct": false
       },
       {
@@ -3423,7 +3423,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "paed-sba-091",
-    "stem": "A 4-year-old girl has gum bleeding, epistaxis, and prolonged bleeding from cuts. Platelets are normal; bleeding time is prolonged and vWF is low.",
+    "stem": "A 4-year-old girl presents with gum bleeding, epistaxis, and prolonged bleeding from minor cuts. Platelet count is normal, bleeding time is prolonged, and von Willebrand factor antigen is low. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -3434,17 +3434,17 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-091-b",
-        "text": "Haemophilia A with hemarthrosis",
+        "text": "Hemophilia A with hemarthrosis",
         "is_correct": false
       },
       {
         "id": "paed-sba-091-e",
-        "text": "Vitamin K deficiency",
+        "text": "Vitamin K deficiency bleeding",
         "is_correct": false
       },
       {
         "id": "paed-sba-091-a",
-        "text": "Von Willebrand Disease (vWD); treated with Desmopressin (DDAVP) or vWF concentrates",
+        "text": "Von Willebrand disease",
         "is_correct": true
       },
       {
@@ -3461,7 +3461,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "paed-sba-092",
-    "stem": "Which routine injection is administered intramuscularly to all newborns within 1 hour of birth to prevent hemorrhagic disease of the newborn?",
+    "stem": "Which medication should be administered intramuscularly to all newborns within 1 hour of birth to prevent hemorrhagic disease of the newborn?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -3472,34 +3472,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-092-c",
-        "text": "IM Penicillin G 50,000 units",
+        "text": "Ferrous sulfate",
         "is_correct": false
       },
       {
         "id": "paed-sba-092-a",
-        "text": "Intramuscular Phytomenadione (Vitamin K1, 1 mg)",
+        "text": "Phytomenadione",
         "is_correct": true
       },
       {
         "id": "paed-sba-092-b",
-        "text": "Oral iron drops",
+        "text": "Penicillin G",
         "is_correct": false
       },
       {
         "id": "paed-sba-092-d",
-        "text": "IV normal saline bolus",
+        "text": "Unfractionated heparin",
         "is_correct": false
       },
       {
         "id": "paed-sba-092-e",
-        "text": "Subcutaneous Heparin",
+        "text": "Recombinant erythropoietin",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-093",
-    "stem": "A 7-year-old boy has non-thrombocytopenic palpable purpura on buttocks and legs, colicky abdominal pain, arthritis, and microscopic haematuria.",
+    "stem": "A 7-year-old boy presents with non-thrombocytopenic palpable purpura on his buttocks and lower extremities, colicky abdominal pain, arthritis, and microscopic hematuria. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -3510,17 +3510,17 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-093-a",
-        "text": "Henoch-Schönlein Purpura (IgA Vasculitis); leukocytoclastic vasculitis with IgA immune deposits",
+        "text": "Henoch-Schönlein purpura",
         "is_correct": true
       },
       {
         "id": "paed-sba-093-b",
-        "text": "ITP with severe thrombocytopenia",
+        "text": "Immune thrombocytopenic purpura",
         "is_correct": false
       },
       {
         "id": "paed-sba-093-c",
-        "text": "Meningococcal septicaemia with purpura fulminans",
+        "text": "Meningococcal septicemia",
         "is_correct": false
       },
       {
@@ -3537,7 +3537,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "paed-sba-094",
-    "stem": "What percentage of leukemic blast cells in the bone marrow nucleated cells is required to establish acute leukaemia?",
+    "stem": "What minimum percentage of blast cells in the bone marrow nucleated cells is required to establish a diagnosis of acute leukemia?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -3548,34 +3548,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-094-a",
-        "text": "Presence of >= 20% blast cells in the bone marrow",
+        "text": "20%",
         "is_correct": true
       },
       {
         "id": "paed-sba-094-d",
-        "text": "Generalized lymphadenopathy alone",
+        "text": "30% proportion threshold",
         "is_correct": false
       },
       {
         "id": "paed-sba-094-b",
-        "text": "Presence of >= 5% blast cells",
+        "text": "5% baseline count",
         "is_correct": false
       },
       {
         "id": "paed-sba-094-c",
-        "text": "Elevated serum LDH alone",
+        "text": "10% diagnostic limit",
         "is_correct": false
       },
       {
         "id": "paed-sba-094-e",
-        "text": "Microcytic anemia alone",
+        "text": "50% massive cellular infiltration",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-095",
-    "stem": "A 2-week-old infant has poor feeding, lethargy, prolonged jaundice, umbilical hernia, macroglossia, and severe constipation.",
+    "stem": "A 2-week-old infant presents with poor feeding, lethargy, prolonged jaundice, an umbilical hernia, macroglossia, and severe constipation. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -3591,29 +3591,29 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-095-a",
-        "text": "Congenital Hypothyroidism; immediate treatment with oral Levothyroxine to prevent cretinism",
+        "text": "Congenital hypothyroidism",
         "is_correct": true
       },
       {
         "id": "paed-sba-095-c",
-        "text": "Down syndrome with hypotonia",
+        "text": "Galactose-1-phosphate uridyltransferase deficiency",
         "is_correct": false
       },
       {
         "id": "paed-sba-095-d",
-        "text": "Galactosaemia with cataracts",
+        "text": "Phenylalanine hydroxylase deficiency",
         "is_correct": false
       },
       {
         "id": "paed-sba-095-e",
-        "text": "Phenylketonuria",
+        "text": "Biliary atresia with prolonged jaundice",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-096",
-    "stem": "A 10-day-old infant presents with vomiting, dehydration, Na+ 118 mmol/L, K+ 7.2 mmol/L, and ambiguous genitalia in female siblings.",
+    "stem": "A 10-day-old infant presents with vomiting, dehydration, serum sodium of 118 mmol/L, serum potassium of 7.2 mmol/L, and ambiguous genitalia. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -3624,12 +3624,12 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-096-e",
-        "text": "Pyloric stenosis with alkalosis",
+        "text": "Aldosterone synthase deficiency",
         "is_correct": false
       },
       {
         "id": "paed-sba-096-a",
-        "text": "Congenital Adrenal Hyperplasia (21-Hydroxylase deficiency causing salt-wasting and virilization)",
+        "text": "21-hydroxylase deficiency",
         "is_correct": true
       },
       {
@@ -3639,7 +3639,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-096-d",
-        "text": "Primary Addison's disease",
+        "text": "3-beta-hydroxysteroid dehydrogenase deficiency",
         "is_correct": false
       },
       {
@@ -3651,7 +3651,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "paed-sba-097",
-    "stem": "An 8-year-old child presents with polydipsia, polyuria, weight loss, and secondary enuresis. Glucose is 14.5 mmol/L with urine ketones 4+.",
+    "stem": "An 8-year-old child presents with polydipsia, polyuria, weight loss, and secondary enuresis. Blood glucose is 14.5 mmol/L and urine ketones are 4+. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -3662,22 +3662,22 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-097-a",
-        "text": "Type 1 Diabetes Mellitus (autoimmune beta cell destruction); lifelong subcutaneous Insulin",
+        "text": "Type 1 diabetes mellitus",
         "is_correct": true
       },
       {
         "id": "paed-sba-097-b",
-        "text": "Type 2 Diabetes treated with metformin alone",
+        "text": "Type 2 diabetes mellitus",
         "is_correct": false
       },
       {
         "id": "paed-sba-097-c",
-        "text": "Central Diabetes Insipidus",
+        "text": "Central diabetes insipidus",
         "is_correct": false
       },
       {
         "id": "paed-sba-097-d",
-        "text": "Nephrogenic Diabetes Insipidus",
+        "text": "Nephrogenic diabetes insipidus",
         "is_correct": false
       },
       {
@@ -3689,7 +3689,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "paed-sba-098",
-    "stem": "During fluid and insulin therapy for DKA, a 10-year-old child develops headache, bradycardia, hypertension, and declining consciousness.",
+    "stem": "During fluid and insulin therapy for diabetic ketoacidosis, a 10-year-old child develops a severe headache, bradycardia, hypertension, and declining consciousness. What is the most likely complication?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -3710,24 +3710,24 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-098-e",
-        "text": "Acute hydrocephalus",
+        "text": "Subarachnoid hemorrhage",
         "is_correct": false
       },
       {
         "id": "paed-sba-098-a",
-        "text": "Cerebral Oedema; treat immediately with IV Mannitol or 3% Hypertonic Saline and reduce fluid rate",
+        "text": "Cerebral edema",
         "is_correct": true
       },
       {
         "id": "paed-sba-098-c",
-        "text": "Subarachnoid hemorrhage",
+        "text": "Acute hydrocephalus",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-099",
-    "stem": "A 6-year-old girl develops breast budding (thelarche) and pubic hair with advanced bone age. What is the treatment for central precocious puberty?",
+    "stem": "A 6-year-old girl presents with breast development and pubic hair. Bone age radiography shows advanced osseous maturation. What is the first-line treatment for central precocious puberty?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -3738,34 +3738,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-099-a",
-        "text": "GnRH Analogues (e.g., Leuprolide) to arrest pubertal progression and preserve adult height",
+        "text": "Gonadotropin-releasing hormone agonists",
         "is_correct": true
       },
       {
         "id": "paed-sba-099-d",
-        "text": "Growth hormone injections",
+        "text": "Exogenous growth hormone replacement therapy",
         "is_correct": false
       },
       {
         "id": "paed-sba-099-e",
-        "text": "Estrogen replacement therapy",
+        "text": "Selective estrogen receptor modulators",
         "is_correct": false
       },
       {
         "id": "paed-sba-099-c",
-        "text": "Normal variation requiring no therapy",
+        "text": "Aromatase inhibitor monotherapy",
         "is_correct": false
       },
       {
         "id": "paed-sba-099-b",
-        "text": "Oral tamoxifen monotherapy",
+        "text": "Cyproterone acetate monotherapy",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-100",
-    "stem": "A 14-year-old girl has short stature (<3rd percentile), webbed neck, shield chest, primary amenorrhoea, and bicuspid aortic valve.",
+    "stem": "A 14-year-old girl presents with short stature (<3rd percentile), webbed neck, shield chest, primary amenorrhea, and a bicuspid aortic valve. What is the underlying karyotype?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -3776,34 +3776,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-100-a",
-        "text": "45,X (Turner Syndrome)",
+        "text": "45,X",
         "is_correct": true
       },
       {
         "id": "paed-sba-100-e",
-        "text": "46,XX congenital adrenal hyperplasia",
+        "text": "46,XX",
         "is_correct": false
       },
       {
         "id": "paed-sba-100-b",
-        "text": "47,XXY (Klinefelter Syndrome)",
+        "text": "47,XXY",
         "is_correct": false
       },
       {
         "id": "paed-sba-100-d",
-        "text": "46,XY complete androgen insensitivity",
+        "text": "46,XY",
         "is_correct": false
       },
       {
         "id": "paed-sba-100-c",
-        "text": "47,XXX (Triple X Syndrome)",
+        "text": "47,XXX",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-101",
-    "stem": "A 16-year-old boy presents with tall stature, gynecomastia, small firm testes (<4 mL), elevated LH/FSH, and low testosterone.",
+    "stem": "What is the underlying diagnosis for a 16-year-old boy who presents with tall stature, gynecomastia, small firm testes (<4 mL), elevated LH/FSH, and low testosterone?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -3814,12 +3814,12 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-101-e",
-        "text": "46,XX SRY translocation",
+        "text": "46,XX SRY translocation disorder",
         "is_correct": false
       },
       {
         "id": "paed-sba-101-c",
-        "text": "47,XYY (Jacob Syndrome)",
+        "text": "47,XYY Jacob syndrome variant",
         "is_correct": false
       },
       {
@@ -3829,19 +3829,19 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-101-a",
-        "text": "47,XXY (Klinefelter Syndrome)",
+        "text": "47,XXY Klinefelter Syndrome",
         "is_correct": true
       },
       {
         "id": "paed-sba-101-b",
-        "text": "45,X (Turner Syndrome)",
+        "text": "45,X Turner Syndrome variant",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-102",
-    "stem": "A 9-year-old child passes 6 litres of dilute urine daily. Urine osmolality rises from 120 to 650 mOsm/kg after Desmopressin.",
+    "stem": "What is the diagnosis for a 9-year-old child who passes 6 litres of dilute urine daily if urine osmolality rises from 120 to 650 mOsm/kg after Desmopressin administration?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -3852,34 +3852,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-102-a",
-        "text": "Central (Neurogenic) Diabetes Insipidus; treated with Desmopressin (DDAVP)",
+        "text": "Central diabetes insipidus",
         "is_correct": true
       },
       {
         "id": "paed-sba-102-d",
-        "text": "Primary polydipsia",
+        "text": "Primary behavioral polydipsia disorder",
         "is_correct": false
       },
       {
         "id": "paed-sba-102-b",
-        "text": "Nephrogenic Diabetes Insipidus",
+        "text": "Nephrogenic diabetes insipidus pathology",
         "is_correct": false
       },
       {
         "id": "paed-sba-102-c",
-        "text": "Type 1 diabetes mellitus",
+        "text": "Type 1 diabetes mellitus condition",
         "is_correct": false
       },
       {
         "id": "paed-sba-102-e",
-        "text": "Fanconi syndrome",
+        "text": "Fanconi renal tubular syndrome",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-103",
-    "stem": "A 7-year-old child has height <3rd percentile, normal birthweight, delayed bone age, and peak GH <7 ng/mL on clonidine stimulation.",
+    "stem": "What is the diagnosis for a 7-year-old child who has height <3rd percentile, normal birthweight, delayed bone age, and peak GH <7 ng/mL on clonidine stimulation?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -3895,29 +3895,29 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-103-a",
-        "text": "Growth Hormone Deficiency (Pituitary Dwarfism); treated with recombinant Human Growth Hormone (rhGH)",
+        "text": "Growth hormone deficiency",
         "is_correct": true
       },
       {
         "id": "paed-sba-103-e",
-        "text": "Celiac disease with isolated growth failure",
+        "text": "Celiac disease presenting with isolated growth failure",
         "is_correct": false
       },
       {
         "id": "paed-sba-103-c",
-        "text": "Familial short stature with normal bone age",
+        "text": "Familial short stature with normal bone age maturation",
         "is_correct": false
       },
       {
         "id": "paed-sba-103-d",
-        "text": "Constitutional delay with normal final height",
+        "text": "Constitutional delay with normal final adult height",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-104",
-    "stem": "A 12-year-old child presents with progressive obesity coupled with arrest of linear growth (short stature) and purple abdominal striae.",
+    "stem": "What is the diagnosis for a 12-year-old child who presents with progressive obesity coupled with arrest of linear growth (short stature) and purple abdominal striae?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -3928,22 +3928,22 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-104-a",
-        "text": "Cushing's Syndrome; confirm with 24-hour urinary free cortisol or low-dose dexamethasone suppression",
+        "text": "Cushing's syndrome",
         "is_correct": true
       },
       {
         "id": "paed-sba-104-c",
-        "text": "Prader-Willi syndrome",
+        "text": "Prader-Willi genetic deletion syndrome",
         "is_correct": false
       },
       {
         "id": "paed-sba-104-e",
-        "text": "Growth hormone deficiency alone",
+        "text": "Isolated growth hormone deficiency alone",
         "is_correct": false
       },
       {
         "id": "paed-sba-104-b",
-        "text": "Hypothyroidism with high TSH",
+        "text": "Primary hypothyroidism with elevated TSH levels",
         "is_correct": false
       },
       {
@@ -3955,7 +3955,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "paed-sba-105",
-    "stem": "A 14-year-old boy presents with absent pubertal development (testes <4 mL) and complete inability to smell (anosmia).",
+    "stem": "What is the diagnosis for a 14-year-old boy who presents with absent pubertal development (testes <4 mL) and complete inability to smell (anosmia)?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -3971,7 +3971,7 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-105-c",
-        "text": "Prader-Willi syndrome with hyperphagia",
+        "text": "Prader-Willi syndrome with severe hyperphagia",
         "is_correct": false
       },
       {
@@ -3981,19 +3981,19 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "paed-sba-105-a",
-        "text": "Kallmann Syndrome (hypogonadotropic hypogonadism with anosmia due to defective GnRH neuron migration)",
+        "text": "Kallmann syndrome",
         "is_correct": true
       },
       {
         "id": "paed-sba-105-e",
-        "text": "Noonan syndrome",
+        "text": "Noonan genetic developmental syndrome",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-106",
-    "stem": "A newborn male presents with severe hypoglycemia, prolonged conjugated hyperbilirubinemia, micropenis, and cleft lip.",
+    "stem": "What is the diagnosis for a newborn male who presents with severe hypoglycemia, prolonged conjugated hyperbilirubinemia, micropenis, and cleft lip?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Paediatrics",
@@ -4004,34 +4004,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-106-d",
-        "text": "Type 1 diabetes",
+        "text": "Type 1 diabetes mellitus",
         "is_correct": false
       },
       {
         "id": "paed-sba-106-e",
-        "text": "Transient hypoglycemia",
+        "text": "Transient neonatal hypoglycemia",
         "is_correct": false
       },
       {
         "id": "paed-sba-106-a",
-        "text": "Congenital Panhypopituitarism (deficiency of GH, ACTH, TSH, and gonadotropins)",
+        "text": "Congenital panhypopituitarism",
         "is_correct": true
       },
       {
         "id": "paed-sba-106-b",
-        "text": "Primary hyperinsulinism (nesidioblastosis)",
+        "text": "Primary hyperinsulinism nesidioblastosis",
         "is_correct": false
       },
       {
         "id": "paed-sba-106-c",
-        "text": "Congenital adrenal hypoplasia",
+        "text": "Congenital adrenal hypoplasia disorder",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-107",
-    "stem": "A 3-year-old child with severe hyperphagia, morbid obesity, developmental delay, and history of neonatal hypotonia has which genetic defect?",
+    "stem": "What is the underlying genetic defect in a 3-year-old child with severe hyperphagia, morbid obesity, developmental delay, and history of neonatal hypotonia?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Paediatrics",
@@ -4042,34 +4042,34 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-107-d",
-        "text": "Fragile X syndrome",
+        "text": "Fragile X mutation syndrome",
         "is_correct": false
       },
       {
         "id": "paed-sba-107-e",
-        "text": "Beckwith-Wiedemann syndrome",
+        "text": "Beckwith-Wiedemann overgrowth syndrome",
         "is_correct": false
       },
       {
         "id": "paed-sba-107-a",
-        "text": "Prader-Willi Syndrome (deletion/inactivation of paternal 15q11-q13 genes)",
+        "text": "Prader-Willi Syndrome",
         "is_correct": true
       },
       {
         "id": "paed-sba-107-c",
-        "text": "Down syndrome (Trisomy 21)",
+        "text": "Down syndrome chromosomal Trisomy 21",
         "is_correct": false
       },
       {
         "id": "paed-sba-107-b",
-        "text": "Angelman syndrome (maternal 15q deletion)",
+        "text": "Angelman syndrome maternal 15q deletion",
         "is_correct": false
       }
     ]
   },
   {
     "id": "paed-sba-108",
-    "stem": "A newborn has macroglossia, macrosomia (4.8 kg), hemihyperplasia, earlobe creases, and severe hypoglycemia from islet hyperplasia.",
+    "stem": "What is the diagnosis for a newborn who has macroglossia, macrosomia (4.8 kg), hemihyperplasia, earlobe creases, and severe hypoglycemia from islet hyperplasia?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Paediatrics",
@@ -4080,27 +4080,407 @@ export const PAEDIATRICS_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "paed-sba-108-a",
-        "text": "Beckwith-Wiedemann Syndrome (11p15 imprinting defect; high risk of Wilms' tumour and hepatoblastoma)",
+        "text": "Beckwith-Wiedemann Syndrome",
         "is_correct": true
       },
       {
         "id": "paed-sba-108-e",
-        "text": "Congenital hypothyroidism",
+        "text": "Congenital hypothyroidism deficiency state",
         "is_correct": false
       },
       {
         "id": "paed-sba-108-b",
-        "text": "Sotos syndrome (cerebral gigantism)",
+        "text": "Sotos syndrome cerebral gigantism condition",
         "is_correct": false
       },
       {
         "id": "paed-sba-108-c",
-        "text": "Simpson-Golabi-Behmel syndrome",
+        "text": "Simpson-Golabi-Behmel overgrowth syndrome",
         "is_correct": false
       },
       {
         "id": "paed-sba-108-d",
-        "text": "Proteus syndrome",
+        "text": "Proteus complex mosaicism syndrome",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "paed-hy-109",
+    "stem": "A 36-week gestation male neonate, delivered via elective caesarean section, develops tachypnoea, nasal flaring, and intercostal retractions two hours after birth. His mother's pregnancy was uncomplicated. On examination, he has a respiratory rate of 74 breaths/minute, oxygen saturations of 88% on room air, and clear breath sounds bilaterally without added murmurs. Chest radiography reveals prominent perihilar streaking, fluid in the horizontal fissure, and mild overinflation. What is the most likely diagnosis?",
+    "question_type": "sba",
+    "difficulty": "easy",
+    "subject": "Paediatrics",
+    "section": "Neonatology",
+    "programme": "both",
+    "explanation": "Transient tachypnoea of the newborn (TTN) typically presents shortly after birth, particularly in term or late preterm infants delivered via caesarean section without labour, due to delayed clearance of fetal lung fluid. Chest X-ray characteristically shows fluid in the fissures and perihilar streaking, and symptoms usually resolve within 24 to 72 hours with supportive care.",
+    "reference": "Coovadia's Paediatrics and Child Health / Nelson Essentials",
+    "options": [
+      {
+        "id": "paed-hy-109-a",
+        "text": "Transient tachypnoea of the newborn",
+        "is_correct": true
+      },
+      {
+        "id": "paed-hy-109-b",
+        "text": "Respiratory distress syndrome of prematurity",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-109-c",
+        "text": "Early-onset group B streptococcal pneumonia",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-109-d",
+        "text": "Congenital diaphragmatic hernia with pulmonary hypoplasia",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-109-e",
+        "text": "Meconium aspiration syndrome with secondary air trapping",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "paed-hy-110",
+    "stem": "A 5-day-old exclusively breastfed term male neonate is brought to the paediatric assessment unit by his mother due to generalized yellow discolouration of his skin and sclerae, first noticed on day three of life. He is feeding well, voiding clear urine six times daily, and passing normal yellow stool. His birth weight was 3.4 kg, and his current weight is 3.3 kg. Examination reveals mild jaundice extending to the umbilicus, with a total serum bilirubin of 210 µmol/L (direct fraction 15 µmol/L). The infant is active, vigorous, and has normal neonatal reflexes. What is the most appropriate management?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Paediatrics",
+    "section": "Neonatology",
+    "programme": "both",
+    "explanation": "This infant presents with classic breast milk jaundice, characterized by indirect hyperbilirubinaemia appearing after the first few days of life in a thriving, well-hydrated, exclusively breastfed infant. As long as bilirubin levels remain well below treatment thresholds for age and the direct fraction is normal, breastfeeding should be strongly encouraged to continue alongside clinical monitoring.",
+    "reference": "Coovadia's Paediatrics and Child Health / Nelson Essentials",
+    "options": [
+      {
+        "id": "paed-hy-110-a",
+        "text": "Reassure the mother and encourage the continuation of exclusive breastfeeding with clinical monitoring",
+        "is_correct": true
+      },
+      {
+        "id": "paed-hy-110-b",
+        "text": "Discontinue breastfeeding immediately and substitute with standard cow's milk-based formula feeds for 48 hours",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-110-c",
+        "text": "Commence urgent intensive phototherapy according to standard neonatal hyperbilirubinaemia guidelines",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-110-d",
+        "text": "Perform an immediate exchange transfusion via umbilical venous catheterization to prevent kernicterus",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-110-e",
+        "text": "Initiate empiric intravenous ampicillin and gentamicin pending the return of neonatal blood culture results",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "paed-hy-111",
+    "stem": "A 28-week gestation male infant born via emergency caesarean section for placental abruption develops progressive respiratory distress within the first hour of life. He requires intubation and mechanical ventilation. Initial arterial blood gas analysis reveals a pH of 7.28, PaCO2 of 6.2 kPa, and PaO2 of 7.1 kPa on 40% fractional inspired oxygen. Chest radiography demonstrates diffuse, bilateral reticulogranular opacities with low lung volumes and air bronchograms. What is the primary underlying pathophysiology?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Paediatrics",
+    "section": "Neonatology",
+    "programme": "both",
+    "explanation": "Respiratory distress syndrome (RDS) is caused by qualitative and quantitative deficiency of pulmonary surfactant produced by type II alveolar cells in premature infants. This leads to increased alveolar surface tension, widespread alveolar collapse, decreased lung compliance, and the classic 'ground-glass' appearance with air bronchograms on chest radiography.",
+    "reference": "Coovadia's Paediatrics and Child Health / Nelson Essentials",
+    "options": [
+      {
+        "id": "paed-hy-111-a",
+        "text": "Inadequate production and release of pulmonary surfactant leading to alveolar collapse",
+        "is_correct": true
+      },
+      {
+        "id": "paed-hy-111-b",
+        "text": "Delayed resorption and clearance of fetal alveolar fluid through the pulmonary lymphatics",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-111-c",
+        "text": "In utero aspiration of particulate amniotic fluid causing chemical pneumonitis",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-111-d",
+        "text": "Haematogenous dissemination of maternal chorioamnionitis causing parenchymal necrosis",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-111-e",
+        "text": "Anatomical failure of normal ductus arteriosus closure resulting in left-to-right shunting",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "paed-hy-112",
+    "stem": "A 36-hour-old male infant born at 39 weeks gestation presents with lethargy, poor feeding, temperature instability (36.0°C), and mild hypotonia. He was born following prolonged rupture of membranes lasting 24 hours, during which the mother had a maternal pyrexia of 38.5°C. His heart rate is 175 beats/minute, respiratory rate is 68 breaths/minute, and capillary refill time is 4 seconds. Laboratory investigations reveal a total white blood cell count of 4.2 x 10^9/L with an immature-to-total neutrophil ratio of 0.25, and a C-reactive protein of 28 mg/L. What is the most appropriate next step in management?",
+    "question_type": "sba",
+    "difficulty": "easy",
+    "subject": "Paediatrics",
+    "section": "Neonatology",
+    "programme": "both",
+    "explanation": "This neonate presents with risk factors and clinical signs highly suggestive of early-onset neonatal sepsis (prolonged rupture of membranes, maternal fever, tachycardia, poor perfusion, abnormal inflammatory markers). Current guidelines mandate obtaining blood cultures and immediately commencing empiric intravenous broad-spectrum antibiotics (typically penicillin/ampicillin and gentamicin) without waiting for culture results.",
+    "reference": "Coovadia's Paediatrics and Child Health / Nelson Essentials",
+    "options": [
+      {
+        "id": "paed-hy-112-a",
+        "text": "Take blood cultures and administer intravenous ampicillin and gentamicin immediately",
+        "is_correct": true
+      },
+      {
+        "id": "paed-hy-112-b",
+        "text": "Observe closely in the neonatal intensive care unit and repeat the C-reactive protein in 12 hours",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-112-c",
+        "text": "Initiate phototherapy immediately to address potential neonatal unconjugated hyperbilirubinaemia",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-112-d",
+        "text": "Perform a lumbar puncture to rule out meningitis prior to starting any antimicrobial therapy",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-112-e",
+        "text": "Administer an intravenous bolus of normal saline and reassess perfusion before starting drugs",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "paed-hy-113",
+    "stem": "A 4-week-old firstborn male infant is brought to the emergency department by his parents with a 3-day history of forceful, non-bilious vomiting that occurs immediately after every feed. The mother reports that the infant is insatiably hungry and feeds eagerly after vomiting episodes. On examination, the infant appears mildly dehydrated with dry mucous membranes and sunken fontanelles. Palpation of the abdomen during a feed reveals a firm, mobile, 2 cm olive-shaped mass in the right upper quadrant. What is the most appropriate initial diagnostic investigation?",
+    "question_type": "sba",
+    "difficulty": "easy",
+    "subject": "Paediatrics",
+    "section": "Neonatology",
+    "programme": "both",
+    "explanation": "Infantile hypertrophic pyloric stenosis typically presents around 3 to 5 weeks of age with projectile non-bilious vomiting, dehydration, and characteristic hypochlorokalaemic metabolic alkalosis. The investigation of choice is an abdominal ultrasound, which can accurately measure the pyloric muscle thickness and channel length.",
+    "reference": "Coovadia's Paediatrics and Child Health / Nelson Essentials",
+    "options": [
+      {
+        "id": "paed-hy-113-a",
+        "text": "Targeted abdominal ultrasonography",
+        "is_correct": true
+      },
+      {
+        "id": "paed-hy-113-b",
+        "text": "Plain abdominal radiography in the erect position",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-113-c",
+        "text": "Upper gastrointestinal contrast study with barium swallow",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-113-d",
+        "text": "Computed tomography scan of the abdomen with contrast",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-113-e",
+        "text": "Diagnostic upper gastrointestinal endoscopy",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "paed-hy-114",
+    "stem": "A 6-month-old infant is brought by his parents with a 4-hour history of sudden, episodic, severe colicky abdominal pain during which he draws his legs up toward his chest and screams inconsolably. Between episodes, he appears lethargic and pale. Earlier this morning, he passed a single, dark red stool mixed with mucus that resembles current jelly. Abdominal examination reveals a vague sausage-shaped mass in the right upper quadrant, and bowel sounds are hyperactive. What is the most appropriate next step in management?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Paediatrics",
+    "section": "Neonatology",
+    "programme": "both",
+    "explanation": "This infant presents with classic features of ileocolic intussusception (colicky pain, lethargy, current jelly stool, sausage-shaped mass). In the absence of peritonitis or free air on imaging, hydrostatic or pneumatic reduction (air enema) under fluoroscopic or ultrasound guidance is both diagnostic and therapeutic.",
+    "reference": "Coovadia's Paediatrics and Child Health / Nelson Essentials",
+    "options": [
+      {
+        "id": "paed-hy-114-a",
+        "text": "Pneumatic or hydrostatic enema reduction under imaging guidance",
+        "is_correct": true
+      },
+      {
+        "id": "paed-hy-114-b",
+        "text": "Immediate exploratory laparotomy and manual reduction of the bowel",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-114-c",
+        "text": "Administration of a broad-spectrum oral antibiotic and outpatient follow-up",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-114-d",
+        "text": "Diagnostic diagnostic laparoscopy with routine appendectomy",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-114-e",
+        "text": "Conservative management with intravenous fluid hydration and serial exams",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "paed-hy-115",
+    "stem": "A 3-day-old term female infant, exclusively breastfed, develops yellow discolouration of her face and trunk. She was born via an uncomplicated spontaneous vaginal delivery and discharged home at 24 hours of age. She is feeding 8 times a day, but the mother notes that her nappies have been persistently pale yellow and her urine is a dark, tea-like colour. On examination, the liver edge is palpable 3 cm below the right costal margin, and the spleen is not felt. Total serum bilirubin is 180 µmol/L, with a conjugated fraction of 95 µmol/L. What is the single most important initial diagnostic test to perform?",
+    "question_type": "sba",
+    "difficulty": "hard",
+    "subject": "Paediatrics",
+    "section": "Neonatology",
+    "programme": "both",
+    "explanation": "Conjugated hyperbilirubinaemia in a neonate (direct fraction >20% of total or >17 µmol/L) is always pathological and mandates urgent investigation to exclude biliary atresia. An urgent ultrasound scan of the liver and biliary tree is the essential first-line imaging modality to look for the absence of the extrahepatic biliary tree or the 'triangular cord' sign.",
+    "reference": "Coovadia's Paediatrics and Child Health / Nelson Essentials",
+    "options": [
+      {
+        "id": "paed-hy-115-a",
+        "text": "Urgent hepatobiliary ultrasonography",
+        "is_correct": true
+      },
+      {
+        "id": "paed-hy-115-b",
+        "text": "Immediate initiation of intensive blue-light phototherapy",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-115-c",
+        "text": "Emergency exchange blood transfusion via umbilical catheter",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-115-d",
+        "text": "Measurement of glucose-6-phosphate dehydrogenase levels",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-115-e",
+        "text": "Screening for congenital hypothyroidism and galactosaemia",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "paed-hy-116",
+    "stem": "A 3-week-old male infant is brought to the clinic with persistent projectile vomiting after feeds. Laboratory evaluation reveals the following results:\n\nSerum Sodium: 132 mmol/L\nSerum Potassium: 2.8 mmol/L\nSerum Chloride: 88 mmol/L\nSerum Bicarbonate: 34 mmol/L\nBlood pH: 7.52\n\nWhat is the primary mechanism responsible for this specific acid-base and electrolyte disturbance?",
+    "question_type": "sba",
+    "difficulty": "hard",
+    "subject": "Paediatrics",
+    "section": "Neonatology",
+    "programme": "both",
+    "explanation": "Prolonged vomiting in pyloric stenosis leads to a hypochlorokalaemic, hypokalaemic metabolic alkalosis. The stomach loses hydrochloric acid (HCl), and renal compensation involves retaining hydrogen ions by excreting potassium and hydrogen in exchange for sodium, while the kidneys reabsorb bicarbonate to maintain volume and charge neutrality.",
+    "reference": "Coovadia's Paediatrics and Child Health / Nelson Essentials",
+    "options": [
+      {
+        "id": "paed-hy-116-a",
+        "text": "Gastric loss of hydrochloric acid coupled with renal hydrogen and potassium wasting",
+        "is_correct": true
+      },
+      {
+        "id": "paed-hy-116-b",
+        "text": "Duodenal loss of pancreatic bicarbonate secondary to high small bowel obstruction",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-116-c",
+        "text": "Renal tubular acidosis type 2 resulting from proximal bicarbonate wasting",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-116-d",
+        "text": "Primary hyperaldosteronism leading to autonomous potassium and hydrogen excretion",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-116-e",
+        "text": "Respiratory compensation for chronic hypoxaemia caused by aspiration pneumonia",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "paed-hy-117",
+    "stem": "A 10-day-old male neonate presents with lethargy, poor capillary refill, and reluctance to feed. Blood cultures collected at presentation grow Escherichia coli. A full septic workup is performed, and empiric intravenous antibiotics are administered. On day four of antimicrobial therapy, the infant develops recurrent unconjugated hyperbilirubinaemia with a total serum bilirubin rising to 280 µmol/L, whilst conjugated bilirubin remains normal. His mother had an uneventful pregnancy, and newborn screening was normal. Which of the following conditions most likely predisposed this neonate to severe hyperbilirubinaemia?",
+    "question_type": "sba",
+    "difficulty": "hard",
+    "subject": "Paediatrics",
+    "section": "Neonatology",
+    "programme": "both",
+    "explanation": "Severe neonatal jaundice in the setting of neonatal sepsis, particularly with Gram-negative organisms like E. coli, can be exacerbated by co-existing glucose-6-phosphate dehydrogenase (G6PD) deficiency or urinary tract infection-induced haemolysis. Furthermore, systemic infections impair hepatic glucuronyl transferase activity and increase red blood cell destruction.",
+    "reference": "Coovadia's Paediatrics and Child Health / Nelson Essentials",
+    "options": [
+      {
+        "id": "paed-hy-117-a",
+        "text": "Underlying glucose-6-phosphate dehydrogenase deficiency precipitated by infection",
+        "is_correct": true
+      },
+      {
+        "id": "paed-hy-117-b",
+        "text": "Physiological delay in hepatic uridine diphosphate glucuronosyltransferase maturation",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-117-c",
+        "text": "Breast milk inhibitor substances suppressing bilirubin conjugation pathways",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-117-d",
+        "text": "Congenital extrahepatic biliary ductal atresia presenting with late haemolysis",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-117-e",
+        "text": "Rh blood group isoimmunisation presenting with delayed neonatal anaemia",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "paed-hy-118",
+    "stem": "A 5-month-old infant is evaluated in the paediatric emergency department with a 6-hour history of screaming attacks, drawing up of the legs, and intermittent lethargy. An abdominal ultrasound confirms an ileocolic intussusception measuring 3 cm in diameter, without evidence of free intraperitoneal air or peritonitis. Hydrostatic reduction using normal saline under ultrasound guidance is successfully performed by the radiologist. Following the procedure, the infant is transferred to the ward for observation. What is the most important short-term risk to discuss with the parents during the post-reduction monitoring period?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Paediatrics",
+    "section": "Neonatology",
+    "programme": "both",
+    "explanation": "The primary risk following successful non-operative reduction of an intussusception is recurrence, which occurs in approximately 5% to 10% of cases, most frequently within the first 24 to 48 hours. Parents and nursing staff must be educated to monitor for recurring episodes of colicky abdominal pain or vomiting.",
+    "reference": "Coovadia's Paediatrics and Child Health / Nelson Essentials",
+    "options": [
+      {
+        "id": "paed-hy-118-a",
+        "text": "Recurrence of the intussusception within the first 48 hours",
+        "is_correct": true
+      },
+      {
+        "id": "paed-hy-118-b",
+        "text": "Delayed-onset bowel perforation due to progressive mucosal ischaemia",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-118-c",
+        "text": "Development of long-term protein-losing enteropathy and chronic diarrhoea",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-118-d",
+        "text": "Permanent lower gastrointestinal dysmotility requiring lifelong laxatives",
+        "is_correct": false
+      },
+      {
+        "id": "paed-hy-118-e",
+        "text": "Immediate onset of necrotising enterocolitis requiring emergency resection",
         "is_correct": false
       }
     ]

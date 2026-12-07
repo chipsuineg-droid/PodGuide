@@ -14,27 +14,27 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-001-c",
-        "text": "Insomnia OR Hypersomnia",
-        "is_correct": false
+        "text": "Depressed mood or loss of interest or pleasure",
+        "is_correct": true
       },
       {
         "id": "psych-sba-001-b",
-        "text": "Fatigue OR Psychomotor agitation",
+        "text": "Severe fatigue or psychomotor agitation",
         "is_correct": false
       },
       {
         "id": "psych-sba-001-d",
-        "text": "Feelings of worthlessness OR Guilt",
+        "text": "Initial insomnia or profound hypersomnia",
         "is_correct": false
       },
       {
         "id": "psych-sba-001-a",
-        "text": "Depressed mood OR Loss of interest or pleasure (Anhedonia)",
-        "is_correct": true
+        "text": "Feelings of worthlessness or excessive guilt",
+        "is_correct": false
       },
       {
         "id": "psych-sba-001-e",
-        "text": "Suicidal ideation OR Weight loss",
+        "text": "Recurrent suicidal ideation or significant weight loss",
         "is_correct": false
       }
     ]
@@ -52,34 +52,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-002-d",
-        "text": "Response only to lithium in Bipolar I and only to lamotrigine in Bipolar II",
-        "is_correct": false
+        "text": "Presence of at least one lifetime full manic episode",
+        "is_correct": true
       },
       {
         "id": "psych-sba-002-c",
-        "text": "Absence of any depressive episodes in Bipolar I disorder",
-        "is_correct": false
-      },
-      {
-        "id": "psych-sba-002-b",
         "text": "Presence of psychotic features occurring exclusively in Bipolar II",
         "is_correct": false
       },
       {
+        "id": "psych-sba-002-b",
+        "text": "Complete absence of any depressive episodes in Bipolar I disorder",
+        "is_correct": false
+      },
+      {
         "id": "psych-sba-002-a",
-        "text": "Presence of at least ONE lifetime full Manic episode in Bipolar I; Bipolar II requires at least one Hypomanic episode and one Major Depressive episode with NO lifetime manic episodes",
-        "is_correct": true
+        "text": "Response only to lithium in Bipolar I and only to lamotrigine in Bipolar II",
+        "is_correct": false
       },
       {
         "id": "psych-sba-002-e",
-        "text": "Age of onset after 60 years in Bipolar I",
+        "text": "Spontaneous age of onset after 60 years in Bipolar I disorder",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-003",
-    "stem": "A 28-year-old man presents with 5 days of expansive mood, decreased need for sleep (sleeping 2 hours/night and feeling energized), pressured speech, grandiosity claiming he can cure cancer, and spending his life savings on sports cars. What is the most appropriate first-line pharmacotherapy?",
+    "stem": "A 28-year-old man presents with 5 days of expansive mood, decreased need for sleep, pressured speech, grandiosity, and reckless spending. What is the most appropriate first-line pharmacotherapy?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -90,27 +90,27 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-003-a",
-        "text": "Atypical Antipsychotic (e.g. Olanzapine, Quetiapine, Aripiprazole) OR Mood Stabilizer (Lithium or Valproate)",
+        "text": "Atypical antipsychotic or mood stabilizer",
         "is_correct": true
       },
       {
         "id": "psych-sba-003-b",
-        "text": "High-dose SSRI antidepressant (e.g. Fluoxetine 40 mg daily)",
+        "text": "High-dose selective serotonin reuptake inhibitor antidepressant",
         "is_correct": false
       },
       {
         "id": "psych-sba-003-c",
-        "text": "Tricyclic antidepressant (e.g. Amitriptyline 150 mg)",
+        "text": "Tricyclic antidepressant medication at therapeutic dosage",
         "is_correct": false
       },
       {
         "id": "psych-sba-003-e",
-        "text": "Deep Brain Stimulation targeting the subcallosal cingulate",
+        "text": "Short-acting benzodiazepine monotherapy for six months duration",
         "is_correct": false
       },
       {
         "id": "psych-sba-003-d",
-        "text": "Benzodiazepine monotherapy for 6 months",
+        "text": "Deep brain stimulation targeting the subcallosal cingulate gyrus",
         "is_correct": false
       }
     ]
@@ -128,28 +128,28 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-004-b",
-        "text": "Liver function tests (ALT/AST) and serum amylase exclusively",
-        "is_correct": false
+        "text": "Serum creatinine, thyroid-stimulating hormone, and baseline electrocardiogram",
+        "is_correct": true
       },
       {
         "id": "psych-sba-004-c",
-        "text": "Complete pulmonary function tests with diffusing capacity",
+        "text": "Comprehensive metabolic panel with liver function tests and serum amylase levels",
         "is_correct": false
       },
       {
         "id": "psych-sba-004-d",
-        "text": "Serum copper and ceruloplasmin levels",
+        "text": "Complete pulmonary function tests with diffusing capacity measurements and arterial blood gases",
         "is_correct": false
       },
       {
         "id": "psych-sba-004-e",
-        "text": "Echocardiogram and troponin levels every 3 months",
+        "text": "Serum copper concentration and ceruloplasmin levels simultaneously with 24-hour urinary copper excretion",
         "is_correct": false
       },
       {
         "id": "psych-sba-004-a",
-        "text": "Serum Creatinine/eGFR (renal function), Thyroid Stimulating Hormone (TSH), and baseline ECG",
-        "is_correct": true
+        "text": "Echocardiogram examination and serial troponin levels every three months throughout the duration of treatment",
+        "is_correct": false
       }
     ]
   },
@@ -166,27 +166,27 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-005-a",
-        "text": "0.6 to 0.8 mmol/L (up to 1.0–1.2 mmol/L during acute mania)",
+        "text": "0.6 to 0.8 mmol/L",
         "is_correct": true
       },
       {
         "id": "psych-sba-005-e",
-        "text": "50 to 100 mcg/mL",
+        "text": "0.1 to 0.3 mmol/L measured during trough sampling",
         "is_correct": false
       },
       {
         "id": "psych-sba-005-b",
-        "text": "0.1 to 0.3 mmol/L",
+        "text": "1.5 to 2.5 mmol/L evaluated during acute stabilization",
         "is_correct": false
       },
       {
         "id": "psych-sba-005-d",
-        "text": "3.0 to 5.0 mmol/L",
+        "text": "3.0 to 5.0 mmol/L assessed in emergency settings",
         "is_correct": false
       },
       {
         "id": "psych-sba-005-c",
-        "text": "1.5 to 2.5 mmol/L (toxic range)",
+        "text": "50 to 100 mcg/mL monitored via random blood draws",
         "is_correct": false
       }
     ]
@@ -231,7 +231,7 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "psych-sba-007",
-    "stem": "A patient on Phenelzine (an irreversible MAO inhibitor) attends a dinner party where he consumes aged red wine, mature cheddar cheese, and cured salami. Within two hours, he develops a throbbing occipital headache, palpitations, diaphoresis, and a blood pressure of 220/120 mmHg. What is the diagnosis and mechanism?",
+    "stem": "A patient on Phenelzine consumes aged red wine, mature cheddar cheese, and cured salami, subsequently developing a throbbing headache, palpitations, diaphoresis, and hypertension. What is the diagnosis and mechanism?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -242,27 +242,27 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-007-b",
-        "text": "Serotonin syndrome due to excessive central 5-HT2A stimulation",
-        "is_correct": false
-      },
-      {
-        "id": "psych-sba-007-a",
-        "text": "Hypertensive Crisis due to dietary Tyramine accumulation displacing stored noradrenaline into the synaptic cleft",
+        "text": "Hypertensive crisis due to dietary tyramine accumulation",
         "is_correct": true
       },
       {
+        "id": "psych-sba-007-a",
+        "text": "Serotonin syndrome due to excessive central receptor stimulation",
+        "is_correct": false
+      },
+      {
         "id": "psych-sba-007-d",
-        "text": "Acute panic attack with hyperventilation",
+        "text": "Neuroleptic malignant syndrome from dopamine receptor blockade",
         "is_correct": false
       },
       {
         "id": "psych-sba-007-c",
-        "text": "Neuroleptic Malignant Syndrome from dopamine receptor blockade",
+        "text": "Acute panic attack associated with severe situational hyperventilation",
         "is_correct": false
       },
       {
         "id": "psych-sba-007-e",
-        "text": "Cerebral ischemic stroke from carotid stenosis",
+        "text": "Cerebral ischemic stroke originating from underlying carotid stenosis",
         "is_correct": false
       }
     ]
@@ -280,27 +280,27 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-008-e",
-        "text": "Depression that occurs exclusively in the winter months (Seasonal pattern)",
-        "is_correct": false
+        "text": "Depressed mood for most days for at least two years in adults",
+        "is_correct": true
       },
       {
         "id": "psych-sba-008-b",
-        "text": "A single episode of severe depression lasting at least 6 months with psychotic features",
+        "text": "A single episode of severe depression lasting at least six months",
         "is_correct": false
       },
       {
         "id": "psych-sba-008-a",
-        "text": "Depressed mood for most of the day, for more days than not, for at least TWO YEARS in adults (one year in children/adolescents), without symptom-free intervals of > 2 months",
-        "is_correct": true
+        "text": "Depressive symptoms occurring exclusively during the five days prior to menses",
+        "is_correct": false
       },
       {
         "id": "psych-sba-008-c",
-        "text": "Depressive symptoms occurring exclusively during the 5 days prior to menses",
+        "text": "A chronic fluctuating mood disturbance with hypomanic and mild depressive periods",
         "is_correct": false
       },
       {
         "id": "psych-sba-008-d",
-        "text": "A chronic fluctuating mood disturbance with hypomanic and mild depressive periods for 2 years (Cyclothymia)",
+        "text": "Depression that occurs exclusively in the winter months showing seasonal pattern",
         "is_correct": false
       }
     ]
@@ -318,28 +318,28 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-009-e",
-        "text": "Borderline personality disorder with chronic emptiness",
-        "is_correct": false
+        "text": "Severe major depression with psychotic features or catatonia",
+        "is_correct": true
       },
       {
         "id": "psych-sba-009-c",
-        "text": "Social anxiety disorder refractory to psychotherapy",
+        "text": "Mild adjustment disorder accompanied by transient depressed mood",
         "is_correct": false
       },
       {
         "id": "psych-sba-009-d",
-        "text": "Obsessive-compulsive disorder without depression",
+        "text": "Social anxiety disorder completely refractory to standard psychotherapy",
         "is_correct": false
       },
       {
         "id": "psych-sba-009-b",
-        "text": "Mild adjustment disorder with depressed mood",
+        "text": "Obsessive-compulsive disorder diagnosed in the absence of depression",
         "is_correct": false
       },
       {
         "id": "psych-sba-009-a",
-        "text": "Severe, life-threatening Major Depression with psychotic features, acute suicidal intent, severe catatonia, or refusal to eat/drink",
-        "is_correct": true
+        "text": "Borderline personality disorder presenting with chronic feelings of emptiness",
+        "is_correct": false
       }
     ]
   },
@@ -356,8 +356,8 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-010-d",
-        "text": "Severe expressive aphasia lasting over 5 years",
-        "is_correct": false
+        "text": "Retrograde and anterograde amnesia",
+        "is_correct": true
       },
       {
         "id": "psych-sba-010-b",
@@ -371,8 +371,8 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "psych-sba-010-a",
-        "text": "Retrograde and anterograde amnesia, typically transient and resolving within several weeks to months",
-        "is_correct": true
+        "text": "Severe expressive aphasia lasting over five years",
+        "is_correct": false
       },
       {
         "id": "psych-sba-010-e",
@@ -383,7 +383,7 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "psych-sba-011",
-    "stem": "A 34-year-old woman presents with low mood, excessive daytime sleepiness (sleeping 12 hours/day), marked weight gain with carbohydrate craving, and a chronic heavy, leaden feeling in her arms and legs. She is hypersensitive to interpersonal rejection. What subtype of depression is this?",
+    "stem": "What subtype of depression is present in a 34-year-old woman presenting with low mood, hypersomnia, weight gain with carbohydrate craving, leaden paralysis, and interpersonal rejection hypersensitivity?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -394,27 +394,27 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-011-a",
-        "text": "Major Depressive Disorder with Atypical Features",
+        "text": "Major depressive disorder with atypical features",
         "is_correct": true
       },
       {
         "id": "psych-sba-011-b",
-        "text": "Melancholic depression",
+        "text": "Melancholic depressive disorder subtype with pronounced diurnal variation",
         "is_correct": false
       },
       {
         "id": "psych-sba-011-c",
-        "text": "Psychotic depression",
+        "text": "Psychotic depressive disorder subtype accompanied by severe mood-congruent delusions",
         "is_correct": false
       },
       {
         "id": "psych-sba-011-e",
-        "text": "Peripartum depression",
+        "text": "Catatonic depressive disorder subtype characterized by prominent motor immobility",
         "is_correct": false
       },
       {
         "id": "psych-sba-011-d",
-        "text": "Catatonic depression",
+        "text": "Peripartum depressive disorder subtype manifesting within four weeks of delivery",
         "is_correct": false
       }
     ]
@@ -432,34 +432,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-012-a",
-        "text": "Complete loss of pleasure in all activities (unresponsive to positive events), terminal (early morning) awakening, diurnal variation (worse in the morning), and profound psychomotor retardation or agitation",
+        "text": "Complete loss of pleasure unresponsive to positive events with terminal awakening",
         "is_correct": true
       },
       {
         "id": "psych-sba-012-b",
-        "text": "Increased appetite, hypersomnia, and extreme mood reactivity",
+        "text": "Increased appetite, significant hypersomnia, and extreme emotional reactivity",
         "is_correct": false
       },
       {
         "id": "psych-sba-012-e",
-        "text": "Depression occurring only during the luteal phase of the menstrual cycle",
+        "text": "Presence of persecutory delusions and prominent auditory hallucinations",
         "is_correct": false
       },
       {
         "id": "psych-sba-012-c",
-        "text": "Presence of persecutory delusions and auditory hallucinations",
+        "text": "Catatonic stupor accompanied by classic waxy flexibility and posturing",
         "is_correct": false
       },
       {
         "id": "psych-sba-012-d",
-        "text": "Catatonic stupor and waxy flexibility",
+        "text": "Depression occurring exclusively during the luteal phase of the menstrual cycle",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-013",
-    "stem": "Which antidepressant has a unique dual mechanism of antagonizing presynaptic Alpha-2 adrenergic receptors and 5-HT2 / 5-HT3 receptors, frequently chosen for depressed patients with severe insomnia and anorexia due to its sedating and appetite-stimulating effects?",
+    "stem": "Which antidepressant has a unique dual mechanism of antagonizing presynaptic Alpha-2 adrenergic receptors and serotonergic receptors, chosen for insomnia and anorexia?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -475,22 +475,22 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "psych-sba-013-b",
-        "text": "Bupropion",
+        "text": "Bupropion administered as an extended-release formulation",
         "is_correct": false
       },
       {
         "id": "psych-sba-013-e",
-        "text": "Sertraline",
+        "text": "Venlafaxine prescribed in gradual upward titration schedules",
         "is_correct": false
       },
       {
         "id": "psych-sba-013-d",
-        "text": "Fluoxetine",
+        "text": "Fluoxetine utilized for obsessive-compulsive spectrum conditions",
         "is_correct": false
       },
       {
         "id": "psych-sba-013-c",
-        "text": "Venlafaxine",
+        "text": "Sertraline initiated at standard therapeutic daily dosages",
         "is_correct": false
       }
     ]
@@ -584,23 +584,23 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-016-d",
-        "text": "Requires immediate electroconvulsive therapy and infant removal",
-        "is_correct": false
+        "text": "Onset within days, mild tearfulness, and spontaneous resolution",
+        "is_correct": true
       },
       {
         "id": "psych-sba-016-b",
-        "text": "Severe depressive symptoms with psychotic command hallucinations to harm the infant",
+        "text": "Severe depressive symptoms with psychotic command hallucinations",
         "is_correct": false
       },
       {
         "id": "psych-sba-016-c",
-        "text": "Onset 6 months postpartum that persists for years",
+        "text": "Onset occurring at six months postpartum that persists for years",
         "is_correct": false
       },
       {
         "id": "psych-sba-016-a",
-        "text": "Onset within 2-3 days postpartum, mild tearfulness and emotional lability, resolves spontaneously within 10-14 days without functional impairment or suicidal ideation",
-        "is_correct": true
+        "text": "Requires immediate electroconvulsive therapy and infant removal",
+        "is_correct": false
       },
       {
         "id": "psych-sba-016-e",
@@ -660,12 +660,12 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-018-d",
-        "text": "Renal agenesis",
-        "is_correct": false
+        "text": "Neural tube defects",
+        "is_correct": true
       },
       {
         "id": "psych-sba-018-e",
-        "text": "Transposition of the great arteries",
+        "text": "Ebstein's anomaly",
         "is_correct": false
       },
       {
@@ -675,19 +675,19 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "psych-sba-018-b",
-        "text": "Ebstein's anomaly",
+        "text": "Renal agenesis",
         "is_correct": false
       },
       {
         "id": "psych-sba-018-a",
-        "text": "Neural Tube Defects (Spina Bifida and Anencephaly)",
-        "is_correct": true
+        "text": "Transposition of the great arteries",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-019",
-    "stem": "Cyclothymic Disorder is defined in DSM-5-TR as:",
+    "stem": "How is Cyclothymic Disorder defined in the DSM-5-TR?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -698,27 +698,27 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-019-d",
-        "text": "Rapid mood swings occurring 4 or more times within a single day",
-        "is_correct": false
+        "text": "At least two years of numerous periods with subthreshold hypomanic and depressive symptoms",
+        "is_correct": true
       },
       {
         "id": "psych-sba-019-b",
-        "text": "Alternating severe mania and severe depression over a 6-month period",
+        "text": "Alternating episodes of severe mania and major depression over a six-month evaluation period",
         "is_correct": false
       },
       {
         "id": "psych-sba-019-e",
-        "text": "Mood swings triggered exclusively by alcohol consumption",
+        "text": "Depression occurring exclusively during the luteal phase of the normal menstrual cycle",
         "is_correct": false
       },
       {
         "id": "psych-sba-019-a",
-        "text": "At least 2 years (1 year in children) of numerous periods with hypomanic symptoms that do not meet full criteria for hypomania, and depressive symptoms that do not meet full criteria for major depression",
-        "is_correct": true
+        "text": "Rapid mood swings occurring four or more distinct times within a single 24-hour day",
+        "is_correct": false
       },
       {
         "id": "psych-sba-019-c",
-        "text": "Depression occurring only during the luteal phase of the menstrual cycle",
+        "text": "Mood swings triggered exclusively by excessive daily alcohol consumption patterns",
         "is_correct": false
       }
     ]
@@ -774,34 +774,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-021-a",
-        "text": "Dose-dependent Elevation of Systemic Arterial Blood Pressure (Hypertension)",
+        "text": "Dose-dependent elevation of systemic arterial blood pressure",
         "is_correct": true
       },
       {
         "id": "psych-sba-021-b",
-        "text": "Severe orthostatic hypotension and bradycardia",
+        "text": "Severe orthostatic hypotension and reflex bradycardia",
         "is_correct": false
       },
       {
         "id": "psych-sba-021-c",
-        "text": "Acute angle-closure glaucoma",
+        "text": "Acute angle-closure glaucoma secondary to papillary dilation",
         "is_correct": false
       },
       {
         "id": "psych-sba-021-d",
-        "text": "Hypokalemia and metabolic acidosis",
+        "text": "Profound hypokalemia and high anion-gap metabolic acidosis",
         "is_correct": false
       },
       {
         "id": "psych-sba-021-e",
-        "text": "Aplastic anemia",
+        "text": "Drug-induced aplastic anemia requiring frequent complete blood counts",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-022",
-    "stem": "Esketamine nasal spray and intravenous Ketamine have been introduced for treatment-resistant depression due to their rapid antidepressant effect mediated by:",
+    "stem": "By what mechanism do Esketamine nasal spray and intravenous Ketamine mediate their rapid antidepressant effect in treatment-resistant depression?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -812,27 +812,27 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-022-b",
-        "text": "Potent selective inhibition of serotonin transporters (SERT)",
-        "is_correct": false
-      },
-      {
-        "id": "psych-sba-022-a",
-        "text": "Antagonism of N-methyl-D-aspartate (NMDA) glutamate receptors and downstream stimulation of AMPA receptors and BDNF",
+        "text": "Antagonism of NMDA glutamate receptors and downstream AMPA stimulation",
         "is_correct": true
       },
       {
+        "id": "psych-sba-022-a",
+        "text": "Potent selective inhibition of central serotonin reuptake transporters throughout the forebrain",
+        "is_correct": false
+      },
+      {
         "id": "psych-sba-022-e",
-        "text": "Blockade of GABA-A receptor chloride channels",
+        "text": "Irreversible inhibition of monoamine oxidase enzymes subtype A and subtype B simultaneously",
         "is_correct": false
       },
       {
         "id": "psych-sba-022-c",
-        "text": "Irreversible inhibition of monoamine oxidase A and B",
+        "text": "Direct stimulation of postsynaptic dopamine D2 receptor pathways within the striatum",
         "is_correct": false
       },
       {
         "id": "psych-sba-022-d",
-        "text": "Direct stimulation of postsynaptic dopamine D2 receptors",
+        "text": "Allosteric blockade of inhibitory GABA-A receptor chloride channels across cortical networks",
         "is_correct": false
       }
     ]
@@ -926,8 +926,8 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-025-c",
-        "text": "There is no difference in duration; they differ only by the presence of mania",
-        "is_correct": false
+        "text": "Brief: 1 day to <1 month; Schizophreniform: 1 to <6 months; Schizophrenia: >=6 months",
+        "is_correct": true
       },
       {
         "id": "psych-sba-025-b",
@@ -936,24 +936,24 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "psych-sba-025-e",
-        "text": "Schizophreniform disorder requires lifetime hospitalization",
+        "text": "There is no difference in duration; they differ only by the presence of mania",
         "is_correct": false
       },
       {
         "id": "psych-sba-025-a",
-        "text": "Brief Psychotic Disorder: 1 day to < 1 month; Schizophreniform Disorder: 1 month to < 6 months; Schizophrenia: >= 6 months",
-        "is_correct": true
+        "text": "Brief Psychotic Disorder is drug-induced; the others are purely genetic conditions",
+        "is_correct": false
       },
       {
         "id": "psych-sba-025-d",
-        "text": "Brief Psychotic Disorder is drug-induced; the others are purely genetic",
+        "text": "Schizophreniform disorder requires lifetime hospitalization compared to outpatient care",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-026",
-    "stem": "What defines Schizoaffective Disorder in DSM-5-TR?",
+    "stem": "What defines Schizoaffective Disorder in the DSM-5-TR?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -964,17 +964,17 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-026-e",
-        "text": "Schizophrenia treated successfully with an antidepressant",
-        "is_correct": false
+        "text": "Major mood episode concurrent with schizophrenia plus psychosis without mood symptoms for two weeks",
+        "is_correct": true
       },
       {
         "id": "psych-sba-026-c",
-        "text": "Bipolar I disorder with psychotic symptoms occurring exclusively during severe mania",
+        "text": "A patient with diagnosed schizophrenia who occasionally feels sad for a few hours",
         "is_correct": false
       },
       {
         "id": "psych-sba-026-b",
-        "text": "A patient with schizophrenia who occasionally feels sad for a few hours",
+        "text": "Bipolar I disorder with psychotic symptoms occurring exclusively during severe mania",
         "is_correct": false
       },
       {
@@ -984,8 +984,8 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "psych-sba-026-a",
-        "text": "An uninterrupted period of illness during which there is a major mood episode concurrent with Criterion A of schizophrenia, PLUS delusions or hallucinations for at least TWO WEEKS in the ABSENCE of a major mood episode",
-        "is_correct": true
+        "text": "Schizophrenia that has been treated successfully with an antidepressant medication",
+        "is_correct": false
       }
     ]
   },
@@ -1002,13 +1002,13 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-027-b",
-        "text": "Prominent visual and olfactory hallucinations occurring throughout the day",
-        "is_correct": false
+        "text": "Non-bizarre delusions for at least one month without marked functional impairment",
+        "is_correct": true
       },
       {
         "id": "psych-sba-027-a",
-        "text": "The presence of one (or more) delusions with a duration of at least 1 month, where functioning is NOT markedly impaired and behavior is NOT obviously bizarre or odd (apart from the impact of the delusion)",
-        "is_correct": true
+        "text": "Prominent visual and olfactory hallucinations occurring throughout the day",
+        "is_correct": false
       },
       {
         "id": "psych-sba-027-c",
@@ -1022,14 +1022,14 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "psych-sba-027-e",
-        "text": "Catatonic posturing and mutism lasting over 6 months",
+        "text": "Catatonic posturing and mutism lasting continuously for over six months",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-028",
-    "stem": "Which dopamine pathway is hypothesized to be HYPERACTIVE in schizophrenia, mediating POSITIVE symptoms (hallucinations, delusions)?",
+    "stem": "Which dopamine pathway is hypothesized to be hyperactive in schizophrenia, mediating positive symptoms such as hallucinations and delusions?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -1040,34 +1040,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-028-d",
-        "text": "Tuberoinfundibular Dopamine Pathway (hypothalamus to pituitary, controls prolactin)",
+        "text": "Tuberoinfundibular dopamine pathway from the hypothalamus projecting to the pituitary gland",
         "is_correct": false
       },
       {
         "id": "psych-sba-028-a",
-        "text": "Mesolimbic Dopamine Pathway (ventral tegmental area to nucleus accumbens)",
+        "text": "Mesolimbic dopamine pathway from the ventral tegmental area to the nucleus accumbens",
         "is_correct": true
       },
       {
         "id": "psych-sba-028-e",
-        "text": "Thalamostriatal pathway",
+        "text": "Thalamostriatal pathway connecting the intralaminar nuclei to the entire striatal complex",
         "is_correct": false
       },
       {
         "id": "psych-sba-028-b",
-        "text": "Mesocortical Dopamine Pathway (VTA to prefrontal cortex, hypoactive mediating negative symptoms)",
+        "text": "Mesocortical dopamine pathway from the ventral tegmental area to the prefrontal cortex",
         "is_correct": false
       },
       {
         "id": "psych-sba-028-c",
-        "text": "Nigrostriatal Dopamine Pathway (substantia nigra to dorsal striatum, controls motor movement)",
+        "text": "Nigrostriatal dopamine pathway originating in the substantia nigra pars compacta",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-029",
-    "stem": "Blockade of dopamine D2 receptors in the Tuberoinfundibular Pathway by first-generation antipsychotics (e.g. Haloperidol) causes which endocrine adverse effect?",
+    "stem": "Blockade of dopamine D2 receptors in the tuberoinfundibular pathway by first-generation antipsychotics causes which endocrine adverse effect?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -1078,34 +1078,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-029-c",
-        "text": "Secondary hypothyroidism from TSH suppression",
+        "text": "Secondary hypothyroidism resulting from direct suppression of pituitary thyroid-stimulating hormone",
         "is_correct": false
       },
       {
         "id": "psych-sba-029-b",
-        "text": "Hypoglycemia due to excessive insulin release",
+        "text": "Severe hypoglycemia due to excessive pancreatic insulin release triggered by autonomic stimulation",
         "is_correct": false
       },
       {
         "id": "psych-sba-029-e",
-        "text": "Diabetes insipidus from vasopressin deficiency",
+        "text": "Nephrogenic diabetes insipidus resulting from posterior pituitary vasopressin receptor deficiency",
         "is_correct": false
       },
       {
         "id": "psych-sba-029-d",
-        "text": "Adrenal insufficiency from ACTH inhibition",
+        "text": "Secondary adrenal insufficiency from sustained anterior pituitary adrenocorticotropic hormone inhibition",
         "is_correct": false
       },
       {
         "id": "psych-sba-029-a",
-        "text": "Hyperprolactinemia (leading to galactorrhea, amenorrhea, gynecomastia, and sexual dysfunction)",
+        "text": "Hyperprolactinemia",
         "is_correct": true
       }
     ]
   },
   {
     "id": "psych-sba-030",
-    "stem": "Extrapyramidal Symptoms (EPS) caused by antipsychotic antagonism of D2 receptors in the Nigrostriatal pathway include all of the following EXCEPT:",
+    "stem": "Extrapyramidal symptoms caused by antipsychotic antagonism of D2 receptors in the nigrostriatal pathway include all of the following except which condition?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -1116,34 +1116,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-030-d",
-        "text": "Pseudoparkinsonism (bradykinesia, cogwheel rigidity, masked facies, resting tremor)",
+        "text": "Pseudoparkinsonism characterized by marked bradykinesia and cogwheel rigidity",
         "is_correct": false
       },
       {
         "id": "psych-sba-030-c",
-        "text": "Akathisia (subjective inner restlessness and compulsion to move legs)",
+        "text": "Akathisia characterized by subjective inner restlessness and a compulsion to move the legs",
         "is_correct": false
       },
       {
         "id": "psych-sba-030-b",
-        "text": "Acute Dystonia (involuntary muscle spasms, oculogyric crisis, torticollis)",
+        "text": "Acute dystonia characterized by involuntary muscle spasms and oculogyric crises",
         "is_correct": false
       },
       {
         "id": "psych-sba-030-e",
-        "text": "Tardive Dyskinesia (choreoathetoid movements of tongue, face, and lips after chronic use)",
+        "text": "Tardive dyskinesia characterized by persistent choreoathetoid movements of the tongue and face",
         "is_correct": false
       },
       {
         "id": "psych-sba-030-a",
-        "text": "Severe orthostatic hypotension and syncope (mediated by alpha-1 adrenergic blockade)",
+        "text": "Severe orthostatic hypotension and syncope",
         "is_correct": true
       }
     ]
   },
   {
     "id": "psych-sba-031",
-    "stem": "A 22-year-old man with schizophrenia is started on Haloperidol. Three hours after his second dose, his head is forcefully turned to the left (torticollis) and his eyes are rolled upwards and locked (oculogyric crisis). What is the immediate treatment of choice?",
+    "stem": "A 22-year-old man with schizophrenia is started on haloperidol. Three hours after his second dose, his head is forcefully turned to the left and his eyes are rolled upwards and locked. What is the immediate treatment of choice?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -1154,34 +1154,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-031-a",
-        "text": "Intravenous or Intramuscular Anticholinergic (Benztropine or Diphenhydramine)",
+        "text": "Intravenous or intramuscular benztropine",
         "is_correct": true
       },
       {
         "id": "psych-sba-031-d",
-        "text": "Subcutaneous Epinephrine",
+        "text": "Subcutaneous epinephrine administered via auto-injector",
         "is_correct": false
       },
       {
         "id": "psych-sba-031-e",
-        "text": "Immediate hemodialysis",
+        "text": "Immediate emergency hemodialysis to clear circulating medication",
         "is_correct": false
       },
       {
         "id": "psych-sba-031-b",
-        "text": "High-dose IV Haloperidol to overcome receptor resistance",
+        "text": "High-dose intravenous haloperidol to overcome central receptor resistance",
         "is_correct": false
       },
       {
         "id": "psych-sba-031-c",
-        "text": "Intravenous Dantrolene or Bromocriptine",
+        "text": "Intravenous dantrolene combined with oral bromocriptine therapy",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-032",
-    "stem": "A 30-year-old man treated with Fluphenazine develops high fever (40.2°C), severe 'lead-pipe' muscle rigidity, autonomic instability (fluctuating BP, tachycardia, profuse diaphoresis), altered mental status, and a serum Creatine Kinase (CK) of 45,000 U/L. What is the diagnosis and initial management?",
+    "stem": "What is the diagnosis and initial management strategy for a 30-year-old man treated with fluphenazine who develops a high fever, severe lead-pipe muscle rigidity, autonomic instability, altered mental status, and a marked elevation in serum creatine kinase?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -1192,34 +1192,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-032-a",
-        "text": "Neuroleptic Malignant Syndrome (NMS); immediately discontinue antipsychotic, provide aggressive supportive ICU care, and administer Dantrolene or Bromocriptine",
+        "text": "Neuroleptic malignant syndrome requiring immediate discontinuation and supportive care",
         "is_correct": true
       },
       {
         "id": "psych-sba-032-b",
-        "text": "Serotonin Syndrome; administer Cyproheptadine and continue antipsychotic",
+        "text": "Serotonin syndrome requiring immediate administration of intravenous cyproheptadine therapy",
         "is_correct": false
       },
       {
         "id": "psych-sba-032-e",
-        "text": "Acute bacterial meningitis; start IV ceftriaxone alone",
+        "text": "Acute bacterial meningitis requiring immediate empiric intravenous ceftriaxone administration",
         "is_correct": false
       },
       {
         "id": "psych-sba-032-d",
-        "text": "Catatonic stupor; administer high-dose haloperidol",
+        "text": "Catatonic stupor requiring immediate administration of high-dose intravenous benzodiazepines",
         "is_correct": false
       },
       {
         "id": "psych-sba-032-c",
-        "text": "Malignant Hyperthermia; administer inhalational isoflurane",
+        "text": "Malignant hyperthermia requiring immediate administration of specific inhalational anesthetics",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-033",
-    "stem": "What clinical feature reliably differentiates Serotonin Syndrome from Neuroleptic Malignant Syndrome?",
+    "stem": "What clinical feature reliably differentiates serotonin syndrome from neuroleptic malignant syndrome?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -1230,27 +1230,27 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-033-a",
-        "text": "Serotonin syndrome typically exhibits Hyperreflexia, Clonus (inducible, spontaneous, or ocular), and rapid onset (hours), whereas NMS exhibits 'lead-pipe' rigidity, Hyporeflexia, and develops over days to weeks",
+        "text": "Presence of prominent hyperreflexia and clonus characteristic of serotonin toxicity",
         "is_correct": true
       },
       {
         "id": "psych-sba-033-d",
-        "text": "Serotonin syndrome occurs only in patients > 65 years old",
+        "text": "Occurrence exclusively in elderly patients older than sixty-five years of age",
         "is_correct": false
       },
       {
         "id": "psych-sba-033-b",
-        "text": "NMS features fever whereas Serotonin Syndrome never causes fever",
+        "text": "Presence of hyperthermia which is exclusively seen in neuroleptic malignant syndrome",
         "is_correct": false
       },
       {
         "id": "psych-sba-033-e",
-        "text": "NMS causes pupil dilatation whereas Serotonin syndrome causes miosis",
+        "text": "Presence of mydriasis in neuroleptic malignant versus miosis in serotonin toxicity",
         "is_correct": false
       },
       {
         "id": "psych-sba-033-c",
-        "text": "Serotonin syndrome causes leukocytosis whereas NMS does not",
+        "text": "Presence of marked leukocytosis which only occurs in severe serotonin toxicity",
         "is_correct": false
       }
     ]
@@ -1295,7 +1295,7 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "psych-sba-035",
-    "stem": "Clozapine requires mandatory regular Complete Blood Count (CBC) monitoring because of the risk of which potentially fatal hematological adverse effect?",
+    "stem": "Clozapine requires mandatory regular complete blood count monitoring because of the risk of which potentially fatal hematological adverse effect?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -1306,34 +1306,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-035-d",
-        "text": "Severe autoimmune hemolytic anemia",
+        "text": "Severe autoimmune hemolytic anemia with spherocytosis and elevated bilirubin",
         "is_correct": false
       },
       {
         "id": "psych-sba-035-c",
-        "text": "Acute lymphoblastic leukemia",
+        "text": "Acute lymphoblastic leukemia presenting with peripheral blast proliferation",
         "is_correct": false
       },
       {
         "id": "psych-sba-035-e",
-        "text": "Thrombotic thrombocytopenic purpura (TTP)",
+        "text": "Thrombotic thrombocytopenic purpura characterized by microangiopathic hemolytic anemia",
         "is_correct": false
       },
       {
         "id": "psych-sba-035-b",
-        "text": "Aplastic anemia with complete pancytopenia",
+        "text": "Aplastic anemia characterized by complete bone marrow failure and pancytopenia",
         "is_correct": false
       },
       {
         "id": "psych-sba-035-a",
-        "text": "Agranulocytosis (Absolute Neutrophil Count < 500/mcL, occurring in ~1% of patients)",
+        "text": "Agranulocytosis",
         "is_correct": true
       }
     ]
   },
   {
     "id": "psych-sba-036",
-    "stem": "In addition to agranulocytosis, Clozapine carries black-box warnings for which serious adverse effects?",
+    "stem": "In addition to agranulocytosis, clozapine carries black-box warnings for which serious adverse effects?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -1344,34 +1344,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-036-c",
-        "text": "Acute angle-closure glaucoma and renal failure",
-        "is_correct": false
+        "text": "Myocarditis, cardiomyopathy, seizures, and severe gastrointestinal hypomotility",
+        "is_correct": true
       },
       {
         "id": "psych-sba-036-e",
-        "text": "Aortic dissection and thyroid storm",
+        "text": "Acute angle-closure glaucoma accompanied by progressive renal tubular failure",
         "is_correct": false
       },
       {
         "id": "psych-sba-036-d",
-        "text": "Severe hypercalcemia and nephrolithiasis",
+        "text": "Spontaneous aortic dissection and fulminant hypermetabolic thyroid storm crisis",
         "is_correct": false
       },
       {
         "id": "psych-sba-036-b",
-        "text": "Pulmonary fibrosis and hepatic failure exclusively",
+        "text": "Severe parathyroid-mediated hypercalcemia and complicated bilateral nephrolithiasis",
         "is_correct": false
       },
       {
         "id": "psych-sba-036-a",
-        "text": "Myocarditis / Cardiomyopathy, Seizures, Orthostatic hypotension/syncope, and Severe gastrointestinal hypomotility (paralytic ileus)",
-        "is_correct": true
+        "text": "Progressive pulmonary fibrosis and irreversible toxic hepatic failure syndrome",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-037",
-    "stem": "Which second-generation antipsychotic has the HIGHEST risk of causing Metabolic Syndrome, profound weight gain, dyslipidemia, and new-onset Type 2 Diabetes Mellitus?",
+    "stem": "Which second-generation antipsychotic has the highest risk of causing metabolic syndrome, profound weight gain, dyslipidemia, and new-onset type 2 diabetes mellitus?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -1382,34 +1382,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-037-d",
-        "text": "Lurasidone",
+        "text": "Lurasidone administered with a standard high-calorie meal",
         "is_correct": false
       },
       {
         "id": "psych-sba-037-e",
-        "text": "Haloperidol",
+        "text": "Haloperidol administered as a high-potency conventional agent",
         "is_correct": false
       },
       {
         "id": "psych-sba-037-b",
-        "text": "Aripiprazole",
+        "text": "Aripiprazole administered as a partial dopamine agonist",
         "is_correct": false
       },
       {
         "id": "psych-sba-037-a",
-        "text": "Olanzapine (and Clozapine)",
+        "text": "Olanzapine",
         "is_correct": true
       },
       {
         "id": "psych-sba-037-c",
-        "text": "Ziprasidone",
+        "text": "Ziprasidone administered with mandatory dietary fat intake",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-038",
-    "stem": "Aripiprazole has a unique pharmacodynamic profile compared to other antipsychotics because it functions as a:",
+    "stem": "Aripiprazole has a unique pharmacodynamic profile compared to other antipsychotics because it functions as what type of receptor ligand?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -1420,34 +1420,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-038-d",
-        "text": "Direct stimulant of gamma-aminobutyric acid (GABA) release",
+        "text": "Direct allosteric stimulant facilitating gamma-aminobutyric acid release",
         "is_correct": false
       },
       {
         "id": "psych-sba-038-a",
-        "text": "Partial Agonist at Dopamine D2 and Serotonin 5-HT1A receptors, and antagonist at 5-HT2A receptors",
+        "text": "Partial agonist at dopamine D2 and serotonin 5-HT1A receptors",
         "is_correct": true
       },
       {
         "id": "psych-sba-038-b",
-        "text": "Pure irreversible antagonist at dopamine D2 receptors",
+        "text": "Pure irreversible silent antagonist at postsynaptic dopamine D2 receptors",
         "is_correct": false
       },
       {
         "id": "psych-sba-038-c",
-        "text": "Selective norepinephrine reuptake inhibitor",
+        "text": "Selective serotonin and norepinephrine dual reuptake inhibitory molecule",
         "is_correct": false
       },
       {
         "id": "psych-sba-038-e",
-        "text": "Pure full agonist at dopamine D1 receptors",
+        "text": "Pure full agonist stimulating central nervous system dopamine D1 receptors",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-039",
-    "stem": "Which second-generation antipsychotic is available as a long-acting injectable (depot) and is notorious for causing dose-dependent Hyperprolactinemia even at modest therapeutic doses?",
+    "stem": "Which second-generation antipsychotic is available as a long-acting injectable formulation and is notorious for causing dose-dependent hyperprolactinemia even at modest therapeutic doses?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -1458,34 +1458,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-039-c",
-        "text": "Clozapine",
+        "text": "Clozapine administered with routine hematological blood monitoring",
         "is_correct": false
       },
       {
         "id": "psych-sba-039-b",
-        "text": "Quetiapine",
+        "text": "Quetiapine administered with slow nocturnal dose titration schedules",
         "is_correct": false
       },
       {
         "id": "psych-sba-039-a",
-        "text": "Risperidone (and Paliperidone)",
+        "text": "Risperidone",
         "is_correct": true
       },
       {
         "id": "psych-sba-039-d",
-        "text": "Aripiprazole",
+        "text": "Aripiprazole administered as an extended-release monthly suspension",
         "is_correct": false
       },
       {
         "id": "psych-sba-039-e",
-        "text": "Asenapine",
+        "text": "Asenapine administered via sublingual dissolving tablet formulation",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-040",
-    "stem": "Tardive Dyskinesia (TD) is a potentially irreversible motor complication of long-term dopamine receptor antagonist therapy, characterized by:",
+    "stem": "Tardive dyskinesia is a potentially irreversible motor complication of long-term dopamine receptor antagonist therapy, characterized by which clinical presentation?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -1496,27 +1496,27 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-040-d",
-        "text": "Mask-like facies with a 4 Hz resting pill-rolling tremor",
+        "text": "Symmetric mask-like facies accompanied by a resting pill-rolling tremor",
         "is_correct": false
       },
       {
         "id": "psych-sba-040-b",
-        "text": "Sudden sustained contractions of neck muscles",
+        "text": "Sudden painful sustained contractions involving the cervical neck musculature",
         "is_correct": false
       },
       {
         "id": "psych-sba-040-a",
-        "text": "Involuntary, repetitive, choreoathetoid movements of the tongue, lips, mouth (grimacing, lip-smacking, tongue protrusion), and extremities, caused by D2 receptor supersensitivity",
+        "text": "Involuntary choreoathetoid movements of the tongue and extremities",
         "is_correct": true
       },
       {
         "id": "psych-sba-040-e",
-        "text": "Sudden episodes of cataplexy triggered by laughter",
+        "text": "Sudden episodes of profound muscle weakness triggered by emotional laughter",
         "is_correct": false
       },
       {
         "id": "psych-sba-040-c",
-        "text": "Subjective urge to constantly walk around the room",
+        "text": "Subjective internal urge forcing the patient to constantly pace the room",
         "is_correct": false
       }
     ]
@@ -1561,7 +1561,7 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "psych-sba-042",
-    "stem": "Capgras Delusion (a delusional misidentification syndrome) is characterized by the fixed belief that:",
+    "stem": "Capgras delusion is a delusional misidentification syndrome characterized by which fixed belief?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -1572,34 +1572,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-042-e",
-        "text": "A stranger of high social status is secretly in love with the patient (Erotomania)",
+        "text": "That a stranger of high social standing is secretly in love with the patient",
         "is_correct": false
       },
       {
         "id": "psych-sba-042-d",
-        "text": "One is infected with parasites or insects crawling under the skin (Ekbom syndrome)",
+        "text": "That one is infected with microscopic parasites crawling beneath the skin surface",
         "is_correct": false
       },
       {
         "id": "psych-sba-042-c",
-        "text": "One's internal organs are rotting or dead, or that one does not exist (Cotard syndrome)",
+        "text": "That internal organs are rotting away or that the individual has ceased to exist",
         "is_correct": false
       },
       {
         "id": "psych-sba-042-b",
-        "text": "A single persecutor is adopting various physical disguises (Fregoli delusion)",
+        "text": "That a single primary persecutor is adopting various elaborate physical disguises",
         "is_correct": false
       },
       {
         "id": "psych-sba-042-a",
-        "text": "A familiar person (spouse, parent, or close friend) has been replaced by an identical imposter or clone",
+        "text": "That a familiar person has been replaced by an identical imposter",
         "is_correct": true
       }
     ]
   },
   {
     "id": "psych-sba-043",
-    "stem": "Cotard Delusion (walking corpse syndrome) is defined by:",
+    "stem": "Cotard delusion is defined by which characteristic clinical presentation?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -1610,34 +1610,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-043-e",
-        "text": "The belief that they possess unlimited divine power and wealth",
+        "text": "The grandiose belief that they possess unlimited divine power and financial wealth",
         "is_correct": false
       },
       {
         "id": "psych-sba-043-d",
-        "text": "The conviction that body parts are misshapen or hideous (body dysmorphic)",
+        "text": "The persistent conviction that specific body parts are misshapen or hideous",
         "is_correct": false
       },
       {
         "id": "psych-sba-043-c",
-        "text": "The delusion that their romantic partner is unfaithful without evidence (Othello syndrome)",
+        "text": "The unshakeable delusion that their romantic partner is actively unfaithful",
         "is_correct": false
       },
       {
         "id": "psych-sba-043-b",
-        "text": "The belief that external forces are controlling their motor movements",
+        "text": "The fixed belief that external technological forces are controlling motor movements",
         "is_correct": false
       },
       {
         "id": "psych-sba-043-a",
-        "text": "Nihilistic delusions where the patient believes that they are dead, putrefying, have lost their internal organs, or have ceased to exist",
+        "text": "Nihilistic delusions where the patient believes they are dead or putrefying",
         "is_correct": true
       }
     ]
   },
   {
     "id": "psych-sba-044",
-    "stem": "Catatonia, which can occur in mood disorders, schizophrenia, or medical conditions, is characterized by which motor signs?",
+    "stem": "Catatonia, which can occur in mood disorders, schizophrenia, or medical conditions, is characterized by which constellation of motor signs?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -1648,34 +1648,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-044-a",
-        "text": "Stupor, Mutism, Catalepsy (passive induction of a posture held against gravity), Waxy Flexibility, Negativism, and Echolalia/Echopraxia",
+        "text": "Stupor, mutism, catalepsy, waxy flexibility, and negativism",
         "is_correct": true
       },
       {
         "id": "psych-sba-044-d",
-        "text": "Severe hemiballismus caused by subthalamic nucleus stroke",
+        "text": "Severe disabling hemiballismus caused by an acute subthalamic nucleus stroke",
         "is_correct": false
       },
       {
         "id": "psych-sba-044-b",
-        "text": "Rapid choreiform jerking movements of all four limbs",
+        "text": "Rapid involuntary choreiform jerking movements affecting all four extremities",
         "is_correct": false
       },
       {
         "id": "psych-sba-044-e",
-        "text": "Repetitive complex motor tics preceded by premonitory urges",
+        "text": "Repetitive complex motor tics preceded by distressing premonitory urges",
         "is_correct": false
       },
       {
         "id": "psych-sba-044-c",
-        "text": "Resting pill-rolling tremor with intact verbal output",
+        "text": "Resting pill-rolling tremor with completely intact and normal verbal output",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-045",
-    "stem": "What is the defining clinical feature of Panic Disorder according to DSM-5-TR?",
+    "stem": "What is the defining clinical feature of panic disorder according to the DSM-5-TR?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -1686,34 +1686,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-045-c",
-        "text": "Panic attacks that occur exclusively in the presence of a feared specific stimulus (e.g. spiders)",
+        "text": "Panic attacks occurring exclusively in the presence of a feared specific stimulus",
         "is_correct": false
       },
       {
         "id": "psych-sba-045-b",
-        "text": "Chronic, excessive, uncontrollable worry about multiple everyday life domains for at least 6 months",
+        "text": "Chronic excessive uncontrollable worry about multiple everyday life domains",
         "is_correct": false
       },
       {
         "id": "psych-sba-045-d",
-        "text": "Anxiety triggered exclusively when speaking in public forums",
+        "text": "Anxiety triggered exclusively when performing or speaking in public forums",
         "is_correct": false
       },
       {
         "id": "psych-sba-045-a",
-        "text": "Recurrent UNEXPECTED Panic Attacks, followed by at least ONE MONTH of persistent concern about having additional attacks or maladaptive behavioral changes to avoid attacks",
+        "text": "Recurrent unexpected panic attacks followed by persistent concern and avoidance",
         "is_correct": true
       },
       {
         "id": "psych-sba-045-e",
-        "text": "Transient anxiety episodes lasting less than 30 seconds",
+        "text": "Transient autonomic anxiety episodes lasting less than thirty total seconds",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-046",
-    "stem": "What characterizes Agoraphobia in DSM-5-TR?",
+    "stem": "What characterizes agoraphobia according to the DSM-5-TR diagnostic criteria?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -1724,34 +1724,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-046-c",
-        "text": "Irrational terror of dogs, heights, or enclosed elevators alone",
+        "text": "An irrational and isolated terror of dogs, heights, or enclosed elevators",
         "is_correct": false
       },
       {
         "id": "psych-sba-046-b",
-        "text": "Intense fear of negative evaluation and embarrassment during social interactions",
+        "text": "An intense fear of negative evaluation and embarrassment during social interaction",
         "is_correct": false
       },
       {
         "id": "psych-sba-046-a",
-        "text": "Marked, persistent fear or anxiety about TWO or more situations: using public transit, being in open spaces, being in enclosed spaces, standing in line/crowds, or being outside the home alone (due to fear that escape might be difficult or help unavailable)",
+        "text": "Marked fear or anxiety about two or more situations due to difficult escape",
         "is_correct": true
       },
       {
         "id": "psych-sba-046-d",
-        "text": "Compulsive checking of locks and appliances before leaving the residence",
+        "text": "Compulsive checking of household locks and electrical appliances repeatedly",
         "is_correct": false
       },
       {
         "id": "psych-sba-046-e",
-        "text": "Anxiety caused by remembering a past traumatic event",
+        "text": "Anxiety triggered by intrusive recollections of a past traumatic event",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-047",
-    "stem": "Generalized Anxiety Disorder (GAD) is diagnosed when excessive, uncontrollable anxiety and worry about a number of events or activities occur for at least:",
+    "stem": "Generalized anxiety disorder is diagnosed when excessive, uncontrollable anxiety and worry about various events occur for at least how long?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -1762,34 +1762,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-047-b",
-        "text": "Two weeks, accompanied by depressed mood and anhedonia",
+        "text": "Two consecutive weeks accompanied by depressed mood and severe anhedonia",
         "is_correct": false
       },
       {
         "id": "psych-sba-047-d",
-        "text": "One year, without any symptom-free days",
+        "text": "One full calendar year without experiencing any symptom-free intervals",
         "is_correct": false
       },
       {
         "id": "psych-sba-047-e",
-        "text": "Three consecutive days of panic attacks",
+        "text": "Three consecutive days of recurrent unexpected panic attack episodes",
         "is_correct": false
       },
       {
         "id": "psych-sba-047-a",
-        "text": "SIX MONTHS, accompanied by at least three somatic symptoms (restlessness, fatigue, poor concentration, irritability, muscle tension, sleep disturbance)",
+        "text": "Six months accompanied by at least three associated somatic symptoms",
         "is_correct": true
       },
       {
         "id": "psych-sba-047-c",
-        "text": "One month, following a specific acute psychological stressor",
+        "text": "One month following exposure to a specific acute psychological stressor",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-048",
-    "stem": "What is the FIRST-LINE pharmacological treatment for both long-term management of Generalized Anxiety Disorder and Panic Disorder?",
+    "stem": "What is the first-line pharmacological treatment for both the long-term management of generalized anxiety disorder and panic disorder?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -1800,34 +1800,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-048-e",
-        "text": "Tricyclic antidepressants (e.g. Amitriptyline) exclusively",
-        "is_correct": false
-      },
-      {
-        "id": "psych-sba-048-a",
-        "text": "Selective Serotonin Reuptake Inhibitors (SSRIs) or Serotonin-Norepinephrine Reuptake Inhibitors (SNRIs)",
+        "text": "Selective serotonin reuptake inhibitors or serotonin-norepinephrine reuptake inhibitors",
         "is_correct": true
       },
       {
+        "id": "psych-sba-048-a",
+        "text": "Tricyclic antidepressants such as amitriptyline used exclusively as monotherapy agents",
+        "is_correct": false
+      },
+      {
         "id": "psych-sba-048-d",
-        "text": "Beta-blockers (e.g. Propranolol) as continuous monotherapy",
+        "text": "Cardioselective beta-blockers such as propranolol used as continuous daily monotherapy",
         "is_correct": false
       },
       {
         "id": "psych-sba-048-b",
-        "text": "Long-term continuous daily Benzodiazepines (e.g. Clonazepam 2 mg TDS)",
+        "text": "Long-term continuous daily benzodiazepines such as clonazepam administered at high doses",
         "is_correct": false
       },
       {
         "id": "psych-sba-048-c",
-        "text": "Atypical antipsychotics (e.g. Olanzapine 10 mg)",
+        "text": "Atypical antipsychotic medications such as high-dose olanzapine prescribed as monotherapy",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-049",
-    "stem": "What is the primary psychotherapeutic treatment modality with the strongest empirical evidence base for Panic Disorder and Specific Phobias?",
+    "stem": "What is the primary psychotherapeutic treatment modality with the strongest empirical evidence base for panic disorder and specific phobias?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -1838,34 +1838,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-049-c",
-        "text": "Eye Movement Desensitization and Reprocessing (EMDR) exclusively",
-        "is_correct": false
+        "text": "Cognitive behavioral therapy including interoceptive and graded in vivo exposure",
+        "is_correct": true
       },
       {
         "id": "psych-sba-049-b",
-        "text": "Long-term psychoanalytic psychotherapy focusing on childhood dreams",
+        "text": "Eye movement desensitization and reprocessing utilized as exclusive clinical therapy",
         "is_correct": false
       },
       {
         "id": "psych-sba-049-a",
-        "text": "Cognitive Behavioral Therapy (CBT), including interoceptive exposure (for panic) and graded in vivo exposure (for phobias)",
-        "is_correct": true
+        "text": "Long-term psychoanalytic psychotherapy focusing primarily on childhood dreams",
+        "is_correct": false
       },
       {
         "id": "psych-sba-049-d",
-        "text": "Family systems therapy",
+        "text": "Traditional family systems psychotherapy focusing on complex generational dynamics",
         "is_correct": false
       },
       {
         "id": "psych-sba-049-e",
-        "text": "Hypnotherapy with age regression",
+        "text": "Clinical hypnotherapy incorporating specialized techniques of deep psychological regression",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-050",
-    "stem": "Social Anxiety Disorder (Social Phobia) is distinguished from Generalized Social Avoidance by:",
+    "stem": "How is Social Anxiety Disorder distinguished from Generalized Social Avoidance in clinical presentation?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -1876,34 +1876,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-050-a",
-        "text": "Marked, persistent fear of social or performance situations where the individual is exposed to potential scrutiny, embarrassment, or negative evaluation by others",
+        "text": "Marked, persistent fear of social or performance situations where scrutiny occurs",
         "is_correct": true
       },
       {
         "id": "psych-sba-050-b",
-        "text": "Fear of being attacked by wild animals in public parks",
+        "text": "Overwhelming terror of being attacked by wild animals while walking through municipal public parks",
         "is_correct": false
       },
       {
         "id": "psych-sba-050-d",
-        "text": "Paranoid delusions that strangers are undercover police agents",
+        "text": "Fixed paranoid delusions that absolute strangers are undercover police agents tracking their movements",
         "is_correct": false
       },
       {
         "id": "psych-sba-050-e",
-        "text": "Loss of memory for past social interactions",
+        "text": "Profound, selective loss of retrograde memory specifically concerning past social interactions",
         "is_correct": false
       },
       {
         "id": "psych-sba-050-c",
-        "text": "Severe physical pain when shaking hands with strangers",
+        "text": "Excruciating severe physical pain radiating through the arm when shaking hands with strangers",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-051",
-    "stem": "Which medication is widely used on an as-needed basis for Performance-Only Social Anxiety Disorder (e.g. public speaking or stage fright) to block peripheral sympathetic autonomic manifestations?",
+    "stem": "Which medication is widely used on an as-needed basis for Performance-Only Social Anxiety Disorder to block peripheral sympathetic autonomic manifestations?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -1914,34 +1914,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-051-a",
-        "text": "Propranolol (non-selective beta-adrenergic blocker, 10-40 mg taken 30-60 minutes before the performance)",
+        "text": "Propranolol",
         "is_correct": true
       },
       {
         "id": "psych-sba-051-b",
-        "text": "Alprazolam 2 mg",
+        "text": "Alprazolam administered orally",
         "is_correct": false
       },
       {
         "id": "psych-sba-051-c",
-        "text": "Haloperidol 5 mg",
+        "text": "Haloperidol taken daily",
         "is_correct": false
       },
       {
         "id": "psych-sba-051-d",
-        "text": "Lithium carbonate 300 mg",
+        "text": "Lithium carbonate therapy",
         "is_correct": false
       },
       {
         "id": "psych-sba-051-e",
-        "text": "Fluoxetine 20 mg immediately before walking on stage",
+        "text": "Fluoxetine taken acutely",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-052",
-    "stem": "Buspirone is an anxiolytic indicated for Generalized Anxiety Disorder. What is its unique pharmacological mechanism and clinical advantage?",
+    "stem": "What is the unique pharmacological mechanism and clinical advantage of buspirone when used as an anxiolytic agent?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -1952,34 +1952,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-052-d",
-        "text": "Irreversible inhibitor of monoamine oxidase B",
+        "text": "Irreversible enzymatic inhibitor of monoamine oxidase B within central nervous system synapses",
         "is_correct": false
       },
       {
         "id": "psych-sba-052-a",
-        "text": "Partial agonist at Serotonin 5-HT1A receptors; does NOT cause sedation, motor impairment, tolerance, physical dependence, or withdrawal, and does not interact with alcohol",
+        "text": "Partial agonist at Serotonin 5-HT1A receptors lacking sedative properties",
         "is_correct": true
       },
       {
         "id": "psych-sba-052-e",
-        "text": "Direct agonist at mu-opioid receptors",
+        "text": "Direct full agonist acting at central mu-opioid receptors to modulate emotional distress",
         "is_correct": false
       },
       {
         "id": "psych-sba-052-b",
-        "text": "Positive allosteric modulator of GABA-A receptors with instant onset of action",
+        "text": "Positive allosteric modulator of GABA-A receptors providing an immediate onset of calming action",
         "is_correct": false
       },
       {
         "id": "psych-sba-052-c",
-        "text": "Potent antagonist at dopamine D2 receptors preventing psychosis",
+        "text": "Potent competitive antagonist at dopamine D2 receptors preventing acute psychotic episodes",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-053",
-    "stem": "Why are Benzodiazepines restricted to short-term (2 to 4 weeks) or acute crisis use in anxiety management?",
+    "stem": "Why are Benzodiazepines typically restricted to short-term or acute crisis use in anxiety management?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -1990,34 +1990,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-053-c",
-        "text": "Permanent destruction of GABA-A receptor proteins",
+        "text": "They cause permanent structural destruction of cerebral GABA-A receptor proteins",
         "is_correct": false
       },
       {
         "id": "psych-sba-053-d",
-        "text": "Severe nephrotoxicity requiring routine hemodialysis",
+        "text": "They induce severe irreversible nephrotoxicity requiring routine outpatient hemodialysis",
         "is_correct": false
       },
       {
         "id": "psych-sba-053-b",
-        "text": "High risk of inducing aplastic anemia within 48 hours",
+        "text": "They carry a remarkably high risk of inducing fatal aplastic anemia within forty-eight hours",
         "is_correct": false
       },
       {
         "id": "psych-sba-053-a",
-        "text": "Rapid development of tolerance, high risk of physical and psychological dependence, cognitive/motor impairment, and potentially life-threatening withdrawal seizures upon abrupt cessation",
+        "text": "Rapid tolerance development, high dependence risk, and potential withdrawal seizures",
         "is_correct": true
       },
       {
         "id": "psych-sba-053-e",
-        "text": "Guaranteed transformation into bipolar disorder",
+        "text": "They guarantee a rapid biochemical transformation into underlying bipolar affective disorder",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-054",
-    "stem": "What is the defining distinction between Obsessions and Compulsions in Obsessive-Compulsive Disorder (OCD)?",
+    "stem": "What is the defining clinical distinction between Obsessions and Compulsions in Obsessive-Compulsive Disorder?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -2028,27 +2028,27 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-054-a",
-        "text": "Obsessions are recurrent, intrusive, unwanted thoughts, urges, or images causing marked distress; Compulsions are repetitive behaviors or mental acts performed to reduce that anxiety according to rigid rules",
+        "text": "Obsessions are intrusive thoughts causing distress; Compulsions are repetitive behaviors performed to reduce that anxiety",
         "is_correct": true
       },
       {
         "id": "psych-sba-054-b",
-        "text": "Obsessions are physical actions; Compulsions are mental images",
+        "text": "Obsessions are strictly involuntary physical actions whereas compulsions are strictly cognitive mental images",
         "is_correct": false
       },
       {
         "id": "psych-sba-054-c",
-        "text": "Obsessions are ego-syntonic; Compulsions are ego-dystonic",
+        "text": "Obsessions are consistently experienced as ego-syntonic whereas compulsions are consistently experienced as ego-dystonic",
         "is_correct": false
       },
       {
         "id": "psych-sba-054-d",
-        "text": "Obsessions are psychotic delusions; Compulsions are motor tics",
+        "text": "Obsessions represent fixed psychotic delusions whereas compulsions represent involuntary neurological motor tics",
         "is_correct": false
       },
       {
         "id": "psych-sba-054-e",
-        "text": "Obsessions occur only in adults; Compulsions occur only in children",
+        "text": "Obsessions manifest exclusively in adult populations whereas compulsions manifest exclusively in pediatric patients",
         "is_correct": false
       }
     ]
@@ -2093,7 +2093,7 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "psych-sba-056",
-    "stem": "Which pharmacological agents are first-line for Obsessive-Compulsive Disorder, and how do their required doses and trial durations compare to those used for Major Depression?",
+    "stem": "Which pharmacological agents are first-line for Obsessive-Compulsive Disorder, and how do their dosing parameters compare to depression management?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -2104,34 +2104,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-056-a",
-        "text": "SSRIs (or Clomipramine); requiring HIGHER doses and LONGER trial durations (10 to 12 weeks) than typical for depression",
+        "text": "SSRIs requiring higher doses and longer trial durations than typical for depression",
         "is_correct": true
       },
       {
         "id": "psych-sba-056-b",
-        "text": "Lower doses of SSRIs with response seen within 3 to 5 days",
+        "text": "Lower maintenance doses of standard SSRIs with therapeutic response reliably seen within three to five days",
         "is_correct": false
       },
       {
         "id": "psych-sba-056-d",
-        "text": "First-generation antipsychotics as monotherapy",
+        "text": "First-generation typical antipsychotic medications administered as monotherapy for refractory symptom control",
         "is_correct": false
       },
       {
         "id": "psych-sba-056-c",
-        "text": "Benzodiazepines alone at high doses for 2 weeks",
+        "text": "High-potency benzodiazepines utilized alone at maximum therapeutic doses for a strict duration of two weeks",
         "is_correct": false
       },
       {
         "id": "psych-sba-056-e",
-        "text": "Anticonvulsants like carbamazepine exclusively",
+        "text": "Mood-stabilizing anticonvulsants such as carbamazepine prescribed exclusively without adjunctive antidepressant therapy",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-057",
-    "stem": "Post-Traumatic Stress Disorder (PTSD) requires exposure to actual or threatened death, serious injury, or sexual violence, with symptoms persisting for at least:",
+    "stem": "Post-Traumatic Stress Disorder requires exposure to trauma, with symptom duration lasting for at least how long?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -2142,34 +2142,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-057-a",
-        "text": "ONE MONTH (symptoms lasting from 3 days to 1 month are diagnosed as Acute Stress Disorder)",
+        "text": "One month",
         "is_correct": true
       },
       {
         "id": "psych-sba-057-b",
-        "text": "24 hours following the traumatic event",
+        "text": "Twenty-four hours following the triggering traumatic event",
         "is_correct": false
       },
       {
         "id": "psych-sba-057-c",
-        "text": "Six consecutive months",
+        "text": "Six consecutive months of uninterrupted emotional distress",
         "is_correct": false
       },
       {
         "id": "psych-sba-057-d",
-        "text": "Two years",
+        "text": "Two full years of persistent clinical impairment",
         "is_correct": false
       },
       {
         "id": "psych-sba-057-e",
-        "text": "Two weeks without nightmares",
+        "text": "Two consecutive weeks occurring without accompanying nightmares",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-058",
-    "stem": "What are the four symptom clusters of PTSD defined in DSM-5-TR?",
+    "stem": "What are the four core symptom clusters of Post-Traumatic Stress Disorder defined in the DSM-5-TR?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -2180,34 +2180,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-058-c",
-        "text": "Depression, Mania, Hypomania, and Euthymia",
-        "is_correct": false
+        "text": "Intrusion symptoms, persistent avoidance, negative alterations in cognitions and mood, and marked alterations in arousal and reactivity",
+        "is_correct": true
       },
       {
         "id": "psych-sba-058-e",
-        "text": "Depersonalization, Derealization, Dissociative fugue, and Amnesia",
+        "text": "Major depression, acute mania, mild hypomania, and stable euthymia periods",
         "is_correct": false
       },
       {
         "id": "psych-sba-058-d",
-        "text": "Anxiety, Phobia, Obsession, and Compulsion",
+        "text": "Depersonalization, derealization, dissociative fugue states, and psychogenic amnesia episodes",
         "is_correct": false
       },
       {
         "id": "psych-sba-058-b",
-        "text": "Hallucinations, Delusions, Disorganized speech, and Catatonia",
+        "text": "Generalized anxiety, specific phobia, cognitive obsession, and ritualistic compulsion patterns",
         "is_correct": false
       },
       {
         "id": "psych-sba-058-a",
-        "text": "Intrusion symptoms, Persistent Avoidance, Negative alterations in cognitions and mood, and Marked alterations in arousal and reactivity",
-        "is_correct": true
+        "text": "Visual hallucinations, persecutory delusions, disorganized speech patterns, and catatonia states",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-059",
-    "stem": "Which medication is specifically used as an effective adjunctive treatment to reduce Trauma-Related Nightmares and sleep disruption in patients with PTSD?",
+    "stem": "Which medication is specifically used as an effective adjunctive treatment to reduce trauma-related nightmares in PTSD?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -2218,34 +2218,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-059-b",
-        "text": "Propranolol",
+        "text": "Propranolol hydrochloride",
         "is_correct": false
       },
       {
         "id": "psych-sba-059-a",
-        "text": "Prazosin (centrally active Alpha-1 adrenergic antagonist)",
+        "text": "Prazosin",
         "is_correct": true
       },
       {
         "id": "psych-sba-059-e",
-        "text": "Haloperidol",
+        "text": "Haloperidol decanoate",
         "is_correct": false
       },
       {
         "id": "psych-sba-059-c",
-        "text": "Zolpidem",
+        "text": "Zolpidem tartrate",
         "is_correct": false
       },
       {
         "id": "psych-sba-059-d",
-        "text": "Clonazepam",
+        "text": "Clonazepam tablets",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-060",
-    "stem": "Body Dysmorphic Disorder (BDD) is characterized by:",
+    "stem": "What is the primary psychological feature that characterizes Body Dysmorphic Disorder?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -2256,34 +2256,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-060-d",
-        "text": "Deliberate production or feigning of physical symptoms to assume the sick role (Factitious Disorder)",
+        "text": "Deliberate production or feigning of physical symptoms to consciously assume the sick role",
         "is_correct": false
       },
       {
         "id": "psych-sba-060-c",
-        "text": "Fear of having a serious undiagnosed medical illness based on misinterpretation of bodily sensations (Illness Anxiety Disorder)",
+        "text": "Persistent fear of having a serious undiagnosed medical illness based on misinterpreting normal sensations",
         "is_correct": false
       },
       {
         "id": "psych-sba-060-b",
-        "text": "Severe distortion of body weight leading to self-starvation (Anorexia Nervosa)",
+        "text": "Severe cognitive distortion of body weight leading to dangerous and profound self-starvation",
         "is_correct": false
       },
       {
         "id": "psych-sba-060-a",
-        "text": "Preoccupation with one or more perceived defects or flaws in physical appearance that are NOT observable or appear slight to others, driving repetitive behaviors (mirror checking, excessive grooming, skin picking)",
+        "text": "Preoccupation with perceived physical defects that are not observable or appear slight to others",
         "is_correct": true
       },
       {
         "id": "psych-sba-060-e",
-        "text": "A somatic delusion that an alien limb has been transplanted onto the body",
+        "text": "A fixed somatic delusion that a completely foreign alien limb has been surgically transplanted onto the body",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-061",
-    "stem": "Trichotillomania is classified in DSM-5-TR under Obsessive-Compulsive and Related Disorders and is defined as:",
+    "stem": "How is Trichotillomania defined under Obsessive-Compulsive and Related Disorders in the DSM-5-TR?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -2294,34 +2294,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-061-e",
-        "text": "Cutting other individuals' hair without consent",
+        "text": "Compulsive cutting of other individuals' scalp hair in public settings without their informed consent",
         "is_correct": false
       },
       {
         "id": "psych-sba-061-a",
-        "text": "Recurrent pulling out of one's own hair resulting in hair loss, despite repeated attempts to decrease or stop the behavior",
+        "text": "Recurrent pulling out of one's own hair resulting in noticeable hair loss despite cessation attempts",
         "is_correct": true
       },
       {
         "id": "psych-sba-061-b",
-        "text": "Compulsive scratching of normal skin until ulcerations form (Excoriation disorder)",
+        "text": "Compulsive scratching of normal healthy skin until deep ulcerations and bleeding scabs form",
         "is_correct": false
       },
       {
         "id": "psych-sba-061-c",
-        "text": "An obsession with washing hair five times a day",
+        "text": "An intense cognitive obsession focused on washing one's scalp hair exactly five times daily",
         "is_correct": false
       },
       {
         "id": "psych-sba-061-d",
-        "text": "The delusion that hair is contaminated with parasitic lice",
+        "text": "The unshakable delusion that one's scalp hair is heavily contaminated with microscopic parasitic lice",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-062",
-    "stem": "Illness Anxiety Disorder (formerly Hypochondriasis) differs from Somatic Symptom Disorder in that Illness Anxiety Disorder:",
+    "stem": "How does Illness Anxiety Disorder fundamentally differ from Somatic Symptom Disorder in clinical presentation?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -2332,34 +2332,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-062-c",
-        "text": "Involves intentional simulation of illness for external financial gain (Malingering)",
+        "text": "It involves the intentional simulation of medical illness driven by external financial compensation gains",
         "is_correct": false
       },
       {
         "id": "psych-sba-062-e",
-        "text": "Features complete lack of health-related anxiety",
+        "text": "It features a complete and total lack of any psychological or health-related anxiety whatsoever",
         "is_correct": false
       },
       {
         "id": "psych-sba-062-a",
-        "text": "Features preoccupation with HAVING or ACQUIRING a serious undiagnosed disease, with MINIMAL or ABSENT somatic symptoms",
+        "text": "Features preoccupation with having a serious disease with minimal or absent somatic symptoms",
         "is_correct": true
       },
       {
         "id": "psych-sba-062-d",
-        "text": "Is characterized by pseudoneurological symptoms like non-epileptic seizures",
+        "text": "It is characterized by dramatic pseudoneurological manifestations such as psychogenic non-epileptic seizures",
         "is_correct": false
       },
       {
         "id": "psych-sba-062-b",
-        "text": "Features multiple prominent, distressing physical somatic complaints (e.g. chronic pain, fatigue)",
+        "text": "It features multiple prominent and distressing physical somatic complaints including chronic pain and fatigue",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-063",
-    "stem": "Conversion Disorder (Functional Neurological Symptom Disorder) is characterized by:",
+    "stem": "What is the hallmark clinical presentation of Conversion Disorder (Functional Neurological Symptom Disorder)?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -2370,34 +2370,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-063-b",
-        "text": "Intentional feigning of symptoms for secondary financial gain (Malingering)",
+        "text": "Intentional feigning of physical neurological symptoms for secondary financial or legal gain",
         "is_correct": false
       },
       {
         "id": "psych-sba-063-d",
-        "text": "Physical symptoms resulting directly from a confirmed acute cerebral infarction",
+        "text": "Focal physical motor symptoms resulting directly from a confirmed acute cerebral vascular infarction",
         "is_correct": false
       },
       {
         "id": "psych-sba-063-c",
-        "text": "Fabrication of symptoms on one's child to assume the sick role (Factitious disorder imposed on another)",
+        "text": "Fabrication of acute medical symptoms on one's child to assume the sick role by proxy",
         "is_correct": false
       },
       {
         "id": "psych-sba-063-e",
-        "text": "Preoccupation with normal laboratory findings",
+        "text": "Chronic cognitive preoccupation with normal laboratory findings and routine screening test results",
         "is_correct": false
       },
       {
         "id": "psych-sba-063-a",
-        "text": "One or more symptoms of altered voluntary motor or sensory function (e.g. paralysis, non-epileptic seizures, blindness) that are INCOMPATIBLE with recognized neurological or medical conditions",
+        "text": "Symptoms of altered motor or sensory function incompatible with recognized medical conditions",
         "is_correct": true
       }
     ]
   },
   {
     "id": "psych-sba-064",
-    "stem": "What is the hallmark clinical finding of 'La Belle Indifférence' traditionally associated with Conversion Disorder?",
+    "stem": "What is the clinical finding of 'La Belle Indifférence' traditionally associated with Conversion Disorder?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -2408,34 +2408,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-064-a",
-        "text": "A paradoxical lack of emotional concern or distress displayed by the patient regarding the profound nature of their sudden physical disability",
+        "text": "A paradoxical lack of emotional concern displayed regarding their profound physical disability",
         "is_correct": true
       },
       {
         "id": "psych-sba-064-d",
-        "text": "Intense paranoia towards medical nursing staff",
+        "text": "Intense unprovoked paranoia directed towards attending hospital nursing and medical staff personnel",
         "is_correct": false
       },
       {
         "id": "psych-sba-064-c",
-        "text": "Severe violent agitation requiring chemical restraint",
+        "text": "Severe violent psychomotor agitation requiring emergency physical and chemical restraint administration",
         "is_correct": false
       },
       {
         "id": "psych-sba-064-b",
-        "text": "Uncontrollable hysterical crying and dramatic theatrical behavior",
+        "text": "Uncontrollable hysterical crying spells accompanied by highly dramatic and theatrical behavioral outbursts",
         "is_correct": false
       },
       {
         "id": "psych-sba-064-e",
-        "text": "Depressive guilt leading to immediate suicidal gestures",
+        "text": "Profound depressive guilt resulting in immediate and impulsive suicidal gesture attempts on the ward",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-065",
-    "stem": "Malingering is defined in DSM-5-TR as:",
+    "stem": "How is Malingering formally defined according to the diagnostic standards of the DSM-5-TR?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -2446,34 +2446,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-065-e",
-        "text": "An anxiety disorder triggered by hospital settings",
-        "is_correct": false
+        "text": "Intentional production of false symptoms motivated by external incentives like avoiding duty or financial gain",
+        "is_correct": true
       },
       {
         "id": "psych-sba-065-d",
-        "text": "A delusional disorder with grandiose bodily convictions",
+        "text": "An acute anxiety disorder specifically triggered by prolonged exposure to sterile hospital environments",
         "is_correct": false
       },
       {
         "id": "psych-sba-065-c",
-        "text": "A somatic symptom disorder caused by unconscious psychological conflict",
+        "text": "A primary delusional disorder characterized by bizarre grandiose bodily convictions and sensations",
         "is_correct": false
       },
       {
         "id": "psych-sba-065-b",
-        "text": "The intentional fabrication of symptoms to assume the sick role without external incentives (Factitious Disorder)",
+        "text": "A somatic symptom disorder caused by underlying unconscious internal psychological conflicts",
         "is_correct": false
       },
       {
         "id": "psych-sba-065-a",
-        "text": "The intentional production of false or grossly exaggerated physical or psychological symptoms motivated by EXTERNAL INCENTIVES (avoiding military duty, avoiding criminal prosecution, obtaining financial compensation, or drugs)",
-        "is_correct": true
+        "text": "The intentional fabrication of physical symptoms to assume the sick role without external incentives",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-066",
-    "stem": "Factitious Disorder Imposed on Another (Munchausen Syndrome by Proxy) involves:",
+    "stem": "What is the core behavioral characteristic of Factitious Disorder Imposed on Another (Munchausen Syndrome by Proxy)?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -2484,34 +2484,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-066-e",
-        "text": "A genetic syndrome causing multiple somatic anomalies in siblings",
-        "is_correct": false
+        "text": "Falsification of physical or psychological signs or induction of disease in another individual without external rewards",
+        "is_correct": true
       },
       {
         "id": "psych-sba-066-c",
-        "text": "A physician mistakenly ordering unnecessary surgical procedures",
+        "text": "A complex inherited genetic syndrome causing multiple somatic anomalies across biological siblings",
         "is_correct": false
       },
       {
         "id": "psych-sba-066-b",
-        "text": "A child inventing imaginary illnesses to avoid attending school",
+        "text": "A negligent physician mistakenly ordering unnecessary invasive surgical procedures for a patient",
         "is_correct": false
       },
       {
         "id": "psych-sba-066-d",
-        "text": "A caregiver neglecting a dependent elderly relative without fabrication",
+        "text": "A school-aged child inventing imaginary physical illnesses specifically to avoid attending classes",
         "is_correct": false
       },
       {
         "id": "psych-sba-066-a",
-        "text": "Falsification of physical or psychological signs or symptoms, or induction of injury or disease, in ANOTHER individual (typically a child by a parent), in the absence of obvious external rewards",
-        "is_correct": true
+        "text": "A stressed caregiver neglecting the basic physical needs of a dependent elderly relative without fabrication",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-067",
-    "stem": "According to DSM-5-TR, Substance Use Disorder is diagnosed when a patient exhibits a problematic pattern of substance use leading to clinically significant impairment or distress, defined by at least two criteria across which four functional groupings?",
+    "stem": "According to DSM-5-TR, Substance Use Disorder is diagnosed based on at least two criteria across which functional groupings?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -2522,34 +2522,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-067-d",
-        "text": "Intoxication, Overdose, Coma, and Death",
-        "is_correct": false
-      },
-      {
-        "id": "psych-sba-067-a",
-        "text": "Impaired control, Social impairment, Risky use, and Pharmacological criteria (Tolerance and Withdrawal)",
+        "text": "Impaired control, social impairment, risky use, and pharmacological criteria including tolerance and withdrawal",
         "is_correct": true
       },
       {
+        "id": "psych-sba-067-a",
+        "text": "Acute intoxication, accidental overdose, hypoxic coma, and subsequent permanent brain death events",
+        "is_correct": false
+      },
+      {
         "id": "psych-sba-067-b",
-        "text": "Financial ruin, Incarceration, Physical violence, and Divorce",
+        "text": "Financial ruin, legal incarceration, domestic physical violence, and eventual marital divorce proceedings",
         "is_correct": false
       },
       {
         "id": "psych-sba-067-e",
-        "text": "Daily use, Morning use, Solitary use, and Weekend binging",
+        "text": "Strict daily use, morning eye-opener use, solitary consumption, and intense weekend binge patterns",
         "is_correct": false
       },
       {
         "id": "psych-sba-067-c",
-        "text": "Genetic predisposition, Childhood trauma, Unemployment, and Homelessness",
+        "text": "Genetic predisposition, severe childhood trauma, chronic unemployment, and sustained homelessness states",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-068",
-    "stem": "At what time window following the cessation or reduction of heavy, prolonged alcohol intake does Delirium Tremens (DTs) typically peak?",
+    "stem": "At what specific time window following the cessation of heavy alcohol intake does Delirium Tremens typically peak?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -2560,34 +2560,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-068-d",
-        "text": "24 to 48 hours post-cessation (withdrawal seizures)",
+        "text": "Twenty-four to forty-eight hours post-cessation, characterized primarily by generalized withdrawal seizures",
         "is_correct": false
       },
       {
         "id": "psych-sba-068-c",
-        "text": "12 to 24 hours post-cessation (alcoholic hallucinosis)",
+        "text": "Twelve to twenty-four hours post-cessation, presenting with transient visual and auditory alcoholic hallucinosis",
         "is_correct": false
       },
       {
         "id": "psych-sba-068-e",
-        "text": "Over 2 weeks later",
+        "text": "Over two full weeks later, presenting as protracted post-acute neurocognitive withdrawal symptoms",
         "is_correct": false
       },
       {
         "id": "psych-sba-068-b",
-        "text": "6 to 12 hours post-cessation (minor tremulousness and insomnia)",
+        "text": "Six to twelve hours post-cessation, marked by mild autonomic tremulousness and severe nocturnal insomnia",
         "is_correct": false
       },
       {
         "id": "psych-sba-068-a",
-        "text": "48 to 96 hours (2 to 4 days) post-cessation",
+        "text": "Forty-eight to ninety-six hours post-cessation",
         "is_correct": true
       }
     ]
   },
   {
     "id": "psych-sba-069",
-    "stem": "What is the FIRST-LINE pharmacological management for severe acute Alcohol Withdrawal and Delirium Tremens?",
+    "stem": "What is the primary first-line pharmacological management for severe acute alcohol withdrawal and delirium tremens?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -2598,34 +2598,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-069-c",
-        "text": "Anticonvulsants (e.g. Phenytoin) exclusively",
+        "text": "Anticonvulsant medications such as phenytoin administered exclusively without sedative coverage",
         "is_correct": false
       },
       {
         "id": "psych-sba-069-b",
-        "text": "Antipsychotics (e.g. Haloperidol) as monotherapy",
+        "text": "High-potency typical antipsychotic agents such as haloperidol utilized as standalone monotherapy",
         "is_correct": false
       },
       {
         "id": "psych-sba-069-d",
-        "text": "Beta-blockers (e.g. Propranolol) alone",
+        "text": "Cardioselective beta-blocker agents such as propranolol prescribed alone to blunt sympathetic surges",
         "is_correct": false
       },
       {
         "id": "psych-sba-069-a",
-        "text": "Benzodiazepines (e.g. Diazepam, Chlordiazepoxide, or Lorazepam)",
+        "text": "Benzodiazepines",
         "is_correct": true
       },
       {
         "id": "psych-sba-069-e",
-        "text": "Intravenous ethanol infusion",
+        "text": "Controlled intravenous ethanol infusion therapy to slowly taper blood alcohol concentrations",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-070",
-    "stem": "Wernicke Encephalopathy is caused by a severe deficiency of Thiamine (Vitamin B1) and is classically characterized by which clinical triad?",
+    "stem": "Wernicke Encephalopathy is caused by thiamine deficiency and is classically characterized by which clinical triad?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -2636,34 +2636,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-070-d",
-        "text": "Tremor, rigidity, and bradykinesia (Parkinsonism)",
+        "text": "Resting hand tremor, muscular rigidity, and profound bradykinesia characteristic of idiopathic Parkinsonism",
         "is_correct": false
       },
       {
         "id": "psych-sba-070-c",
-        "text": "Chorea, dementia, and psychiatric symptoms (Huntington disease)",
+        "text": "Involuntary choreiform movements, progressive dementia, and prominent psychiatric symptoms in Huntington disease",
         "is_correct": false
       },
       {
         "id": "psych-sba-070-e",
-        "text": "Fever, neck stiffness, and photophobia (Meningitis)",
+        "text": "High fever, painful nuchal rigidity, and severe photophobia indicative of acute infectious bacterial meningitis",
         "is_correct": false
       },
       {
         "id": "psych-sba-070-b",
-        "text": "Severe memory loss, confabulation, and visual agnosia (Korsakoff syndrome)",
+        "text": "Severe anterograde memory loss, confabulation, and visual agnosia diagnostic of advanced Korsakoff syndrome",
         "is_correct": false
       },
       {
         "id": "psych-sba-070-a",
-        "text": "Encephalopathy (confusion/altered mental status), Oculomotor dysfunction (nystagmus, bilateral lateral rectus palsy), and Gait Ataxia",
+        "text": "Encephalopathy, oculomotor dysfunction, and gait ataxia",
         "is_correct": true
       }
     ]
   },
   {
     "id": "psych-sba-071",
-    "stem": "Why MUST intravenous Thiamine be administered BEFORE or CONCURRENTLY with intravenous Dextrose in a malnourished patient with suspected alcohol use disorder?",
+    "stem": "Why must intravenous thiamine be administered before or concurrently with intravenous dextrose in a malnourished patient with suspected alcohol use disorder?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -2674,34 +2674,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-071-e",
-        "text": "Glucose suppresses thiamine absorption across the blood-brain barrier",
-        "is_correct": false
+        "text": "Glucose metabolism requires thiamine as a mandatory cofactor, and administering glucose alone rapidly depletes remaining stores",
+        "is_correct": true
       },
       {
         "id": "psych-sba-071-b",
-        "text": "Thiamine directly binds glucose to form an active transport complex",
+        "text": "Glucose suppresses thiamine absorption across the blood-brain barrier into cerebral tissue compartments",
         "is_correct": false
       },
       {
         "id": "psych-sba-071-a",
-        "text": "Glucose metabolism requires Thiamine as a mandatory cofactor (pyruvate dehydrogenase and alpha-ketoglutarate dehydrogenase); administering glucose alone rapidly depletes remaining thiamine stores, precipitating acute Wernicke encephalopathy or irreversible Korsakoff psychosis",
-        "is_correct": true
+        "text": "Thiamine directly binds glucose to form an active transport complex within the systemic circulation",
+        "is_correct": false
       },
       {
         "id": "psych-sba-071-c",
-        "text": "Dextrose degrades thiamine into a toxic neurotoxic metabolite",
+        "text": "Dextrose degrades thiamine into an inactive neurotoxic metabolite that precipitates acute encephalopathy",
         "is_correct": false
       },
       {
         "id": "psych-sba-071-d",
-        "text": "Thiamine prevents the development of acute diabetic ketoacidosis",
+        "text": "Thiamine prevents the sudden development of acute diabetic ketoacidosis in vulnerable dependent patients",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-072",
-    "stem": "Korsakoff Syndrome, which frequently follows untreated or inadequately treated Wernicke encephalopathy, is characterized neuropathologically by lesions in the mammillary bodies and mediodorsal thalamus, producing:",
+    "stem": "What clinical presentation is produced by Korsakoff syndrome, which frequently follows untreated Wernicke encephalopathy and is characterized neuropathologically by lesions in the mammillary bodies and mediodorsal thalamus?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -2712,34 +2712,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-072-d",
-        "text": "Profound cortical blindness with visual anosognosia (Anton syndrome)",
-        "is_correct": false
+        "text": "Anterograde amnesia, retrograde amnesia, and confabulation with preserved intellect",
+        "is_correct": true
       },
       {
         "id": "psych-sba-072-b",
-        "text": "Severe expressive aphasia and apraxia",
+        "text": "Profound cortical blindness accompanied by complete visual anosognosia and denial of deficit",
         "is_correct": false
       },
       {
         "id": "psych-sba-072-a",
-        "text": "Severe Anterograde Amnesia, Retrograde Amnesia, and Confabulation with preserved general intellect",
-        "is_correct": true
+        "text": "Severe expressive aphasia accompanied by ideomotor limb apraxia and agraphia symptoms",
+        "is_correct": false
       },
       {
         "id": "psych-sba-072-e",
-        "text": "Sudden episodes of daytime cataplexy",
+        "text": "Sudden recurrent episodes of daytime cataplexy and sleep paralysis associated with hypocretin loss",
         "is_correct": false
       },
       {
         "id": "psych-sba-072-c",
-        "text": "Complete loss of long-term procedural motor skills",
+        "text": "Complete loss of long-term procedural motor skills and habit learning capabilities",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-073",
-    "stem": "Which medication is an FDA-approved treatment for Alcohol Dependence that acts as an irreversible inhibitor of Aldehyde Dehydrogenase (ALDH)?",
+    "stem": "Which medication is an FDA-approved treatment for alcohol dependence that acts as an irreversible inhibitor of aldehyde dehydrogenase?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -2750,34 +2750,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-073-e",
-        "text": "Methadone",
+        "text": "Methadone administered as a synthetic opioid agonist maintenance therapy",
         "is_correct": false
       },
       {
         "id": "psych-sba-073-d",
-        "text": "Varenicline (nicotinic partial agonist)",
+        "text": "Varenicline functioning as a selective nicotinic receptor partial agonist",
         "is_correct": false
       },
       {
         "id": "psych-sba-073-c",
-        "text": "Acamprosate (NMDA receptor modulator)",
+        "text": "Acamprosate functioning as a central nervous system NMDA receptor modulator",
         "is_correct": false
       },
       {
         "id": "psych-sba-073-b",
-        "text": "Naltrexone (mu-opioid receptor antagonist)",
+        "text": "Naltrexone functioning as a competitive mu-opioid receptor antagonist",
         "is_correct": false
       },
       {
         "id": "psych-sba-073-a",
-        "text": "Disulfiram (Antabuse)",
+        "text": "Disulfiram",
         "is_correct": true
       }
     ]
   },
   {
     "id": "psych-sba-074",
-    "stem": "What is the mechanism of action of Naltrexone in treating Alcohol Use Disorder?",
+    "stem": "What is the primary mechanism of action of naltrexone in treating alcohol use disorder?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -2788,34 +2788,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-074-a",
-        "text": "Blocks Mu-Opioid Receptors, preventing endogenous endorphin-mediated dopamine release in the nucleus accumbens, thereby reducing alcohol cravings and the reinforcing 'high'",
+        "text": "Blocks mu-opioid receptors to reduce dopamine release and alcohol cravings",
         "is_correct": true
       },
       {
         "id": "psych-sba-074-b",
-        "text": "Directly stimulates GABA-A receptors to replace alcohol",
+        "text": "Directly stimulates GABA-A inhibitory receptors to replace alcohol effects within the cortex",
         "is_correct": false
       },
       {
         "id": "psych-sba-074-e",
-        "text": "Induces acute nausea and vomiting whenever ethanol is smelled",
+        "text": "Induces acute nausea and vomiting whenever ethanol odor is detected by the olfactory system",
         "is_correct": false
       },
       {
         "id": "psych-sba-074-c",
-        "text": "Inactivates alcohol dehydrogenase in the stomach lining",
+        "text": "Inactivates alcohol dehydrogenase enzymes located in the stomach lining and hepatic tissue",
         "is_correct": false
       },
       {
         "id": "psych-sba-074-d",
-        "text": "Inhibits serotonin reuptake in the raphe nuclei",
+        "text": "Inhibits serotonin reuptake transporters in the brainstem raphe nuclei pathways",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-075",
-    "stem": "Acamprosate (Campral) is used for alcohol relapse prevention in detoxified patients. What is its mechanism of action and primary route of elimination?",
+    "stem": "What is the primary mechanism of action and route of elimination for acamprosate used in alcohol relapse prevention?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -2826,34 +2826,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-075-d",
-        "text": "Blocks nicotinic receptors; eliminated by the lungs",
+        "text": "Blocks central nicotinic receptors and is eliminated primarily by the respiratory system",
         "is_correct": false
       },
       {
         "id": "psych-sba-075-a",
-        "text": "Modulates NMDA glutamate receptors and enhances GABAergic transmission, restoring baseline neurotransmitter balance; eliminated unchanged by the KIDNEYS (safe in liver failure)",
+        "text": "Modulates NMDA receptors and enhances GABAergic transmission; eliminated by the kidneys",
         "is_correct": true
       },
       {
         "id": "psych-sba-075-b",
-        "text": "Inhibits hepatic CYP2E1 enzymes; eliminated via bile",
+        "text": "Inhibits hepatic cytochrome enzymes and is eliminated via the biliary system",
         "is_correct": false
       },
       {
         "id": "psych-sba-075-e",
-        "text": "Binds opioid receptors; eliminated by sweat glands",
+        "text": "Binds central opioid receptors and is eliminated through cutaneous sweat glands",
         "is_correct": false
       },
       {
         "id": "psych-sba-075-c",
-        "text": "Stimulates dopamine release; metabolized by MAO-A",
+        "text": "Stimulates synaptic dopamine release and is metabolized by monoamine oxidase",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-076",
-    "stem": "What is the clinical Triad of Acute Opioid Overdose (Opioid Toxindrome)?",
+    "stem": "What constitutes the classic clinical triad of acute opioid overdose?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -2864,34 +2864,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-076-a",
-        "text": "Respiratory Depression, Central Nervous System Depression (Coma), and Pinpoint Pupils (Miosis)",
+        "text": "Respiratory depression, central nervous system depression, and miosis",
         "is_correct": true
       },
       {
         "id": "psych-sba-076-b",
-        "text": "Hypertension, Hyperthermia, and Dilated pupils (Mydriasis)",
+        "text": "Systemic hypertension, severe hyperthermia, and marked pupillary mydriasis",
         "is_correct": false
       },
       {
         "id": "psych-sba-076-e",
-        "text": "Severe diarrhea, Vomiting, and Piloerection",
+        "text": "Severe secretory diarrhea, projectile vomiting, and diffuse piloerection",
         "is_correct": false
       },
       {
         "id": "psych-sba-076-d",
-        "text": "Agitation, Hallucinations, and Hypothermia",
+        "text": "Psychomotor agitation, visual hallucinations, and profound hypothermia",
         "is_correct": false
       },
       {
         "id": "psych-sba-076-c",
-        "text": "Tachycardia, Diaphoresis, and Hyperreflexia",
+        "text": "Reflex tachycardia, generalized diaphoresis, and muscular hyperreflexia",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-077",
-    "stem": "Naloxone is the definitive antidote for acute opioid overdose. What is its mechanism and why is close clinical monitoring required following its administration?",
+    "stem": "Why is close clinical monitoring required following the administration of naloxone for acute opioid overdose?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -2902,34 +2902,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-077-e",
-        "text": "Induces immediate hepatic glucuronidation of fentanyl",
+        "text": "It induces immediate hepatic glucuronidation of circulating fentanyl molecules",
         "is_correct": false
       },
       {
         "id": "psych-sba-077-d",
-        "text": "Permanently blocks GABA-A receptors; causes intractable status epilepticus",
+        "text": "It permanently blocks central GABA-A receptors and causes status epilepticus",
         "is_correct": false
       },
       {
         "id": "psych-sba-077-c",
-        "text": "Destroys circulating opioid molecules; causes massive hyperkalemia",
+        "text": "It destroys circulating opioid molecules and causes massive hyperkalemia",
         "is_correct": false
       },
       {
         "id": "psych-sba-077-b",
-        "text": "Stimulates central respiratory centers directly; causes irreversible cardiac arrest",
+        "text": "It stimulates central respiratory centers directly and causes cardiac arrest",
         "is_correct": false
       },
       {
         "id": "psych-sba-077-a",
-        "text": "Competitive Opioid Receptor Antagonist; its half-life (30-90 minutes) is much SHORTER than most opioids (e.g. methadone, morphine), creating a high risk of renarcotization and fatal recurrent respiratory depression",
+        "text": "Its short half-life creates a high risk of recurrent overdose",
         "is_correct": true
       }
     ]
   },
   {
     "id": "psych-sba-078",
-    "stem": "What are the clinical signs and symptoms of Opioid Withdrawal?",
+    "stem": "What are the characteristic clinical signs and symptoms of acute opioid withdrawal?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -2940,27 +2940,27 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-078-c",
-        "text": "Hypothermia, Constipation, Urinary retention, and Miosis",
+        "text": "Profound hypothermia, severe constipation, urinary retention, and miosis",
         "is_correct": false
       },
       {
         "id": "psych-sba-078-b",
-        "text": "Seizures, Delirium tremens, Hyperthermia, and Cardiovascular collapse (life-threatening)",
+        "text": "Generalized seizures, delirium tremens, hyperthermia, and vascular collapse",
         "is_correct": false
       },
       {
         "id": "psych-sba-078-e",
-        "text": "Sudden irreversible respiratory arrest",
+        "text": "Sudden irreversible respiratory arrest and loss of protective airway reflexes",
         "is_correct": false
       },
       {
         "id": "psych-sba-078-a",
-        "text": "Lacrimation, Rhinorrhea, Yawning, Piloerection ('cold turkey'), Mydriasis, Nausea, Diarrhea, Abdominal cramps, and severe Arthralgias/Myalgias (intensely uncomfortable but NOT typically fatal in healthy adults)",
+        "text": "Lacrimation, rhinorrhea, piloerection, mydriasis, nausea, and muscle cramps",
         "is_correct": true
       },
       {
         "id": "psych-sba-078-d",
-        "text": "Complete paralysis, Aphasia, and Loss of consciousness",
+        "text": "Complete flaccid paralysis, expressive aphasia, and loss of consciousness",
         "is_correct": false
       }
     ]
@@ -3005,7 +3005,7 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "psych-sba-080",
-    "stem": "Buprenorphine is formulated in combination with Naloxone (Suboxone) in a 4:1 ratio for opioid substitution therapy. What is the pharmacological rationale for combining Buprenorphine with Naloxone?",
+    "stem": "What is the pharmacological rationale for combining buprenorphine with naloxone in a fixed ratio for substitution therapy?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -3016,34 +3016,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-080-c",
-        "text": "Naloxone prevents buprenorphine from causing constipation",
+        "text": "Added naloxone prevents buprenorphine from causing severe constipation",
         "is_correct": false
       },
       {
         "id": "psych-sba-080-a",
-        "text": "To PREVENT INTRAVENOUS ABUSE: when taken sublingually as prescribed, naloxone has poor bioavailability (~5-10%) and exerts no effect; but if crushed and injected IV, naloxone blocks opioid receptors, precipitating severe acute withdrawal",
+        "text": "Naloxone has poor bioavailability sublingually but blocks receptors if injected",
         "is_correct": true
       },
       {
         "id": "psych-sba-080-b",
-        "text": "Naloxone enhances the sublingual absorption of buprenorphine by 500%",
+        "text": "Naloxone significantly enhances the sublingual absorption of buprenorphine",
         "is_correct": false
       },
       {
         "id": "psych-sba-080-e",
-        "text": "The combination cures opioid dependence within 3 days",
+        "text": "The combination accelerates detoxification and cures dependence within days",
         "is_correct": false
       },
       {
         "id": "psych-sba-080-d",
-        "text": "Naloxone stimulates hepatic clearance of buprenorphine metabolites",
+        "text": "Naloxone stimulates hepatic clearance of active buprenorphine metabolites",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-081",
-    "stem": "Cocaine exerts its stimulant and euphoric effects primarily by:",
+    "stem": "Through which primary mechanism does cocaine exert its potent stimulant and euphoric effects?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -3054,34 +3054,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-081-c",
-        "text": "Reversing the vesicular monoamine transporter (VMAT2)",
+        "text": "Reversing the normal concentration gradient of the vesicular monoamine transporter",
         "is_correct": false
       },
       {
         "id": "psych-sba-081-d",
-        "text": "Promoting the synthesis and release of acetylcholine in neuromuscular junctions",
+        "text": "Promoting the synthesis and vesicular release of acetylcholine at synapses",
         "is_correct": false
       },
       {
         "id": "psych-sba-081-e",
-        "text": "Inactivating monoamine oxidase enzymes in the mitochondrial membrane",
+        "text": "Inactivating monoamine oxidase enzymes located within the mitochondrial membrane",
         "is_correct": false
       },
       {
         "id": "psych-sba-081-b",
-        "text": "Directly stimulating postsynaptic beta-1 adrenergic receptors",
+        "text": "Directly stimulating postsynaptic beta-1 adrenergic receptors in the myocardium",
         "is_correct": false
       },
       {
         "id": "psych-sba-081-a",
-        "text": "Inhibiting the presynaptic reuptake transporters for Dopamine (DAT), Norepinephrine (NET), and Serotonin (SERT), and blocking voltage-gated sodium channels (local anesthetic)",
+        "text": "Inhibiting monoamine reuptake transporters and blocking sodium channels",
         "is_correct": true
       }
     ]
   },
   {
     "id": "psych-sba-082",
-    "stem": "In a patient presenting with severe Cocaine-Induced Chest Pain and acute coronary syndrome, which class of cardiovascular medications is traditionally CONTRAINDICATED as monotherapy?",
+    "stem": "In a patient presenting with cocaine-induced chest pain and acute coronary syndrome, which class of cardiovascular medications is traditionally contraindicated as monotherapy?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -3092,34 +3092,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-082-a",
-        "text": "Pure Beta-Blockers (such as Propranolol), due to the risk of unopposed Alpha-1 adrenergic vasoconstriction causing paradoxical coronary spasm and hypertensive crisis",
+        "text": "Pure beta-blockers due to the risk of unopposed alpha-1 vasoconstriction",
         "is_correct": true
       },
       {
         "id": "psych-sba-082-b",
-        "text": "Benzodiazepines (first-line treatment for cocaine agitation and chest pain)",
+        "text": "Benzodiazepines utilized as first-line treatment for agitation and chest pain",
         "is_correct": false
       },
       {
         "id": "psych-sba-082-c",
-        "text": "Nitrates (e.g. Nitroglycerin)",
+        "text": "Direct coronary vasodilators such as sublingual or intravenous nitroglycerin",
         "is_correct": false
       },
       {
         "id": "psych-sba-082-d",
-        "text": "Calcium Channel Blockers (e.g. Diltiazem)",
+        "text": "Nondihydropyridine calcium channel blockers such as intravenous diltiazem",
         "is_correct": false
       },
       {
         "id": "psych-sba-082-e",
-        "text": "Aspirin",
+        "text": "Antiplatelet agents such as chewable or enteric-coated oral aspirin",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-083",
-    "stem": "Amphetamines (such as methamphetamine) stimulate the central nervous system primarily by which mechanism?",
+    "stem": "By which primary mechanism do amphetamines stimulate the central nervous system?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -3130,34 +3130,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-083-e",
-        "text": "Inhibiting phosphodiesterase-5 enzymes",
+        "text": "Inhibiting postsynaptic phosphodiesterase-5 enzymes in neuronal tissue",
         "is_correct": false
       },
       {
         "id": "psych-sba-083-c",
-        "text": "Stimulating GABA-A receptor chloride influx",
+        "text": "Stimulating inhibitory GABA-A receptor chloride influx across membranes",
         "is_correct": false
       },
       {
         "id": "psych-sba-083-b",
-        "text": "Blocking muscarinic acetylcholine receptors exclusively",
+        "text": "Blocking central muscarinic acetylcholine receptors throughout the brain",
         "is_correct": false
       },
       {
         "id": "psych-sba-083-a",
-        "text": "Inverting the vesicular monoamine transporter (VMAT2) and reverse-transporting Dopamine and Norepinephrine out of the presynaptic nerve terminal into the synaptic cleft",
+        "text": "Inverting VMAT2 and reverse-transporting dopamine and norepinephrine",
         "is_correct": true
       },
       {
         "id": "psych-sba-083-d",
-        "text": "Directly agonizing mu-opioid receptors in the ventral tegmental area",
+        "text": "Directly agonizing mu-opioid receptors within the ventral tegmental area",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-084",
-    "stem": "Chronic Methamphetamine use is associated with which characteristic dental and cutaneous findings?",
+    "stem": "Chronic methamphetamine use is classically associated with which characteristic dental and cutaneous physical findings?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -3168,34 +3168,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-084-a",
-        "text": "'Meth Mouth' (severe rampant dental caries, enamel erosion, and tooth loss) and Formication ('meth bugs', delusions of insects crawling under the skin with severe excoriations)",
+        "text": "Rampant dental caries and formication with skin excoriations",
         "is_correct": true
       },
       {
         "id": "psych-sba-084-b",
-        "text": "Gingival hyperplasia and purpuric rash",
+        "text": "Painful gingival hyperplasia and a generalized blanching purpuric rash",
         "is_correct": false
       },
       {
         "id": "psych-sba-084-d",
-        "text": "Macroglossia and pretibial myxedema",
+        "text": "Marked macroglossia and nonpitting pretibial myxedematous skin lesions",
         "is_correct": false
       },
       {
         "id": "psych-sba-084-e",
-        "text": "Dental fluorosis and vitiligo",
+        "text": "Diffuse dental fluorosis combined with patchy autoimmune vitiligo",
         "is_correct": false
       },
       {
         "id": "psych-sba-084-c",
-        "text": "Oral hairy leukoplakia and Kaposi sarcoma",
+        "text": "Oral hairy leukoplakia and cutaneous nodular Kaposi sarcoma lesions",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-085",
-    "stem": "Phencyclidine (PCP / 'Angel Dust') intoxication is characterized clinically by which distinctive physical examination sign?",
+    "stem": "Phencyclidine intoxication is characterized clinically by which distinctive physical examination sign?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -3206,34 +3206,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-085-e",
-        "text": "Loss of all deep tendon reflexes with clear sensorium",
+        "text": "Complete loss of deep tendon reflexes accompanied by a clear sensorium",
         "is_correct": false
       },
       {
         "id": "psych-sba-085-d",
-        "text": "Severe jaundice and flapping asterixis",
+        "text": "Severe scleral icterus and flapping hepatic asterixis upon wrist extension",
         "is_correct": false
       },
       {
         "id": "psych-sba-085-c",
-        "text": "Complete flaccid paralysis with facial nerve palsy",
+        "text": "Complete flaccid muscle paralysis accompanied by peripheral facial palsy",
         "is_correct": false
       },
       {
         "id": "psych-sba-085-b",
-        "text": "Bilateral pinpoint pupils with severe hypothermia",
+        "text": "Bilateral pinpoint pupils accompanied by profound systemic hypothermia",
         "is_correct": false
       },
       {
         "id": "psych-sba-085-a",
-        "text": "Rotary (horizontal and vertical) Nystagmus, associated with violent unpredictable agitation, analgesia, and muscular rigidity",
+        "text": "Rotary nystagmus associated with violent agitation and muscular rigidity",
         "is_correct": true
       }
     ]
   },
   {
     "id": "psych-sba-086",
-    "stem": "What is the primary active psychoactive constituent of Cannabis sativa that acts as an agonist at Cannabinoid CB1 and CB2 receptors?",
+    "stem": "What is the primary psychoactive constituent of cannabis sativa that acts as an agonist at cannabinoid receptors?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -3244,34 +3244,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-086-d",
-        "text": "Tetrahydrocannabivarin (THCV)",
+        "text": "Tetrahydrocannabivarin acting as a neutral phytocannabinoid antagonist",
         "is_correct": false
       },
       {
         "id": "psych-sba-086-e",
-        "text": "Anandamide",
+        "text": "Anandamide functioning as an endogenous arachidonylethanolamide ligand",
         "is_correct": false
       },
       {
         "id": "psych-sba-086-c",
-        "text": "Cannabinol (CBN)",
+        "text": "Cannabinol functioning as a mildly psychoactive oxidative degradation product",
         "is_correct": false
       },
       {
         "id": "psych-sba-086-b",
-        "text": "Cannabidiol (CBD)",
+        "text": "Cannabidiol functioning as a non-intoxicating phytocannabinoid modulator",
         "is_correct": false
       },
       {
         "id": "psych-sba-086-a",
-        "text": "Delta-9-Tetrahydrocannabinol (THC)",
+        "text": "Delta-9-tetrahydrocannabinol",
         "is_correct": true
       }
     ]
   },
   {
     "id": "psych-sba-087",
-    "stem": "Cannabinoid Hyperemesis Syndrome (CHS) is characterized by:",
+    "stem": "Cannabinoid hyperemesis syndrome is classically characterized by which specific clinical presentation?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -3282,34 +3282,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-087-b",
-        "text": "Sudden intractable vomiting relieved exclusively by cold ice packs",
+        "text": "Sudden intractable vomiting episodes relieved exclusively by cold ice packs",
         "is_correct": false
       },
       {
         "id": "psych-sba-087-a",
-        "text": "Recurrent episodes of severe cyclic nausea, vomiting, and colicky abdominal pain in chronic daily cannabis users, characteristically relieved by Compulsive Hot Showers or Baths",
+        "text": "Cyclic nausea and vomiting in chronic users relieved by hot showers",
         "is_correct": true
       },
       {
         "id": "psych-sba-087-d",
-        "text": "Persistent vomiting in first-time cannabis users that resolves with ethanol",
+        "text": "Persistent vomiting occurring in first-time users that resolves with ethanol",
         "is_correct": false
       },
       {
         "id": "psych-sba-087-c",
-        "text": "Chronic diarrhea accompanied by massive rectal bleeding",
+        "text": "Chronic secretory diarrhea accompanied by massive lower gastrointestinal bleeding",
         "is_correct": false
       },
       {
         "id": "psych-sba-087-e",
-        "text": "Gastric dilation requiring emergency decompressive gastrostomy",
+        "text": "Acute gastric dilation requiring emergency decompressive surgical gastrostomy",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-088",
-    "stem": "Varenicline (Chantix) is an effective smoking cessation pharmacotherapy. What is its pharmacological mechanism?",
+    "stem": "What is the pharmacological mechanism of action of varenicline when used as a smoking cessation aid?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -3320,34 +3320,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-088-c",
-        "text": "Selective serotonin and norepinephrine reuptake inhibitor",
+        "text": "Selective serotonin and norepinephrine reuptake inhibition in limbic pathways",
         "is_correct": false
       },
       {
         "id": "psych-sba-088-d",
-        "text": "Direct inhibitor of nicotine metabolism in the liver",
+        "text": "Direct enzymatic inhibition of hepatic nicotine metabolism pathways",
         "is_correct": false
       },
       {
         "id": "psych-sba-088-e",
-        "text": "Irreversible blocker of peripheral muscarinic receptors",
+        "text": "Irreversible pharmacological blockade of peripheral muscarinic receptors",
         "is_correct": false
       },
       {
         "id": "psych-sba-088-b",
-        "text": "Full antagonist at dopamine D2 receptors",
+        "text": "Full competitive antagonism at central dopamine D2 receptor subtypes",
         "is_correct": false
       },
       {
         "id": "psych-sba-088-a",
-        "text": "Partial Agonist at Alpha-4-Beta-2 Nicotinic Acetylcholine Receptors, blunting nicotine cravings and reducing the reinforcing reward of smoking",
+        "text": "Partial agonist at alpha-4-beta-2 nicotinic acetylcholine receptors",
         "is_correct": true
       }
     ]
   },
   {
     "id": "psych-sba-089",
-    "stem": "What are the three cardinal clinical features distinguishing Delirium from Dementia?",
+    "stem": "What are the three cardinal clinical features that distinguish delirium from dementia?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -3358,34 +3358,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-089-a",
-        "text": "Acute onset (hours to days), Fluctuating course throughout the day, and Primary disturbance in Attention and Awareness",
+        "text": "Acute onset, fluctuating course, and primary disturbance in attention",
         "is_correct": true
       },
       {
         "id": "psych-sba-089-d",
-        "text": "Permanent irreversible neuronal loss with clear sensorium",
+        "text": "Permanent irreversible neuronal loss presenting with a clear sensorium",
         "is_correct": false
       },
       {
         "id": "psych-sba-089-e",
-        "text": "Normal sleep-wake cycles with isolated personality change",
+        "text": "Completely normal sleep-wake cycles accompanied by isolated personality change",
         "is_correct": false
       },
       {
         "id": "psych-sba-089-c",
-        "text": "Presence of aphasia, apraxia, and agnosia with normal consciousness",
+        "text": "Presence of aphasia, apraxia, and agnosia with fully intact consciousness",
         "is_correct": false
       },
       {
         "id": "psych-sba-089-b",
-        "text": "Insidious onset (months to years), progressive course, and preserved attention with primary memory loss",
+        "text": "Insidious onset, progressive course, and preserved baseline attention span",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-090",
-    "stem": "What are the two core neuropathological hallmarks of Alzheimer's Disease found in the cerebral cortex?",
+    "stem": "What are the two core neuropathological hallmarks of Alzheimer disease found within the cerebral cortex?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -3396,34 +3396,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-090-a",
-        "text": "Extracellular Amyloid-Beta (Aβ42) Neuritic Plaques and Intracellular Neurofibrillary Tangles (Hyperphosphorylated Tau protein)",
+        "text": "Extracellular amyloid plaques and intracellular neurofibrillary tangles",
         "is_correct": true
       },
       {
         "id": "psych-sba-090-b",
-        "text": "Intracellular alpha-synuclein Lewy bodies and pale substantia nigra",
+        "text": "Intracellular alpha-synuclein Lewy bodies and depigmented substantia nigra",
         "is_correct": false
       },
       {
         "id": "psych-sba-090-e",
-        "text": "Extensive loss of GABAergic neurons in the caudate nucleus",
+        "text": "Extensive selective loss of GABAergic medium spiny neurons in the striatum",
         "is_correct": false
       },
       {
         "id": "psych-sba-090-c",
-        "text": "Prion protein scrapie (PrPSc) plaques with spongiform vacuolation",
+        "text": "Abnormal prion protein scrapie plaques with characteristic spongiform vacuolation",
         "is_correct": false
       },
       {
         "id": "psych-sba-090-d",
-        "text": "Intracellular inclusions of TDP-43 and Pick bodies",
+        "text": "Intracellular ubiquitinated inclusions of TDP-43 and frontotemporal Pick bodies",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-091",
-    "stem": "Inheritance of which Apolipoprotein E (APOE) allele on chromosome 19 confers the highest risk for developing Sporadic Late-Onset Alzheimer's Disease?",
+    "stem": "Inheritance of which apolipoprotein E allele on chromosome 19 confers the highest genetic risk for developing sporadic late-onset Alzheimer disease?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -3434,34 +3434,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-091-b",
-        "text": "APOE epsilon-2 (APOE-ε2, which is protective)",
+        "text": "APOE epsilon-2 allele which typically exerts a neuroprotective physiological effect",
         "is_correct": false
       },
       {
         "id": "psych-sba-091-d",
-        "text": "APOE epsilon-1",
+        "text": "APOE epsilon-1 rare variant allele associated with altered lipid metabolism",
         "is_correct": false
       },
       {
         "id": "psych-sba-091-a",
-        "text": "APOE epsilon-4 (APOE-ε4)",
+        "text": "APOE epsilon-4",
         "is_correct": true
       },
       {
         "id": "psych-sba-091-c",
-        "text": "APOE epsilon-3 (APOE-ε3, neutral baseline allele)",
+        "text": "APOE epsilon-3 allele which represents the standard neutral baseline risk",
         "is_correct": false
       },
       {
         "id": "psych-sba-091-e",
-        "text": "APOE epsilon-5",
+        "text": "APOE epsilon-5 atypical variant associated with accelerated atherosclerosis",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-092",
-    "stem": "Early-Onset Familial Alzheimer's Disease (onset < 65 years) is inherited in an autosomal dominant fashion and caused by mutations in which three genes?",
+    "stem": "Mutations in which three genes cause Early-Onset Familial Alzheimer's Disease?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -3472,27 +3472,27 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-092-b",
-        "text": "Huntingtin (HTT), Ataxin-1, and Frataxin",
+        "text": "Huntingtin (HTT), Ataxin-1, and Frataxin genes across different chromosomes",
         "is_correct": false
       },
       {
         "id": "psych-sba-092-c",
-        "text": "Notch3, Presenilin 1, and Tau gene",
+        "text": "Notch3, Presenilin 1, and Microtubule-associated protein tau genes",
         "is_correct": false
       },
       {
         "id": "psych-sba-092-d",
-        "text": "Alpha-synuclein, Parkin, and PINK1",
+        "text": "Alpha-synuclein, Parkin, and PTEN-induced kinase 1 regulatory genes",
         "is_correct": false
       },
       {
         "id": "psych-sba-092-a",
-        "text": "Amyloid Precursor Protein (APP on chromosome 21), Presenilin 1 (PSEN1 on chromosome 14), and Presenilin 2 (PSEN2 on chromosome 1)",
+        "text": "APP, Presenilin 1, and Presenilin 2",
         "is_correct": true
       },
       {
         "id": "psych-sba-092-e",
-        "text": "SOD1, FUS, and C9orf72",
+        "text": "Superoxide dismutase 1, Fused in sarcoma, and Chromosome 9 open reading frame 72",
         "is_correct": false
       }
     ]
@@ -3510,34 +3510,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-093-d",
-        "text": "Benzodiazepines and tricyclic antidepressants",
+        "text": "High-potency benzodiazepines and tricyclic antidepressants combined",
         "is_correct": false
       },
       {
         "id": "psych-sba-093-e",
-        "text": "Selective serotonin reuptake inhibitors alone",
+        "text": "Selective serotonin reuptake inhibitors administered as monotherapy",
         "is_correct": false
       },
       {
         "id": "psych-sba-093-c",
-        "text": "High-dose atypical antipsychotics and lithium",
+        "text": "High-dose atypical antipsychotics combined with mood-stabilizing lithium",
         "is_correct": false
       },
       {
         "id": "psych-sba-093-b",
-        "text": "Dopamine agonists (Levodopa/Carbidopa) and COMT inhibitors",
+        "text": "Dopamine precursors combined with catechol-O-methyltransferase inhibitors",
         "is_correct": false
       },
       {
         "id": "psych-sba-093-a",
-        "text": "Cholinesterase Inhibitors (Donepezil, Rivastigmine, Galantamine) and NMDA Receptor Antagonist (Memantine)",
+        "text": "Cholinesterase inhibitors and NMDA receptor antagonists",
         "is_correct": true
       }
     ]
   },
   {
     "id": "psych-sba-094",
-    "stem": "Vascular Dementia (Major Neurocognitive Disorder due to Vascular Disease) is classically characterized clinically by:",
+    "stem": "What are the classic clinical characteristics of Vascular Dementia?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -3553,29 +3553,29 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "psych-sba-094-d",
-        "text": "Rapidly progressive fatal dementia with prominent startle myoclonus",
+        "text": "Rapidly progressive fatal dementia with prominent startle myoclonus and seizures",
         "is_correct": false
       },
       {
         "id": "psych-sba-094-a",
-        "text": "A 'Stepwise' deterioration in cognitive function corresponding to discrete cerebrovascular infarcts, with early executive dysfunction and focal neurological deficits",
+        "text": "Stepwise cognitive deterioration with early executive dysfunction and focal signs",
         "is_correct": true
       },
       {
         "id": "psych-sba-094-c",
-        "text": "Early prominent visual hallucinations and REM sleep behavior disorder",
+        "text": "Early prominent visual hallucinations and rapid eye movement sleep behavior disorder",
         "is_correct": false
       },
       {
         "id": "psych-sba-094-e",
-        "text": "Profound hyperorality and loss of empathy with preserved memory",
+        "text": "Profound hyperorality and loss of empathy with completely preserved memory",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-095",
-    "stem": "Dementia with Lewy Bodies (DLB) is clinically diagnosed by which triad of core diagnostic features?",
+    "stem": "Which triad of core diagnostic features clinically characterizes Dementia with Lewy Bodies?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -3586,7 +3586,7 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-095-d",
-        "text": "Rapid myoclonus, ataxia, and periodic sharp wave complexes on EEG",
+        "text": "Rapid myoclonus, cerebellar ataxia, and periodic sharp wave complexes on EEG",
         "is_correct": false
       },
       {
@@ -3596,24 +3596,24 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "psych-sba-095-b",
-        "text": "Stepwise cognitive loss, focal hemiparesis, and pseudobulbar affect",
+        "text": "Stepwise cognitive loss, focal hemiparesis, and pseudobulbar affect changes",
         "is_correct": false
       },
       {
         "id": "psych-sba-095-a",
-        "text": "Fluctuating cognition with pronounced variations in attention, Recurrent detailed Visual Hallucinations, and Spontaneous features of Parkinsonism",
+        "text": "Fluctuating cognition, visual hallucinations, and parkinsonism",
         "is_correct": true
       },
       {
         "id": "psych-sba-095-e",
-        "text": "Severe retrograde amnesia with confabulation and ophthalmoplegia",
+        "text": "Severe retrograde amnesia with pathological confabulation and ophthalmoplegia",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-096",
-    "stem": "Patients with Dementia with Lewy Bodies (DLB) exhibit a life-threatening, severe adverse reaction to which class of medications?",
+    "stem": "Patients with Dementia with Lewy Bodies exhibit a life-threatening adverse reaction to which class of medications?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -3624,34 +3624,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-096-a",
-        "text": "Typical and Atypical Antipsychotics (Neuroleptics), causing sudden severe rigidity, autonomic collapse, or fatal neuroleptic malignant syndrome",
+        "text": "Antipsychotics",
         "is_correct": true
       },
       {
         "id": "psych-sba-096-b",
-        "text": "Cholinesterase inhibitors",
+        "text": "Cholinesterase inhibitors used for cognitive enhancement",
         "is_correct": false
       },
       {
         "id": "psych-sba-096-e",
-        "text": "Antihistamines",
+        "text": "First-generation peripheral antihistamines for allergies",
         "is_correct": false
       },
       {
         "id": "psych-sba-096-c",
-        "text": "Levodopa at low doses",
+        "text": "Levodopa administered at low starting therapeutic doses",
         "is_correct": false
       },
       {
         "id": "psych-sba-096-d",
-        "text": "Selective serotonin reuptake inhibitors",
+        "text": "Selective serotonin reuptake inhibitors for depression",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-097",
-    "stem": "How is the 'One-Year Rule' applied to clinically distinguish Dementia with Lewy Bodies (DLB) from Parkinson's Disease Dementia (PDD)?",
+    "stem": "How is the 'One-Year Rule' applied to clinically distinguish Dementia with Lewy Bodies from Parkinson's Disease Dementia?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -3662,27 +3662,27 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-097-a",
-        "text": "In DLB, cognitive impairment and visual hallucinations develop BEFORE or WITHIN ONE YEAR of the onset of motor parkinsonian symptoms; in PDD, well-established motor Parkinson's disease exists for YEARS before dementia develops",
+        "text": "In DLB, cognitive decline precedes or coincides with parkinsonism within one year",
         "is_correct": true
       },
       {
         "id": "psych-sba-097-b",
-        "text": "DLB occurs only in children under 1 year of age",
+        "text": "DLB occurs exclusively in pediatric patients under one year of age globally",
         "is_correct": false
       },
       {
         "id": "psych-sba-097-e",
-        "text": "There is no temporal rule; they are pathologically identical diseases",
+        "text": "There is no temporal rule because they represent identical pathological entities",
         "is_correct": false
       },
       {
         "id": "psych-sba-097-c",
-        "text": "PDD responds completely to levodopa within one year while DLB does not",
+        "text": "PDD responds completely to levodopa within one year while DLB fails to respond",
         "is_correct": false
       },
       {
         "id": "psych-sba-097-d",
-        "text": "DLB patients survive exactly one year after diagnosis",
+        "text": "DLB patients survive for a mandatory duration of exactly one year after diagnosis",
         "is_correct": false
       }
     ]
@@ -3700,34 +3700,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-098-b",
-        "text": "Neurofibrillary tangles containing hyperphosphorylated tau protein",
+        "text": "Neurofibrillary tangles containing hyperphosphorylated tau protein filaments",
         "is_correct": false
       },
       {
         "id": "psych-sba-098-a",
-        "text": "Lewy Bodies (round, eosinophilic, concentric cytoplasmic inclusions composed of aggregated Alpha-Synuclein)",
+        "text": "Lewy bodies",
         "is_correct": true
       },
       {
         "id": "psych-sba-098-d",
-        "text": "Intranuclear polyglutamine inclusions",
+        "text": "Intranuclear polyglutamine inclusions within degenerating neurons",
         "is_correct": false
       },
       {
         "id": "psych-sba-098-e",
-        "text": "Extracellular amyloid-beta plaques exclusively",
+        "text": "Extracellular amyloid-beta plaques distributed across the neocortex",
         "is_correct": false
       },
       {
         "id": "psych-sba-098-c",
-        "text": "Pick bodies composed of 3-repeat tau protein",
+        "text": "Pick bodies composed of truncated 3-repeat tau protein aggregates",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-099",
-    "stem": "Behavioral-Variant Frontotemporal Dementia (bvFTD / Pick's Disease) is clinically characterized by which early presenting features?",
+    "stem": "What are the early presenting features of Behavioral-Variant Frontotemporal Dementia?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -3753,19 +3753,19 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "psych-sba-099-e",
-        "text": "Sudden choreoathetosis with rapid executive deterioration",
+        "text": "Sudden choreoathetosis with rapid executive deterioration and psychosis",
         "is_correct": false
       },
       {
         "id": "psych-sba-099-a",
-        "text": "Early and progressive changes in personality and social conduct: Disinhibition, Loss of empathy/sympathy, Apathy, Hyperorality (compulsive overeating/sweet cravings), and Stereotyped/perseverative behaviors, with initially PRESERVED memory and visuospatial function",
+        "text": "Early personality changes, disinhibition, and apathy with preserved memory",
         "is_correct": true
       }
     ]
   },
   {
     "id": "psych-sba-100",
-    "stem": "On neuroimaging (MRI or CT) of the brain, Frontotemporal Lobar Degeneration typically displays which distinct structural pattern?",
+    "stem": "Which distinct structural neuroimaging pattern is typically displayed in Frontotemporal Lobar Degeneration?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -3781,29 +3781,29 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "psych-sba-100-d",
-        "text": "Severe symmetric atrophy of the cerebellum and pons only",
+        "text": "Severe symmetric atrophy of the cerebellar hemispheres and brainstem pons only",
         "is_correct": false
       },
       {
         "id": "psych-sba-100-e",
-        "text": "Multiple lacunar infarcts concentrated in the internal capsule",
+        "text": "Multiple lacunar infarcts concentrated extensively within the internal capsule",
         "is_correct": false
       },
       {
         "id": "psych-sba-100-a",
-        "text": "Circumscribed, asymmetric 'Knife-edge' lobar atrophy of the Frontal and Temporal lobes, with sparing of parietal and occipital lobes",
+        "text": "Asymmetric frontotemporal atrophy",
         "is_correct": true
       },
       {
         "id": "psych-sba-100-b",
-        "text": "Diffuse, symmetrical cortical atrophy maximal in the medial temporal lobes and precuneus",
+        "text": "Diffuse, symmetrical cortical atrophy maximal in the medial temporal lobes",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-101",
-    "stem": "Normal Pressure Hydrocephalus (NPH) is classically characterized by which clinical Triad ('Wet, Wobbly, and Weird')?",
+    "stem": "Which clinical triad classically characterizes Normal Pressure Hydrocephalus?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -3814,34 +3814,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-101-d",
-        "text": "Aphasia, Apraxia, and Agnosia",
+        "text": "Sensory aphasia, ideomotor apraxia, and visual agnosia syndromes",
         "is_correct": false
       },
       {
         "id": "psych-sba-101-c",
-        "text": "Resting tremor, Cogwheel rigidity, and Postural instability",
+        "text": "Resting tremor, cogwheel rigidity, and progressive postural instability",
         "is_correct": false
       },
       {
         "id": "psych-sba-101-e",
-        "text": "Visual hallucinations, Paranoia, and Delusions",
+        "text": "Visual hallucinations, persecutory paranoia, and somatic delusions",
         "is_correct": false
       },
       {
         "id": "psych-sba-101-b",
-        "text": "Severe headache, Papilledema, and Projectile vomiting",
+        "text": "Severe headache, bilateral papilledema, and projectile morning vomiting",
         "is_correct": false
       },
       {
         "id": "psych-sba-101-a",
-        "text": "Gait Disturbance (magnetic/apraxic gait), Urinary Incontinence, and Cognitive Impairment (Dementia)",
+        "text": "Gait disturbance, urinary incontinence, and dementia",
         "is_correct": true
       }
     ]
   },
   {
     "id": "psych-sba-102",
-    "stem": "What diagnostic and therapeutic procedure confirms the diagnosis of Normal Pressure Hydrocephalus (NPH) and predicts response to ventriculoperitoneal (VP) shunting?",
+    "stem": "Which diagnostic and therapeutic procedure confirms Normal Pressure Hydrocephalus and predicts shunt response?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -3852,34 +3852,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-102-e",
-        "text": "Genetic testing for huntingtin trinucleotide repeats",
+        "text": "Genetic testing for pathological huntingtin trinucleotide repeat expansions",
         "is_correct": false
       },
       {
         "id": "psych-sba-102-c",
-        "text": "Serum measurement of opening pressure > 300 mm H2O",
+        "text": "Serum measurement demonstrating an opening pressure greater than 300 mm H2O",
         "is_correct": false
       },
       {
         "id": "psych-sba-102-b",
-        "text": "Transcranial Doppler ultrasound showing reversal of basilar flow",
+        "text": "Transcranial Doppler ultrasound showing complete reversal of basilar flow",
         "is_correct": false
       },
       {
         "id": "psych-sba-102-d",
-        "text": "Electroencephalogram showing periodic lateralized discharges",
+        "text": "Electroencephalogram showing periodic lateralized epileptiform discharges",
         "is_correct": false
       },
       {
         "id": "psych-sba-102-a",
-        "text": "High-Volume Lumbar Puncture (spinal tap removing 30-50 mL of CSF) demonstrating significant objective improvement in gait speed and stride length",
+        "text": "High-volume lumbar puncture",
         "is_correct": true
       }
     ]
   },
   {
     "id": "psych-sba-103",
-    "stem": "Creutzfeldt-Jakob Disease (CJD), the most common human Prion disease, is characterized clinically by:",
+    "stem": "What are the clinical characteristics of Creutzfeldt-Jakob Disease?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -3890,27 +3890,27 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-103-c",
-        "text": "Stepwise deterioration following multiple transient ischemic attacks",
+        "text": "Stepwise cognitive deterioration following multiple transient ischemic attacks",
         "is_correct": false
       },
       {
         "id": "psych-sba-103-a",
-        "text": "Rapidly Progressive Dementia (progressing to death within months), prominent Startle Myoclonus, Cerebellar ataxia, and Periodic Sharp Wave Complexes (PSWCs) on EEG",
+        "text": "Rapidly progressive dementia, startle myoclonus, and periodic discharges on EEG",
         "is_correct": true
       },
       {
         "id": "psych-sba-103-b",
-        "text": "Indolent memory loss developing over 15 years with normal EEG",
+        "text": "Indolent memory loss developing over 15 years with a completely normal EEG",
         "is_correct": false
       },
       {
         "id": "psych-sba-103-d",
-        "text": "Fluctuating attention with vivid animal hallucinations and parkinsonism",
+        "text": "Fluctuating attention with vivid animal hallucinations and parkinsonism signs",
         "is_correct": false
       },
       {
         "id": "psych-sba-103-e",
-        "text": "Childhood onset of chorea, emotional lability, and caudate atrophy",
+        "text": "Childhood onset of chorea, emotional lability, and marked caudate atrophy",
         "is_correct": false
       }
     ]
@@ -3928,7 +3928,7 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-104-c",
-        "text": "Round intracytoplasmic alpha-synuclein inclusions",
+        "text": "Round intracytoplasmic alpha-synuclein inclusions within brainstem nuclei",
         "is_correct": false
       },
       {
@@ -3938,24 +3938,24 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "psych-sba-104-d",
-        "text": "Perivascular cuffing of CD8+ T lymphocytes and demyelination",
+        "text": "Perivascular cuffing of CD8+ T lymphocytes and extensive central demyelination",
         "is_correct": false
       },
       {
         "id": "psych-sba-104-e",
-        "text": "Extensive caseous necrosis with multinucleated Langhans giant cells",
+        "text": "Extensive caseous necrosis surrounded by multinucleated Langhans giant cells",
         "is_correct": false
       },
       {
         "id": "psych-sba-104-a",
-        "text": "Spongiform encephalopathy: widespread microscopic, round, clear neuronal and neuropil vacuoles throughout the gray matter, accompanied by neuronal loss and astrocytosis (without inflammation)",
+        "text": "Spongiform encephalopathy",
         "is_correct": true
       }
     ]
   },
   {
     "id": "psych-sba-105",
-    "stem": "What laboratory finding in Cerebrospinal Fluid (CSF) is highly sensitive and specific for the diagnosis of sporadic Creutzfeldt-Jakob Disease?",
+    "stem": "Which cerebrospinal fluid laboratory finding is highly sensitive and specific for sporadic Creutzfeldt-Jakob Disease?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -3966,27 +3966,27 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-105-d",
-        "text": "High levels of Tau protein with low levels of amyloid-beta",
+        "text": "Significantly high levels of total tau protein combined with low amyloid-beta",
         "is_correct": false
       },
       {
         "id": "psych-sba-105-b",
-        "text": "Elevated oligoclonal IgG bands and elevated IgG index",
+        "text": "Elevated oligoclonal IgG bands and a persistently elevated calculated IgG index",
         "is_correct": false
       },
       {
         "id": "psych-sba-105-a",
-        "text": "Positive Real-Time Quaking-Induced Conversion (RT-QuIC) assay and elevated 14-3-3 protein",
+        "text": "RT-QuIC assay and 14-3-3 protein",
         "is_correct": true
       },
       {
         "id": "psych-sba-105-c",
-        "text": "Marked reduction in CSF glucose with polymorphonuclear pleocytosis",
+        "text": "Marked reduction in fluid glucose accompanied by polymorphonuclear pleocytosis",
         "is_correct": false
       },
       {
         "id": "psych-sba-105-e",
-        "text": "Presence of acid-fast bacilli on Ziehl-Neelsen stain",
+        "text": "Presence of multiple acid-fast bacilli identified on Ziehl-Neelsen staining",
         "is_correct": false
       }
     ]
@@ -4004,34 +4004,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-106-e",
-        "text": "A point mutation in the superoxide dismutase (SOD1) gene",
+        "text": "A missense point mutation located in the superoxide dismutase gene",
         "is_correct": false
       },
       {
         "id": "psych-sba-106-c",
-        "text": "A CTG repeat expansion in the DMPK gene on chromosome 19",
+        "text": "A CTG trinucleotide repeat expansion in the DMPK gene on chromosome 19",
         "is_correct": false
       },
       {
         "id": "psych-sba-106-b",
-        "text": "A CGG repeat expansion in the FMR1 gene on the X chromosome",
+        "text": "A CGG trinucleotide repeat expansion in the FMR1 gene on the X chromosome",
         "is_correct": false
       },
       {
         "id": "psych-sba-106-a",
-        "text": "A CAG Trinucleotide Repeat Expansion in the HTT gene on chromosome 4p16, encoding a polyglutamine tract that exhibits Genetic Anticipation",
+        "text": "A CAG repeat expansion in the HTT gene",
         "is_correct": true
       },
       {
         "id": "psych-sba-106-d",
-        "text": "A GAA repeat expansion in the FXN gene on chromosome 9",
+        "text": "A GAA trinucleotide repeat expansion in the FXN gene on chromosome 9",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-107",
-    "stem": "Neuropathologically, Huntington's Disease causes selective, profound atrophy of which brain structures?",
+    "stem": "Which brain structures undergo selective, profound atrophy in Huntington's Disease?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -4042,34 +4042,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-107-a",
-        "text": "Caudate Nucleus and Putamen (the Striatum), leading to ex-vacuo dilation of the frontal horns of the lateral ventricles ('box-car' ventricles)",
+        "text": "Caudate nucleus and putamen",
         "is_correct": true
       },
       {
         "id": "psych-sba-107-e",
-        "text": "Mammillary bodies and anterior thalamus",
+        "text": "Mammillary bodies and anterior thalamic nuclei within the limbic system",
         "is_correct": false
       },
       {
         "id": "psych-sba-107-b",
-        "text": "Substantia nigra pars compacta exclusively",
+        "text": "Substantia nigra pars compacta dopaminergic neurons exclusively",
         "is_correct": false
       },
       {
         "id": "psych-sba-107-d",
-        "text": "Anterior horns of the spinal cord",
+        "text": "Anterior horn motor neurons located throughout the spinal cord gray matter",
         "is_correct": false
       },
       {
         "id": "psych-sba-107-c",
-        "text": "Hippocampus and entorhinal cortex only",
+        "text": "Hippocampus and adjacent entorhinal cortex structures only",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-108",
-    "stem": "Which medication is FDA-approved for the treatment of Chorea in Huntington's Disease by inhibiting Vesicular Monoamine Transporter 2 (VMAT2)?",
+    "stem": "Which medication is FDA-approved for the treatment of chorea in Huntington's disease by inhibiting vesicular monoamine transporter 2?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Psychiatry",
@@ -4080,34 +4080,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-108-d",
-        "text": "Memantine",
-        "is_correct": false
+        "text": "Tetrabenazine",
+        "is_correct": true
       },
       {
         "id": "psych-sba-108-c",
-        "text": "Donepezil",
+        "text": "Levodopa and carbidopa combination therapy",
         "is_correct": false
       },
       {
         "id": "psych-sba-108-b",
-        "text": "Levodopa-Carbidopa",
+        "text": "Donepezil hydrochloride",
         "is_correct": false
       },
       {
         "id": "psych-sba-108-a",
-        "text": "Tetrabenazine (or Deutetrabenazine)",
-        "is_correct": true
+        "text": "Memantine hydrochloride",
+        "is_correct": false
       },
       {
         "id": "psych-sba-108-e",
-        "text": "Riluzole",
+        "text": "Riluzole suspension",
         "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-109",
-    "stem": "What is the primary neurochemical deficit in Alzheimer's Disease that is targeted by first-line pharmacotherapies?",
+    "stem": "What is the primary neurochemical deficit in Alzheimer's disease that is targeted by first-line pharmacotherapies?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Psychiatry",
@@ -4118,34 +4118,34 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-109-d",
-        "text": "Deficiency of GABA in the substantia nigra pars reticulata",
-        "is_correct": false
+        "text": "Acetylcholine deficiency",
+        "is_correct": true
       },
       {
         "id": "psych-sba-109-c",
-        "text": "Complete loss of serotonin receptors in the dorsal raphe nucleus",
-        "is_correct": false
-      },
-      {
-        "id": "psych-sba-109-e",
-        "text": "Hyperactivation of glycine receptors in the spinal cord",
-        "is_correct": false
-      },
-      {
-        "id": "psych-sba-109-b",
         "text": "Excessive dopamine synthesis in the ventral tegmental area",
         "is_correct": false
       },
       {
+        "id": "psych-sba-109-e",
+        "text": "Complete loss of serotonin receptors in the dorsal raphe nucleus",
+        "is_correct": false
+      },
+      {
+        "id": "psych-sba-109-b",
+        "text": "Deficiency of GABA in the substantia nigra pars reticulata",
+        "is_correct": false
+      },
+      {
         "id": "psych-sba-109-a",
-        "text": "Deficiency of Acetylcholine due to profound degeneration of cholinergic neurons in the Nucleus Basalis of Meynert",
-        "is_correct": true
+        "text": "Hyperactivation of glycine receptors in the spinal cord",
+        "is_correct": false
       }
     ]
   },
   {
     "id": "psych-sba-110",
-    "stem": "In an elderly patient admitted to the hospital with acute Delirium, what is the FIRST and most essential clinical step in management?",
+    "stem": "In an elderly patient admitted to the hospital with acute delirium, what is the first and most essential clinical step in management?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Psychiatry",
@@ -4156,27 +4156,27 @@ export const PSYCHIATRY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "psych-sba-110-e",
-        "text": "Administer high-dose intravenous lorazepam as first-line monotherapy",
-        "is_correct": false
-      },
-      {
-        "id": "psych-sba-110-a",
-        "text": "Identify and aggressively treat the underlying medical etiology (e.g. UTI, pneumonia, electrolyte disturbance, medication toxicity, hypoxia, stroke)",
+        "text": "Identify and treat the underlying medical etiology",
         "is_correct": true
       },
       {
-        "id": "psych-sba-110-b",
+        "id": "psych-sba-110-a",
         "text": "Immediately administer high-dose physical and chemical restraints",
         "is_correct": false
       },
       {
+        "id": "psych-sba-110-b",
+        "text": "Prescribe oral donepezil hydrochloride for cognitive enhancement",
+        "is_correct": false
+      },
+      {
         "id": "psych-sba-110-c",
-        "text": "Prescribe oral donepezil 10 mg daily",
+        "text": "Order immediate long-term nursing home placement",
         "is_correct": false
       },
       {
         "id": "psych-sba-110-d",
-        "text": "Order long-term nursing home placement",
+        "text": "Administer high-dose intravenous lorazepam as first-line monotherapy",
         "is_correct": false
       }
     ]

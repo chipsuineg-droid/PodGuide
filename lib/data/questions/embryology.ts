@@ -14,27 +14,27 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-001-a",
-        "text": "Prophase of Meiosis I (specifically the diplotene stage, dictyotene)",
+        "text": "Prophase of Meiosis I",
         "is_correct": true
       },
       {
         "id": "embr-sba-001-d",
-        "text": "Telophase of Meiosis II",
+        "text": "Telophase of Meiosis II following secondary oocyte division",
         "is_correct": false
       },
       {
         "id": "embr-sba-001-b",
-        "text": "Metaphase of Meiosis II",
+        "text": "Metaphase of Meiosis II immediately prior to fertilization",
         "is_correct": false
       },
       {
         "id": "embr-sba-001-c",
-        "text": "Anaphase of Meiosis I",
+        "text": "Anaphase of Meiosis I during the periovulatory hormone surge",
         "is_correct": false
       },
       {
         "id": "embr-sba-001-e",
-        "text": "Zygotene of Meiosis I",
+        "text": "Zygotene stage of Meiosis I within primordial follicles",
         "is_correct": false
       }
     ]
@@ -62,7 +62,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-002-e",
-        "text": "Interkinesis",
+        "text": "Interkinesis between the first and second meiotic divisions",
         "is_correct": false
       },
       {
@@ -72,14 +72,14 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-002-c",
-        "text": "Anaphase of Meiosis II",
+        "text": "Anaphase of Meiosis II during sperm penetration",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-003",
-    "stem": "Where do Primordial Germ Cells (PGCs) originate during human embryogenesis before migrating to the indifferent gonadal ridges?",
+    "stem": "Where do Primordial Germ Cells originate during human embryogenesis before migrating to the indifferent gonadal ridges?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Embryology",
@@ -90,27 +90,27 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-003-a",
-        "text": "Epiblast during the second week, migrating to the wall of the yolk sac near the allantois by week 4",
+        "text": "Epiblast",
         "is_correct": true
       },
       {
         "id": "embr-sba-003-e",
-        "text": "Endodermal lining of the primitive hindgut exclusively",
+        "text": "Endodermal lining of the primitive hindgut wall and surrounding splanchnic mesoderm",
         "is_correct": false
       },
       {
         "id": "embr-sba-003-b",
-        "text": "Intermediate mesoderm adjacent to the pronephros",
+        "text": "Intermediate mesoderm adjacent to the developing pronephric duct system",
         "is_correct": false
       },
       {
         "id": "embr-sba-003-d",
-        "text": "Paraxial mesodermal somites",
+        "text": "Paraxial mesodermal somites undergoing epithelial-mesenchymal transition",
         "is_correct": false
       },
       {
         "id": "embr-sba-003-c",
-        "text": "Neural crest cells migrating from the cranial neural folds",
+        "text": "Neural crest cells migrating ventrolaterally from the cranial neural folds",
         "is_correct": false
       }
     ]
@@ -155,7 +155,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "embr-sba-005",
-    "stem": "What morphological event occurs during Spermiogenesis (the transformation of spermatids into spermatozoa)?",
+    "stem": "What morphological event occurs during Spermiogenesis?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -166,7 +166,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-005-c",
-        "text": "Duplication of chromosomal DNA without cytoplasmic division",
+        "text": "Duplication of chromosomal DNA without subsequent cytoplasmic division",
         "is_correct": false
       },
       {
@@ -176,24 +176,24 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-005-e",
-        "text": "Fusion of two diploid spermatogonia to form a syncytium",
+        "text": "Fusion of two diploid spermatogonia to form a multinucleated syncytium",
         "is_correct": false
       },
       {
         "id": "embr-sba-005-a",
-        "text": "Formation of the acrosome from the Golgi apparatus, condensation of nuclear chromatin, development of the flagellum, and shedding of excess cytoplasm as residual bodies",
+        "text": "Transformation of spermatids into spermatozoa",
         "is_correct": true
       },
       {
         "id": "embr-sba-005-d",
-        "text": "Inactivation of the Y chromosome by XIST RNA",
+        "text": "Inactivation of the Y chromosome by long non-coding RNA transcripts",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-006",
-    "stem": "Which cells in the seminiferous epithelium form the Blood-Testis Barrier via tight junctions (zonula occludens)?",
+    "stem": "Which cells in the seminiferous epithelium form the Blood-Testis Barrier via tight junctions?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Embryology",
@@ -204,27 +204,27 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-006-d",
-        "text": "Primary spermatocytes",
+        "text": "Primary spermatocytes undergoing early meiotic prophase stages",
         "is_correct": false
       },
       {
         "id": "embr-sba-006-e",
-        "text": "Epididymal principal cells",
+        "text": "Epididymal principal cells lining the efferent ductule network",
         "is_correct": false
       },
       {
         "id": "embr-sba-006-c",
-        "text": "Peritubular myoid cells",
+        "text": "Peritubular myoid cells surrounding the basal lamina of tubules",
         "is_correct": false
       },
       {
         "id": "embr-sba-006-b",
-        "text": "Leydig (interstitial) cells",
+        "text": "Leydig interstitial cells producing testosterone within the stroma",
         "is_correct": false
       },
       {
         "id": "embr-sba-006-a",
-        "text": "Sertoli (sustentacular) cells",
+        "text": "Sertoli cells",
         "is_correct": true
       }
     ]
@@ -242,34 +242,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-007-a",
-        "text": "23 double-chromatid chromosomes (haploid chromosome number, 2N DNA content: 23,X or 23,Y)",
+        "text": "Haploid chromosome number with double-chromatid chromosomes",
         "is_correct": true
       },
       {
         "id": "embr-sba-007-b",
-        "text": "46 single-chromatid chromosomes (diploid, 2N)",
+        "text": "Diploid chromosome complement with single-chromatid structures",
         "is_correct": false
       },
       {
         "id": "embr-sba-007-e",
-        "text": "92 chromatids",
+        "text": "Tetraploid complement comprising ninety-two distinct chromatids",
         "is_correct": false
       },
       {
         "id": "embr-sba-007-d",
-        "text": "23 single-chromatid chromosomes (haploid, 1N)",
+        "text": "Haploid chromosome complement containing single-chromatid structures",
         "is_correct": false
       },
       {
         "id": "embr-sba-007-c",
-        "text": "46 double-chromatid chromosomes (diploid, 4N)",
+        "text": "Diploid complement consisting of double-chromatid chromosomes",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-008",
-    "stem": "Failure of homologous chromosomes or sister chromatids to separate properly during meiosis is known as:",
+    "stem": "What term describes the failure of homologous chromosomes or sister chromatids to separate properly during meiosis?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -280,34 +280,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-008-b",
-        "text": "Balanced reciprocal translocation",
+        "text": "Balanced reciprocal chromosomal translocation involving homologous arms",
         "is_correct": false
       },
       {
         "id": "embr-sba-008-a",
-        "text": "Non-disjunction (the leading cause of aneuploidies such as Trisomy 21 and Turner syndrome)",
+        "text": "Non-disjunction",
         "is_correct": true
       },
       {
         "id": "embr-sba-008-c",
-        "text": "Pericentric chromosomal inversion",
+        "text": "Pericentric chromosomal inversion spanning the centromeric region",
         "is_correct": false
       },
       {
         "id": "embr-sba-008-e",
-        "text": "Genomic imprinting error",
+        "text": "Genomic imprinting error affecting DNA methylation patterns",
         "is_correct": false
       },
       {
         "id": "embr-sba-008-d",
-        "text": "Robertsonian translocation",
+        "text": "Robertsonian translocation involving acrocentric chromosomal pairs",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-009",
-    "stem": "In Turner Syndrome (45,X), what is the most common cytogenetic cause?",
+    "stem": "What is the most common cytogenetic cause of Turner Syndrome?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Embryology",
@@ -318,17 +318,17 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-009-a",
-        "text": "Paternal meiotic non-disjunction leading to the loss of a sex chromosome (~70-80% of cases)",
+        "text": "Paternal meiotic non-disjunction",
         "is_correct": true
       },
       {
         "id": "embr-sba-009-d",
-        "text": "Trisomy of chromosome 18",
+        "text": "Trisomy of chromosome 18 secondary to maternal aging factors",
         "is_correct": false
       },
       {
         "id": "embr-sba-009-e",
-        "text": "Complete androgen insensitivity mutation",
+        "text": "Complete androgen insensitivity mutation on the X chromosome",
         "is_correct": false
       },
       {
@@ -338,7 +338,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-009-c",
-        "text": "Maternal microdeletion of chromosome 22q11",
+        "text": "Maternal microdeletion syndrome affecting chromosome 22q11 region",
         "is_correct": false
       }
     ]
@@ -356,34 +356,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-010-e",
-        "text": "47,XXX",
+        "text": "Trisomy X chromosome constitution found in phenotypic females",
         "is_correct": false
       },
       {
         "id": "embr-sba-010-a",
-        "text": "47,XXY (caused by meiotic non-disjunction in either parent)",
+        "text": "47,XXY",
         "is_correct": true
       },
       {
         "id": "embr-sba-010-b",
-        "text": "47,XYY",
+        "text": "Double Y male chromosome constitution with tall statural growth",
         "is_correct": false
       },
       {
         "id": "embr-sba-010-c",
-        "text": "45,X",
+        "text": "Monosomy X chromosome constitution resulting in female phenotype",
         "is_correct": false
       },
       {
         "id": "embr-sba-010-d",
-        "text": "46,XX/46,XY chimaerism",
+        "text": "Mosaic chimaerism involving distinct 46,XX and 46,XY cell lines",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-011",
-    "stem": "At birth, approximately how many primary oocytes are present in the ovaries of a healthy female newborn?",
+    "stem": "Approximately how many primary oocytes are present in the ovaries of a healthy female newborn?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -394,27 +394,27 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-011-d",
-        "text": "Zero (oocytes only appear at puberty)",
+        "text": "Zero, as oocytes only differentiate after the onset of puberty",
         "is_correct": false
       },
       {
         "id": "embr-sba-011-c",
-        "text": "About 400 to 500",
+        "text": "About four hundred to five hundred functional gametes total",
         "is_correct": false
       },
       {
         "id": "embr-sba-011-e",
-        "text": "50,000",
+        "text": "Exactly fifty thousand resting primordial follicles in cortex",
         "is_correct": false
       },
       {
         "id": "embr-sba-011-b",
-        "text": "Over 20,000,000",
+        "text": "Over twenty million immature germ cells within both organs",
         "is_correct": false
       },
       {
         "id": "embr-sba-011-a",
-        "text": "Approximately 700,000 to 2,000,000 (which atretically declines to ~400,000 by puberty)",
+        "text": "Roughly one to two million",
         "is_correct": true
       }
     ]
@@ -508,27 +508,27 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-014-e",
-        "text": "Direct cleavage of the female zona pellucida",
+        "text": "Direct enzymatic cleavage of the extracellular female zona pellucida",
         "is_correct": false
       },
       {
         "id": "embr-sba-014-c",
-        "text": "Duplication of the paternal centriole",
+        "text": "Duplication of the paternal centriole structure prior to syngamy",
         "is_correct": false
       },
       {
         "id": "embr-sba-014-d",
-        "text": "Shedding of the sperm tail flagellum",
+        "text": "Shedding of the sperm tail flagellum to halt forward motility",
         "is_correct": false
       },
       {
         "id": "embr-sba-014-b",
-        "text": "Completion of the second meiotic division",
+        "text": "Completion of the second meiotic division within the oviduct",
         "is_correct": false
       },
       {
         "id": "embr-sba-014-a",
-        "text": "Removal of glycoprotein coat and seminal plasma proteins from the acrosome, altering membrane fluidity and calcium permeability to enable the acrosome reaction",
+        "text": "Preparation for the acrosome reaction",
         "is_correct": true
       }
     ]
@@ -573,7 +573,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "embr-sba-016",
-    "stem": "In contrast to spermatogenesis, human oogenesis results in what cellular yield from one primary oocyte?",
+    "stem": "In contrast to spermatogenesis, what is the cellular yield from one primary oocyte during human oogenesis?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -584,34 +584,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-016-a",
-        "text": "One mature haploid ovum and two or three non-functional Polar Bodies",
+        "text": "One mature ovum and polar bodies",
         "is_correct": true
       },
       {
         "id": "embr-sba-016-d",
-        "text": "Eight haploid micro-gametes",
+        "text": "Eight haploid micro-gametes with equivalent cytoplasmic volumes",
         "is_correct": false
       },
       {
         "id": "embr-sba-016-b",
-        "text": "Four equal, fertilizable mature ova",
+        "text": "Four equal and fully fertilizable mature ova ready for ovulation",
         "is_correct": false
       },
       {
         "id": "embr-sba-016-c",
-        "text": "Two mature diploid ova",
+        "text": "Two mature diploid ova derived from failed meiotic reduction",
         "is_correct": false
       },
       {
         "id": "embr-sba-016-e",
-        "text": "One primary blastocyst",
+        "text": "One primary blastocyst containing maternal genetic material only",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-017",
-    "stem": "Which gene located on the short arm of the Y chromosome (Yp11) is the master genetic switch for testicular differentiation?",
+    "stem": "Which gene located on the short arm of the Y chromosome is the master genetic switch for testicular differentiation?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -622,34 +622,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-017-b",
-        "text": "SOX9 on chromosome 17",
+        "text": "SOX9 gene located on the long arm of human chromosome 17",
         "is_correct": false
       },
       {
         "id": "embr-sba-017-d",
-        "text": "WNT4 on chromosome 1",
+        "text": "WNT4 gene located on the short arm of human chromosome 1",
         "is_correct": false
       },
       {
         "id": "embr-sba-017-e",
-        "text": "WT1 on chromosome 11",
+        "text": "WT1 gene located on the short arm of human chromosome 11",
         "is_correct": false
       },
       {
         "id": "embr-sba-017-c",
-        "text": "DAX1 on the X chromosome",
+        "text": "DAX1 gene located on the X chromosome near the centromere",
         "is_correct": false
       },
       {
         "id": "embr-sba-017-a",
-        "text": "SRY (Sex-determining Region Y gene, encoding Testis-Determining Factor)",
+        "text": "SRY",
         "is_correct": true
       }
     ]
   },
   {
     "id": "embr-sba-018",
-    "stem": "What cellular process leads to Hydatidiform Mole with complete paternal uniparental diploidy (46,XX complete mole)?",
+    "stem": "What cellular process leads to a complete Hydatidiform Mole with paternal uniparental diploidy?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Embryology",
@@ -660,34 +660,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-018-d",
-        "text": "Spontaneous parthenogenetic activation of an unfertilized ovum",
+        "text": "Spontaneous parthenogenetic activation of an unfertilized oocyte",
         "is_correct": false
       },
       {
         "id": "embr-sba-018-a",
-        "text": "Fertilization of an 'empty' enucleated oocyte by a single haploid sperm that duplicates its genome (or two sperms)",
+        "text": "Fertilization of an enucleated oocyte",
         "is_correct": true
       },
       {
         "id": "embr-sba-018-e",
-        "text": "Fusion of two polar bodies with the female pronucleus",
+        "text": "Fusion of two polar bodies with the surviving female pronucleus",
         "is_correct": false
       },
       {
         "id": "embr-sba-018-b",
-        "text": "Fertilization of a normal haploid oocyte by two sperms (triploid partial mole)",
+        "text": "Fertilization of a normal haploid oocyte by two separate spermatozoa",
         "is_correct": false
       },
       {
         "id": "embr-sba-018-c",
-        "text": "Failure of the first meiotic division in the primary oocyte",
+        "text": "Failure of the first meiotic division in the developing primary oocyte",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-019",
-    "stem": "Where does Fertilization normally take place in the human female genital tract?",
+    "stem": "Where does fertilization normally take place in the human female genital tract?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -698,27 +698,27 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-019-c",
-        "text": "Infundibulum near the fimbriae",
+        "text": "Infundibulum region of the uterine tube near fimbriae",
         "is_correct": false
       },
       {
         "id": "embr-sba-019-b",
-        "text": "Isthmus of the uterine tube",
+        "text": "Isthmus segment of the uterine tube close to the myometrium",
         "is_correct": false
       },
       {
         "id": "embr-sba-019-e",
-        "text": "Endocervical canal",
+        "text": "Endocervical canal surrounded by columnar glandular epithelium",
         "is_correct": false
       },
       {
         "id": "embr-sba-019-a",
-        "text": "Ampulla of the Uterine (Fallopian) Tube",
+        "text": "Ampulla of the uterine tube",
         "is_correct": true
       },
       {
         "id": "embr-sba-019-d",
-        "text": "Endometrial cavity of the uterine fundus",
+        "text": "Endometrial cavity of the uterine fundus during the luteal phase",
         "is_correct": false
       }
     ]
@@ -736,34 +736,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-020-e",
-        "text": "An unsegmented zygote entering on day 1",
+        "text": "An unsegmented zygote entering the uterine cavity on day 1",
         "is_correct": false
       },
       {
         "id": "embr-sba-020-d",
-        "text": "A trilaminar germ disc entering at day 14",
+        "text": "A trilaminar germ disc entering the uterine cavity at day 14",
         "is_correct": false
       },
       {
         "id": "embr-sba-020-b",
-        "text": "A hollow fluid-filled ball of 128 cells entering at day 7",
+        "text": "A hollow fluid-filled ball of cells entering at day 7",
         "is_correct": false
       },
       {
         "id": "embr-sba-020-a",
-        "text": "A solid ball of 16 to 32 blastomeres formed by compaction, entering the uterus around day 3 to 4 post-fertilization",
+        "text": "A solid ball of blastomeres",
         "is_correct": true
       },
       {
         "id": "embr-sba-020-c",
-        "text": "The two-cell stage entering immediately at 12 hours",
+        "text": "The early two-cell stage entering immediately at 12 hours",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-021",
-    "stem": "The human Blastocyst, which forms by day 4-5 post-fertilization, consists of which two distinct cell populations?",
+    "stem": "The human blastocyst, which forms by day 4-5 post-fertilization, consists of which two distinct cell populations?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Embryology",
@@ -774,34 +774,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-021-d",
-        "text": "Syncytiotrophoblast and Cytotrophoblast",
+        "text": "Syncytiotrophoblast and cytotrophoblast layers of the placenta",
         "is_correct": false
       },
       {
         "id": "embr-sba-021-b",
-        "text": "Epiblast and Hypoblast",
+        "text": "Epiblast and hypoblast layers forming the bilaminar embryonic disc",
         "is_correct": false
       },
       {
         "id": "embr-sba-021-c",
-        "text": "Ectoderm and Endoderm",
+        "text": "Ectoderm and endoderm germ layers of the early embryonic shield",
         "is_correct": false
       },
       {
         "id": "embr-sba-021-e",
-        "text": "Primitive streak and Notochord",
+        "text": "Primitive streak and developing notochordal process structures",
         "is_correct": false
       },
       {
         "id": "embr-sba-021-a",
-        "text": "Inner Cell Mass (Embryoblast) and Outer Cell Mass (Trophoblast)",
+        "text": "Inner cell mass and trophoblast",
         "is_correct": true
       }
     ]
   },
   {
     "id": "embr-sba-022",
-    "stem": "On which post-fertilization day does the blastocyst normally begin Implantation into the receptive endometrium?",
+    "stem": "On which post-fertilization day does the blastocyst normally begin implantation into the receptive endometrium?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -812,34 +812,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-022-d",
-        "text": "Day 21 during the late luteal phase",
+        "text": "Day twenty-one during the late secretory luteal phase of the cycle",
         "is_correct": false
       },
       {
         "id": "embr-sba-022-c",
-        "text": "Day 14 corresponding to the next menstrual period",
+        "text": "Day fourteen corresponding to the onset of the next menstrual period",
         "is_correct": false
       },
       {
         "id": "embr-sba-022-b",
-        "text": "Day 1 immediately after fertilization",
+        "text": "Day one immediately following successful fertilization in the ampulla",
         "is_correct": false
       },
       {
         "id": "embr-sba-022-a",
-        "text": "Day 6 post-fertilization (completed by day 10-12)",
+        "text": "Day six post-fertilization",
         "is_correct": true
       },
       {
         "id": "embr-sba-022-e",
-        "text": "Day 28",
+        "text": "Day twenty-eight coinciding with missed menses and elevated hCG",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-023",
-    "stem": "What event MUST occur before the blastocyst can attach to and invade the uterine endometrium?",
+    "stem": "What event must occur before the blastocyst can attach to and invade the uterine endometrium?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -850,34 +850,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-023-e",
-        "text": "Development of the umbilical cord vessels",
+        "text": "Development of the umbilical cord vessels and vitelline circulation",
         "is_correct": false
       },
       {
         "id": "embr-sba-023-d",
-        "text": "Complete gastrulation to trilaminar disc",
+        "text": "Complete gastrulation resulting in a fully formed trilaminar disc",
         "is_correct": false
       },
       {
         "id": "embr-sba-023-c",
-        "text": "Closure of the anterior neuropore",
+        "text": "Closure of the anterior neuropore during early neurulation stages",
         "is_correct": false
       },
       {
         "id": "embr-sba-023-b",
-        "text": "Formation of the primitive streak",
+        "text": "Formation of the primitive streak within the embryonic epiblast",
         "is_correct": false
       },
       {
         "id": "embr-sba-023-a",
-        "text": "Hatching from the Zona Pellucida (proteolytic degradation of the glycoprotein coat)",
+        "text": "Hatching from the zona pellucida",
         "is_correct": true
       }
     ]
   },
   {
     "id": "embr-sba-024",
-    "stem": "During implantation (around day 8), the trophoblast differentiates into which two distinct layers?",
+    "stem": "During implantation around day 8, the trophoblast differentiates into which two distinct layers?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Embryology",
@@ -888,34 +888,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-024-e",
-        "text": "Parietal endoderm and Visceral endoderm",
+        "text": "Parietal endoderm and visceral endoderm surrounding the yolk sac",
         "is_correct": false
       },
       {
         "id": "embr-sba-024-b",
-        "text": "Epiblast and Hypoblast",
+        "text": "Epiblast and hypoblast forming the early bilaminar embryonic disc",
         "is_correct": false
       },
       {
         "id": "embr-sba-024-d",
-        "text": "Amnion and Chorion",
+        "text": "Amnion and chorion membranes enclosing the extraembryonic coelom",
         "is_correct": false
       },
       {
         "id": "embr-sba-024-a",
-        "text": "Inner cellular Cytotrophoblast and outer multinucleated invasive Syncytiotrophoblast",
+        "text": "Cytotrophoblast and syncytiotrophoblast",
         "is_correct": true
       },
       {
         "id": "embr-sba-024-c",
-        "text": "Somatic mesoderm and Splanchnic mesoderm",
+        "text": "Somatic mesoderm and splanchnic mesoderm lining the body cavity",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-025",
-    "stem": "The Bilaminar Germ Disc, which forms during the second week of development ('rule of twos'), consists of:",
+    "stem": "What are the two primary cell layers that constitute the bilaminar germ disc?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -926,34 +926,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-025-c",
-        "text": "Syncytiotrophoblast and Cytotrophoblast",
+        "text": "Syncytiotrophoblast and cytotrophoblast layers",
         "is_correct": false
       },
       {
         "id": "embr-sba-025-b",
-        "text": "Ectoderm and Mesoderm",
+        "text": "Ectoderm and mesoderm germ layers",
         "is_correct": false
       },
       {
         "id": "embr-sba-025-d",
-        "text": "Amnion and Chorion",
+        "text": "Amnion and chorion fetal membranes",
         "is_correct": false
       },
       {
         "id": "embr-sba-025-a",
-        "text": "Epiblast (columnar cells adjacent to amniotic cavity) and Hypoblast (cuboidal cells adjacent to blastocyst cavity/yolk sac)",
+        "text": "Epiblast and hypoblast",
         "is_correct": true
       },
       {
         "id": "embr-sba-025-e",
-        "text": "Paraxial and Lateral plate mesoderm",
+        "text": "Paraxial and lateral plate mesoderm",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-026",
-    "stem": "Gastrulation is the defining embryonic event of Week 3 that converts the bilaminar disc into:",
+    "stem": "What is the resulting structure produced by gastrulation during the third week of embryonic development?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -964,34 +964,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-026-a",
-        "text": "A Trilaminar Embryonic Disc consisting of Ectoderm, Mesoderm, and Endoderm",
+        "text": "A trilaminar embryonic disc",
         "is_correct": true
       },
       {
         "id": "embr-sba-026-e",
-        "text": "A vascularized placenta with chorionic villi",
+        "text": "A fully vascularized placenta with chorionic villi",
         "is_correct": false
       },
       {
         "id": "embr-sba-026-d",
-        "text": "A segmented fetus with distinct limb buds",
+        "text": "A segmented fetus containing distinct external limb buds",
         "is_correct": false
       },
       {
         "id": "embr-sba-026-c",
-        "text": "A closed neural tube with brain vesicles",
+        "text": "A closed neural tube containing primary brain vesicles",
         "is_correct": false
       },
       {
         "id": "embr-sba-026-b",
-        "text": "A four-chambered embryonic heart",
+        "text": "A partitioned four-chambered embryonic heart",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-027",
-    "stem": "The Primitive Streak first appears at the beginning of Week 3 on the dorsal surface of the epiblast along which axis?",
+    "stem": "Where does the primitive streak first appear on the dorsal surface of the epiblast at the beginning of the third week?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Embryology",
@@ -1012,24 +1012,24 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-027-e",
-        "text": "Inside the allantois stalk",
+        "text": "Inside the core of the allantois stalk",
         "is_correct": false
       },
       {
         "id": "embr-sba-027-a",
-        "text": "Caudal (posterior) midline, establishing bilateral symmetry and the cranio-caudal embryonic axis",
+        "text": "Caudal midline",
         "is_correct": true
       },
       {
         "id": "embr-sba-027-b",
-        "text": "Cranial (anterior) margin near the buccopharyngeal membrane",
+        "text": "Cranial margin near the buccopharyngeal membrane",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-028",
-    "stem": "Cells migrating through the Primitive Streak during gastrulation displace the hypoblast to form the definitive embryonic:",
+    "stem": "What do the cells migrating through the primitive streak become during gastrulation?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -1040,34 +1040,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-028-d",
-        "text": "Intermediate mesoderm only",
+        "text": "Intermediate mesoderm populations only",
         "is_correct": false
       },
       {
         "id": "embr-sba-028-e",
-        "text": "Primary yolk sac membrane",
+        "text": "Primary yolk sac membrane cells",
         "is_correct": false
       },
       {
         "id": "embr-sba-028-c",
-        "text": "Syncytiotrophoblast",
+        "text": "Syncytiotrophoblast elements exclusively",
         "is_correct": false
       },
       {
         "id": "embr-sba-028-b",
-        "text": "Amniotic epithelium exclusively",
+        "text": "Amniotic epithelium lining exclusively",
         "is_correct": false
       },
       {
         "id": "embr-sba-028-a",
-        "text": "Endoderm; while cells remaining between epiblast and endoderm become Mesoderm, and non-migrating epiblast becomes Ectoderm",
+        "text": "Endoderm and mesoderm",
         "is_correct": true
       }
     ]
   },
   {
     "id": "embr-sba-029",
-    "stem": "What happens if remnants of the Primitive Streak fail to regress completely at the end of Week 4?",
+    "stem": "Which congenital pathology develops when remnants of the primitive streak fail to regress completely by the end of week four?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -1078,34 +1078,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-029-c",
-        "text": "Congenital diaphragmatic hernia",
+        "text": "Congenital diaphragmatic hernia defect",
         "is_correct": false
       },
       {
         "id": "embr-sba-029-a",
-        "text": "Sacrococcygeal Teratoma (containing tissues derived from all three germ layers)",
+        "text": "Sacrococcygeal teratoma",
         "is_correct": true
       },
       {
         "id": "embr-sba-029-d",
-        "text": "Persistent truncus arteriosus",
+        "text": "Persistent truncus arteriosus anomaly",
         "is_correct": false
       },
       {
         "id": "embr-sba-029-b",
-        "text": "Spina bifida cystica",
+        "text": "Spina bifida cystica malformation",
         "is_correct": false
       },
       {
         "id": "embr-sba-029-e",
-        "text": "Prune belly syndrome",
+        "text": "Prune belly syndrome condition",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-030",
-    "stem": "What is the primary organizing role of the Notochord during third and fourth week development?",
+    "stem": "What is the primary organizing function of the notochord during embryonic development?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Embryology",
@@ -1126,24 +1126,24 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-030-e",
-        "text": "Forms the epithelial lining of the primitive gut",
+        "text": "Forms the epithelial lining of the primitive gut tube",
         "is_correct": false
       },
       {
         "id": "embr-sba-030-a",
-        "text": "Induces the overlying surface ectoderm to thicken and neuralize into the Neural Plate (primary neurulation)",
+        "text": "Induces neural plate formation",
         "is_correct": true
       },
       {
         "id": "embr-sba-030-d",
-        "text": "Secretes surfactant into the developing amniotic fluid",
+        "text": "Secretes surfactant protein into the developing amniotic fluid",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-031",
-    "stem": "What adult anatomical structure represents the permanent remnant of the embryonic Notochord?",
+    "stem": "Which adult anatomical structure represents the permanent remnant of the embryonic notochord?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -1154,12 +1154,12 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-031-d",
-        "text": "Vertebral body spongiosa",
+        "text": "Vertebral body trabecular spongiosa",
         "is_correct": false
       },
       {
         "id": "embr-sba-031-a",
-        "text": "Nucleus Pulposus of the intervertebral discs",
+        "text": "Nucleus pulposus",
         "is_correct": true
       },
       {
@@ -1174,14 +1174,14 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-031-c",
-        "text": "Ligamentum flavum",
+        "text": "Ligamentum flavum spanning the vertebrae",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-032",
-    "stem": "Monozygotic (identical) twins that result from division of the Inner Cell Mass at the blastocyst stage (day 4-8) will have which fetal membrane arrangement?",
+    "stem": "What fetal membrane arrangement characterizes monozygotic twins resulting from inner cell mass division between days four and eight?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -1192,34 +1192,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-032-d",
-        "text": "Conjoined twins exclusively",
+        "text": "Conjoined twin anomaly exclusively",
         "is_correct": false
       },
       {
         "id": "embr-sba-032-a",
-        "text": "Monochorionic, Diamniotic (shared single placenta and chorion, but separate amniotic sacs)",
+        "text": "Monochorionic diamniotic",
         "is_correct": true
       },
       {
         "id": "embr-sba-032-b",
-        "text": "Dichorionic, Diamniotic (two separate placentas and two chorions)",
+        "text": "Dichorionic diamniotic placentation",
         "is_correct": false
       },
       {
         "id": "embr-sba-032-e",
-        "text": "Dichorionic, Monoamniotic",
+        "text": "Dichorionic monoamniotic arrangement",
         "is_correct": false
       },
       {
         "id": "embr-sba-032-c",
-        "text": "Monochorionic, Monoamniotic (shared placenta, single shared amniotic sac)",
+        "text": "Monochorionic monoamniotic structure",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-033",
-    "stem": "Twin-to-Twin Transfusion Syndrome (TTTS) occurs almost exclusively in which type of twin pregnancy?",
+    "stem": "In which specific type of twin pregnancy does twin-to-twin transfusion syndrome occur almost exclusively?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Embryology",
@@ -1230,7 +1230,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-033-a",
-        "text": "Monochorionic twin pregnancies (due to unbalanced deep arteriovenous placental vascular anastomoses)",
+        "text": "Monochorionic pregnancies",
         "is_correct": true
       },
       {
@@ -1257,7 +1257,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "embr-sba-034",
-    "stem": "What is the Decidual Reaction of the endometrium during blastocyst implantation?",
+    "stem": "What cellular and structural changes characterize the decidual reaction of the endometrium during blastocyst implantation?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -1283,7 +1283,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-034-a",
-        "text": "Endometrial stromal cells enlarge, accumulate glycogen and lipids, and swell into polygonal decidual cells under progesterone stimulation",
+        "text": "Endometrial stromal cells swell",
         "is_correct": true
       },
       {
@@ -1295,7 +1295,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "embr-sba-035",
-    "stem": "What anatomical site represents the MOST common location for an Ectopic Pregnancy?",
+    "stem": "What anatomical site represents the most common location for an ectopic pregnancy?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -1306,34 +1306,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-035-a",
-        "text": "Ampulla of the Uterine (Fallopian) Tube (~80% of tubal pregnancies)",
+        "text": "Ampulla of the uterine tube",
         "is_correct": true
       },
       {
         "id": "embr-sba-035-e",
-        "text": "Uterine cornu (interstitial part)",
+        "text": "Uterine cornu of the interstitial segment",
         "is_correct": false
       },
       {
         "id": "embr-sba-035-b",
-        "text": "Abdominal cavity (pouch of Douglas)",
+        "text": "Abdominal cavity of the rectouterine pouch",
         "is_correct": false
       },
       {
         "id": "embr-sba-035-c",
-        "text": "Cervical canal",
+        "text": "Cervical canal of the internal os",
         "is_correct": false
       },
       {
         "id": "embr-sba-035-d",
-        "text": "Ovarian surface",
+        "text": "Ovarian surface of the germinal epithelium",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-036",
-    "stem": "During which post-conception embryonic window is the developing human embryo at MAXIMUM susceptibility to teratogen-induced gross anatomical malformations?",
+    "stem": "During which post-conception embryonic window is the developing human embryo at maximum susceptibility to teratogen-induced gross anatomical malformations?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Embryology",
@@ -1344,34 +1344,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-036-d",
-        "text": "Weeks 28 to 36 (third trimester)",
+        "text": "Weeks 28 to 36 of the third trimester",
         "is_correct": false
       },
       {
         "id": "embr-sba-036-b",
-        "text": "Weeks 1 to 2 (pre-differentiation 'all-or-none' period)",
+        "text": "Weeks 1 to 2 of the pre-differentiation phase",
         "is_correct": false
       },
       {
         "id": "embr-sba-036-c",
-        "text": "Weeks 9 to 16 (early fetal period)",
+        "text": "Weeks 9 to 16 of the early fetal period",
         "is_correct": false
       },
       {
         "id": "embr-sba-036-a",
-        "text": "Weeks 3 to 8 (the period of Organogenesis)",
+        "text": "Weeks 3 to 8 of the organogenesis period",
         "is_correct": true
       },
       {
         "id": "embr-sba-036-e",
-        "text": "During the second stage of labor",
+        "text": "Weeks 37 to 40 of the late fetal phase",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-037",
-    "stem": "On which embryonic day does the primitive heart tube normally begin to beat, making the cardiovascular system the first functional organ system?",
+    "stem": "On approximately which embryonic day does the primitive heart tube normally begin to beat?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -1392,12 +1392,12 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-037-e",
-        "text": "Day 56 (end of organogenesis)",
+        "text": "Day 56 post-fertilization",
         "is_correct": false
       },
       {
         "id": "embr-sba-037-a",
-        "text": "Day 21 to 22 post-fertilization",
+        "text": "Day 21",
         "is_correct": true
       },
       {
@@ -1409,7 +1409,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "embr-sba-038",
-    "stem": "During cardiac looping in the fourth week, dextral looping (D-looping) bends the heart tube in which direction?",
+    "stem": "During cardiac looping in the fourth week, in which direction does dextral looping bend the heart tube?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -1420,34 +1420,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-038-a",
-        "text": "Ventrally and to the RIGHT, placing the future apex of the heart on the left side of the thorax",
+        "text": "Ventrally and to the right side",
         "is_correct": true
       },
       {
         "id": "embr-sba-038-b",
-        "text": "Dorsally and to the LEFT, placing the apex on the right side",
+        "text": "Dorsally and to the left side",
         "is_correct": false
       },
       {
         "id": "embr-sba-038-e",
-        "text": "Posteriorly behind the primitive pharynx",
+        "text": "Posteriorly behind the pharynx",
         "is_correct": false
       },
       {
         "id": "embr-sba-038-c",
-        "text": "Directly cranial without any lateral deviation",
+        "text": "Directly cranial without deviation",
         "is_correct": false
       },
       {
         "id": "embr-sba-038-d",
-        "text": "Caudally into the abdominal cavity",
+        "text": "Caudally into the abdomen",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-039",
-    "stem": "In the embryological development of the interatrial septum, what structure closes the Ostium Primum?",
+    "stem": "Which embryological process closes the ostium primum during development of the interatrial septum?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Embryology",
@@ -1458,34 +1458,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-039-a",
-        "text": "Fusion of the growing Septum Primum with the Endocardial Cushions",
+        "text": "Fusion of septum primum with cushions",
         "is_correct": true
       },
       {
         "id": "embr-sba-039-d",
-        "text": "Muscular ventricular septum growth",
+        "text": "Growth of muscular ventricular septum",
         "is_correct": false
       },
       {
         "id": "embr-sba-039-e",
-        "text": "Ductus arteriosus spasm",
+        "text": "Spasm of the ductus arteriosus",
         "is_correct": false
       },
       {
         "id": "embr-sba-039-b",
-        "text": "Septum Secundum covering the foramen ovale",
+        "text": "Covering by the septum secundum",
         "is_correct": false
       },
       {
         "id": "embr-sba-039-c",
-        "text": "Sinus venosus valve regression",
+        "text": "Regression of sinus venosus valve",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-040",
-    "stem": "What constitutes the physiological flap-valve of the Foramen Ovale in the fetal heart?",
+    "stem": "What anatomical structures form the physiological flap-valve of the foramen ovale in the fetal heart?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -1496,34 +1496,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-040-c",
-        "text": "The Eustachian valve of the inferior vena cava",
+        "text": "Eustachian valve of inferior vena cava",
         "is_correct": false
       },
       {
         "id": "embr-sba-040-b",
-        "text": "The muscular interventricular septum against the membranous septum",
+        "text": "Interventricular septum and membranous wall",
         "is_correct": false
       },
       {
         "id": "embr-sba-040-e",
-        "text": "The tricuspid anterior leaflet",
+        "text": "Anterior leaflet of tricuspid valve",
         "is_correct": false
       },
       {
         "id": "embr-sba-040-a",
-        "text": "The flexible Septum Primum acting as a valve against the rigid, crescentic Septum Secundum",
+        "text": "Septum primum and septum secundum",
         "is_correct": true
       },
       {
         "id": "embr-sba-040-d",
-        "text": "The bulbar ridge of the conus cordis",
+        "text": "Bulbar ridge of the conus cordis",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-041",
-    "stem": "The definitive Interventricular Septum is formed by the fusion of which distinct embryonic components?",
+    "stem": "The fusion of which distinct embryonic components forms the definitive interventricular septum?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -1539,12 +1539,12 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-041-a",
-        "text": "Muscular interventricular septum, inferior endocardial cushions, and the conotruncal (spiral) septum",
+        "text": "Muscular and membranous elements",
         "is_correct": true
       },
       {
         "id": "embr-sba-041-b",
-        "text": "Septum primum, septum secundum, and sinus venosus",
+        "text": "Septum primum, secundum, and sinus venosus",
         "is_correct": false
       },
       {
@@ -1554,7 +1554,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-041-c",
-        "text": "Right and left sinus horns with the primitive atrium",
+        "text": "Sinus horns and the primitive atrium",
         "is_correct": false
       }
     ]
@@ -1599,7 +1599,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "embr-sba-043",
-    "stem": "What are the four classic anatomical components of the Tetralogy of Fallot?",
+    "stem": "What are the four classic anatomical components that define tetralogy of Fallot?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -1610,34 +1610,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-043-d",
-        "text": "Transposition of Great Arteries, Truncus Arteriosus, VSD, and Dextrocardia",
+        "text": "TGA, truncus arteriosus, VSD, dextrocardia",
         "is_correct": false
       },
       {
         "id": "embr-sba-043-e",
-        "text": "Total Anomalous Pulmonary Venous Drainage, ASD, VSD, and Right Heart Failure",
+        "text": "TAPVD, ASD, VSD, right heart failure",
         "is_correct": false
       },
       {
         "id": "embr-sba-043-a",
-        "text": "Ventricular Septal Defect (VSD), Overriding Aorta, Pulmonary Infundibular Stenosis, and Right Ventricular Hypertrophy",
+        "text": "VSD, pulmonic stenosis, overriding aorta, right hypertrophy",
         "is_correct": true
       },
       {
         "id": "embr-sba-043-b",
-        "text": "Atrial Septal Defect, Mitral Stenosis, Tricuspid Atresia, and Left Ventricular Hypertrophy",
+        "text": "ASD, mitral stenosis, atresia, hypertrophy",
         "is_correct": false
       },
       {
         "id": "embr-sba-043-c",
-        "text": "Coarctation of Aorta, Bicuspid Aortic Valve, VSD, and Patent Ductus Arteriosus",
+        "text": "Coarctation, bicuspid valve, VSD, PDA",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-044",
-    "stem": "Transposition of the Great Arteries (TGA) is caused by which embryological developmental defect?",
+    "stem": "Which embryological developmental defect causes transposition of the great arteries?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -1648,34 +1648,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-044-a",
-        "text": "Failure of the spiral aorticopulmonary septum to twist 180 degrees (linear descending development without spiralling)",
+        "text": "Failure of spiral septum rotation",
         "is_correct": true
       },
       {
         "id": "embr-sba-044-b",
-        "text": "Complete absence of the muscular interventricular septum",
+        "text": "Complete absence of muscular septum",
         "is_correct": false
       },
       {
         "id": "embr-sba-044-e",
-        "text": "Failure of development of the endocardial cushions",
+        "text": "Failure of endocardial cushion formation",
         "is_correct": false
       },
       {
         "id": "embr-sba-044-c",
-        "text": "Excessive resorption of the septum primum",
+        "text": "Excessive resorption of septum primum",
         "is_correct": false
       },
       {
         "id": "embr-sba-044-d",
-        "text": "Premature closure of the foramen ovale in utero",
+        "text": "Premature closure of foramen ovale",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-045",
-    "stem": "The Third (3rd) Pharyngeal Arch Artery gives rise to which adult vascular structures?",
+    "stem": "Which adult vascular structures arise from the third pharyngeal arch artery?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Embryology",
@@ -1686,34 +1686,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-045-a",
-        "text": "Common Carotid Artery and the proximal part of the Internal Carotid Artery",
+        "text": "Common carotid and internal carotid",
         "is_correct": true
       },
       {
         "id": "embr-sba-045-b",
-        "text": "Arch of the aorta and right subclavian artery (4th arch)",
+        "text": "Aortic arch and right subclavian artery",
         "is_correct": false
       },
       {
         "id": "embr-sba-045-c",
-        "text": "Maxillary arteries (1st arch)",
+        "text": "Maxillary arteries of the first arch",
         "is_correct": false
       },
       {
         "id": "embr-sba-045-d",
-        "text": "Stapedial and hyoid arteries (2nd arch)",
+        "text": "Stapedial and hyoid arterial branches",
         "is_correct": false
       },
       {
         "id": "embr-sba-045-e",
-        "text": "Pulmonary arteries and ductus arteriosus (6th arch)",
+        "text": "Pulmonary arteries and ductus arteriosus",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-046",
-    "stem": "The Left Fourth (4th) Pharyngeal Arch Artery gives rise to which adult vascular structure?",
+    "stem": "Which adult vascular structure develops from the left fourth pharyngeal arch artery?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -1724,34 +1724,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-046-b",
-        "text": "Right subclavian artery",
+        "text": "Right subclavian artery branch structure",
         "is_correct": false
       },
       {
         "id": "embr-sba-046-c",
-        "text": "Ductus arteriosus",
+        "text": "Ductus arteriosus vascular channel remnant",
         "is_correct": false
       },
       {
         "id": "embr-sba-046-a",
-        "text": "A portion of the definitive Arch of the Aorta (between left common carotid and left subclavian)",
+        "text": "Arch of the aorta",
         "is_correct": true
       },
       {
         "id": "embr-sba-046-e",
-        "text": "Pulmonary trunk",
+        "text": "Pulmonary trunk arterial vessel system",
         "is_correct": false
       },
       {
         "id": "embr-sba-046-d",
-        "text": "Descending thoracic aorta",
+        "text": "Descending thoracic aorta segment trunk",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-047",
-    "stem": "The Left Sixth (6th) Pharyngeal Arch Artery gives rise to:",
+    "stem": "What adult structures are derived from the left sixth pharyngeal arch artery?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -1762,34 +1762,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-047-a",
-        "text": "Left pulmonary artery and the Ductus Arteriosus (which becomes the Ligamentum Arteriosum)",
+        "text": "Left pulmonary artery and ductus arteriosus",
         "is_correct": true
       },
       {
         "id": "embr-sba-047-b",
-        "text": "Right pulmonary artery and right common carotid artery",
+        "text": "Right pulmonary artery and carotid",
         "is_correct": false
       },
       {
         "id": "embr-sba-047-e",
-        "text": "Celiac trunk and superior mesenteric artery",
+        "text": "Celiac trunk and mesenteric artery",
         "is_correct": false
       },
       {
         "id": "embr-sba-047-c",
-        "text": "Internal carotid artery and maxillary artery",
+        "text": "Internal carotid and maxillary artery",
         "is_correct": false
       },
       {
         "id": "embr-sba-047-d",
-        "text": "Ascending aorta and coronary arteries",
+        "text": "Ascending aorta and coronary vessel",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-048",
-    "stem": "Why does the Left Recurrent Laryngeal Nerve hook under the ligamentum arteriosum / aortic arch, while the Right hooks under the right subclavian artery?",
+    "stem": "Why does the left recurrent laryngeal nerve hook under the aortic arch, whereas the right nerve hooks under the right subclavian artery?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Embryology",
@@ -1800,27 +1800,27 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-048-c",
-        "text": "The right nerve is pulled down by the descent of the right testis",
+        "text": "Descent of the right testis pulls the nerve down",
         "is_correct": false
       },
       {
         "id": "embr-sba-048-e",
-        "text": "The right nerve passes through the superior vena cava",
+        "text": "The right nerve passes the superior vena cava",
         "is_correct": false
       },
       {
         "id": "embr-sba-048-a",
-        "text": "During caudal descent of the heart, the left nerve is caught beneath the persistent left 6th arch vessel (ductus arteriosus), whereas the right 5th and 6th arches degenerate, leaving it caught on the right 4th arch (subclavian)",
+        "text": "Caused by embryonic heart descent",
         "is_correct": true
       },
       {
         "id": "embr-sba-048-d",
-        "text": "The left nerve originates from the spinal cord rather than the vagus",
+        "text": "The left nerve originates in the spinal cord",
         "is_correct": false
       },
       {
         "id": "embr-sba-048-b",
-        "text": "The left nerve is longer because it innervates the diaphragm directly",
+        "text": "The left nerve directly innervates diaphragm",
         "is_correct": false
       }
     ]
@@ -1865,7 +1865,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "embr-sba-050",
-    "stem": "What gives rise to the smooth-walled outflow tracts of both adult ventricles (the Conus Arteriosus / Infundibulum in RV and Aortic Vestibule in LV)?",
+    "stem": "What gives rise to the smooth-walled outflow tracts of both adult ventricles?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -1876,27 +1876,27 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-050-a",
-        "text": "Bulbus Cordis (Conus Cordis)",
+        "text": "Bulbus cordis of the conus cordis",
         "is_correct": true
       },
       {
         "id": "embr-sba-050-d",
-        "text": "Primitive atrium (pectinate muscles)",
+        "text": "Primitive atrium of pectinate muscle",
         "is_correct": false
       },
       {
         "id": "embr-sba-050-e",
-        "text": "Sinus venosus (sinus venarum)",
+        "text": "Sinus venosus of the sinus venarum",
         "is_correct": false
       },
       {
         "id": "embr-sba-050-b",
-        "text": "Truncus arteriosus (gives rise to ascending aorta and pulmonary trunk)",
+        "text": "Truncus arteriosus of great vessels",
         "is_correct": false
       },
       {
         "id": "embr-sba-050-c",
-        "text": "Primitive ventricle (trabeculated part of LV)",
+        "text": "Primitive ventricle of the chamber",
         "is_correct": false
       }
     ]
@@ -1941,7 +1941,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "embr-sba-052",
-    "stem": "Persistent Truncus Arteriosus is caused by:",
+    "stem": "Persistent truncus arteriosus is caused by what embryological defect?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -1952,17 +1952,17 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-052-e",
-        "text": "Failure of closure of the muscular interventricular septum alone",
+        "text": "Failure of muscular septum closure alone",
         "is_correct": false
       },
       {
         "id": "embr-sba-052-d",
-        "text": "Excessive tissue growth of the endocardial cushions",
+        "text": "Excessive tissue growth of cushions",
         "is_correct": false
       },
       {
         "id": "embr-sba-052-c",
-        "text": "Premature obliteration of the vitelline veins",
+        "text": "Premature obliteration of veins",
         "is_correct": false
       },
       {
@@ -1972,14 +1972,14 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-052-a",
-        "text": "Failure of neural crest cells to migrate and form the aorticopulmonary spiral septum",
+        "text": "Failure of neural crest cell migration",
         "is_correct": true
       }
     ]
   },
   {
     "id": "embr-sba-053",
-    "stem": "In fetal circulation, what proportion of well-oxygenated blood from the umbilical vein bypasses the hepatic microcirculation via the Ductus Venosus?",
+    "stem": "What proportion of well-oxygenated blood from the umbilical vein bypasses the hepatic microcirculation via the ductus venosus in fetal circulation?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -1990,34 +1990,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-053-a",
-        "text": "Approximately 50% directly into the Inferior Vena Cava",
+        "text": "Approximately 50%",
         "is_correct": true
       },
       {
         "id": "embr-sba-053-b",
-        "text": "100% directly into the portal vein",
+        "text": "Approximately 100% directly into the portal vein",
         "is_correct": false
       },
       {
         "id": "embr-sba-053-c",
-        "text": "Zero (all blood is filtered through hepatic sinusoids)",
+        "text": "Zero percent filtered through hepatic sinusoids",
         "is_correct": false
       },
       {
         "id": "embr-sba-053-d",
-        "text": "95% directly into the abdominal aorta",
+        "text": "Approximately 95% directly into abdominal aorta",
         "is_correct": false
       },
       {
         "id": "embr-sba-053-e",
-        "text": "20% into the left renal vein",
+        "text": "Approximately 20% into the left renal vein",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-054",
-    "stem": "What is the adult anatomical remnant of the fetal Umbilical Vein?",
+    "stem": "What is the adult anatomical remnant of the fetal umbilical vein?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Embryology",
@@ -2028,34 +2028,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-054-d",
-        "text": "Median Umbilical Ligament (remnant of urachus)",
+        "text": "Median umbilical ligament",
         "is_correct": false
       },
       {
         "id": "embr-sba-054-c",
-        "text": "Medial Umbilical Ligaments (remnants of umbilical arteries)",
+        "text": "Medial umbilical ligament",
         "is_correct": false
       },
       {
         "id": "embr-sba-054-e",
-        "text": "Ligamentum Arteriosum (remnant of ductus arteriosus)",
+        "text": "Ligamentum arteriosum",
         "is_correct": false
       },
       {
         "id": "embr-sba-054-b",
-        "text": "Ligamentum Venosum (remnant of ductus venosus)",
+        "text": "Ligamentum venosum",
         "is_correct": false
       },
       {
         "id": "embr-sba-054-a",
-        "text": "Ligamentum Teres Hepatis (Round Ligament of the Liver, in the free edge of the falciform ligament)",
+        "text": "Ligamentum teres hepatis",
         "is_correct": true
       }
     ]
   },
   {
     "id": "embr-sba-055",
-    "stem": "On what embryonic days do the Anterior (rostral) and Posterior (caudal) Neuropores close, respectively?",
+    "stem": "On what embryonic days do the anterior and posterior neuropores close, respectively?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -2066,34 +2066,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-055-d",
-        "text": "Both close simultaneously on Day 20",
+        "text": "Both close simultaneously on day 20",
         "is_correct": false
       },
       {
         "id": "embr-sba-055-a",
-        "text": "Anterior neuropore closes on Day 25; Posterior neuropore closes on Day 27 to 28",
+        "text": "Anterior on day 25; posterior on day 28",
         "is_correct": true
       },
       {
         "id": "embr-sba-055-b",
-        "text": "Anterior neuropore closes on Day 14; Posterior neuropore closes on Day 21",
+        "text": "Anterior on day 14; posterior on day 21",
         "is_correct": false
       },
       {
         "id": "embr-sba-055-e",
-        "text": "Anterior neuropore closes on Day 30; Posterior neuropore closes on Day 60",
+        "text": "Anterior on day 30; posterior on day 60",
         "is_correct": false
       },
       {
         "id": "embr-sba-055-c",
-        "text": "Anterior neuropore closes on Day 35; Posterior neuropore closes on Day 42",
+        "text": "Anterior on day 35; posterior on day 42",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-056",
-    "stem": "Failure of the Anterior (cranial) Neuropore to close results in which fatal congenital anomaly?",
+    "stem": "Failure of the anterior neuropore to close results in which congenital anomaly?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -2104,7 +2104,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-056-a",
-        "text": "Anencephaly (Meroanencephaly) and Craniorachischisis",
+        "text": "Anencephaly",
         "is_correct": true
       },
       {
@@ -2131,7 +2131,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "embr-sba-057",
-    "stem": "Periconceptional maternal supplementation with which vitamin reduces the incidence of Neural Tube Defects (NTDs) by up to 70%?",
+    "stem": "Periconceptional maternal supplementation with which vitamin reduces the incidence of neural tube defects by up to 70%?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Embryology",
@@ -2142,34 +2142,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-057-d",
-        "text": "Vitamin E (Alpha-tocopherol)",
+        "text": "Vitamin E alpha-tocopherol",
         "is_correct": false
       },
       {
         "id": "embr-sba-057-c",
-        "text": "Vitamin A (Retinol)",
+        "text": "Vitamin A retinol",
         "is_correct": false
       },
       {
         "id": "embr-sba-057-e",
-        "text": "Vitamin B12 (Cobalamin alone)",
+        "text": "Vitamin B12 cobalamin",
         "is_correct": false
       },
       {
         "id": "embr-sba-057-b",
-        "text": "Vitamin C (Ascorbic acid)",
+        "text": "Vitamin C ascorbic acid",
         "is_correct": false
       },
       {
         "id": "embr-sba-057-a",
-        "text": "Folic Acid (Vitamin B9, 400 mcg daily for low risk, 4-5 mg daily for high risk)",
+        "text": "Folic acid vitamin B9",
         "is_correct": true
       }
     ]
   },
   {
     "id": "embr-sba-058",
-    "stem": "What are the three Primary Brain Vesicles present at the end of the fourth week of embryonic development?",
+    "stem": "What are the three primary brain vesicles present at the end of the fourth week of embryonic development?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -2180,34 +2180,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-058-b",
-        "text": "Telencephalon, Diencephalon, and Myelencephalon",
+        "text": "Telencephalon, diencephalon, and myelencephalon",
         "is_correct": false
       },
       {
         "id": "embr-sba-058-d",
-        "text": "Cerebral hemisphere, Thalamus, and Medulla",
+        "text": "Cerebral hemisphere, thalamus, and medulla",
         "is_correct": false
       },
       {
         "id": "embr-sba-058-a",
-        "text": "Prosencephalon (forebrain), Mesencephalon (midbrain), and Rhombencephalon (hindbrain)",
+        "text": "Prosencephalon, mesencephalon, and rhombencephalon",
         "is_correct": true
       },
       {
         "id": "embr-sba-058-e",
-        "text": "Neopallium, Archipallium, and Paleopallium",
+        "text": "Neopallium, archipallium, and paleopallium",
         "is_correct": false
       },
       {
         "id": "embr-sba-058-c",
-        "text": "Metencephalon, Cerebellum, and Pons",
+        "text": "Metencephalon, cerebellum, and pons",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-059",
-    "stem": "By the fifth week, the Prosencephalon (forebrain) divides into which two Secondary Brain Vesicles?",
+    "stem": "By the fifth week, the prosencephalon divides into which two secondary brain vesicles?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -2218,27 +2218,27 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-059-a",
-        "text": "Telencephalon (cerebral hemispheres) and Diencephalon (thalamus, hypothalamus, optic cups)",
+        "text": "Telencephalon and diencephalon",
         "is_correct": true
       },
       {
         "id": "embr-sba-059-d",
-        "text": "Pons and Medulla oblongata",
+        "text": "Pons and medulla oblongata",
         "is_correct": false
       },
       {
         "id": "embr-sba-059-c",
-        "text": "Metencephalon and Myelencephalon",
+        "text": "Metencephalon and myelencephalon",
         "is_correct": false
       },
       {
         "id": "embr-sba-059-b",
-        "text": "Mesencephalon and Metencephalon",
+        "text": "Mesencephalon and metencephalon",
         "is_correct": false
       },
       {
         "id": "embr-sba-059-e",
-        "text": "Cerebellum and Spinal cord",
+        "text": "Cerebellum and spinal cord",
         "is_correct": false
       }
     ]
@@ -2321,7 +2321,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "embr-sba-062",
-    "stem": "Neural Crest Cells originate from which embryonic tissue?",
+    "stem": "From which embryonic tissue do neural crest cells originate?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -2332,7 +2332,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-062-a",
-        "text": "The crests of the neural folds at the boundary between neural plate neuroectoderm and surface ectoderm",
+        "text": "Boundary between neural plate and surface ectoderm",
         "is_correct": true
       },
       {
@@ -2342,12 +2342,12 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-062-d",
-        "text": "Paraxial mesodermal sclerotome",
+        "text": "Paraxial mesodermal sclerotome layer",
         "is_correct": false
       },
       {
         "id": "embr-sba-062-e",
-        "text": "Prechordal plate endoderm",
+        "text": "Prechordal plate endoderm layer",
         "is_correct": false
       },
       {
@@ -2359,7 +2359,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "embr-sba-063",
-    "stem": "All of the following adult tissues derive from Neural Crest Cells EXCEPT:",
+    "stem": "Which of the following adult tissues is NOT derived from neural crest cells?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Embryology",
@@ -2370,7 +2370,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-063-a",
-        "text": "Motor neurons of the anterior horn of the spinal cord (derived from the neural tube mantle layer)",
+        "text": "Anterior horn spinal cord motor neurons",
         "is_correct": true
       },
       {
@@ -2380,7 +2380,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-063-e",
-        "text": "Schwann cells and arachnoid/pia mater meninges",
+        "text": "Schwann cells and leptomeningeal cells",
         "is_correct": false
       },
       {
@@ -2397,7 +2397,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "embr-sba-064",
-    "stem": "In the developing spinal cord, what structure gives rise to motor neurons in the anterior (ventral) horn?",
+    "stem": "In the developing spinal cord, what structure gives rise to motor neurons in the anterior horn?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -2408,34 +2408,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-064-e",
-        "text": "Marginal layer (forms white matter tracts)",
+        "text": "Marginal layer white matter tracts",
         "is_correct": false
       },
       {
         "id": "embr-sba-064-a",
-        "text": "Basal plates (ventral thickenings of the mantle layer, induced by Sonic Hedgehog)",
+        "text": "Basal plates of the mantle layer",
         "is_correct": true
       },
       {
         "id": "embr-sba-064-d",
-        "text": "Floor plate",
+        "text": "Floor plate of the neural tube",
         "is_correct": false
       },
       {
         "id": "embr-sba-064-c",
-        "text": "Roof plate",
+        "text": "Roof plate of the neural tube",
         "is_correct": false
       },
       {
         "id": "embr-sba-064-b",
-        "text": "Alar plates (dorsal thickenings, form sensory neurons, induced by BMPs)",
+        "text": "Alar plates of the mantle layer",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-065",
-    "stem": "What is the embryological defect underlying Holoprosencephaly (often associated with trisomy 13 and sonic hedgehog mutations)?",
+    "stem": "What is the embryological defect underlying holoprosencephaly?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -2446,34 +2446,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-065-e",
-        "text": "Herniation of the cerebellar tonsils through the foramen magnum",
+        "text": "Herniation of the cerebellar tonsils",
         "is_correct": false
       },
       {
         "id": "embr-sba-065-d",
-        "text": "Premature closure of the sagittal cranial suture",
+        "text": "Premature closure of sagittal suture",
         "is_correct": false
       },
       {
         "id": "embr-sba-065-c",
-        "text": "Obstruction of the foramen of Monro causing hydrocephalus",
+        "text": "Obstruction of the foramen of Monro",
         "is_correct": false
       },
       {
         "id": "embr-sba-065-b",
-        "text": "Failure of the cerebellum to develop from the rhombic lips",
+        "text": "Failure of cerebellar development",
         "is_correct": false
       },
       {
         "id": "embr-sba-065-a",
-        "text": "Failure of the forebrain (prosencephalon) to divide into two cerebral hemispheres along the sagittal midline",
+        "text": "Failure of forebrain to divide into hemispheres",
         "is_correct": true
       }
     ]
   },
   {
     "id": "embr-sba-066",
-    "stem": "Chiari II (Arnold-Chiari) Malformation is characterized by which anatomical abnormality?",
+    "stem": "Chiari II malformation is characterized by which anatomical abnormality?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Embryology",
@@ -2484,34 +2484,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-066-b",
-        "text": "Isolated downward displacement of cerebellar tonsils >5 mm in young adults without spina bifida",
+        "text": "Isolated downward tonsillar displacement",
         "is_correct": false
       },
       {
         "id": "embr-sba-066-a",
-        "text": "Downward herniation of both cerebellar vermis and tonsils through the foramen magnum into the cervical canal, almost always associated with Lumbar Myelomeningocele and hydrocephalus",
+        "text": "Downward vermis and tonsillar herniation",
         "is_correct": true
       },
       {
         "id": "embr-sba-066-e",
-        "text": "Aneurysmal dilation of the vein of Galen",
+        "text": "Aneurysmal dilation of vein of Galen",
         "is_correct": false
       },
       {
         "id": "embr-sba-066-d",
-        "text": "Agenesis of the corpus callosum with colpocephaly",
+        "text": "Agenesis of the corpus callosum",
         "is_correct": false
       },
       {
         "id": "embr-sba-066-c",
-        "text": "Complete agenesis of the cerebellar vermis with cystic fourth ventricle dilation",
+        "text": "Complete agenesis of cerebellar vermis",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-067",
-    "stem": "Dandy-Walker Malformation is defined triadically by:",
+    "stem": "What triad defines the Dandy-Walker malformation?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -2522,34 +2522,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-067-d",
-        "text": "Herniation of cerebellar tonsils without hydrocephalus",
+        "text": "Tonsillar herniation without hydrocephalus",
         "is_correct": false
       },
       {
         "id": "embr-sba-067-c",
-        "text": "Holoprosencephaly, cleft palate, and single maxillary incisor",
+        "text": "Holoprosencephaly and cleft palate",
         "is_correct": false
       },
       {
         "id": "embr-sba-067-b",
-        "text": "Encephalocele, microcephaly, and polydactyly",
+        "text": "Encephalocele and microcephaly",
         "is_correct": false
       },
       {
         "id": "embr-sba-067-a",
-        "text": "Agenesis/hypoplasia of the cerebellar vermis, cystic dilation of the fourth ventricle, and enlarged posterior cranial fossa with elevated tentorium",
+        "text": "Vermal agenesis, cystic fourth ventricle, fossa enlargement",
         "is_correct": true
       },
       {
         "id": "embr-sba-067-e",
-        "text": "Craniosynostosis, syndactyly, and proptosis",
+        "text": "Craniosynostosis and syndactyly",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-068",
-    "stem": "At what vertebral level does the Spinal Cord terminate (conus medullaris) in a full-term newborn and in a normal adult, respectively?",
+    "stem": "At what vertebral level does the spinal cord terminate in a full-term newborn and a normal adult, respectively?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -2560,17 +2560,17 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-068-d",
-        "text": "L1 in a newborn; S1 in an adult",
+        "text": "L1 in newborn; S1 in adult",
         "is_correct": false
       },
       {
         "id": "embr-sba-068-c",
-        "text": "C7 in a newborn; T12 in an adult",
+        "text": "C7 in newborn; T12 in adult",
         "is_correct": false
       },
       {
         "id": "embr-sba-068-b",
-        "text": "S2 in a newborn; L5 in an adult",
+        "text": "S2 in newborn; L5 in adult",
         "is_correct": false
       },
       {
@@ -2580,14 +2580,14 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-068-a",
-        "text": "L3 in a newborn; L1–L2 in an adult",
+        "text": "L3 in newborn; L1 to L2 in adult",
         "is_correct": true
       }
     ]
   },
   {
     "id": "embr-sba-069",
-    "stem": "Where is a Lumbar Puncture safely performed in adults to avoid damaging the spinal cord?",
+    "stem": "Where is a lumbar puncture safely performed in adults to avoid damaging the spinal cord?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Embryology",
@@ -2598,34 +2598,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-069-c",
-        "text": "L1–L2 interspace",
+        "text": "L1 to L2 intervertebral space",
         "is_correct": false
       },
       {
         "id": "embr-sba-069-d",
-        "text": "C7–T1 interspace",
+        "text": "C7 to T1 intervertebral space",
         "is_correct": false
       },
       {
         "id": "embr-sba-069-b",
-        "text": "T12–L1 interspace",
+        "text": "T12 to L1 intervertebral space",
         "is_correct": false
       },
       {
         "id": "embr-sba-069-a",
-        "text": "L3–L4 or L4–L5 intervertebral space (below the conus medullaris)",
+        "text": "L3 to L4 intervertebral space",
         "is_correct": true
       },
       {
         "id": "embr-sba-069-e",
-        "text": "S3–S4 sacral hiatus",
+        "text": "S3 to S4 intervertebral space",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-070",
-    "stem": "What embryological structure forms the anterior pituitary (adenohypophysis) and posterior pituitary (neurohypophysis), respectively?",
+    "stem": "What embryological structure forms the anterior pituitary and posterior pituitary, respectively?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -2636,7 +2636,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-070-d",
-        "text": "Neural crest cells form anterior; Rathke's pouch forms posterior",
+        "text": "Neural crest cells form anterior; Rathke pouch forms posterior",
         "is_correct": false
       },
       {
@@ -2651,12 +2651,12 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-070-b",
-        "text": "Neuroectoderm forms anterior pituitary; Endoderm of the tongue forms posterior pituitary",
+        "text": "Neuroectoderm forms anterior; Endoderm of tongue forms posterior",
         "is_correct": false
       },
       {
         "id": "embr-sba-070-a",
-        "text": "Rathke's Pouch (oral ectodermal diverticulum of stomodeum) forms anterior pituitary; Diencephalon floor (neuroectoderm) forms posterior pituitary",
+        "text": "Rathke pouch and diencephalon floor",
         "is_correct": true
       }
     ]
@@ -2701,7 +2701,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "embr-sba-072",
-    "stem": " Hirschsprung Disease (congenital megacolon) is caused by the failure of which embryological process?",
+    "stem": "Hirschsprung Disease is caused by the failure of which embryological process?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Embryology",
@@ -2717,12 +2717,12 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-072-d",
-        "text": "Persistence of the cloacal membrane",
+        "text": "Persistence of the embryonic cloacal membrane",
         "is_correct": false
       },
       {
         "id": "embr-sba-072-c",
-        "text": "Premature obliteration of the inferior mesenteric artery",
+        "text": "Premature obliteration of inferior mesenteric artery",
         "is_correct": false
       },
       {
@@ -2732,7 +2732,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-072-a",
-        "text": "Failure of cranial-to-caudal migration of Neural Crest Cells into the distal bowel wall between weeks 5 and 12",
+        "text": "Failure of cranial-to-caudal migration of neural crest cells",
         "is_correct": true
       }
     ]
@@ -2777,7 +2777,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "embr-sba-074",
-    "stem": "The permanent adult kidney (Metanephros) develops from the reciprocal induction between which two embryological structures?",
+    "stem": "The permanent adult kidney develops from reciprocal induction between which two embryological structures?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -2788,7 +2788,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-074-c",
-        "text": "Mesonephric (Wolffian) duct and paramesonephric duct",
+        "text": "Mesonephric duct and paramesonephric duct",
         "is_correct": false
       },
       {
@@ -2803,7 +2803,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-074-a",
-        "text": "Ureteric Bud (metanephric diverticulum) and Metanephric Blastema (metanephric mesenchyme)",
+        "text": "Ureteric bud and metanephric blastema",
         "is_correct": true
       },
       {
@@ -2853,7 +2853,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "embr-sba-076",
-    "stem": "What embryological structure forms the Nephrons (Bowman's capsule, PCT, loop of Henle, and DCT)?",
+    "stem": "What embryological structure forms the nephrons including Bowman capsule, PCT, loop of Henle, and DCT?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -2864,7 +2864,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-076-a",
-        "text": "Metanephric Blastema (metanephric mesoderm)",
+        "text": "Metanephric blastema",
         "is_correct": true
       },
       {
@@ -2874,7 +2874,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-076-b",
-        "text": "Ureteric bud",
+        "text": "Ureteric bud diverticulum",
         "is_correct": false
       },
       {
@@ -2884,14 +2884,14 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-076-c",
-        "text": "Pronephric duct",
+        "text": "Pronephric duct system",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-077",
-    "stem": "Potter Sequence (Potter Syndrome) is initiated by which primary embryological malformation?",
+    "stem": "Potter Sequence is initiated by which primary embryological malformation?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -2912,12 +2912,12 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-077-d",
-        "text": "Failure of testicular descent",
+        "text": "Failure of testicular descent into scrotum",
         "is_correct": false
       },
       {
         "id": "embr-sba-077-a",
-        "text": "Bilateral Renal Agenesis (failure of ureteric buds to develop or induce metanephric blastema), leading to severe oligohydramnios",
+        "text": "Bilateral renal agenesis",
         "is_correct": true
       },
       {
@@ -2940,34 +2940,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-078-a",
-        "text": "Inferior Mesenteric Artery (IMA, at vertebral level L3)",
+        "text": "Inferior mesenteric artery",
         "is_correct": true
       },
       {
         "id": "embr-sba-078-b",
-        "text": "Superior Mesenteric Artery (SMA)",
+        "text": "Superior mesenteric artery",
         "is_correct": false
       },
       {
         "id": "embr-sba-078-e",
-        "text": "Renal Arteries originating from the aorta",
+        "text": "Renal arteries originating directly from the abdominal aorta",
         "is_correct": false
       },
       {
         "id": "embr-sba-078-c",
-        "text": "Celiac Trunk",
+        "text": "Celiac trunk branch",
         "is_correct": false
       },
       {
         "id": "embr-sba-078-d",
-        "text": "Bifurcation of the Common Iliac Arteries",
+        "text": "Bifurcation of the common iliac arteries",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-079",
-    "stem": "In male embryos, which embryonic duct persists and differentiates into the Epididymis, Vas Deferens, Seminal Vesicles, and Ejaculatory Ducts?",
+    "stem": "In male embryos, which embryonic duct persists and differentiates into the epididymis, vas deferens, seminal vesicles, and ejaculatory ducts?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -2983,12 +2983,12 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-079-a",
-        "text": "Mesonephric (Wolffian) Duct, stimulated by Testosterone",
+        "text": "Mesonephric duct",
         "is_correct": true
       },
       {
         "id": "embr-sba-079-e",
-        "text": "Urachus",
+        "text": "Urachus remnant",
         "is_correct": false
       },
       {
@@ -2998,14 +2998,14 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-079-b",
-        "text": "Paramesonephric (Müllerian) Duct, stimulated by oestrogen",
+        "text": "Paramesonephric duct",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-080",
-    "stem": "In female embryos, the absence of Anti-Müllerian Hormone (AMH) allows which embryonic ducts to develop into the Fallopian tubes, Uterus, and Upper Vagina?",
+    "stem": "In female embryos, the absence of Anti-Müllerian Hormone allows which embryonic ducts to develop into the fallopian tubes, uterus, and upper vagina?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -3016,22 +3016,22 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-080-e",
-        "text": "Gartner's ducts",
+        "text": "Gartner duct remnants",
         "is_correct": false
       },
       {
         "id": "embr-sba-080-a",
-        "text": "Paramesonephric (Müllerian) Ducts",
+        "text": "Paramesonephric ducts",
         "is_correct": true
       },
       {
         "id": "embr-sba-080-b",
-        "text": "Mesonephric (Wolffian) Ducts",
+        "text": "Mesonephric ducts",
         "is_correct": false
       },
       {
         "id": "embr-sba-080-d",
-        "text": "Allantois",
+        "text": "Allantois remnants",
         "is_correct": false
       },
       {
@@ -3043,7 +3043,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "embr-sba-081",
-    "stem": "What embryological anomaly causes Uterus Didelphys (double uterus)?",
+    "stem": "What embryological anomaly causes Uterus Didelphys?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Embryology",
@@ -3054,7 +3054,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-081-a",
-        "text": "Complete failure of fusion of the inferior portions of the paired Paramesonephric (Müllerian) Ducts",
+        "text": "Complete failure of fusion of paramesonephric ducts",
         "is_correct": true
       },
       {
@@ -3064,24 +3064,24 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-081-c",
-        "text": "Agenesis of one paramesonephric duct (forming unicornuate uterus)",
+        "text": "Agenesis of one paramesonephric duct forming unicornuate uterus",
         "is_correct": false
       },
       {
         "id": "embr-sba-081-e",
-        "text": "Abnormal branching of the ureteric buds",
+        "text": "Abnormal branching pattern of the developing ureteric buds",
         "is_correct": false
       },
       {
         "id": "embr-sba-081-d",
-        "text": "Persistence of the entire mesonephric duct system",
+        "text": "Persistence of the entire mesonephric duct system in females",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-082",
-    "stem": "The adult Ligamentum Arteriosum is to the ductus arteriosus as the Medial Umbilical Ligaments are to:",
+    "stem": "The adult ligamentum arteriosum is to the ductus arteriosus as the medial umbilical ligaments are to what structure?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -3097,7 +3097,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-082-d",
-        "text": "Remnant of the allantois/urachus",
+        "text": "Remnant of the allantois",
         "is_correct": false
       },
       {
@@ -3112,14 +3112,14 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-082-a",
-        "text": "Obliterated distal portions of the Umbilical Arteries",
+        "text": "Obliterated umbilical arteries",
         "is_correct": true
       }
     ]
   },
   {
     "id": "embr-sba-083",
-    "stem": "What is the adult anatomical remnant of the embryonic Urachus (the obliterated lumen of the allantois)?",
+    "stem": "What is the adult anatomical remnant of the embryonic Urachus?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -3130,7 +3130,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-083-a",
-        "text": "Median Umbilical Ligament (running in the midline from bladder dome to umbilicus)",
+        "text": "Median Umbilical Ligament",
         "is_correct": true
       },
       {
@@ -3145,12 +3145,12 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-083-c",
-        "text": "Lateral umbilical fold (contains inferior epigastric vessels)",
+        "text": "Lateral umbilical fold containing inferior epigastric vessels",
         "is_correct": false
       },
       {
         "id": "embr-sba-083-e",
-        "text": "Falciform ligament",
+        "text": "Falciform ligament of the anterior abdominal wall",
         "is_correct": false
       }
     ]
@@ -3168,34 +3168,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-084-a",
-        "text": "Failure of fusion of the Urethral (urogenital) Folds on the ventral aspect of the developing penis",
+        "text": "Failure of fusion of the Urethral folds on the ventral aspect",
         "is_correct": true
       },
       {
         "id": "embr-sba-084-b",
-        "text": "Abnormal positioning of the genital tubercle causing dorsal opening (epispadias)",
+        "text": "Abnormal positioning of the genital tubercle causing dorsal opening",
         "is_correct": false
       },
       {
         "id": "embr-sba-084-c",
-        "text": "Failure of testicular descent into the scrotum",
+        "text": "Failure of testicular descent into the scrotum during development",
         "is_correct": false
       },
       {
         "id": "embr-sba-084-d",
-        "text": "Incomplete recanalization of the prostatic urethra",
+        "text": "Incomplete recanalization of the prostatic urethra by endoderm",
         "is_correct": false
       },
       {
         "id": "embr-sba-084-e",
-        "text": "Agenesis of the corpus cavernosum",
+        "text": "Agenesis of the corpus cavernosum within the penile shaft",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-085",
-    "stem": "Epispadias (urethra opening on the dorsal surface of the penis) is classically associated with which severe ventral body wall defect?",
+    "stem": "Epispadias is classically associated with which severe ventral body wall defect?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -3226,7 +3226,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-085-a",
-        "text": "Bladder Exstrophy (Extroversion of the bladder)",
+        "text": "Bladder Exstrophy",
         "is_correct": true
       }
     ]
@@ -3292,7 +3292,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-087-a",
-        "text": "Congenital Indirect Inguinal Hernia and Hydrocele of the testis",
+        "text": "Congenital Indirect Inguinal Hernia and Hydrocele",
         "is_correct": true
       },
       {
@@ -3309,7 +3309,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "embr-sba-088",
-    "stem": "Cryptorchidism (undescended testis) left untreated after 1-2 years of age increases the long-term risk of:",
+    "stem": "Cryptorchidism left untreated after 1-2 years of age increases the long-term risk of which conditions?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -3340,14 +3340,14 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-088-a",
-        "text": "Testicular Germ Cell Tumours (seminoma) and Infertility (due to thermal damage to seminiferous tubules)",
+        "text": "Testicular Germ Cell Tumours and Infertility",
         "is_correct": true
       }
     ]
   },
   {
     "id": "embr-sba-089",
-    "stem": "In patients with Androgen Insensitivity Syndrome (46,XY), why do they develop normal-appearing external female genitalia and female secondary sexual characteristics despite having intra-abdominal testes?",
+    "stem": "Why do patients with Androgen Insensitivity Syndrome develop normal female external genitalia despite having intra-abdominal testes?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -3363,7 +3363,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-089-a",
-        "text": "Defective androgen receptors prevent testosterone and DHT action (female external phenotype), while normal Sertoli cell AMH causes regression of Müllerian ducts (absent uterus/fallopian tubes)",
+        "text": "Defective androgen receptors prevent testosterone action",
         "is_correct": true
       },
       {
@@ -3401,7 +3401,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-090-a",
-        "text": "Remnant of the cranial or caudal segment of the Mesonephric (Wolffian) Duct in the anterolateral vaginal wall",
+        "text": "Mesonephric duct remnant",
         "is_correct": true
       },
       {
@@ -3411,19 +3411,19 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-090-d",
-        "text": "Remnant of the vitelline duct in the ileum",
+        "text": "Remnant of the vitelline duct in the terminal ileum wall",
         "is_correct": false
       },
       {
         "id": "embr-sba-090-e",
-        "text": "Remnant of the urachus in the umbilicus",
+        "text": "Remnant of the urachus located in the anterior umbilicus",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-091",
-    "stem": "During which embryonic week do the upper and lower Limb Buds first become visible as outpocketings of the ventrolateral body wall?",
+    "stem": "During which embryonic week do the upper and lower limb buds first become visible as outpocketings of the ventrolateral body wall?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -3434,34 +3434,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-091-a",
-        "text": "Week 4 (upper limb buds appear at day 26; lower limb buds appear 1-2 days later at day 28)",
+        "text": "During the fourth week of embryonic development",
         "is_correct": true
       },
       {
         "id": "embr-sba-091-b",
-        "text": "Week 2 (during bilaminar disc stage)",
+        "text": "During the second week of embryonic development",
         "is_correct": false
       },
       {
         "id": "embr-sba-091-c",
-        "text": "Week 8 (at the end of embryonic period)",
+        "text": "During the eighth week of embryonic development",
         "is_correct": false
       },
       {
         "id": "embr-sba-091-d",
-        "text": "Week 12 (during early fetal life)",
+        "text": "During the twelfth week of embryonic development",
         "is_correct": false
       },
       {
         "id": "embr-sba-091-e",
-        "text": "Week 20 (mid-gestation)",
+        "text": "During the twentieth week of embryonic development",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-092",
-    "stem": "The Apical Ectodermal Ridge (AER), a specialized ectodermal thickening at the distal tip of the limb bud, regulates limb development along which anatomical axis?",
+    "stem": "The Apical Ectodermal Ridge regulates limb development along which anatomical axis?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -3477,22 +3477,22 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-092-b",
-        "text": "Anteroposterior axis (thumb to little finger, regulated by ZPA)",
+        "text": "Anteroposterior thumb-to-finger axis",
         "is_correct": false
       },
       {
         "id": "embr-sba-092-c",
-        "text": "Dorsoventral axis (knuckles to palm, regulated by Wnt7a)",
+        "text": "Dorsoventral knuckle-to-palm axis",
         "is_correct": false
       },
       {
         "id": "embr-sba-092-a",
-        "text": "Proximodistal axis (initiates and maintains outgrowth from shoulder/hip to digits by secreting FGFs)",
+        "text": "Proximodistal axis",
         "is_correct": true
       },
       {
         "id": "embr-sba-092-d",
-        "text": "Right-left axis",
+        "text": "Left-right visceral asymmetry axis",
         "is_correct": false
       }
     ]
@@ -3510,34 +3510,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-093-e",
-        "text": "Apoptosis of interdigital webs, mediated by noggin",
+        "text": "Apoptosis of interdigital webs via noggin",
         "is_correct": false
       },
       {
         "id": "embr-sba-093-d",
-        "text": "Limb rotation, mediated by TGF-beta",
+        "text": "Limb rotation pathways via TGF-beta",
         "is_correct": false
       },
       {
         "id": "embr-sba-093-c",
-        "text": "Dorsoventral axis, mediated by BMP-4",
+        "text": "Dorsoventral limb axis via BMP-four",
         "is_correct": false
       },
       {
         "id": "embr-sba-093-b",
-        "text": "Proximodistal axis, mediated by retinoic acid",
+        "text": "Proximodistal limb axis via retinoic",
         "is_correct": false
       },
       {
         "id": "embr-sba-093-a",
-        "text": "Anteroposterior (craniocaudal) axis (thumb-to-little finger patterning), mediated by Sonic Hedgehog (SHH)",
+        "text": "Anteroposterior axis via sonic hedgehog",
         "is_correct": true
       }
     ]
   },
   {
     "id": "embr-sba-094",
-    "stem": "Thalidomide, taken as an anti-emetic during weeks 4-7 of pregnancy, famously caused severe limb reduction defects known as:",
+    "stem": "Which congenital malformations were famously caused by thalidomide when taken as an anti-emetic during weeks 4 to 7 of pregnancy?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -3548,22 +3548,22 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-094-b",
-        "text": "Polydactyly (extra digits)",
+        "text": "Polydactyly with supernumerary digits",
         "is_correct": false
       },
       {
         "id": "embr-sba-094-d",
-        "text": "Achondroplasia (dwarfism)",
+        "text": "Achondroplasia with rhizomelic dwarfism",
         "is_correct": false
       },
       {
         "id": "embr-sba-094-c",
-        "text": "Syndactyly (fused digits)",
+        "text": "Syndactyly with fused digital rays",
         "is_correct": false
       },
       {
         "id": "embr-sba-094-a",
-        "text": "Phocomelia (seal-like limbs due to severe hypoplasia or absence of long bones) and Amelia (complete limb absence)",
+        "text": "Phocomelia and complete limb amelia",
         "is_correct": true
       },
       {
@@ -3591,22 +3591,22 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-095-d",
-        "text": "Necrosis induced by local hypoxia",
+        "text": "Necrosis induced by localized hypoxia",
         "is_correct": false
       },
       {
         "id": "embr-sba-095-c",
-        "text": "Mechanical tearing caused by vigorous fetal kicking",
+        "text": "Mechanical tearing from fetal kicking",
         "is_correct": false
       },
       {
         "id": "embr-sba-095-b",
-        "text": "Hyperplasia of digital ectoderm",
+        "text": "Hyperplasia of digital plate ectoderm",
         "is_correct": false
       },
       {
         "id": "embr-sba-095-a",
-        "text": "Programmed Cell Death (Apoptosis) of the interdigital tissue between digital rays, regulated by BMPs",
+        "text": "Apoptosis of interdigital tissue zones",
         "is_correct": true
       }
     ]
@@ -3624,34 +3624,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-096-b",
-        "text": "Polydactyly (presence of supernumerary digits)",
+        "text": "Polydactyly with extra digit formation",
         "is_correct": false
       },
       {
         "id": "embr-sba-096-c",
-        "text": "Ectrodactyly (lobster-claw deformity)",
+        "text": "Ectrodactyly with central cleft hand",
         "is_correct": false
       },
       {
         "id": "embr-sba-096-d",
-        "text": "Brachydactyly (abnormally short digits)",
+        "text": "Brachydactyly with shortened phalanges",
         "is_correct": false
       },
       {
         "id": "embr-sba-096-a",
-        "text": "Syndactyly (webbed or fused digits)",
+        "text": "Syndactyly with fused digital rays",
         "is_correct": true
       },
       {
         "id": "embr-sba-096-e",
-        "text": "Polymelia (extra whole limbs)",
+        "text": "Polymelia with supernumerary limbs",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-097",
-    "stem": "How do the Upper and Lower Limbs rotate during the seventh week of embryonic development?",
+    "stem": "How do the upper and lower limbs rotate during the seventh week of embryonic development?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -3662,27 +3662,27 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-097-d",
-        "text": "Both rotate laterally 90 degrees in identical directions",
+        "text": "Both rotate laterally by ninety degrees",
         "is_correct": false
       },
       {
         "id": "embr-sba-097-a",
-        "text": "Upper limbs rotate 90 degrees LATERALLY (extensors face dorsally); Lower limbs rotate 90 degrees MEDIALLY (extensors face anteriorly)",
+        "text": "Upper laterally and lower medially",
         "is_correct": true
       },
       {
         "id": "embr-sba-097-e",
-        "text": "Neither limb undergoes rotation in utero",
+        "text": "Neither limb undergoes rotation stages",
         "is_correct": false
       },
       {
         "id": "embr-sba-097-c",
-        "text": "Both rotate 180 degrees backwards",
+        "text": "Both rotate backward 180 degrees",
         "is_correct": false
       },
       {
         "id": "embr-sba-097-b",
-        "text": "Upper limbs rotate medially 90 degrees; Lower limbs rotate laterally 90 degrees",
+        "text": "Upper medially and lower laterally",
         "is_correct": false
       }
     ]
@@ -3700,7 +3700,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-098-a",
-        "text": "Dermatomes of the lower limb show a spiral twist down the leg, whereas upper limb dermatomes remain in a segmented craniocaudal order",
+        "text": "Lower limb dermatomes show a spiral twist",
         "is_correct": true
       },
       {
@@ -3710,17 +3710,17 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-098-d",
-        "text": "Lower limb dermatomes lose all L5 and S1 sensory representation",
+        "text": "Lower limb dermatomes lack lumbar nerve supplies",
         "is_correct": false
       },
       {
         "id": "embr-sba-098-c",
-        "text": "Upper limb dermatomes cross over to the contralateral side",
+        "text": "Upper limb dermatomes cross over the anatomical midline",
         "is_correct": false
       },
       {
         "id": "embr-sba-098-e",
-        "text": "There is zero functional sensory overlap between adjacent nerve roots",
+        "text": "There is zero functional nerve overlap across segments",
         "is_correct": false
       }
     ]
@@ -3738,27 +3738,27 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-099-e",
-        "text": "Prechordal plate endoderm",
+        "text": "Prechordal plate embryonic endoderm",
         "is_correct": false
       },
       {
         "id": "embr-sba-099-b",
-        "text": "Somatic lateral plate mesoderm (forms bone, cartilage, and connective tissue)",
+        "text": "Somatic lateral plate mesoderm",
         "is_correct": false
       },
       {
         "id": "embr-sba-099-d",
-        "text": "Surface ectoderm",
+        "text": "Surface embryonic ectoderm layer",
         "is_correct": false
       },
       {
         "id": "embr-sba-099-c",
-        "text": "Neural crest cells",
+        "text": "Ectodermal neural crest cells",
         "is_correct": false
       },
       {
         "id": "embr-sba-099-a",
-        "text": "Myotome of paraxial mesoderm somites (ventrolateral dermomyotome)",
+        "text": "Myotome of paraxial mesoderm",
         "is_correct": true
       }
     ]
@@ -3776,34 +3776,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-100-a",
-        "text": "TBX5 (mutated in Holt-Oram syndrome, causing thumb and cardiac defects)",
+        "text": "TBX5 gene transcription factor",
         "is_correct": true
       },
       {
         "id": "embr-sba-100-c",
-        "text": "HOXD13",
+        "text": "HOXD13 gene transcription factor",
         "is_correct": false
       },
       {
         "id": "embr-sba-100-d",
-        "text": "Sonic Hedgehog",
+        "text": "Sonic hedgehog signaling protein",
         "is_correct": false
       },
       {
         "id": "embr-sba-100-b",
-        "text": "TBX4 and PITX1 (expressed in lower limb / hindlimb)",
+        "text": "TBX4 and PITX1 transcription factors",
         "is_correct": false
       },
       {
         "id": "embr-sba-100-e",
-        "text": "Pax6",
+        "text": "Pax6 eye development factor",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-101",
-    "stem": "Achondroplasia, the most common form of human dwarfism with severe shortening of proximal limbs (rhizomelia), is caused by a gain-of-function mutation in:",
+    "stem": "Achondroplasia is caused by a gain-of-function mutation in which gene?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -3814,27 +3814,27 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-101-c",
-        "text": "SOX9 transcription factor",
+        "text": "SOX9 transcription factor gene",
         "is_correct": false
       },
       {
         "id": "embr-sba-101-d",
-        "text": "SHH (Sonic Hedgehog)",
+        "text": "SHH signaling pathway gene",
         "is_correct": false
       },
       {
         "id": "embr-sba-101-b",
-        "text": "COL2A1 (Type II collagen)",
+        "text": "COL2A1 type II collagen gene",
         "is_correct": false
       },
       {
         "id": "embr-sba-101-e",
-        "text": "COMP (Cartilage Oligomeric Matrix Protein)",
+        "text": "COMP structural protein gene",
         "is_correct": false
       },
       {
         "id": "embr-sba-101-a",
-        "text": "FGFR3 (Fibroblast Growth Factor Receptor 3) on chromosome 4p16",
+        "text": "FGFR3 receptor tyrosine kinase",
         "is_correct": true
       }
     ]
@@ -3852,7 +3852,7 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-102-d",
-        "text": "Complete dorsal dislocation of the patella",
+        "text": "Complete dorsal patellar dislocation",
         "is_correct": false
       },
       {
@@ -3867,19 +3867,19 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-102-a",
-        "text": "Inversion, adduction of the forefoot, and plantar flexion (equinus) of the ankle",
+        "text": "Inversion, adduction, and equinus",
         "is_correct": true
       },
       {
         "id": "embr-sba-102-b",
-        "text": "Eversion, abduction, and extreme dorsiflexion",
+        "text": "Eversion, abduction, dorsiflexion",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-103",
-    "stem": "In Amniotic Band Syndrome, what mechanism causes limb amputations, constriction rings, and pseudosyndactyly?",
+    "stem": "In Amniotic Band Syndrome, what mechanism causes limb amputations and constriction rings?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -3890,34 +3890,34 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-103-e",
-        "text": "Abnormal maternal hyperthermia during neural tube closure",
+        "text": "Abnormal maternal hyperthermic states",
         "is_correct": false
       },
       {
         "id": "embr-sba-103-d",
-        "text": "Premature fusion of epiphyseal growth plates",
+        "text": "Premature epiphyseal growth plate fusion",
         "is_correct": false
       },
       {
         "id": "embr-sba-103-c",
-        "text": "Somatic mutation in the Sonic Hedgehog gene",
+        "text": "Somatic sonic hedgehog gene mutation",
         "is_correct": false
       },
       {
         "id": "embr-sba-103-b",
-        "text": "In utero bacterial thrombophlebitis of the femoral arteries",
+        "text": "In utero arterial thrombophlebitis",
         "is_correct": false
       },
       {
         "id": "embr-sba-103-a",
-        "text": "Rupture of the amnion producing fibrous bands that encircle, constrict, and amputate fetal limbs and digits",
+        "text": "Ruptured amnion fibrous bands",
         "is_correct": true
       }
     ]
   },
   {
     "id": "embr-sba-104",
-    "stem": "Congenital Dislocation of the Hip (Developmental Dysplasia of the Hip, DDH) is most frequently seen in which clinical setting?",
+    "stem": "Congenital Dislocation of the Hip is most frequently seen in which clinical setting?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Embryology",
@@ -3928,12 +3928,12 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-104-c",
-        "text": "Preterm infants with birth weight < 1,000 grams",
+        "text": "Preterm infants with birth weight under 1,000 grams",
         "is_correct": false
       },
       {
         "id": "embr-sba-104-a",
-        "text": "First-born female infants presenting in breech presentation with a positive family history",
+        "text": "First-born females with breech presentation",
         "is_correct": true
       },
       {
@@ -3943,19 +3943,19 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-104-d",
-        "text": "Infants with complete agenesis of the sacrum",
+        "text": "Infants presenting with complete agenesis of the sacrum",
         "is_correct": false
       },
       {
         "id": "embr-sba-104-e",
-        "text": "Infants born to mothers with gestational diabetes",
+        "text": "Infants born to mothers with poorly controlled diabetes",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-105",
-    "stem": "Ectrodactyly ('Split-hand/split-foot malformation' or 'lobster-claw deformity') is caused by:",
+    "stem": "What embryological abnormality causes Ectrodactyly?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Embryology",
@@ -3971,29 +3971,29 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-105-a",
-        "text": "Failure of maintenance of the central portion of the Apical Ectodermal Ridge (AER), resulting in absence of central digital rays (typically 3rd digit)",
+        "text": "Failure of maintenance of the central Apical Ectodermal Ridge",
         "is_correct": true
       },
       {
         "id": "embr-sba-105-e",
-        "text": "Failure of interdigital apoptosis between 1st and 2nd digits",
+        "text": "Failure of interdigital apoptosis between the 1st and 2nd digits",
         "is_correct": false
       },
       {
         "id": "embr-sba-105-b",
-        "text": "Hyperactivity of the Zone of Polarizing Activity (ZPA)",
+        "text": "Hyperactivity of the Zone of Polarizing Activity in the mesoderm",
         "is_correct": false
       },
       {
         "id": "embr-sba-105-c",
-        "text": "Premature lateral limb rotation at week 5",
+        "text": "Premature lateral limb rotation occurring at week 5 of gestation",
         "is_correct": false
       }
     ]
   },
   {
     "id": "embr-sba-106",
-    "stem": "Polydactyly (supernumerary digits) can be preaxial (radial/tibial) or postaxial (ulnar/fibular). Postaxial polydactyly involves an extra digit located:",
+    "stem": "Where is the extra digit located in postaxial polydactyly?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Embryology",
@@ -4004,27 +4004,27 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-106-e",
-        "text": "Attached to the elbow",
+        "text": "Attached directly to the lateral aspect of the elbow joint",
         "is_correct": false
       },
       {
         "id": "embr-sba-106-b",
-        "text": "On the lateral side of the hand (next to the thumb)",
+        "text": "On the lateral side of the hand immediately next to the thumb",
         "is_correct": false
       },
       {
         "id": "embr-sba-106-d",
-        "text": "Emerging from the palm of the hand",
+        "text": "Emerging directly from the center of the palm of the hand",
         "is_correct": false
       },
       {
         "id": "embr-sba-106-a",
-        "text": "On the medial side of the hand (next to the 5th digit/little finger) or lateral side of foot",
+        "text": "On the medial side of the hand",
         "is_correct": true
       },
       {
         "id": "embr-sba-106-c",
-        "text": "Between the 2nd and 3rd digits",
+        "text": "Between the 2nd and 3rd digital rays of the developing hand",
         "is_correct": false
       }
     ]
@@ -4042,12 +4042,12 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "embr-sba-107-e",
-        "text": "Dystrophic precipitation of calcium carbonate",
+        "text": "Dystrophic precipitation of calcium carbonate in matrix",
         "is_correct": false
       },
       {
         "id": "embr-sba-107-d",
-        "text": "Metaplastic conversion of skeletal muscle fibers",
+        "text": "Metaplastic conversion of skeletal muscle fibers into bone",
         "is_correct": false
       },
       {
@@ -4057,12 +4057,12 @@ export const EMBRYOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "embr-sba-107-b",
-        "text": "Intramembranous ossification (direct mineralization of mesenchymal sheets)",
+        "text": "Intramembranous ossification of mesenchymal sheets",
         "is_correct": false
       },
       {
         "id": "embr-sba-107-a",
-        "text": "Endochondral ossification (hyaline cartilage model is gradually replaced by bone matrix)",
+        "text": "Endochondral ossification",
         "is_correct": true
       }
     ]

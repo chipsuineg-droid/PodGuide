@@ -14,28 +14,28 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-001-b",
+        "text": "Primary Percutaneous Coronary Intervention",
+        "is_correct": true
+      },
+      {
+        "id": "med-sba-001-e",
         "text": "Immediate intravenous fibrinolysis within 24 hours regardless of PCI availability",
         "is_correct": false
       },
       {
-        "id": "med-sba-001-e",
+        "id": "med-sba-001-c",
         "text": "Conservative observation with subcutaneous low-molecular-weight heparin alone",
         "is_correct": false
       },
       {
-        "id": "med-sba-001-c",
+        "id": "med-sba-001-d",
         "text": "Oral aspirin 75 mg daily and routine elective outpatient treadmill test",
         "is_correct": false
       },
       {
-        "id": "med-sba-001-d",
+        "id": "med-sba-001-a",
         "text": "Emergency coronary artery bypass grafting as first-line in all STEMI",
         "is_correct": false
-      },
-      {
-        "id": "med-sba-001-a",
-        "text": "Primary Percutaneous Coronary Intervention (PCI) within 120 minutes of first medical contact",
-        "is_correct": true
       }
     ]
   },
@@ -52,7 +52,7 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-002-a",
-        "text": "Aortic valve replacement (surgical SAVR or transcatheter TAVR)",
+        "text": "Aortic valve replacement",
         "is_correct": true
       },
       {
@@ -90,23 +90,23 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-003-d",
+        "text": "Direct Oral Anticoagulant",
+        "is_correct": true
+      },
+      {
+        "id": "med-sba-003-e",
         "text": "Intravenous unfractionated heparin infusion for 6 months",
         "is_correct": false
       },
       {
-        "id": "med-sba-003-e",
+        "id": "med-sba-003-b",
         "text": "No antithrombotic therapy because bleeding risk exceeds benefit",
         "is_correct": false
       },
       {
-        "id": "med-sba-003-b",
+        "id": "med-sba-003-a",
         "text": "Aspirin monotherapy 75 mg daily",
         "is_correct": false
-      },
-      {
-        "id": "med-sba-003-a",
-        "text": "Direct Oral Anticoagulant (DOAC, e.g., Apixaban or Rivaroxaban)",
-        "is_correct": true
       },
       {
         "id": "med-sba-003-c",
@@ -128,13 +128,13 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-004-e",
-        "text": "Furosemide, Potassium chloride, Diltiazem, and Enalapril",
-        "is_correct": false
+        "text": "ARNI, Beta-blocker, MRA, and SGLT2 inhibitor",
+        "is_correct": true
       },
       {
         "id": "med-sba-004-a",
-        "text": "ARNI / ACEi, Beta-blocker (bisoprolol/carvedilol), MRA (spironolactone), and SGLT2 inhibitor (dapagliflozin)",
-        "is_correct": true
+        "text": "Furosemide, Potassium chloride, Diltiazem, and Enalapril",
+        "is_correct": false
       },
       {
         "id": "med-sba-004-c",
@@ -166,28 +166,28 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-005-c",
+        "text": "Oral NSAIDs combined with Colchicine",
+        "is_correct": true
+      },
+      {
+        "id": "med-sba-005-b",
         "text": "Emergency subxiphoid pericardiocentesis without effusion",
         "is_correct": false
       },
       {
-        "id": "med-sba-005-b",
+        "id": "med-sba-005-e",
         "text": "Immediate coronary angiogram and bare-metal stenting",
         "is_correct": false
       },
       {
-        "id": "med-sba-005-e",
+        "id": "med-sba-005-d",
         "text": "High-dose oral Prednisolone monotherapy as first line",
         "is_correct": false
       },
       {
-        "id": "med-sba-005-d",
+        "id": "med-sba-005-a",
         "text": "Systemic fibrinolysis with tissue plasminogen activator",
         "is_correct": false
-      },
-      {
-        "id": "med-sba-005-a",
-        "text": "High-dose oral NSAIDs (e.g., Ibuprofen) combined with oral Colchicine for 3 months",
-        "is_correct": true
       }
     ]
   },
@@ -242,23 +242,23 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-007-b",
+        "text": "Modified Duke criteria",
+        "is_correct": true
+      },
+      {
+        "id": "med-sba-007-e",
         "text": "Jones criteria",
         "is_correct": false
       },
       {
-        "id": "med-sba-007-e",
+        "id": "med-sba-007-d",
         "text": "Centor criteria",
         "is_correct": false
       },
       {
-        "id": "med-sba-007-d",
+        "id": "med-sba-007-a",
         "text": "CURB-65 criteria",
         "is_correct": false
-      },
-      {
-        "id": "med-sba-007-a",
-        "text": "Modified Duke criteria",
-        "is_correct": true
       },
       {
         "id": "med-sba-007-c",
@@ -280,28 +280,28 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-008-b",
+        "text": "Gradual reduction of mean arterial pressure using IV Labetalol or Nicardipine",
+        "is_correct": true
+      },
+      {
+        "id": "med-sba-008-c",
         "text": "Immediate normalization to 120/80 mmHg within 15 minutes",
         "is_correct": false
       },
       {
-        "id": "med-sba-008-c",
+        "id": "med-sba-008-e",
         "text": "Oral sublingual nifedipine capsule bitten and swallowed",
         "is_correct": false
       },
       {
-        "id": "med-sba-008-e",
+        "id": "med-sba-008-d",
         "text": "Immediate bilateral surgical nephrectomy",
         "is_correct": false
       },
       {
-        "id": "med-sba-008-d",
+        "id": "med-sba-008-a",
         "text": "Oral bendroflumethiazide 2.5 mg and discharge home",
         "is_correct": false
-      },
-      {
-        "id": "med-sba-008-a",
-        "text": "Gradual reduction of mean arterial pressure by 20-25% over the first hour using IV Labetalol or Nicardipine",
-        "is_correct": true
       }
     ]
   },
@@ -318,13 +318,13 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-009-c",
-        "text": "Intravenous Adenosine 6 mg rapid push",
-        "is_correct": false
+        "text": "Intravenous Amiodarone",
+        "is_correct": true
       },
       {
         "id": "med-sba-009-a",
-        "text": "Intravenous Amiodarone (300 mg over 10-60 minutes)",
-        "is_correct": true
+        "text": "Intravenous Adenosine 6 mg rapid push",
+        "is_correct": false
       },
       {
         "id": "med-sba-009-b",
@@ -356,7 +356,7 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-010-a",
-        "text": "Autosomal dominant mutation in cardiac sarcomere protein genes (e.g., MYH7, MYBPC3)",
+        "text": "Autosomal dominant mutation in cardiac sarcomere protein genes",
         "is_correct": true
       },
       {
@@ -508,34 +508,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-014-e",
+        "text": "Rifampicin, Isoniazid, Pyrazinamide, and Ethambutol",
+        "is_correct": true
+      },
+      {
+        "id": "med-sba-014-d",
         "text": "Single-drug therapy with Pyrazinamide for 6 months",
         "is_correct": false
       },
       {
-        "id": "med-sba-014-d",
+        "id": "med-sba-014-c",
         "text": "Intravenous Ceftriaxone and Azithromycin for 14 days",
         "is_correct": false
       },
       {
-        "id": "med-sba-014-c",
+        "id": "med-sba-014-b",
         "text": "Ciprofloxacin and Clarithromycin for 6 weeks",
         "is_correct": false
       },
       {
-        "id": "med-sba-014-b",
+        "id": "med-sba-014-a",
         "text": "Rifampicin and Isoniazid alone for 12 months",
         "is_correct": false
-      },
-      {
-        "id": "med-sba-014-a",
-        "text": "Rifampicin, Isoniazid, Pyrazinamide, and Ethambutol (RIPE) for 2 months",
-        "is_correct": true
       }
     ]
   },
   {
     "id": "med-sba-015",
-    "stem": "A 68-year-old male presents with progressive exertional dyspnoea, dry cough, digital clubbing, and bilateral basal fine inspiratory crackles. HRCT reveals subpleural reticulation and honeycombing.",
+    "stem": "A 68-year-old male presents with progressive exertional dyspnoea, dry cough, digital clubbing, and bilateral basal fine inspiratory crackles. HRCT reveals subpleural reticulation and honeycombing. What is the diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Internal Medicine",
@@ -546,28 +546,28 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-015-c",
+        "text": "Idiopathic Pulmonary Fibrosis",
+        "is_correct": true
+      },
+      {
+        "id": "med-sba-015-d",
         "text": "Community-acquired lobar pneumonia",
         "is_correct": false
       },
       {
-        "id": "med-sba-015-d",
+        "id": "med-sba-015-b",
         "text": "Small cell neuroendocrine carcinoma",
         "is_correct": false
       },
       {
-        "id": "med-sba-015-b",
+        "id": "med-sba-015-e",
         "text": "Bronchial asthma with mucus plugging",
         "is_correct": false
       },
       {
-        "id": "med-sba-015-e",
+        "id": "med-sba-015-a",
         "text": "Pulmonary arterial hypertension",
         "is_correct": false
-      },
-      {
-        "id": "med-sba-015-a",
-        "text": "Idiopathic Pulmonary Fibrosis (Usual Interstitial Pneumonia pattern)",
-        "is_correct": true
       }
     ]
   },
@@ -660,18 +660,18 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-018-d",
+        "text": "Overnight Polysomnography",
+        "is_correct": true
+      },
+      {
+        "id": "med-sba-018-b",
         "text": "Resting awake electroencephalogram (EEG)",
         "is_correct": false
       },
       {
-        "id": "med-sba-018-b",
+        "id": "med-sba-018-a",
         "text": "Arterial blood gas sampling during wakefulness",
         "is_correct": false
-      },
-      {
-        "id": "med-sba-018-a",
-        "text": "Overnight Polysomnography (sleep study)",
-        "is_correct": true
       },
       {
         "id": "med-sba-018-e",
@@ -687,7 +687,7 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "med-sba-019",
-    "stem": "A 40-year-old male with a history of recurrent childhood pneumonia presents with chronic daily production of copious purulent foul-smelling sputum. HRCT shows airway dilatation exceeding adjacent vessel caliber ('signet-ring sign').",
+    "stem": "Which underlying diagnosis is most consistent with this presentation and HRCT finding?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Internal Medicine",
@@ -801,7 +801,7 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "med-sba-022",
-    "stem": "A 28-year-old baker develops episodic wheezing, chest tightness, and rhinitis that improves on weekends and vacations. How is the diagnosis confirmed?",
+    "stem": "How is the diagnosis confirmed?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Internal Medicine",
@@ -812,34 +812,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-022-d",
+        "text": "Serial Peak Expiratory Flow charting at work compared to rest days",
+        "is_correct": true
+      },
+      {
+        "id": "med-sba-022-c",
         "text": "Serum IgA level measurement",
         "is_correct": false
       },
       {
-        "id": "med-sba-022-c",
+        "id": "med-sba-022-b",
         "text": "Chest radiograph showing hyperinflation",
         "is_correct": false
       },
       {
-        "id": "med-sba-022-b",
+        "id": "med-sba-022-e",
         "text": "Single resting spirometry performed on a Sunday morning",
         "is_correct": false
       },
       {
-        "id": "med-sba-022-e",
+        "id": "med-sba-022-a",
         "text": "Sweat chloride test",
         "is_correct": false
-      },
-      {
-        "id": "med-sba-022-a",
-        "text": "Serial Peak Expiratory Flow (PEF) charting at work compared to rest days",
-        "is_correct": true
       }
     ]
   },
   {
     "id": "med-sba-023",
-    "stem": "A 56-year-old cirrhotic male presents with acute confusion, reversed sleep cycle, and asterixis following an upper gastrointestinal bleed. What is the first-line medical therapy?",
+    "stem": "What is the appropriate first-line medical therapy?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Internal Medicine",
@@ -850,7 +850,7 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-023-a",
-        "text": "Lactulose (titrated to 2-3 soft stools/day) plus Rifaximin",
+        "text": "Lactulose combined with oral Rifaximin therapy",
         "is_correct": true
       },
       {
@@ -860,7 +860,7 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "med-sba-023-d",
-        "text": "Immediate total proctocolectomy",
+        "text": "Immediate total proctocolectomy procedure",
         "is_correct": false
       },
       {
@@ -877,7 +877,7 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "med-sba-024",
-    "stem": "A cirrhotic patient with ascites presents with low-grade fever and mild diffuse abdominal tenderness. Paracentesis yields an ascitic fluid absolute neutrophil count of 380/uL. What is the diagnosis?",
+    "stem": "What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Internal Medicine",
@@ -888,34 +888,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-024-a",
-        "text": "Spontaneous Bacterial Peritonitis (SBP); treat with IV Cefotaxime and IV Albumin",
+        "text": "Spontaneous bacterial peritonitis",
         "is_correct": true
       },
       {
         "id": "med-sba-024-b",
-        "text": "Secondary bacterial peritonitis requiring immediate emergency laparotomy",
+        "text": "Secondary bacterial peritonitis",
         "is_correct": false
       },
       {
         "id": "med-sba-024-c",
-        "text": "Tuberculous peritonitis requiring 12 months of quadruple therapy",
+        "text": "Tuberculous peritonitis",
         "is_correct": false
       },
       {
         "id": "med-sba-024-e",
-        "text": "Malignant ascites requiring intraperitoneal chemotherapy",
+        "text": "Malignant ascites",
         "is_correct": false
       },
       {
         "id": "med-sba-024-d",
-        "text": "Chylous ascites requiring medium-chain triglyceride diet",
+        "text": "Chylous ascites",
         "is_correct": false
       }
     ]
   },
   {
     "id": "med-sba-025",
-    "stem": "A 28-year-old woman presents with chronic diarrhoea, bloating, iron deficiency anaemia, and a blistering pruritic rash on her extensor elbows and knees. What serological test is most sensitive and specific?",
+    "stem": "Which serological test is most sensitive and specific?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Internal Medicine",
@@ -926,27 +926,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-025-a",
-        "text": "IgA Tissue Transglutaminase (anti-tTG) antibody",
+        "text": "Anti-tissue transglutaminase IgA antibody",
         "is_correct": true
       },
       {
         "id": "med-sba-025-b",
-        "text": "Anti-nuclear antibody (ANA)",
+        "text": "Anti-nuclear antibody test",
         "is_correct": false
       },
       {
         "id": "med-sba-025-c",
-        "text": "Anti-mitochondrial antibody (AMA)",
+        "text": "Anti-mitochondrial antibody test",
         "is_correct": false
       },
       {
         "id": "med-sba-025-d",
-        "text": "Serum gastrin level",
+        "text": "Serum fasting gastrin level",
         "is_correct": false
       },
       {
         "id": "med-sba-025-e",
-        "text": "Anti-neutrophil cytoplasmic antibody (ANCA)",
+        "text": "Anti-neutrophil cytoplasmic antibody",
         "is_correct": false
       }
     ]
@@ -991,7 +991,7 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "med-sba-027",
-    "stem": "A 19-year-old student presents with tremor, dysarthria, personality changes, elevated transaminases, and brown-green rings at the limbus of the cornea (Kayser-Fleischer rings). What is the defect?",
+    "stem": "What is the underlying genetic and biochemical defect?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Internal Medicine",
@@ -1002,34 +1002,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-027-c",
-        "text": "Alpha-1 antitrypsin deficiency with PAS-positive liver inclusions",
+        "text": "Alpha-1 antitrypsin deficiency with inclusions",
         "is_correct": false
       },
       {
         "id": "med-sba-027-d",
-        "text": "Autoimmune hepatitis with anti-LKM1 antibodies",
+        "text": "Autoimmune hepatitis with anti-LKM1",
         "is_correct": false
       },
       {
         "id": "med-sba-027-e",
-        "text": "Prion protein misfolding (Creutzfeldt-Jakob disease)",
+        "text": "Prion protein misfolding encephalopathy",
         "is_correct": false
       },
       {
         "id": "med-sba-027-b",
-        "text": "Autosomal dominant mutation in HFE causing iron overload",
+        "text": "Autosomal dominant HFE gene mutation",
         "is_correct": false
       },
       {
         "id": "med-sba-027-a",
-        "text": "Autosomal recessive mutation in ATP7B impairing biliary copper excretion (Wilson's disease)",
+        "text": "Autosomal recessive ATP7B mutation",
         "is_correct": true
       }
     ]
   },
   {
     "id": "med-sba-028",
-    "stem": "A 52-year-old male presents with bronze skin pigmentation, erectile dysfunction, diabetes mellitus, and hepatomegaly. Serum ferritin is 1,800 ng/mL with transferrin saturation 85%. What is the management?",
+    "stem": "What is the appropriate initial management?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Internal Medicine",
@@ -1040,34 +1040,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-028-a",
-        "text": "Therapeutic phlebotomy (venesection) targeting serum ferritin 50-100 ng/mL",
+        "text": "Therapeutic phlebotomy venesection therapy",
         "is_correct": true
       },
       {
         "id": "med-sba-028-b",
-        "text": "Oral iron supplementation with ascorbic acid",
+        "text": "Oral iron supplementation therapy",
         "is_correct": false
       },
       {
         "id": "med-sba-028-c",
-        "text": "Immediate orthotopic liver transplantation",
+        "text": "Orthotopic liver transplantation surgery",
         "is_correct": false
       },
       {
         "id": "med-sba-028-e",
-        "text": "Bile acid sequestrant therapy",
+        "text": "Bile acid sequestrant medication",
         "is_correct": false
       },
       {
         "id": "med-sba-028-d",
-        "text": "Systemic high-dose corticosteroid therapy",
+        "text": "Systemic corticosteroid medication",
         "is_correct": false
       }
     ]
   },
   {
     "id": "med-sba-029",
-    "stem": "A 72-year-old male with atrial fibrillation develops sudden severe periumbilical abdominal pain out of proportion to mild tenderness on physical examination. What is the emergency diagnosis?",
+    "stem": "What is the most likely emergency diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Internal Medicine",
@@ -1093,19 +1093,19 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "med-sba-029-b",
-        "text": "Perforated duodenal ulcer with board-like peritonitis",
+        "text": "Perforated duodenal ulcer",
         "is_correct": false
       },
       {
         "id": "med-sba-029-a",
-        "text": "Acute Mesenteric Ischaemia (superior mesenteric artery embolus)",
+        "text": "Acute mesenteric ischaemia",
         "is_correct": true
       }
     ]
   },
   {
     "id": "med-sba-030",
-    "stem": "A 70-year-old female develops profuse watery foul-smelling diarrhoea, abdominal cramping, and leukocytosis 5 days after receiving IV Clindamycin. What is the first-line treatment?",
+    "stem": "What is the appropriate first-line treatment?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Internal Medicine",
@@ -1116,7 +1116,7 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-030-c",
-        "text": "Intravenous Ampicillin and Gentamicin",
+        "text": "Intravenous ampicillin and gentamicin",
         "is_correct": false
       },
       {
@@ -1126,24 +1126,24 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "med-sba-030-b",
-        "text": "Oral Loperamide to halt diarrhoeal fluid loss",
+        "text": "Oral loperamide anti-diarrheal agent",
         "is_correct": false
       },
       {
         "id": "med-sba-030-a",
-        "text": "Oral Vancomycin (125 mg QDS) or oral Fidaxomicin (200 mg BD)",
+        "text": "Oral vancomycin or oral fidaxomicin",
         "is_correct": true
       },
       {
         "id": "med-sba-030-d",
-        "text": "Oral Metronidazole alone as primary first line in all cases",
+        "text": "Oral metronidazole monotherapy",
         "is_correct": false
       }
     ]
   },
   {
     "id": "med-sba-031",
-    "stem": "A 45-year-old obese, type 2 diabetic male has asymptomatic elevated ALT > AST and diffuse echogenicity on liver ultrasound. Other liver causes are excluded. What is the primary therapy?",
+    "stem": "What is the primary recommended therapy?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Internal Medicine",
@@ -1154,12 +1154,12 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-031-a",
-        "text": "Lifestyle modification and structured weight loss of 7% to 10% of total body weight",
+        "text": "Lifestyle modification and structured weight loss",
         "is_correct": true
       },
       {
         "id": "med-sba-031-b",
-        "text": "High-dose oral systemic corticosteroids for 1 year",
+        "text": "High-dose oral systemic corticosteroid course",
         "is_correct": false
       },
       {
@@ -1181,7 +1181,7 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "med-sba-032",
-    "stem": "A 55-year-old male with longstanding heartburn undergoes endoscopy showing salmon-pink tongues extending 4 cm into the distal oesophagus with intestinal metaplasia. What is the condition?",
+    "stem": "What is the most likely condition?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Internal Medicine",
@@ -1192,22 +1192,22 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-032-a",
-        "text": "Barrett's Oesophagus; premalignant for oesophageal adenocarcinoma",
+        "text": "Barrett's oesophagus",
         "is_correct": true
       },
       {
         "id": "med-sba-032-b",
-        "text": "Squamous cell papilloma with zero malignant potential",
+        "text": "Squamous cell papilloma",
         "is_correct": false
       },
       {
         "id": "med-sba-032-c",
-        "text": "Oesophageal candidiasis requiring oral fluconazole",
+        "text": "Oesophageal candidiasis",
         "is_correct": false
       },
       {
         "id": "med-sba-032-d",
-        "text": "Achalasia cardia requiring laparoscopic myotomy",
+        "text": "Achalasia cardia",
         "is_correct": false
       },
       {
@@ -1219,7 +1219,7 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "med-sba-033",
-    "stem": "A 50-year-old female presents with persistent generalized pruritus without jaundice and elevated alkaline phosphatase. Anti-Mitochondrial Antibodies (AMA M2) are positive. What is the diagnosis?",
+    "stem": "What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Internal Medicine",
@@ -1230,34 +1230,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-033-e",
-        "text": "Wilson's disease treated with penicillamine",
+        "text": "Wilson's disease",
         "is_correct": false
       },
       {
         "id": "med-sba-033-d",
-        "text": "Hepatitis C infection requiring antiviral therapy",
+        "text": "Hepatitis C infection",
         "is_correct": false
       },
       {
         "id": "med-sba-033-c",
-        "text": "Autoimmune hepatitis type 1 treated with azathioprine",
+        "text": "Autoimmune hepatitis type 1",
         "is_correct": false
       },
       {
         "id": "med-sba-033-b",
-        "text": "Primary Sclerosing Cholangitis associated with ulcerative colitis",
+        "text": "Primary sclerosing cholangitis",
         "is_correct": false
       },
       {
         "id": "med-sba-033-a",
-        "text": "Primary Biliary Cholangitis (PBC); treated with Ursodeoxycholic Acid (UDCA)",
+        "text": "Primary biliary cholangitis",
         "is_correct": true
       }
     ]
   },
   {
     "id": "med-sba-034",
-    "stem": "A 32-year-old woman presents with severe generalized edema, heavy proteinuria (6.5 g/24h), and serum albumin 18 g/L. What is the defining diagnostic constellation?",
+    "stem": "What is the defining clinical syndrome?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Internal Medicine",
@@ -1268,34 +1268,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-034-a",
-        "text": "Nephrotic Syndrome (proteinuria >3.5 g/24h, hypoalbuminaemia <30 g/L, and edema)",
+        "text": "Nephrotic syndrome",
         "is_correct": true
       },
       {
         "id": "med-sba-034-b",
-        "text": "Nephritic syndrome with active hematuria and red cell casts",
+        "text": "Nephritic syndrome",
         "is_correct": false
       },
       {
         "id": "med-sba-034-c",
-        "text": "Acute pyelonephritis with costovertebral tenderness",
+        "text": "Acute pyelonephritis",
         "is_correct": false
       },
       {
         "id": "med-sba-034-e",
-        "text": "Primary hyperaldosteronism with hypokalaemia",
+        "text": "Primary hyperaldosteronism",
         "is_correct": false
       },
       {
         "id": "med-sba-034-d",
-        "text": "Congestive heart failure with transudative fluid retention",
+        "text": "Congestive heart failure",
         "is_correct": false
       }
     ]
   },
   {
     "id": "med-sba-035",
-    "stem": "A 10-year-old boy presents with smoky brown urine, periorbital edema, oliguria, and hypertension 2 weeks after untreated streptococcal impetigo. What is the classic complement profile?",
+    "stem": "What is the expected complement profile?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Internal Medicine",
@@ -1306,34 +1306,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-035-a",
-        "text": "Low serum C3 complement with normal or mildly reduced C4 (Post-Streptococcal Glomerulonephritis)",
+        "text": "Low serum C3 complement level",
         "is_correct": true
       },
       {
         "id": "med-sba-035-b",
-        "text": "Markedly elevated serum C3 and C4 complement levels",
+        "text": "Markedly elevated serum complement",
         "is_correct": false
       },
       {
         "id": "med-sba-035-e",
-        "text": "Isolated elevation of complement factor H",
+        "text": "Isolated elevation of factor H",
         "is_correct": false
       },
       {
         "id": "med-sba-035-d",
-        "text": "Normal complement profile in all patients",
+        "text": "Normal serum complement profile",
         "is_correct": false
       },
       {
         "id": "med-sba-035-c",
-        "text": "Profound deficiency of C1 esterase inhibitor",
+        "text": "Profound C1 esterase deficiency",
         "is_correct": false
       }
     ]
   },
   {
     "id": "med-sba-036",
-    "stem": "A patient with CKD stage 5 has serum potassium 7.2 mmol/L. ECG shows tall peaked T waves, absent P waves, and widened QRS. What is the immediate first-line drug?",
+    "stem": "What is the immediate first-line drug therapy?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Internal Medicine",
@@ -1344,27 +1344,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-036-a",
-        "text": "Intravenous 10% Calcium Gluconate (10 mL over 2-5 minutes)",
+        "text": "Intravenous calcium gluconate",
         "is_correct": true
       },
       {
         "id": "med-sba-036-d",
-        "text": "Immediate hemodialysis without pharmacological stabilization",
+        "text": "Immediate emergency hemodialysis",
         "is_correct": false
       },
       {
         "id": "med-sba-036-e",
-        "text": "Subcutaneous insulin without dextrose",
+        "text": "Subcutaneous regular insulin",
         "is_correct": false
       },
       {
         "id": "med-sba-036-b",
-        "text": "Intravenous Furosemide 80 mg bolus alone",
+        "text": "Intravenous furosemide bolus",
         "is_correct": false
       },
       {
         "id": "med-sba-036-c",
-        "text": "Oral sodium polystyrene sulfonate resin alone",
+        "text": "Oral sodium polystyrene resin",
         "is_correct": false
       }
     ]
@@ -1382,17 +1382,17 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-037-d",
-        "text": "Medullary thyroid carcinoma and pheochromocytoma",
+        "text": "Medullary thyroid carcinoma",
         "is_correct": false
       },
       {
         "id": "med-sba-037-c",
-        "text": "Pulmonary arteriovenous fistulas in all lobes",
+        "text": "Pulmonary arteriovenous fistulas",
         "is_correct": false
       },
       {
         "id": "med-sba-037-e",
-        "text": "Sertoli-Leydig cell tumors of the testis",
+        "text": "Sertoli-Leydig cell tumors",
         "is_correct": false
       },
       {
@@ -1402,14 +1402,14 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "med-sba-037-a",
-        "text": "Intracranial saccular (berry) aneurysms of the Circle of Willis",
+        "text": "Intracranial saccular aneurysms",
         "is_correct": true
       }
     ]
   },
   {
     "id": "med-sba-038",
-    "stem": "A 4-year-old child presents with sudden facial swelling, massive proteinuria, and hypoalbuminaemia. Light microscopy of renal biopsy is normal, but electron microscopy shows podocyte foot process effacement.",
+    "stem": "A 4-year-old child presents with sudden facial swelling, massive proteinuria, and hypoalbuminaemia. Light microscopy of renal biopsy is normal, but electron microscopy shows podocyte foot process effacement. What is the most likely diagnosis?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Internal Medicine",
@@ -1420,27 +1420,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-038-b",
-        "text": "Focal Segmental Glomerulosclerosis requiring immediate calcineurin inhibitors",
+        "text": "Focal segmental glomerulosclerosis",
         "is_correct": false
       },
       {
         "id": "med-sba-038-a",
-        "text": "Minimal Change Disease; treated first-line with oral Corticosteroids (Prednisolone)",
+        "text": "Minimal change nephropathy",
         "is_correct": true
       },
       {
         "id": "med-sba-038-d",
-        "text": "IgA nephropathy with mesangial proliferation",
+        "text": "Immunoglobulin A nephropathy",
         "is_correct": false
       },
       {
         "id": "med-sba-038-c",
-        "text": "Membranous nephropathy with subepithelial deposits",
+        "text": "Membranous glomerulopathy",
         "is_correct": false
       },
       {
         "id": "med-sba-038-e",
-        "text": "Alport syndrome with split glomerular basement membrane",
+        "text": "Alport hereditary nephritis",
         "is_correct": false
       }
     ]
@@ -1458,27 +1458,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-039-d",
-        "text": "Lupus nephritis class IV (diffuse proliferative)",
+        "text": "Lupus nephritis class four",
         "is_correct": false
       },
       {
         "id": "med-sba-039-a",
-        "text": "Anti-GBM Disease (Goodpasture Syndrome)",
+        "text": "Anti-basement membrane disease",
         "is_correct": true
       },
       {
         "id": "med-sba-039-b",
-        "text": "Granulomatosis with polyangiitis (c-ANCA positive)",
+        "text": "Granulomatosis with polyangiitis",
         "is_correct": false
       },
       {
         "id": "med-sba-039-e",
-        "text": "Post-streptococcal glomerulonephritis with granular subepithelial humps",
+        "text": "Post-streptococcal glomerulitis",
         "is_correct": false
       },
       {
         "id": "med-sba-039-c",
-        "text": "Microscopic polyangiitis (p-ANCA positive)",
+        "text": "Microscopic polyangiitis syndrome",
         "is_correct": false
       }
     ]
@@ -1496,27 +1496,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-040-d",
-        "text": "Diabetic ketoacidosis with high anion gap",
+        "text": "Diabetic ketoacidotic disturbance",
         "is_correct": false
       },
       {
         "id": "med-sba-040-a",
-        "text": "Distal Renal Tubular Acidosis (Type 1 RTA)",
+        "text": "Distal renal tubular acidosis",
         "is_correct": true
       },
       {
         "id": "med-sba-040-b",
-        "text": "Proximal Renal Tubular Acidosis (Type 2 RTA)",
+        "text": "Proximal renal tubular acidosis",
         "is_correct": false
       },
       {
         "id": "med-sba-040-c",
-        "text": "Hyperkalaemic Renal Tubular Acidosis (Type 4 RTA)",
+        "text": "Hyperkalaemic renal tubular acidosis",
         "is_correct": false
       },
       {
         "id": "med-sba-040-e",
-        "text": "Lactic acidosis secondary to circulatory collapse",
+        "text": "Circulatory lactic acidosis state",
         "is_correct": false
       }
     ]
@@ -1534,27 +1534,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-041-a",
-        "text": "Pre-renal azotaemia (NSAID afferent arteriolar constriction + ACEi efferent arteriolar dilatation)",
+        "text": "Pre-renal azotaemia with drugs",
         "is_correct": true
       },
       {
         "id": "med-sba-041-b",
-        "text": "Acute tubular necrosis with extensive muddy brown granular casts",
+        "text": "Acute tubular necrosis syndrome",
         "is_correct": false
       },
       {
         "id": "med-sba-041-c",
-        "text": "Post-renal acute urinary tract obstruction by benign prostatic hyperplasia",
+        "text": "Post-renal urinary tract blockage",
         "is_correct": false
       },
       {
         "id": "med-sba-041-e",
-        "text": "Renal vein thrombosis",
+        "text": "Renal vascular venous thrombosis",
         "is_correct": false
       },
       {
         "id": "med-sba-041-d",
-        "text": "Rapidly progressive crescentic glomerulonephritis",
+        "text": "Rapidly progressive glomerulitis",
         "is_correct": false
       }
     ]
@@ -1572,34 +1572,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-042-d",
-        "text": "Excessive intestinal calcium absorption driven by calcitriol",
+        "text": "Excessive intestinal calcium uptake",
         "is_correct": false
       },
       {
         "id": "med-sba-042-c",
-        "text": "Excessive urinary excretion of phosphate causing hypophosphataemia",
+        "text": "Excessive urinary phosphate loss",
         "is_correct": false
       },
       {
         "id": "med-sba-042-e",
-        "text": "Adrenal cortex destruction causing mineralocorticoid deficiency",
+        "text": "Adrenal cortex tissue failure",
         "is_correct": false
       },
       {
         "id": "med-sba-042-b",
-        "text": "Primary parathyroid chief cell adenoma autonomous hypersecretion",
+        "text": "Primary parathyroid cell tumor",
         "is_correct": false
       },
       {
         "id": "med-sba-042-a",
-        "text": "Phosphate retention and impaired renal 1-alpha-hydroxylation of Vitamin D leading to hypocalcaemia",
+        "text": "Phosphate retention and vitamin d",
         "is_correct": true
       }
     ]
   },
   {
     "id": "med-sba-043",
-    "stem": "A 22-year-old male presents with recurrent episodes of gross visible haematuria occurring 1 to 2 days after upper respiratory tract infections ('synpharyngitic haematuria'). Renal biopsy shows mesangial IgA deposition.",
+    "stem": "A 22-year-old male presents with recurrent episodes of gross visible haematuria occurring 1 to 2 days after upper respiratory tract infections. Renal biopsy shows mesangial IgA deposition. What is the diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Internal Medicine",
@@ -1610,34 +1610,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-043-b",
-        "text": "Post-Streptococcal Glomerulonephritis with 2-week latent period",
+        "text": "Post-streptococcal glomerulonephritis",
         "is_correct": false
       },
       {
         "id": "med-sba-043-a",
-        "text": "IgA Nephropathy (Berger's Disease)",
+        "text": "Immunoglobulin A nephropathy",
         "is_correct": true
       },
       {
         "id": "med-sba-043-c",
-        "text": "Alport syndrome with high-frequency sensorineural hearing loss",
+        "text": "Alport hereditary nephritis",
         "is_correct": false
       },
       {
         "id": "med-sba-043-e",
-        "text": "Henoch-Schönlein purpura without skin rash",
+        "text": "Henoch-schonlein purpuric syndrome",
         "is_correct": false
       },
       {
         "id": "med-sba-043-d",
-        "text": "Membranoproliferative glomerulonephritis",
+        "text": "Membranoproliferative glomerulitis",
         "is_correct": false
       }
     ]
   },
   {
     "id": "med-sba-044",
-    "stem": "Which of the following is an absolute indication for emergency renal replacement therapy (haemodialysis) in acute kidney injury?",
+    "stem": "Which of the following is an absolute indication for emergency renal replacement therapy in acute kidney injury?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Internal Medicine",
@@ -1648,27 +1648,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-044-c",
-        "text": "Isolated mild proteinuria (0.5 g/24h) without fluid overload",
+        "text": "Isolated mild proteinuria state",
         "is_correct": false
       },
       {
         "id": "med-sba-044-d",
-        "text": "Serum urea of 12 mmol/L with normal acid-base balance",
+        "text": "Serum urea of 12 mmol/l",
         "is_correct": false
       },
       {
         "id": "med-sba-044-b",
-        "text": "Asymptomatic mild serum creatinine elevation from 80 to 140 umol/L",
+        "text": "Asymptomatic creatinine increase",
         "is_correct": false
       },
       {
         "id": "med-sba-044-a",
-        "text": "Refractory hyperkalaemia (>6.5 mmol/L) with ECG changes unresponsive to medical therapy",
+        "text": "Refractory hyperkalaemia with ecg",
         "is_correct": true
       },
       {
         "id": "med-sba-044-e",
-        "text": "Mild peripheral pedal edema responsive to 20 mg oral furosemide",
+        "text": "Mild responsive peripheral edema",
         "is_correct": false
       }
     ]
@@ -1686,27 +1686,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-045-c",
-        "text": "Oral glucose tolerance test with serum insulin",
+        "text": "Oral glucose tolerance testing",
         "is_correct": false
       },
       {
         "id": "med-sba-045-b",
-        "text": "Overnight 1 mg dexamethasone suppression test",
+        "text": "Dexamethasone suppression test",
         "is_correct": false
       },
       {
         "id": "med-sba-045-a",
-        "text": "Short Synacthen (cosyntropin) ACTH stimulation test",
+        "text": "Short synacthen stimulation test",
         "is_correct": true
       },
       {
         "id": "med-sba-045-e",
-        "text": "Thyroid-stimulating hormone (TSH) level alone",
+        "text": "Thyroid stimulating hormone level",
         "is_correct": false
       },
       {
         "id": "med-sba-045-d",
-        "text": "24-hour urinary free cortisol measurement",
+        "text": "Urinary free cortisol analysis",
         "is_correct": false
       }
     ]
@@ -1724,34 +1724,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-046-b",
-        "text": "Toxic multinodular goitre with autonomous hyperfunctioning adenomas",
+        "text": "Toxic multinodular goitre state",
         "is_correct": false
       },
       {
         "id": "med-sba-046-a",
-        "text": "Graves' Disease caused by Thyroid-Stimulating Immunoglobulin (TSH-receptor autoantibodies)",
+        "text": "Graves disease with antibodies",
         "is_correct": true
       },
       {
         "id": "med-sba-046-c",
-        "text": "Subacute granulomatous (de Quervain) thyroiditis",
+        "text": "Subacute granulomatous thyroiditis",
         "is_correct": false
       },
       {
         "id": "med-sba-046-e",
-        "text": "Pituitary TSH-secreting neuroendocrine adenoma",
+        "text": "Pituitary hormone adenoma mass",
         "is_correct": false
       },
       {
         "id": "med-sba-046-d",
-        "text": "Hashimoto's thyroiditis in early destructive phase",
+        "text": "Hashimoto thyroiditis disorder",
         "is_correct": false
       }
     ]
   },
   {
     "id": "med-sba-047",
-    "stem": "A 58-year-old woman presents with recurrent calcium nephrolithiasis, generalized bone aches, abdominal pain from peptic ulcers, and depression ('bones, stones, abdominal groans, psychic moans'). Serum calcium is 2.85 mmol/L with high intact PTH.",
+    "stem": "A 58-year-old woman presents with recurrent calcium nephrolithiasis, generalized bone aches, abdominal pain from peptic ulcers, and depression. Serum calcium is 2.85 mmol/L with high intact PTH. What is the diagnosis?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Internal Medicine",
@@ -1762,27 +1762,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-047-c",
-        "text": "Humoral hypercalcaemia of malignancy driven by PTHrP",
+        "text": "Humoral hypercalcaemia of cancer",
         "is_correct": false
       },
       {
         "id": "med-sba-047-b",
-        "text": "Secondary hyperparathyroidism secondary to chronic kidney disease",
+        "text": "Secondary hyperparathyroid state",
         "is_correct": false
       },
       {
         "id": "med-sba-047-e",
-        "text": "Vitamin D intoxication",
+        "text": "Vitamin d toxicity syndrome",
         "is_correct": false
       },
       {
         "id": "med-sba-047-d",
-        "text": "Familial hypocalciuric hypercalcaemia (FHH)",
+        "text": "Familial hypocalciuric disorder",
         "is_correct": false
       },
       {
         "id": "med-sba-047-a",
-        "text": "Primary Hyperparathyroidism most commonly due to a solitary parathyroid adenoma (85%)",
+        "text": "Primary hyperparathyroid adenoma",
         "is_correct": true
       }
     ]
@@ -1800,34 +1800,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-048-b",
-        "text": "Single morning serum cortisol measurement at 9:00 AM",
+        "text": "Single morning cortisol level",
         "is_correct": false
       },
       {
         "id": "med-sba-048-c",
-        "text": "Random spot urine cortisol dipstick testing",
+        "text": "Random spot urine cortisol test",
         "is_correct": false
       },
       {
         "id": "med-sba-048-a",
-        "text": "24-hour urinary free cortisol, late-night salivary cortisol, or 1 mg overnight dexamethasone suppression test",
+        "text": "Urinary free cortisol assay",
         "is_correct": true
       },
       {
         "id": "med-sba-048-e",
-        "text": "Short Synacthen stimulation test",
+        "text": "Short synacthen testing method",
         "is_correct": false
       },
       {
         "id": "med-sba-048-d",
-        "text": "Serum aldosterone-to-renin ratio",
+        "text": "Serum aldosterone ratio assay",
         "is_correct": false
       }
     ]
   },
   {
     "id": "med-sba-049",
-    "stem": "A 44-year-old male presents with episodic pounding headaches, profuse diaphoresis, palpitations, and severe hypertension (BP 210/120 mmHg). What is the mandatory pharmacological sequence prior to surgery?",
+    "stem": "A 44-year-old male presents with episodic pounding headaches, profuse diaphoresis, palpitations, and severe hypertension. What is the mandatory pharmacological sequence prior to surgery?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Internal Medicine",
@@ -1838,34 +1838,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-049-e",
-        "text": "Bilateral renal denervation",
+        "text": "Bilateral renal nerve ablation",
         "is_correct": false
       },
       {
         "id": "med-sba-049-b",
-        "text": "Beta-blocker monotherapy (Propranolol) first without alpha blockade",
+        "text": "Beta-blocker monotherapy first",
         "is_correct": false
       },
       {
         "id": "med-sba-049-d",
-        "text": "High-dose intravenous loop diuretics and dietary sodium restriction",
+        "text": "High-dose diuretic treatment",
         "is_correct": false
       },
       {
         "id": "med-sba-049-a",
-        "text": "Alpha-adrenergic blockade (e.g., Phenoxybenzamine) first, followed by Beta-blocker initiation after adequate alpha blockade",
+        "text": "Alpha blockade then beta blockade",
         "is_correct": true
       },
       {
         "id": "med-sba-049-c",
-        "text": "Immediate laparoscopic adrenalectomy without medical preparation",
+        "text": "Immediate adrenalectomy surgery",
         "is_correct": false
       }
     ]
   },
   {
     "id": "med-sba-050",
-    "stem": "A 45-year-old female presents with lethargy, cold intolerance, weight gain, constipation, dry skin, and a non-tender goitre. TSH is 18 mIU/L with low free T4 and high anti-TPO antibodies.",
+    "stem": "A 45-year-old female presents with lethargy, cold intolerance, weight gain, constipation, dry skin, and a non-tender goitre. TSH is 18 mIU/L with low free T4 and high anti-TPO antibodies. What is the diagnosis and management?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Internal Medicine",
@@ -1876,34 +1876,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-050-e",
-        "text": "Euthyroid sick syndrome in critical illness",
+        "text": "Euthyroid sick illness syndrome",
         "is_correct": false
       },
       {
         "id": "med-sba-050-d",
-        "text": "Riedel's invasive fibrous thyroiditis",
+        "text": "Riedel invasive thyroiditis",
         "is_correct": false
       },
       {
         "id": "med-sba-050-b",
-        "text": "Graves' disease treated with carbimazole and radioiodine",
+        "text": "Graves disease drug therapy",
         "is_correct": false
       },
       {
         "id": "med-sba-050-c",
-        "text": "Subacute de Quervain thyroiditis treated with NSAIDs",
+        "text": "Subacute thyroiditis protocol",
         "is_correct": false
       },
       {
         "id": "med-sba-050-a",
-        "text": "Hashimoto's Thyroiditis; treated with lifelong oral Levothyroxine replacement",
+        "text": "Hashimoto thyroiditis and thyroxine",
         "is_correct": true
       }
     ]
   },
   {
     "id": "med-sba-051",
-    "stem": "A 68-year-old male with small cell lung cancer has asymptomatic hyponatraemia (Na+ 122 mmol/L), serum osmolality 250 mOsm/kg, urine osmolality 450 mOsm/kg, and urine sodium 45 mmol/L in a euvolaemic state.",
+    "stem": "A 68-year-old male with small cell lung cancer has asymptomatic hyponatraemia, serum osmolality 250 mOsm/kg, urine osmolality 450 mOsm/kg, and urine sodium 45 mmol/L in a euvolaemic state. What is the diagnosis and management?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Internal Medicine",
@@ -1914,27 +1914,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-051-a",
-        "text": "Syndrome of Inappropriate Antidiuretic Hormone (SIADH); manage with fluid restriction",
+        "text": "Syndrome of inappropriate adh",
         "is_correct": true
       },
       {
         "id": "med-sba-051-b",
-        "text": "Hypovolaemic hyponatraemia managed with rapid 3-litre normal saline infusion",
+        "text": "Hypovolaemic hyponatraemia state",
         "is_correct": false
       },
       {
         "id": "med-sba-051-e",
-        "text": "Primary psychogenic polydipsia managed with salt tablets",
+        "text": "Primary psychogenic polydipsia",
         "is_correct": false
       },
       {
         "id": "med-sba-051-c",
-        "text": "Cerebral salt wasting treated with fluid restriction alone",
+        "text": "Cerebral salt wasting syndrome",
         "is_correct": false
       },
       {
         "id": "med-sba-051-d",
-        "text": "Central diabetes insipidus managed with desmopressin",
+        "text": "Central diabetes insipidus",
         "is_correct": false
       }
     ]
@@ -1952,27 +1952,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-052-e",
-        "text": "Complete water deprivation with no sodium monitoring",
+        "text": "Complete water deprivation",
         "is_correct": false
       },
       {
         "id": "med-sba-052-d",
-        "text": "Sodium correction is unnecessary because chronic hyponatraemia carries zero risk",
+        "text": "Sodium correction is unnecessary",
         "is_correct": false
       },
       {
         "id": "med-sba-052-c",
-        "text": "Rapid correction to 145 mmol/L within 6 hours using 3% saline",
+        "text": "Rapid correction within 6 hours",
         "is_correct": false
       },
       {
         "id": "med-sba-052-b",
-        "text": "At least 20 to 25 mmol/L in 24 hours to rapidly normalize sodium",
+        "text": "At least 20 mmol/L in 24 hours",
         "is_correct": false
       },
       {
         "id": "med-sba-052-a",
-        "text": "No more than 8 to 10 mmol/L in 24 hours (or <=6-8 mmol/L in high-risk patients)",
+        "text": "No more than 8 mmol/L in 24 hours",
         "is_correct": true
       }
     ]
@@ -1990,27 +1990,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-053-d",
-        "text": "Liddle syndrome with pseudoaldosteronism",
+        "text": "Liddle syndrome",
         "is_correct": false
       },
       {
         "id": "med-sba-053-b",
-        "text": "Renal artery stenosis with elevated plasma renin activity",
+        "text": "Renal artery stenosis",
         "is_correct": false
       },
       {
         "id": "med-sba-053-a",
-        "text": "Primary Hyperaldosteronism (Conn's Syndrome / bilateral adrenal hyperplasia)",
+        "text": "Primary hyperaldosteronism",
         "is_correct": true
       },
       {
         "id": "med-sba-053-e",
-        "text": "Gitelman syndrome with metabolic alkalosis",
+        "text": "Gitelman syndrome",
         "is_correct": false
       },
       {
         "id": "med-sba-053-c",
-        "text": "Cushing's syndrome secondary to pituitary microadenoma",
+        "text": "Cushing syndrome",
         "is_correct": false
       }
     ]
@@ -2028,27 +2028,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-054-c",
-        "text": "Intravenous bolus of sodium bicarbonate 8.4%",
+        "text": "Intravenous sodium bicarbonate",
         "is_correct": false
       },
       {
         "id": "med-sba-054-d",
-        "text": "Immediate subcutaneous ultra-long-acting insulin injection",
+        "text": "Subcutaneous ultra-long-acting insulin",
         "is_correct": false
       },
       {
         "id": "med-sba-054-e",
-        "text": "High-dose intravenous potassium chloride bolus without fluids",
+        "text": "Intravenous potassium chloride",
         "is_correct": false
       },
       {
         "id": "med-sba-054-b",
-        "text": "Rapid intravenous push of 50 units short-acting insulin",
+        "text": "Intravenous short-acting insulin",
         "is_correct": false
       },
       {
         "id": "med-sba-054-a",
-        "text": "Intravenous fluid expansion with 0.9% normal saline (1 litre in the first hour)",
+        "text": "Intravenous normal saline",
         "is_correct": true
       }
     ]
@@ -2066,34 +2066,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-055-d",
-        "text": "Lifelong high-dose systemic corticosteroids",
+        "text": "Systemic corticosteroid therapy",
         "is_correct": false
       },
       {
         "id": "med-sba-055-e",
-        "text": "Bilateral prophylactic oophorectomy",
+        "text": "Bilateral oophorectomy surgery",
         "is_correct": false
       },
       {
         "id": "med-sba-055-c",
-        "text": "Whole-brain stereotactic radiation therapy",
+        "text": "Stereotactic radiation therapy",
         "is_correct": false
       },
       {
         "id": "med-sba-055-b",
-        "text": "Immediate emergency transsphenoidal surgical resection as first line in all prolactinomas",
+        "text": "Surgical transsphenoidal resection",
         "is_correct": false
       },
       {
         "id": "med-sba-055-a",
-        "text": "Dopamine D2-receptor agonist (Cabergoline or Bromocriptine)",
+        "text": "Dopamine D2-receptor agonist",
         "is_correct": true
       }
     ]
   },
   {
     "id": "med-sba-056",
-    "stem": "A 32-year-old woman presents with fatigue, microcytic hypochromic anaemia (Hb 8.0 g/dL, MCV 68 fL), and serum ferritin 5 ng/mL. What is the diagnosis?",
+    "stem": "A 32-year-old woman presents with fatigue, microcytic hypochromic anaemia (Hb 8.0 g/dL, MCV 68 fL), and serum ferritin 5 ng/mL. What is the most appropriate management?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Internal Medicine",
@@ -2104,34 +2104,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-056-d",
-        "text": "Sideroblastic anaemia; treat with pyridoxine monotherapy",
+        "text": "Pyridoxine monotherapy",
         "is_correct": false
       },
       {
         "id": "med-sba-056-c",
-        "text": "Anaemia of chronic disease; treat with erythropoietin injections",
+        "text": "Erythropoietin injections",
         "is_correct": false
       },
       {
         "id": "med-sba-056-e",
-        "text": "Aplastic anaemia; arrange urgent bone marrow transplantation",
+        "text": "Bone marrow transplantation",
         "is_correct": false
       },
       {
         "id": "med-sba-056-b",
-        "text": "Beta-thalassaemia trait; treat with repeated blood transfusions",
+        "text": "Repeated blood transfusions",
         "is_correct": false
       },
       {
         "id": "med-sba-056-a",
-        "text": "Iron Deficiency Anaemia; identify the blood loss source and administer oral iron therapy",
+        "text": "Oral iron supplementation",
         "is_correct": true
       }
     ]
   },
   {
     "id": "med-sba-057",
-    "stem": "A 68-year-old male presents with macrocytic anaemia (MCV 112 fL), sensory ataxia, loss of vibration and position sense, and positive anti-intrinsic factor antibodies. What is the management?",
+    "stem": "A 68-year-old male presents with macrocytic anaemia (MCV 112 fL), sensory ataxia, loss of vibration and position sense, and positive anti-intrinsic factor antibodies. What is the appropriate management?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Internal Medicine",
@@ -2142,27 +2142,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-057-c",
-        "text": "Therapeutic venesection every 2 weeks",
+        "text": "Therapeutic venesection",
         "is_correct": false
       },
       {
         "id": "med-sba-057-d",
-        "text": "Multiple myeloma induction chemotherapy",
+        "text": "Induction chemotherapy",
         "is_correct": false
       },
       {
         "id": "med-sba-057-b",
-        "text": "High-dose oral folic acid monotherapy alone",
+        "text": "Oral folic acid alone",
         "is_correct": false
       },
       {
         "id": "med-sba-057-a",
-        "text": "Lifelong intramuscular Vitamin B12 (hydroxocobalamin) replacement",
+        "text": "Intramuscular hydroxocobalamin",
         "is_correct": true
       },
       {
         "id": "med-sba-057-e",
-        "text": "Oral iron supplementation alone",
+        "text": "Oral iron supplementation",
         "is_correct": false
       }
     ]
@@ -2180,27 +2180,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-058-a",
-        "text": "Emergency Plasma Exchange (plasmapheresis) and systemic Corticosteroids for TTP",
+        "text": "Emergency plasma exchange",
         "is_correct": true
       },
       {
         "id": "med-sba-058-d",
-        "text": "Oral aspirin and clopidogrel therapy",
+        "text": "Oral antiplatelet therapy",
         "is_correct": false
       },
       {
         "id": "med-sba-058-e",
-        "text": "Observation without active intervention",
+        "text": "Conservative observation",
         "is_correct": false
       },
       {
         "id": "med-sba-058-b",
-        "text": "Platelet transfusion bolus of 6 adult units immediately",
+        "text": "Urgent platelet transfusion",
         "is_correct": false
       },
       {
         "id": "med-sba-058-c",
-        "text": "Intravenous heparin infusion for disseminated intravascular coagulation",
+        "text": "Intravenous heparin infusion",
         "is_correct": false
       }
     ]
@@ -2256,34 +2256,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-060-d",
-        "text": "High-dose pulsed systemic corticosteroids alone",
+        "text": "Systemic corticosteroid therapy",
         "is_correct": false
       },
       {
         "id": "med-sba-060-c",
-        "text": "Immediate splenectomy as primary curative modality",
+        "text": "Emergency splenectomy surgery",
         "is_correct": false
       },
       {
         "id": "med-sba-060-b",
-        "text": "Whole-brain cranial irradiation",
+        "text": "Cranial irradiation therapy",
         "is_correct": false
       },
       {
         "id": "med-sba-060-a",
-        "text": "Tyrosine Kinase Inhibitor (e.g., Imatinib, Dasatinib, or Nilotinib)",
+        "text": "Tyrosine kinase inhibitor",
         "is_correct": true
       },
       {
         "id": "med-sba-060-e",
-        "text": "Autologous bone marrow transplantation without TKI",
+        "text": "Autologous transplantation",
         "is_correct": false
       }
     ]
   },
   {
     "id": "med-sba-061",
-    "stem": "A 66-year-old male presents with back pain, pathological fractures, hypercalcaemia, renal failure, and an IgG paraprotein spike on electrophoresis. Bone marrow shows 35% clonal plasma cells.",
+    "stem": "A 66-year-old male presents with back pain, pathological fractures, hypercalcaemia, renal failure, and an IgG paraprotein spike on electrophoresis. Bone marrow shows 35% clonal plasma cells. What is the diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Internal Medicine",
@@ -2294,27 +2294,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-061-a",
-        "text": "Multiple Myeloma (CRAB criteria: hyperCalcaemia, Renal failure, Anaemia, Bone lesions)",
+        "text": "Multiple myeloma",
         "is_correct": true
       },
       {
         "id": "med-sba-061-b",
-        "text": "Monoclonal Gammopathy of Undetermined Significance (MGUS)",
+        "text": "Smoldering myeloma",
         "is_correct": false
       },
       {
         "id": "med-sba-061-c",
-        "text": "Waldenström's Macroglobulinaemia with IgM monoclonal band",
+        "text": "Waldenstrom macroglobulinaemia",
         "is_correct": false
       },
       {
         "id": "med-sba-061-d",
-        "text": "Primary hyperparathyroidism with solitary adenoma",
+        "text": "Primary hyperparathyroidism",
         "is_correct": false
       },
       {
         "id": "med-sba-061-e",
-        "text": "Osteoporosis with compression fracture",
+        "text": "Osteoporotic collapse",
         "is_correct": false
       }
     ]
@@ -2332,34 +2332,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-062-e",
-        "text": "Congestive heart failure requiring high-dose diuretics",
+        "text": "Congestive heart failure",
         "is_correct": false
       },
       {
         "id": "med-sba-062-b",
-        "text": "Simple viral bronchitis requiring rest alone",
+        "text": "Simple viral bronchitis",
         "is_correct": false
       },
       {
         "id": "med-sba-062-c",
-        "text": "Spontaneous tension pneumothorax requiring needle thoracostomy",
+        "text": "Tension pneumothorax",
         "is_correct": false
       },
       {
         "id": "med-sba-062-d",
-        "text": "Pulmonary contusion managed without fluids",
+        "text": "Pulmonary contusion",
         "is_correct": false
       },
       {
         "id": "med-sba-062-a",
-        "text": "Acute Chest Syndrome; managed with oxygen, analgesia, antibiotics, and blood transfusion",
+        "text": "Acute chest syndrome",
         "is_correct": true
       }
     ]
   },
   {
     "id": "med-sba-063",
-    "stem": "An 8-year-old boy presents with painful hemarthrosis of the right knee after minor trauma. Laboratory testing shows normal platelet count, normal PT, and isolated prolonged aPTT with Factor VIII deficiency.",
+    "stem": "An 8-year-old boy presents with painful hemarthrosis of the right knee after minor trauma. Laboratory testing shows normal platelet count, normal PT, and isolated prolonged aPTT with Factor VIII deficiency. What is the diagnosis?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Internal Medicine",
@@ -2370,34 +2370,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-063-b",
-        "text": "Haemophilia B (Factor IX deficiency)",
+        "text": "Haemophilia B",
         "is_correct": false
       },
       {
         "id": "med-sba-063-d",
-        "text": "Immune thrombocytopenic purpura",
+        "text": "Thrombocytopenic purpura",
         "is_correct": false
       },
       {
         "id": "med-sba-063-a",
-        "text": "Haemophilia A (X-linked recessive Factor VIII deficiency)",
+        "text": "Haemophilia A",
         "is_correct": true
       },
       {
         "id": "med-sba-063-c",
-        "text": "Von Willebrand disease type 1",
+        "text": "Von Willebrand disease",
         "is_correct": false
       },
       {
         "id": "med-sba-063-e",
-        "text": "Factor V Leiden thrombophilia",
+        "text": "Factor V Leiden",
         "is_correct": false
       }
     ]
   },
   {
     "id": "med-sba-064",
-    "stem": "A 28-year-old woman presents with painless cervical lymphadenopathy, drenching night sweats, and weight loss. Lymph node biopsy demonstrates binucleate Reed-Sternberg cells with prominent nucleoli.",
+    "stem": "A 28-year-old woman presents with painless cervical lymphadenopathy, drenching night sweats, and weight loss. Lymph node biopsy demonstrates binucleate Reed-Sternberg cells with prominent nucleoli. What is the diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Internal Medicine",
@@ -2408,34 +2408,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-064-a",
-        "text": "Hodgkin Lymphoma; treated with ABVD chemotherapy",
+        "text": "Hodgkin lymphoma",
         "is_correct": true
       },
       {
         "id": "med-sba-064-b",
-        "text": "Diffuse large B-cell lymphoma treated with R-CHOP",
+        "text": "Burkitt lymphoma",
         "is_correct": false
       },
       {
         "id": "med-sba-064-e",
-        "text": "Cat scratch disease (Bartonella henselae)",
+        "text": "Cat scratch disease",
         "is_correct": false
       },
       {
         "id": "med-sba-064-c",
-        "text": "Follicular non-Hodgkin lymphoma managed by observation",
+        "text": "Follicular lymphoma",
         "is_correct": false
       },
       {
         "id": "med-sba-064-d",
-        "text": "Tuberculous lymphadenitis treated with RIPE therapy",
+        "text": "Tuberculous lymphadenitis",
         "is_correct": false
       }
     ]
   },
   {
     "id": "med-sba-065",
-    "stem": "A 60-year-old male presents with headache, plethora, splenomegaly, severe generalized itching after warm showers (aquagenic pruritus), hematocrit 62%, and positive JAK2 V617F mutation.",
+    "stem": "A 60-year-old male presents with headache, plethora, splenomegaly, severe generalized itching after warm showers, hematocrit 62%, and positive JAK2 V617F mutation. What is the diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Internal Medicine",
@@ -2446,34 +2446,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-065-e",
-        "text": "Essential thrombocythaemia requiring anagrelide",
+        "text": "Essential thrombocythaemia",
         "is_correct": false
       },
       {
         "id": "med-sba-065-c",
-        "text": "Dehydration with hemoconcentration",
+        "text": "Relative erythrocytosis",
         "is_correct": false
       },
       {
         "id": "med-sba-065-a",
-        "text": "Polycythaemia Vera; managed with therapeutic phlebotomy (target hematocrit <45%) and low-dose aspirin",
+        "text": "Polycythaemia vera",
         "is_correct": true
       },
       {
         "id": "med-sba-065-b",
-        "text": "Secondary erythrocytosis due to chronic obstructive pulmonary disease",
+        "text": "Secondary erythrocytosis",
         "is_correct": false
       },
       {
         "id": "med-sba-065-d",
-        "text": "Renal cell carcinoma secreting erythropoietin",
+        "text": "Renal cell carcinoma",
         "is_correct": false
       }
     ]
   },
   {
     "id": "med-sba-066",
-    "stem": "A 30-year-old female presents with multiple spontaneous bruising and petechiae. Complete blood count shows platelets 8,000/uL with normal Hb, normal WBC, and normal coagulation studies.",
+    "stem": "A 30-year-old female presents with multiple spontaneous bruising and petechiae. Complete blood count shows platelets 8,000/uL with normal Hb, normal WBC, and normal coagulation studies. What is the diagnosis?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Internal Medicine",
@@ -2484,27 +2484,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-066-a",
-        "text": "Immune Thrombocytopenia (ITP); initial first-line therapy is oral Corticosteroids or IVIG",
+        "text": "Immune thrombocytopenia",
         "is_correct": true
       },
       {
         "id": "med-sba-066-c",
-        "text": "Immediate emergency splenectomy in all acute presentations",
+        "text": "Hypersplenism syndrome",
         "is_correct": false
       },
       {
         "id": "med-sba-066-b",
-        "text": "Immediate prophylactic platelet transfusion before any pharmacotherapy",
+        "text": "Aplastic anaemia",
         "is_correct": false
       },
       {
         "id": "med-sba-066-d",
-        "text": "Bone marrow harvest for immediate transplantation",
+        "text": "Myelodysplastic syndrome",
         "is_correct": false
       },
       {
         "id": "med-sba-066-e",
-        "text": "Lifelong therapeutic warfarin anticoagulation",
+        "text": "Heparin-induced thrombocytopenia",
         "is_correct": false
       }
     ]
@@ -2522,27 +2522,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-067-a",
-        "text": "Intravenous Alteplase (thrombolysis) and assessment for endovascular mechanical thrombectomy",
+        "text": "Intravenous thrombolysis",
         "is_correct": true
       },
       {
         "id": "med-sba-067-c",
-        "text": "Oral aspirin 300 mg prior to any vascular evaluation",
+        "text": "Oral aspirin loading",
         "is_correct": false
       },
       {
         "id": "med-sba-067-b",
-        "text": "Immediate therapeutic dose intravenous heparin infusion",
+        "text": "Intravenous heparin",
         "is_correct": false
       },
       {
         "id": "med-sba-067-e",
-        "text": "Immediate emergency decompressive hemicraniectomy",
+        "text": "Emergency hemicraniectomy",
         "is_correct": false
       },
       {
         "id": "med-sba-067-d",
-        "text": "Aggressive reduction of blood pressure to 100/60 mmHg",
+        "text": "Aggressive hypotension",
         "is_correct": false
       }
     ]
@@ -3195,7 +3195,7 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "med-sba-085",
-    "stem": "A 50-year-old female presents with symmetrical proximal muscle weakness (difficulty standing from a chair or climbing stairs), elevated CK (4,000 U/L), and anti-Jo-1 antibodies. What is the diagnosis?",
+    "stem": "A 50-year-old female presents with symmetrical proximal muscle weakness, elevated creatine kinase, and anti-Jo-1 antibodies. What is the diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Internal Medicine",
@@ -3206,27 +3206,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-085-c",
-        "text": "Duchenne muscular dystrophy with dystrophin gene mutation",
+        "text": "Duchenne muscular dystrophy",
         "is_correct": false
       },
       {
         "id": "med-sba-085-d",
-        "text": "Guillain-Barré syndrome with ascending flaccid paralysis",
+        "text": "Guillain-Barré syndrome",
         "is_correct": false
       },
       {
         "id": "med-sba-085-e",
-        "text": "Amyotrophic lateral sclerosis with upper and lower motor neuron signs",
+        "text": "Amyotrophic lateral sclerosis",
         "is_correct": false
       },
       {
         "id": "med-sba-085-a",
-        "text": "Polymyositis; treated with high-dose Corticosteroids and immunosuppressants",
+        "text": "Polymyositis",
         "is_correct": true
       },
       {
         "id": "med-sba-085-b",
-        "text": "Myasthenia Gravis with anti-acetylcholine receptor antibodies",
+        "text": "Myasthenia gravis",
         "is_correct": false
       }
     ]
@@ -3244,34 +3244,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-086-a",
-        "text": "Age-appropriate comprehensive malignancy screening (associated with underlying cancer in up to 25% of cases)",
+        "text": "Malignancy screening",
         "is_correct": true
       },
       {
         "id": "med-sba-086-b",
-        "text": "Sweat chloride test to rule out cystic fibrosis",
+        "text": "Sweat chloride test",
         "is_correct": false
       },
       {
         "id": "med-sba-086-e",
-        "text": "Lifelong therapeutic anticoagulation with warfarin",
+        "text": "Anticoagulation therapy",
         "is_correct": false
       },
       {
         "id": "med-sba-086-d",
-        "text": "Immediate bilateral radical mastectomy in all patients",
+        "text": "Bilateral mastectomy",
         "is_correct": false
       },
       {
         "id": "med-sba-086-c",
-        "text": "Genetic karyotyping for Turner syndrome",
+        "text": "Genetic karyotyping",
         "is_correct": false
       }
     ]
   },
   {
     "id": "med-sba-087",
-    "stem": "A 52-year-old female presents with persistent dry eyes (keratoconjunctivitis sicca), dry mouth (xerostomia), and positive anti-Ro (SSA) and anti-La (SSB) antibodies. What malignancy risk is increased?",
+    "stem": "A 52-year-old female presents with persistent dry eyes, dry mouth, and positive anti-Ro and anti-La antibodies. What malignancy risk is increased?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Internal Medicine",
@@ -3302,14 +3302,14 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "med-sba-087-a",
-        "text": "B-cell Non-Hodgkin Lymphoma (MALT lymphoma)",
+        "text": "Non-Hodgkin lymphoma",
         "is_correct": true
       }
     ]
   },
   {
     "id": "med-sba-088",
-    "stem": "A 65-year-old female presents with bilateral aching pain and morning stiffness in the shoulder and pelvic girdles, with ESR 80 mm/h and normal creatine kinase. What is the diagnosis and response?",
+    "stem": "A 65-year-old female presents with bilateral aching pain and morning stiffness in the shoulder and pelvic girdles, with an ESR of 80 mm/h and normal creatine kinase. What is the diagnosis?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Internal Medicine",
@@ -3320,27 +3320,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-088-c",
-        "text": "Fibromyalgia requiring duloxetine and exercise therapy",
+        "text": "Fibromyalgia syndrome",
         "is_correct": false
       },
       {
         "id": "med-sba-088-b",
-        "text": "Polymyositis requiring high-dose pulsed cyclophosphamide",
+        "text": "Polymyositis disease",
         "is_correct": false
       },
       {
         "id": "med-sba-088-e",
-        "text": "Rotator cuff tear requiring urgent open repair",
+        "text": "Rotator cuff tear",
         "is_correct": false
       },
       {
         "id": "med-sba-088-a",
-        "text": "Polymyalgia Rheumatica (PMR); rapid and dramatic therapeutic response to low-dose oral Prednisolone (15 mg/day)",
+        "text": "Polymyalgia rheumatica",
         "is_correct": true
       },
       {
         "id": "med-sba-088-d",
-        "text": "Osteoarthritis of the glenohumeral joint requiring joint replacement",
+        "text": "Osteoarthritis lesion",
         "is_correct": false
       }
     ]
@@ -3358,34 +3358,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-089-d",
-        "text": "Immediate surgical splenectomy to clear parasitaemia",
+        "text": "Surgical splenectomy",
         "is_correct": false
       },
       {
         "id": "med-sba-089-e",
-        "text": "High-dose intravenous Dexamethasone bolus",
+        "text": "Dexamethasone bolus",
         "is_correct": false
       },
       {
         "id": "med-sba-089-c",
-        "text": "Intravenous Vancomycin for 14 days",
+        "text": "Intravenous vancomycin",
         "is_correct": false
       },
       {
         "id": "med-sba-089-b",
-        "text": "Oral Chloroquine monotherapy without resistance testing",
+        "text": "Oral chloroquine",
         "is_correct": false
       },
       {
         "id": "med-sba-089-a",
-        "text": "Intravenous Artesunate for at least 24 hours, followed by a complete oral ACT course",
+        "text": "Intravenous artesunate",
         "is_correct": true
       }
     ]
   },
   {
     "id": "med-sba-090",
-    "stem": "A 35-year-old HIV patient with CD4 count 80/uL presents with dyspnoea, dry cough, hypoxaemia, and bilateral perihilar ground-glass infiltrates on chest X-ray. What is the treatment of choice?",
+    "stem": "A 35-year-old HIV patient with a CD4 count of 80/uL presents with dyspnoea, dry cough, hypoxaemia, and bilateral perihilar ground-glass infiltrates on chest X-ray. What is the treatment of choice?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Internal Medicine",
@@ -3396,27 +3396,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-090-b",
-        "text": "Inhaled salbutamol and oral amoxicillin",
+        "text": "Inhaled salbutamol",
         "is_correct": false
       },
       {
         "id": "med-sba-090-e",
-        "text": "Subcutaneous interferon-gamma therapy",
+        "text": "Interferon therapy",
         "is_correct": false
       },
       {
         "id": "med-sba-090-a",
-        "text": "High-dose Co-trimoxazole (TMP-SMX) plus adjunctive Corticosteroids if PaO2 <70 mmHg",
+        "text": "Co-trimoxazole",
         "is_correct": true
       },
       {
         "id": "med-sba-090-d",
-        "text": "Intravenous ganciclovir monotherapy",
+        "text": "Intravenous ganciclovir",
         "is_correct": false
       },
       {
         "id": "med-sba-090-c",
-        "text": "Standard quadruple anti-TB therapy alone",
+        "text": "Anti-tubercular drugs",
         "is_correct": false
       }
     ]
@@ -3434,34 +3434,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-091-a",
-        "text": "Nitrofurantoin (100 mg modified-release BD for 5 days) or Fosfomycin (3 g single dose)",
+        "text": "Nitrofurantoin",
         "is_correct": true
       },
       {
         "id": "med-sba-091-b",
-        "text": "Intravenous Meropenem for 14 days in hospital",
+        "text": "Meropenem",
         "is_correct": false
       },
       {
         "id": "med-sba-091-c",
-        "text": "Oral Ciprofloxacin for 30 days",
+        "text": "Ciprofloxacin",
         "is_correct": false
       },
       {
         "id": "med-sba-091-d",
-        "text": "Intramuscular Gentamicin for 7 days",
+        "text": "Gentamicin",
         "is_correct": false
       },
       {
         "id": "med-sba-091-e",
-        "text": "Oral Metronidazole 400 mg TDS",
+        "text": "Metronidazole",
         "is_correct": false
       }
     ]
   },
   {
     "id": "med-sba-092",
-    "stem": "A 24-year-old male presents with a painless, indurated genital ulcer (chancre) with non-tender inguinal lymphadenopathy 3 weeks after sexual exposure. What is the treatment?",
+    "stem": "A 24-year-old male presents with a painless, indurated genital ulcer with non-tender inguinal lymphadenopathy 3 weeks after sexual exposure. What is the treatment?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Internal Medicine",
@@ -3472,34 +3472,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-092-c",
-        "text": "Oral Fluconazole single dose 150 mg",
+        "text": "Oral fluconazole",
         "is_correct": false
       },
       {
         "id": "med-sba-092-d",
-        "text": "Intravenous Vancomycin for 21 days",
+        "text": "Intravenous vancomycin",
         "is_correct": false
       },
       {
         "id": "med-sba-092-e",
-        "text": "Surgical excision of the genital lesion",
+        "text": "Surgical excision",
         "is_correct": false
       },
       {
         "id": "med-sba-092-b",
-        "text": "Oral Acyclovir 200 mg 5 times daily for 5 days",
+        "text": "Oral acyclovir",
         "is_correct": false
       },
       {
         "id": "med-sba-092-a",
-        "text": "Intramuscular Benzathine Penicillin G (2.4 million units single dose)",
+        "text": "Benzathine penicillin",
         "is_correct": true
       }
     ]
   },
   {
     "id": "med-sba-093",
-    "stem": "A 30-year-old traveller returns from South Asia with step-ladder fever, relative bradycardia (Faget's sign), rose spots on the abdomen, and constipation. What is the causative pathogen?",
+    "stem": "A 30-year-old traveller returns from South Asia with step-ladder fever, relative bradycardia, rose spots on the abdomen, and constipation. What is the causative pathogen?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Internal Medicine",
@@ -3510,34 +3510,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-093-a",
-        "text": "Salmonella enterica serovar Typhi (Enteric / Typhoid Fever)",
+        "text": "Salmonella typhi",
         "is_correct": true
       },
       {
         "id": "med-sba-093-b",
-        "text": "Entamoeba histolytica causing amoebic dysentery",
+        "text": "Entamoeba histolytica",
         "is_correct": false
       },
       {
         "id": "med-sba-093-e",
-        "text": "Dengue virus causing haemorrhagic fever",
+        "text": "Dengue virus",
         "is_correct": false
       },
       {
         "id": "med-sba-093-c",
-        "text": "Vibrio cholerae causing profuse rice-water diarrhoea",
+        "text": "Vibrio cholerae",
         "is_correct": false
       },
       {
         "id": "med-sba-093-d",
-        "text": "Plasmodium vivax malaria",
+        "text": "Plasmodium vivax",
         "is_correct": false
       }
     ]
   },
   {
     "id": "med-sba-094",
-    "stem": "A 45-year-old sewer worker presents with high fever, intense conjunctival suffusion, severe calf myalgia, jaundice, and acute renal failure (Weil's disease). What is the pathogen?",
+    "stem": "A 45-year-old sewer worker presents with high fever, intense conjunctival suffusion, severe calf myalgia, jaundice, and acute renal failure. What is the pathogen?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Internal Medicine",
@@ -3548,17 +3548,17 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-094-a",
-        "text": "Leptospira interrogans (Leptospirosis)",
+        "text": "Leptospira interrogans",
         "is_correct": true
       },
       {
         "id": "med-sba-094-b",
-        "text": "Hepatitis A enterovirus",
+        "text": "Hepatitis A virus",
         "is_correct": false
       },
       {
         "id": "med-sba-094-c",
-        "text": "Yellow fever flavivirus",
+        "text": "Yellow fever virus",
         "is_correct": false
       },
       {
@@ -3586,34 +3586,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-095-d",
-        "text": "Cytomegalovirus mononucleosis",
+        "text": "Cytomegalovirus infection",
         "is_correct": false
       },
       {
         "id": "med-sba-095-a",
-        "text": "Infectious Mononucleosis (Epstein-Barr Virus)",
+        "text": "Infectious mononucleosis",
         "is_correct": true
       },
       {
         "id": "med-sba-095-e",
-        "text": "Toxoplasmosis lymphadenitis",
+        "text": "Toxoplasmosis disease",
         "is_correct": false
       },
       {
         "id": "med-sba-095-b",
-        "text": "Streptococcal pharyngitis with scarlet fever rash",
+        "text": "Streptococcal pharyngitis",
         "is_correct": false
       },
       {
         "id": "med-sba-095-c",
-        "text": "Acute HIV seroconversion syndrome",
+        "text": "Acute HIV syndrome",
         "is_correct": false
       }
     ]
   },
   {
     "id": "med-sba-096",
-    "stem": "A 60-year-old ICU patient with a central line develops candidemia. Which class of antifungals is recommended as initial first-line therapy for invasive candidiasis?",
+    "stem": "A 60-year-old intensive care patient with a central line develops candidemia. Which class of antifungals is recommended as initial first-line therapy for invasive candidiasis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Internal Medicine",
@@ -3624,34 +3624,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-096-a",
-        "text": "Echinocandins (e.g., Caspofungin, Anidulafungin, or Micafungin)",
+        "text": "Echinocandins",
         "is_correct": true
       },
       {
         "id": "med-sba-096-b",
-        "text": "Oral Nystatin swish-and-swallow suspension",
+        "text": "Nystatin",
         "is_correct": false
       },
       {
         "id": "med-sba-096-c",
-        "text": "Intravenous Griseofulvin therapy",
+        "text": "Griseofulvin",
         "is_correct": false
       },
       {
         "id": "med-sba-096-d",
-        "text": "Topical Clotrimazole cream application",
+        "text": "Clotrimazole",
         "is_correct": false
       },
       {
         "id": "med-sba-096-e",
-        "text": "Oral Terbinafine tablets",
+        "text": "Terbinafine",
         "is_correct": false
       }
     ]
   },
   {
     "id": "med-sba-097",
-    "stem": "A 40-year-old male with fever of unknown origin has a positive blood culture for Streptococcus gallolyticus (formerly S. bovis). What investigation must be performed?",
+    "stem": "A 40-year-old male with fever of unknown origin has a positive blood culture for Streptococcus gallolyticus. What investigation must be performed?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Internal Medicine",
@@ -3662,34 +3662,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-097-d",
-        "text": "Routine repeat blood cultures only without imaging",
+        "text": "Repeat blood cultures",
         "is_correct": false
       },
       {
         "id": "med-sba-097-c",
-        "text": "Renal angiogram to rule out polyarteritis nodosa",
+        "text": "Renal angiogram",
         "is_correct": false
       },
       {
         "id": "med-sba-097-a",
-        "text": "Colonoscopy to screen for occult colorectal adenomas or adenocarcinoma",
+        "text": "Colonoscopy",
         "is_correct": true
       },
       {
         "id": "med-sba-097-e",
-        "text": "Bronchoalveolar lavage for atypical mycobacteria",
+        "text": "Bronchoalveolar lavage",
         "is_correct": false
       },
       {
         "id": "med-sba-097-b",
-        "text": "Bone marrow biopsy to rule out multiple myeloma",
+        "text": "Bone marrow biopsy",
         "is_correct": false
       }
     ]
   },
   {
     "id": "med-sba-098",
-    "stem": "What is the recommended window for initiating Post-Exposure Prophylaxis (PEP) following occupational HIV exposure to maximize efficacy?",
+    "stem": "What is the recommended window for initiating post-exposure prophylaxis following occupational HIV exposure to maximize efficacy?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Internal Medicine",
@@ -3700,34 +3700,34 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-098-d",
-        "text": "PEP is contraindicated following occupational needlestick injuries",
+        "text": "PEP is contraindicated",
         "is_correct": false
       },
       {
         "id": "med-sba-098-b",
-        "text": "Only after waiting 6 weeks for antibody seroconversion confirmation",
+        "text": "After 6 weeks delay",
         "is_correct": false
       },
       {
         "id": "med-sba-098-a",
-        "text": "As soon as possible, ideally within 2 hours and no later than 72 hours post-exposure",
+        "text": "Within 72 hours",
         "is_correct": true
       },
       {
         "id": "med-sba-098-c",
-        "text": "Any time up to 3 months following the exposure incident",
+        "text": "Within three months",
         "is_correct": false
       },
       {
         "id": "med-sba-098-e",
-        "text": "Within 14 to 28 days post-exposure",
+        "text": "Within 28 days",
         "is_correct": false
       }
     ]
   },
   {
     "id": "med-sba-099",
-    "stem": "A 50-year-old male with chronic Hepatitis C undergoes direct-acting antiviral (DAA) therapy. What defines a Sustained Virologic Response (SVR12)?",
+    "stem": "A 50-year-old male with chronic hepatitis C undergoes direct-acting antiviral therapy. What defines a sustained virologic response?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Internal Medicine",
@@ -3738,27 +3738,27 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "med-sba-099-e",
-        "text": "Suppression of viral load by 50% from baseline",
+        "text": "Viral load drop",
         "is_correct": false
       },
       {
         "id": "med-sba-099-d",
-        "text": "Absence of jaundice after 5 years of continuous therapy",
+        "text": "Absence jaundice",
         "is_correct": false
       },
       {
         "id": "med-sba-099-b",
-        "text": "Normalization of ALT alone while HCV RNA remains detectable",
+        "text": "Normal ALT levels",
         "is_correct": false
       },
       {
         "id": "med-sba-099-c",
-        "text": "Loss of anti-HCV antibodies with persistent viral replication",
+        "text": "Antibody clearance",
         "is_correct": false
       },
       {
         "id": "med-sba-099-a",
-        "text": "Undetectable serum HCV RNA 12 weeks after completing antiviral therapy (indicating cure in >95%)",
+        "text": "Undetectable RNA",
         "is_correct": true
       }
     ]
@@ -4178,6 +4178,310 @@ export const INTERNAL_MEDICINE_QUESTIONS: MCQQuestion[] = [
         "id": "med-sba-110-a",
         "text": "Mesna (2-mercaptoethane sulfonate sodium) and aggressive intravenous hydration",
         "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "inte-lib-111",
+    "stem": "A 31-year-old female presents with symptomatic anaemia due to heavy menstrual bleeding, along with a history of recurrent nosebleeds, gum bleeding, and easy bruising. Her coagulation screening shows a prolonged bleeding time, normal platelet count, and normal PT and APTT. Laboratory evaluation reveals an absence of platelet aggregation in response to ADP, collagen, arachidonic acid, and thrombin, but normal platelet agglutination with ristocetin. What is the most likely diagnosis?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Internal Medicine",
+    "section": "Haematology",
+    "programme": "both",
+    "explanation": "Glanzmann's thrombasthenia is characterized by a deficiency or defect of the glycoprotein complex IIb-IIIa. It presents with a normal platelet count, prolonged bleeding time, and absent platelet aggregation to standard agonists (ADP, collagen, arachidonic acid, thrombin), while ristocetin-induced agglutination remains normal because it relies on GPIb and von Willebrand factor.",
+    "reference": "PodGuide Library: 7. Haemostasis lecture notes.pdf",
+    "options": [
+      {
+        "id": "inte-lib-111-a",
+        "text": "Glanzmann's thrombasthenia",
+        "is_correct": true
+      },
+      {
+        "id": "inte-lib-111-b",
+        "text": "Bernard-Soulier syndrome",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-111-c",
+        "text": "Von Willebrand disease type 3",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-111-d",
+        "text": "Hemophilia A with normal screening parameters",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-111-e",
+        "text": "Acquired immune thrombocytopenic purpura",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "inte-lib-112",
+    "stem": "A patient presents with microangiopathic haemolytic anaemia, thrombocytopenia, fluctuating neurological deficits, renal dysfunction, and fever. Laboratory tests confirm the presence of ultra-large von Willebrand factor multimers due to a deficiency of the specific cleaving protease ADAMTS13. Which of the following is the standard frontline therapeutic intervention for this medical emergency?",
+    "question_type": "sba",
+    "difficulty": "hard",
+    "subject": "Internal Medicine",
+    "section": "Haematology",
+    "programme": "both",
+    "explanation": "Thrombotic thrombocytopenic purpura (TTP) is caused by ADAMTS13 deficiency leading to uncleaved ultra-large VWF multimers that consume platelets and cause microvascular thrombosis. Prompt treatment involves plasma exchange along with immunosuppressive therapies and caplacizumab if available.",
+    "reference": "PodGuide Library: 7. Haemostasis lecture notes.pdf",
+    "options": [
+      {
+        "id": "inte-lib-112-a",
+        "text": "Plasma exchange and immunosuppressive therapy",
+        "is_correct": true
+      },
+      {
+        "id": "inte-lib-112-b",
+        "text": "Immediate therapeutic whole blood transfusion",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-112-c",
+        "text": "High-dose intravenous immunoglobulin monotherapy",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-112-d",
+        "text": "Platelet transfusions to correct severe thrombocytopenia",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-112-e",
+        "text": "Administration of concentrated factor VIII and IX",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "inte-lib-113",
+    "stem": "A 4-year-old boy is evaluated for recurrent painful haemarthroses in his knees and ankles, alongside deep muscle haematomas following minimal trauma. He has a prolonged APTT with a normal PT and normal platelet count. Specific assays demonstrate a severe deficiency of factor VIII, confirming an X-linked recessive bleeding disorder. Which of the following best describes his condition?",
+    "question_type": "sba",
+    "difficulty": "easy",
+    "subject": "Internal Medicine",
+    "section": "Haematology",
+    "programme": "both",
+    "explanation": "Haemophilia A is an X-linked recessive disorder caused by a deficiency of factor VIII, leading to a classic bleeding phenotype dominated by deep-seated muscle haematomas and recurrent haemarthroses into load-bearing joints.",
+    "reference": "PodGuide Library: 7. Haemostasis lecture notes.pdf",
+    "options": [
+      {
+        "id": "inte-lib-113-a",
+        "text": "Haemophilia A",
+        "is_correct": true
+      },
+      {
+        "id": "inte-lib-113-b",
+        "text": "Haemophilia B",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-113-c",
+        "text": "Von Willebrand disease type 1",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-113-d",
+        "text": "Factor XI deficiency",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-113-e",
+        "text": "Glanzmann's thrombasthenia",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "inte-lib-114",
+    "stem": "A critically ill patient admitted to the intensive care unit with severe Gram-negative sepsis develops generalized bleeding from venipuncture sites and surgical wounds. Laboratory workup reveals prolonged PT and APTT, thrombocytopenia, hypofibrinogenaemia, and markedly elevated D-dimers. Peripheral blood smear shows red cell fragments and a left shift. What is the most likely diagnosis?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Internal Medicine",
+    "section": "Haematology",
+    "programme": "both",
+    "explanation": "Disseminated intravascular coagulation (DIC) is a consumptive coagulopathy driven by systemic inflammation (such as severe sepsis). It is characterized by consumption of platelets and coagulation factors, prolonged clotting times, low fibrinogen, elevated D-dimers, and microangiopathic changes on the blood film.",
+    "reference": "PodGuide Library: 7. Haemostasis lecture notes.pdf",
+    "options": [
+      {
+        "id": "inte-lib-114-a",
+        "text": "Disseminated intravascular coagulation",
+        "is_correct": true
+      },
+      {
+        "id": "inte-lib-114-b",
+        "text": "Thrombotic thrombocytopenic purpura",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-114-c",
+        "text": "Hemolytic uremic syndrome",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-114-d",
+        "text": "Severe vitamin K deficiency",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-114-e",
+        "text": "Primary hyperfibrinolysis alone",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "inte-lib-115",
+    "stem": "A young patient with a hereditary bleeding disorder is found to have a quantitative defect in von Willebrand factor with very low plasma levels, presenting with severe mucosal bleeding, easy bruising, and occasional deep-seated muscle and joint bleeds resembling a coagulation factor deficiency. What type of von Willebrand disease does this patient most likely have?",
+    "question_type": "sba",
+    "difficulty": "hard",
+    "subject": "Internal Medicine",
+    "section": "Haematology",
+    "programme": "both",
+    "explanation": "Von Willebrand disease (VWD) Type 3 is characterized by quantitative deficiency with very low or undetectable levels of VWF, often causing severe bleeding manifestations that can involve deep-seated muscle and joint bleeds.",
+    "reference": "PodGuide Library: 7. Haemostasis lecture notes.pdf",
+    "options": [
+      {
+        "id": "inte-lib-115-a",
+        "text": "Type 3",
+        "is_correct": true
+      },
+      {
+        "id": "inte-lib-115-b",
+        "text": "Type 1",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-115-c",
+        "text": "Type 2A",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-115-d",
+        "text": "Type 2B",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-115-e",
+        "text": "Type 2M",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "inte-lib-116",
+    "stem": "A patient presents with giant platelets, mild-to-moderate thrombocytopenia, and a skin bleeding time that is disproportionately prolonged relative to the degree of thrombocytopenia. Further evaluation shows a defect in the platelet membrane receptor glycoprotein Ib, impairing its interaction with von Willebrand factor. Which congenital platelet disorder matches this profile?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Internal Medicine",
+    "section": "Haematology",
+    "programme": "both",
+    "explanation": "Bernard-Soulier syndrome is an inherited adhesion defect caused by a deficiency or abnormality of the GPIb receptor, leading to defective temporary plug formation, giant platelets, moderate thrombocytopenia, and a disproportionately prolonged bleeding time.",
+    "reference": "PodGuide Library: 7. Haemostasis lecture notes.pdf",
+    "options": [
+      {
+        "id": "inte-lib-116-a",
+        "text": "Bernard-Soulier syndrome",
+        "is_correct": true
+      },
+      {
+        "id": "inte-lib-116-b",
+        "text": "Glanzmann's thrombasthenia",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-116-c",
+        "text": "Wiskott-Aldrich syndrome",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-116-d",
+        "text": "Gray platelet syndrome",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-116-e",
+        "text": "Thrombocytopenia with absent radii",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "inte-lib-117",
+    "stem": "A patient who received an adenovirus-based COVID-19 vaccine two weeks ago presents with acute thrombotic complications in unusual sites, including cerebral venous sinus thrombosis, accompanied by moderate thrombocytopenia. Which of the following is the most appropriate initial management approach?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Internal Medicine",
+    "section": "Haematology",
+    "programme": "both",
+    "explanation": "Vaccine-induced immune thrombotic thrombocytopenia (VITT) typically occurs about two weeks after adenovirus-based COVID-19 vaccination, presenting with unusual site thrombosis and thrombocytopenia. Management includes non-heparin anticoagulation and intravenous immunoglobulins.",
+    "reference": "PodGuide Library: 7. Haemostasis lecture notes.pdf",
+    "options": [
+      {
+        "id": "inte-lib-117-a",
+        "text": "Administration of non-heparin anticoagulation and IVIG",
+        "is_correct": true
+      },
+      {
+        "id": "inte-lib-117-b",
+        "text": "Immediate therapeutic unfractionated heparin infusion",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-117-c",
+        "text": "High-dose prophylactic low-molecular-weight heparin",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-117-d",
+        "text": "Platelet transfusions to aggressively normalize counts",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-117-e",
+        "text": "Oral vitamin K antagonist monotherapy without bridging",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "inte-lib-118",
+    "stem": "Which of the following cellular structures or components is completely absent in normal mature circulating human platelets, accounting for their inability to synthesize new proteins?",
+    "question_type": "sba",
+    "difficulty": "easy",
+    "subject": "Internal Medicine",
+    "section": "Haematology",
+    "programme": "both",
+    "explanation": "Normal mature circulating platelets are anucleate cell fragments produced by megakaryocytes in the bone marrow, meaning they possess granular cytoplasm, a specialized cell membrane with glycoproteins and phospholipids, but lack a nucleus.",
+    "reference": "PodGuide Library: 7. Haemostasis lecture notes.pdf",
+    "options": [
+      {
+        "id": "inte-lib-118-a",
+        "text": "Nucleus",
+        "is_correct": true
+      },
+      {
+        "id": "inte-lib-118-b",
+        "text": "Alpha granules",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-118-c",
+        "text": "Dense granules",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-118-d",
+        "text": "Surface glycoprotein receptors",
+        "is_correct": false
+      },
+      {
+        "id": "inte-lib-118-e",
+        "text": "Membrane phospholipids",
+        "is_correct": false
       }
     ]
   }

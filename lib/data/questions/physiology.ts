@@ -850,12 +850,12 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-023-a",
-        "text": "Elastic work of breathing increases due to markedly decreased lung compliance, prompting rapid shallow breathing",
+        "text": "Elastic work of breathing increases due to markedly decreased lung compliance",
         "is_correct": true
       },
       {
         "id": "phys-sba-023-b",
-        "text": "Resistive work increases due to airway narrowing, prompting slow deep breathing",
+        "text": "Resistive work increases significantly due to progressive small airway narrowing",
         "is_correct": false
       },
       {
@@ -865,12 +865,12 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-023-e",
-        "text": "Surface tension decreases, minimizing the work of chest wall expansion",
+        "text": "Surface tension decreases, minimizing the overall work of chest wall expansion",
         "is_correct": false
       },
       {
         "id": "phys-sba-023-d",
-        "text": "Dynamic airway compression during inspiration increases work of diaphragm",
+        "text": "Dynamic airway compression during inspiration increases the work of the diaphragm",
         "is_correct": false
       }
     ]
@@ -898,7 +898,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-024-b",
-        "text": "Binding of CO2 to haemoglobin displaces oxygen into the tissues",
+        "text": "Binding of CO2 to haemoglobin displaces oxygen into the surrounding tissues",
         "is_correct": false
       },
       {
@@ -908,7 +908,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-024-a",
-        "text": "Deoxygenation of haemoglobin increases its affinity for CO2 and H+, facilitating CO2 loading in peripheral tissues",
+        "text": "Deoxygenation of haemoglobin increases its affinity for CO2 and H+",
         "is_correct": true
       }
     ]
@@ -926,27 +926,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-025-b",
-        "text": "Na+/Cl- cotransporter (NCCT)",
+        "text": "Sodium-chloride cotransporter located in the distal convoluted tubule",
         "is_correct": false
       },
       {
         "id": "phys-sba-025-a",
-        "text": "Na+/K+/2Cl- cotransporter (NKCC2)",
+        "text": "Na+/K+/2Cl- cotransporter",
         "is_correct": true
       },
       {
         "id": "phys-sba-025-d",
-        "text": "Na+/H+ antiporter (NHE3)",
+        "text": "Sodium-hydrogen antiporter located in the proximal convoluted tubule",
         "is_correct": false
       },
       {
         "id": "phys-sba-025-c",
-        "text": "Epithelial sodium channel (ENaC)",
+        "text": "Epithelial sodium channel located in the cortical collecting duct",
         "is_correct": false
       },
       {
         "id": "phys-sba-025-e",
-        "text": "Na+/glucose cotransporter (SGLT2)",
+        "text": "Sodium-glucose cotransporter located in the early proximal tubule",
         "is_correct": false
       }
     ]
@@ -964,17 +964,17 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-026-a",
-        "text": "Increases transcription and insertion of luminal ENaC channels and basolateral Na+/K+-ATPase, promoting Na+ reabsorption and K+ excretion",
+        "text": "Promotes sodium reabsorption and potassium excretion",
         "is_correct": true
       },
       {
         "id": "phys-sba-026-c",
-        "text": "Directly blocks H+-ATPase pumps in intercalated cells",
+        "text": "Directly blocks hydrogen-ATPase pumps situated in intercalated cells",
         "is_correct": false
       },
       {
         "id": "phys-sba-026-b",
-        "text": "Stimulates water reabsorption independently of solute by inserting aquaporin-2",
+        "text": "Stimulates water reabsorption independently of solute movement",
         "is_correct": false
       },
       {
@@ -1002,17 +1002,17 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-027-c",
-        "text": "Directly stimulates the Na+/Cl- cotransporter in the early distal tubule",
+        "text": "Directly stimulates the sodium-chloride cotransporter in the early distal tubule",
         "is_correct": false
       },
       {
         "id": "phys-sba-027-a",
-        "text": "Binds V2 receptors, activates adenylyl cyclase/cAMP, and causes exocytic insertion of Aquaporin-2 water channels into the apical membrane",
+        "text": "Causes exocytic insertion of Aquaporin-2 water channels into the apical membrane",
         "is_correct": true
       },
       {
         "id": "phys-sba-027-e",
-        "text": "Opens calcium-activated chloride channels in the descending limb",
+        "text": "Opens calcium-activated chloride channels in the descending limb of Henle",
         "is_correct": false
       },
       {
@@ -1040,27 +1040,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-028-a",
-        "text": "Inulin (freely filtered, neither reabsorbed nor secreted, not metabolized)",
+        "text": "Inulin",
         "is_correct": true
       },
       {
         "id": "phys-sba-028-b",
-        "text": "Creatinine (freely filtered with significant tubular reabsorption)",
+        "text": "Creatinine because it undergoes significant tubular reabsorption",
         "is_correct": false
       },
       {
         "id": "phys-sba-028-e",
-        "text": "Glucose (freely filtered and completely cleared in urine)",
+        "text": "Glucose because it is completely cleared from plasma in the urine",
         "is_correct": false
       },
       {
         "id": "phys-sba-028-c",
-        "text": "Para-aminohippuric acid (PAH, measures renal plasma flow)",
+        "text": "Para-aminohippuric acid because it measures total renal plasma flow",
         "is_correct": false
       },
       {
         "id": "phys-sba-028-d",
-        "text": "Urea (freely filtered with 50% variable medullary reabsorption)",
+        "text": "Urea because it undergoes variable medullary tubular reabsorption",
         "is_correct": false
       }
     ]
@@ -1078,27 +1078,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-029-d",
-        "text": "Hyperkalaemia and elevated circulating angiotensin II levels",
+        "text": "Hyperkalaemia and elevated circulating angiotensin II concentrations",
         "is_correct": false
       },
       {
         "id": "phys-sba-029-e",
-        "text": "Parasympathetic stimulation via the pelvic splanchnic nerves",
+        "text": "Parasympathetic stimulation mediated via the pelvic splanchnic nerves",
         "is_correct": false
       },
       {
         "id": "phys-sba-029-c",
-        "text": "Increased NaCl delivery and tubular flow rate at the macula densa",
+        "text": "Increased sodium chloride delivery and higher tubular flow rate",
         "is_correct": false
       },
       {
         "id": "phys-sba-029-b",
-        "text": "Elevated systemic arterial blood pressure and atrial natriuretic peptide",
+        "text": "Elevated systemic arterial pressure and atrial natriuretic peptide",
         "is_correct": false
       },
       {
         "id": "phys-sba-029-a",
-        "text": "Decreased renal perfusion pressure, sympathetic beta-1 stimulation, and decreased NaCl delivery to the macula densa",
+        "text": "Decreased renal perfusion pressure and sympathetic beta-1 stimulation",
         "is_correct": true
       }
     ]
@@ -1116,27 +1116,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-030-e",
-        "text": "Descending Thin Limb of Henle",
+        "text": "Descending thin limb of the loop of Henle",
         "is_correct": false
       },
       {
         "id": "phys-sba-030-a",
-        "text": "Proximal Convoluted Tubule (PCT)",
+        "text": "Proximal convoluted tubule",
         "is_correct": true
       },
       {
         "id": "phys-sba-030-b",
-        "text": "Thick Ascending Limb of Henle",
+        "text": "Thick ascending limb of the loop of Henle",
         "is_correct": false
       },
       {
         "id": "phys-sba-030-c",
-        "text": "Early Distal Convoluted Tubule",
+        "text": "Early portion of the distal convoluted tubule",
         "is_correct": false
       },
       {
         "id": "phys-sba-030-d",
-        "text": "Cortical Collecting Duct",
+        "text": "Renal cortical collecting duct system",
         "is_correct": false
       }
     ]
@@ -1154,17 +1154,17 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-031-b",
-        "text": "Generates the medullary osmotic gradient by active solute transport",
+        "text": "Generates the medullary osmotic gradient via active solute transport",
         "is_correct": false
       },
       {
         "id": "phys-sba-031-d",
-        "text": "Filters 20% of plasma volume to form the primary ultrafiltrate",
+        "text": "Filters twenty percent of total plasma volume to form primary ultrafiltrate",
         "is_correct": false
       },
       {
         "id": "phys-sba-031-a",
-        "text": "Maintains the hyperosmolar medullary gradient via passive countercurrent exchange of water and solutes",
+        "text": "Maintains the hyperosmolar gradient via passive countercurrent exchange",
         "is_correct": true
       },
       {
@@ -1174,7 +1174,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-031-c",
-        "text": "Supplies high-pressure arterial blood to the renal cortex",
+        "text": "Supplies high-pressure arterial blood directly to the renal cortex",
         "is_correct": false
       }
     ]
@@ -1192,12 +1192,12 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-032-a",
-        "text": "Renal ammoniagenesis in the proximal tubule (glutamine metabolism yielding NH4+ and new HCO3-)",
+        "text": "Renal ammoniagenesis in the proximal tubule",
         "is_correct": true
       },
       {
         "id": "phys-sba-032-e",
-        "text": "Passive reabsorption of chloride ions in exchange for sodium",
+        "text": "Passive reabsorption of chloride ions in exchange for filtered sodium",
         "is_correct": false
       },
       {
@@ -1212,7 +1212,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-032-d",
-        "text": "Inhibition of apical H+/K+-ATPase in type A intercalated cells",
+        "text": "Inhibition of apical H+/K+-ATPase pumps in type A intercalated cells",
         "is_correct": false
       }
     ]
@@ -1230,27 +1230,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-033-b",
-        "text": "Dilates the efferent arteriole while constricting the afferent arteriole",
+        "text": "Dilates the efferent arteriole while significantly constricting the afferent arteriole",
         "is_correct": false
       },
       {
         "id": "phys-sba-033-e",
-        "text": "Inhibits thirst and suppresses aldosterone secretion",
+        "text": "Inhibits the sensation of thirst and suppresses systemic aldosterone secretion",
         "is_correct": false
       },
       {
         "id": "phys-sba-033-c",
-        "text": "Directly constricts podocyte slit diaphragms to decrease filtration area",
+        "text": "Directly constricts podocyte slit diaphragms to decrease filtration surface area",
         "is_correct": false
       },
       {
         "id": "phys-sba-033-a",
-        "text": "Preferentially constricts the efferent arteriole, increasing glomerular capillary hydrostatic pressure and preserving GFR",
+        "text": "Preferentially constricts the efferent arteriole",
         "is_correct": true
       },
       {
         "id": "phys-sba-033-d",
-        "text": "Relaxes mesangial cells to expand glomerular surface area",
+        "text": "Relaxes glomerular mesangial cells to expand functional filtration surface area",
         "is_correct": false
       }
     ]
@@ -1278,17 +1278,17 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-034-e",
-        "text": "22 mmol/L (400 mg/dL)",
+        "text": "22.0 mmol/L (400 mg/dL)",
         "is_correct": false
       },
       {
         "id": "phys-sba-034-a",
-        "text": "Approximately 10 to 11 mmol/L (180 to 200 mg/dL)",
+        "text": "10 to 11 mmol/L (180 to 200 mg/dL)",
         "is_correct": true
       },
       {
         "id": "phys-sba-034-d",
-        "text": "15 to 16 mmol/L (270 to 300 mg/dL)",
+        "text": "15.0 to 16.0 mmol/L (270 to 300 mg/dL)",
         "is_correct": false
       }
     ]
@@ -1306,27 +1306,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-035-c",
-        "text": "Angiotensin II",
+        "text": "Angiotensin II released in response to low systemic blood pressure",
         "is_correct": false
       },
       {
         "id": "phys-sba-035-b",
-        "text": "Aldosterone",
+        "text": "Aldosterone released from the zona glomerulosa of the adrenal cortex",
         "is_correct": false
       },
       {
         "id": "phys-sba-035-a",
-        "text": "Atrial Natriuretic Peptide (ANP)",
+        "text": "Atrial Natriuretic Peptide",
         "is_correct": true
       },
       {
         "id": "phys-sba-035-d",
-        "text": "Parathyroid Hormone (PTH)",
+        "text": "Parathyroid Hormone synthesized by the chief cells of the parathyroid gland",
         "is_correct": false
       },
       {
         "id": "phys-sba-035-e",
-        "text": "Erythropoietin (EPO)",
+        "text": "Erythropoietin produced by the interstitial fibroblasts in the renal cortex",
         "is_correct": false
       }
     ]
@@ -1344,27 +1344,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-036-d",
-        "text": "Promotes phosphate retention to facilitate bone remineralization",
+        "text": "Promotes renal phosphate retention to facilitate systemic bone remineralization",
         "is_correct": false
       },
       {
         "id": "phys-sba-036-e",
-        "text": "Stimulates calcium excretion while conserving magnesium exclusively",
+        "text": "Stimulates urinary calcium excretion while conserving magnesium exclusively",
         "is_correct": false
       },
       {
         "id": "phys-sba-036-a",
-        "text": "Inhibits proximal tubule phosphate reabsorption (causes phosphaturia) and stimulates distal convoluted tubule calcium reabsorption",
+        "text": "Inhibits proximal tubule phosphate reabsorption and stimulates distal calcium reabsorption",
         "is_correct": true
       },
       {
         "id": "phys-sba-036-b",
-        "text": "Stimulates both phosphate and calcium reabsorption in the proximal tubule",
+        "text": "Stimulates both phosphate and calcium reabsorption in the proximal convoluted tubule",
         "is_correct": false
       },
       {
         "id": "phys-sba-036-c",
-        "text": "Inhibits both calcium and phosphate reabsorption in the loop of Henle",
+        "text": "Inhibits both calcium and phosphate reabsorption in the thick ascending loop of Henle",
         "is_correct": false
       }
     ]
@@ -1382,27 +1382,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-037-c",
-        "text": "G cells",
+        "text": "Gastrin-secreting G cells located in the antrum of the stomach",
         "is_correct": false
       },
       {
         "id": "phys-sba-037-b",
-        "text": "Chief (peptic) cells",
+        "text": "Chief peptic cells located in the deep regions of gastric glands",
         "is_correct": false
       },
       {
         "id": "phys-sba-037-d",
-        "text": "Enterochromaffin-like (ECL) cells",
+        "text": "Enterochromaffin-like cells found throughout the gastric corpus mucosa",
         "is_correct": false
       },
       {
         "id": "phys-sba-037-a",
-        "text": "Parietal (oxyntic) cells",
+        "text": "Parietal cells",
         "is_correct": true
       },
       {
         "id": "phys-sba-037-e",
-        "text": "Mucous neck cells",
+        "text": "Mucous neck cells located in the upper portion of gastric pits",
         "is_correct": false
       }
     ]
@@ -1420,34 +1420,34 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-038-a",
-        "text": "Histamine (released from Enterochromaffin-like cells)",
+        "text": "Histamine",
         "is_correct": true
       },
       {
         "id": "phys-sba-038-d",
-        "text": "Somatostatin acting on sst2 receptors",
+        "text": "Somatostatin acting on specific sst2 receptors located on G cells",
         "is_correct": false
       },
       {
         "id": "phys-sba-038-e",
-        "text": "Secretin acting on ductal VIP receptors",
+        "text": "Secretin acting on specific ductal vasoactive intestinal peptide receptors",
         "is_correct": false
       },
       {
         "id": "phys-sba-038-b",
-        "text": "Gastrin acting directly on parietal gastrin/CCK-B receptors",
+        "text": "Gastrin acting directly on parietal cell cholecystokinin-B receptors",
         "is_correct": false
       },
       {
         "id": "phys-sba-038-c",
-        "text": "Acetylcholine acting on muscarinic M3 receptors",
+        "text": "Acetylcholine acting directly on postganglionic muscarinic M3 receptors",
         "is_correct": false
       }
     ]
   },
   {
     "id": "phys-sba-039",
-    "stem": "What is the primary physiological stimulus for the release of Cholecystokinin (CCK) from I-cells in the duodenum?",
+    "stem": "What isamarin the primary physiological stimulus for the release of Cholecystokinin (CCK) from I-cells in the duodenum?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Physiology",
@@ -1458,22 +1458,22 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-039-d",
-        "text": "Sympathetic postganglionic noradrenergic nerve stimulation",
+        "text": "Sympathetic postganglionic noradrenergic nerve fiber stimulation",
         "is_correct": false
       },
       {
         "id": "phys-sba-039-c",
-        "text": "Distension of the gastric antrum by alkaline fluid",
+        "text": "Distension of the gastric antrum by ingested alkaline fluid",
         "is_correct": false
       },
       {
         "id": "phys-sba-039-b",
-        "text": "Acidic chyme with pH < 4.5 entering the duodenal cap",
+        "text": "Acidic chyme with pH less than 4.5 entering the duodenal cap",
         "is_correct": false
       },
       {
         "id": "phys-sba-039-e",
-        "text": "High luminal concentrations of glucose and fructose",
+        "text": "High luminal concentrations of simple monosaccharides like glucose",
         "is_correct": false
       },
       {
@@ -1496,27 +1496,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-040-e",
-        "text": "Vasoactive Intestinal Peptide (VIP)",
+        "text": "Vasoactive intestinal peptide released from enteric nerve terminals",
         "is_correct": false
       },
       {
         "id": "phys-sba-040-b",
-        "text": "Gastrin",
+        "text": "Gastrin secreted primarily by G cells in the gastric antrum",
         "is_correct": false
       },
       {
         "id": "phys-sba-040-c",
-        "text": "Motilin",
+        "text": "Motilin released cyclically during the interdigestive fasting state",
         "is_correct": false
       },
       {
         "id": "phys-sba-040-a",
-        "text": "Secretin (secreted by S-cells in response to luminal H+)",
+        "text": "Secretin",
         "is_correct": true
       },
       {
         "id": "phys-sba-040-d",
-        "text": "Glucagon-like peptide 1 (GLP-1)",
+        "text": "Glucagon-like peptide 1 secreted by L cells in the distal intestine",
         "is_correct": false
       }
     ]
@@ -1534,17 +1534,17 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-041-a",
-        "text": "Terminal ileum via receptor-mediated endocytosis of the Intrinsic Factor-B12 complex (Cubilin receptors)",
+        "text": "Terminal ileum via receptor-mediated endocytosis using cubilin receptors",
         "is_correct": true
       },
       {
         "id": "phys-sba-041-c",
-        "text": "Jejunum via the sodium-glucose cotransporter (SGLT1)",
+        "text": "Jejunum via the sodium-glucose linked cotransporter system",
         "is_correct": false
       },
       {
         "id": "phys-sba-041-e",
-        "text": "Transverse colon via short-chain fatty acid symporters",
+        "text": "Transverse colon via active short-chain fatty acid symporters",
         "is_correct": false
       },
       {
@@ -1554,14 +1554,14 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-041-d",
-        "text": "Gastric fundus by pinocytosis across parietal cells",
+        "text": "Gastric fundus by active pinocytosis across damaged parietal cells",
         "is_correct": false
       }
     ]
   },
   {
     "id": "phys-sba-042",
-    "stem": "What is the primary motor pattern of the small intestine during the interdigestive (fasting) state that clears residual debris?",
+    "stem": "What is the primary motor pattern of the small intestine during the interdigestive (fasting) state that clears residual luminal debris?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Physiology",
@@ -1572,27 +1572,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-042-b",
-        "text": "Segmental non-propulsive contractions",
+        "text": "Segmental non-propulsive contractions designed to mix chyme",
         "is_correct": false
       },
       {
         "id": "phys-sba-042-a",
-        "text": "Migrating Motor Complex (MMC), initiated by motilin",
+        "text": "Migrating Motor Complex",
         "is_correct": true
       },
       {
         "id": "phys-sba-042-d",
-        "text": "Retrograde giant contractions",
+        "text": "Retrograde giant contractions originating from the mid jejunum",
         "is_correct": false
       },
       {
         "id": "phys-sba-042-c",
-        "text": "Mass movement peristalsis",
+        "text": "Mass movement peristalsis typically restricted to the large bowel",
         "is_correct": false
       },
       {
         "id": "phys-sba-042-e",
-        "text": "Receptive gastric relaxation",
+        "text": "Receptive gastric relaxation mediated by the vagus nerve during meals",
         "is_correct": false
       }
     ]
@@ -1637,7 +1637,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "phys-sba-044",
-    "stem": "What constitutes the Enterohepatic Circulation of bile salts?",
+    "stem": "What constitutes the enterohepatic circulation of bile salts?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Physiology",
@@ -1648,7 +1648,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-044-a",
-        "text": "Active reabsorption of conjugated bile salts in the terminal ileum into the portal circulation for re-uptake and re-secretion by hepatocytes",
+        "text": "Active reabsorption in the terminal ileum into the portal circulation",
         "is_correct": true
       },
       {
@@ -1675,7 +1675,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "phys-sba-045",
-    "stem": "Which peptide hormone secreted by K-cells in the duodenum and jejunum enhances glucose-stimulated insulin secretion (incretin effect)?",
+    "stem": "Which peptide hormone secreted by K-cells in the duodenum and jejunum enhances glucose-stimulated insulin secretion?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Physiology",
@@ -1686,34 +1686,34 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-045-a",
-        "text": "Glucose-dependent Insulinotropic Polypeptide (GIP)",
+        "text": "Glucose-dependent insulinotropic polypeptide",
         "is_correct": true
       },
       {
         "id": "phys-sba-045-b",
-        "text": "Somatostatin",
+        "text": "Somatostatin from delta cells",
         "is_correct": false
       },
       {
         "id": "phys-sba-045-c",
-        "text": "Gastrin-Releasing Peptide (GRP)",
+        "text": "Gastrin-releasing peptide",
         "is_correct": false
       },
       {
         "id": "phys-sba-045-d",
-        "text": "Neurotensin",
+        "text": "Neurotensin from intestinal cells",
         "is_correct": false
       },
       {
         "id": "phys-sba-045-e",
-        "text": "Pancreatic Polypeptide (PP)",
+        "text": "Pancreatic polypeptide from islets",
         "is_correct": false
       }
     ]
   },
   {
     "id": "phys-sba-046",
-    "stem": "What is the mechanism of action of Somatostatin (released by D-cells) in gastric physiology?",
+    "stem": "What is the mechanism of action of somatostatin in gastric physiology?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Physiology",
@@ -1724,7 +1724,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-046-a",
-        "text": "Inhibits parietal cell HCl secretion, ECL cell histamine release, and G-cell gastrin release (universal off-switch)",
+        "text": "Inhibits parietal cell, ECL cell, and G-cell secretion",
         "is_correct": true
       },
       {
@@ -1777,19 +1777,19 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-047-e",
-        "text": "Dipeptidyl peptidase-4 (DPP-4)",
+        "text": "Dipeptidyl peptidase-4",
         "is_correct": false
       },
       {
         "id": "phys-sba-047-a",
-        "text": "Enteropeptidase (Enterokinase)",
+        "text": "Enteropeptidase",
         "is_correct": true
       }
     ]
   },
   {
     "id": "phys-sba-048",
-    "stem": "The defecation reflex is integrated primarily at which spinal cord level, and which autonomic nerves mediate it?",
+    "stem": "At which spinal cord level is the defecation reflex integrated, and which autonomic nerves mediate it?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Physiology",
@@ -1805,29 +1805,29 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-048-c",
-        "text": "L4–S1 segments via the sciatic nerve trunk",
+        "text": "L4-S1 segments via the sciatic nerve trunk",
         "is_correct": false
       },
       {
         "id": "phys-sba-048-b",
-        "text": "T10–L2 thoracolumbar segments via sympathetic hypogastric nerves",
+        "text": "T10-L2 thoracolumbar segments via sympathetic hypogastric nerves",
         "is_correct": false
       },
       {
         "id": "phys-sba-048-d",
-        "text": "C3–C5 cervical segments via the phrenic nerve",
+        "text": "C3-C5 cervical segments via the phrenic nerve",
         "is_correct": false
       },
       {
         "id": "phys-sba-048-a",
-        "text": "S2–S4 sacral segments via parasympathetic pelvic splanchnic nerves",
+        "text": "S2-S4 sacral segments via parasympathetic pelvic splanchnic nerves",
         "is_correct": true
       }
     ]
   },
   {
     "id": "phys-sba-049",
-    "stem": "What ion conductance maintains the resting membrane potential of a typical mammalian neuron at approximately -70 mV?",
+    "stem": "Which ion conductance maintains the resting membrane potential of a typical mammalian neuron at approximately -70 mV?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Physiology",
@@ -1838,27 +1838,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-049-a",
-        "text": "High resting membrane permeability to K+ via inward rectifier and background leak potassium channels",
+        "text": "High resting membrane permeability to potassium",
         "is_correct": true
       },
       {
         "id": "phys-sba-049-b",
-        "text": "High resting membrane permeability to Na+ through voltage-gated channels",
+        "text": "High resting membrane permeability to sodium through voltage-gated channels",
         "is_correct": false
       },
       {
         "id": "phys-sba-049-c",
-        "text": "Active inward transport of Ca2+ by the plasma membrane calcium pump",
+        "text": "Active inward transport of calcium by the plasma membrane calcium pump",
         "is_correct": false
       },
       {
         "id": "phys-sba-049-d",
-        "text": "Unchecked influx of chloride ions through GABA-gated pores",
+        "text": "Unchecked influx of chloride ions through gamma-aminobutyric acid gated pores",
         "is_correct": false
       },
       {
         "id": "phys-sba-049-e",
-        "text": "Continuous extrusion of intracellular protein anions",
+        "text": "Continuous extrusion of intracellular protein anions across the membrane",
         "is_correct": false
       }
     ]
@@ -1876,34 +1876,34 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-050-a",
-        "text": "Inactivation of voltage-gated Na+ channels (closure of the h-inactivation gate)",
+        "text": "Inactivation of voltage-gated sodium channels",
         "is_correct": true
       },
       {
         "id": "phys-sba-050-c",
-        "text": "Depletion of extracellular Ca2+ in the synaptic cleft",
+        "text": "Depletion of extracellular calcium in the synaptic cleft",
         "is_correct": false
       },
       {
         "id": "phys-sba-050-b",
-        "text": "Hyperpolarization below resting potential due to slow K+ closure",
+        "text": "Hyperpolarization below resting potential due to slow potassium closure",
         "is_correct": false
       },
       {
         "id": "phys-sba-050-d",
-        "text": "Saturation of myelin sheath capacitance",
+        "text": "Saturation of myelin sheath capacitance along the axon",
         "is_correct": false
       },
       {
         "id": "phys-sba-050-e",
-        "text": "Excessive release of GABA from inhibitory interneurons",
+        "text": "Excessive release of inhibitory neurotransmitters from interneurons",
         "is_correct": false
       }
     ]
   },
   {
     "id": "phys-sba-051",
-    "stem": "Saltatory conduction in myelinated axons occurs because action potentials:",
+    "stem": "Why does saltatory conduction occur in myelinated axons?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Physiology",
@@ -1914,27 +1914,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-051-c",
-        "text": "Propagate continuously without the involvement of ion channels",
+        "text": "Action potentials propagate continuously without the involvement of ion channels",
         "is_correct": false
       },
       {
         "id": "phys-sba-051-e",
-        "text": "Move backwards and forwards simultaneously along the axon",
+        "text": "Action potentials move backwards and forwards simultaneously along the axon",
         "is_correct": false
       },
       {
         "id": "phys-sba-051-b",
-        "text": "Travel exclusively through the insulating lipid bilayer of the myelin sheath",
+        "text": "Action potentials travel exclusively through the insulating lipid bilayer",
         "is_correct": false
       },
       {
         "id": "phys-sba-051-d",
-        "text": "Require zero ATP expenditure by Na+/K+-ATPase pumps",
+        "text": "Action potentials require zero adenosine triphosphate expenditure by pumps",
         "is_correct": false
       },
       {
         "id": "phys-sba-051-a",
-        "text": "Jump between Nodes of Ranvier where voltage-gated Na+ channels are densely clustered",
+        "text": "Action potentials jump between nodes of Ranvier",
         "is_correct": true
       }
     ]
@@ -2017,7 +2017,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "phys-sba-054",
-    "stem": "The monosynaptic stretch reflex (myotatic reflex, such as the knee jerk) is initiated by which receptor?",
+    "stem": "Which receptor initiates the monosynaptic stretch reflex?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Physiology",
@@ -2028,34 +2028,34 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-054-c",
-        "text": "Pacinian corpuscle (A-beta fibres)",
+        "text": "Pacinian corpuscle innervated by large myelinated beta fibers",
         "is_correct": false
       },
       {
         "id": "phys-sba-054-d",
-        "text": "Free nerve endings (unmyelinated C fibres)",
+        "text": "Free nerve endings innervated by unmyelinated sensory C fibers",
         "is_correct": false
       },
       {
         "id": "phys-sba-054-b",
-        "text": "Golgi tendon organ (Ib afferent fibres)",
+        "text": "Golgi tendon organ innervated by group Ib afferent fibers",
         "is_correct": false
       },
       {
         "id": "phys-sba-054-a",
-        "text": "Muscle spindle (annulospiral primary afferents, Ia fibres)",
+        "text": "Muscle spindle",
         "is_correct": true
       },
       {
         "id": "phys-sba-054-e",
-        "text": "Ruffini endings (slowly adapting type II)",
+        "text": "Ruffini endings classified as slowly adapting type II mechanoreceptors",
         "is_correct": false
       }
     ]
   },
   {
     "id": "phys-sba-055",
-    "stem": "What is the function of the Golgi Tendon Organ reflex (inverse myotatic reflex)?",
+    "stem": "What is the function of the Golgi tendon organ reflex?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Physiology",
@@ -2076,7 +2076,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-055-a",
-        "text": "Senses muscle tension via Ib afferents and causes reflex relaxation of the contracting muscle to prevent tendon avulsion",
+        "text": "Causes reflex relaxation of the contracting muscle",
         "is_correct": true
       },
       {
@@ -2104,27 +2104,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-056-e",
-        "text": "Rubrospinal tract",
+        "text": "Rubrospinal tract originating in the red nucleus",
         "is_correct": false
       },
       {
         "id": "phys-sba-056-d",
-        "text": "Anterior spinocerebellar tract",
+        "text": "Anterior spinocerebellar tract for unconscious proprioception",
         "is_correct": false
       },
       {
         "id": "phys-sba-056-c",
-        "text": "Lateral corticospinal tract",
+        "text": "Lateral corticospinal tract for voluntary motor control",
         "is_correct": false
       },
       {
         "id": "phys-sba-056-b",
-        "text": "Anterolateral system (spinothalamic tract)",
+        "text": "Anterolateral system transmitting pain and temperature modalities",
         "is_correct": false
       },
       {
         "id": "phys-sba-056-a",
-        "text": "Dorsal Column-Medial Lemniscal pathway (fasciculus gracilis and cuneatus)",
+        "text": "Dorsal column-medial lemniscal pathway",
         "is_correct": true
       }
     ]
@@ -2147,12 +2147,12 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-057-d",
-        "text": "In the thalamic ventral posterolateral (VPL) nucleus",
+        "text": "In the thalamic ventral posterolateral nucleus",
         "is_correct": false
       },
       {
         "id": "phys-sba-057-c",
-        "text": "In the internal capsule",
+        "text": "In the internal capsule of the cerebrum",
         "is_correct": false
       },
       {
@@ -2162,14 +2162,14 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-057-a",
-        "text": "At the spinal cord level of entry in the anterior white commissure",
+        "text": "At the spinal cord level of entry",
         "is_correct": true
       }
     ]
   },
   {
     "id": "phys-sba-058",
-    "stem": "What characterizes the Blood-Brain Barrier (BBB) anatomically?",
+    "stem": "What characterizes the blood-brain barrier anatomically?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Physiology",
@@ -2185,7 +2185,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-058-a",
-        "text": "Continuous brain capillary endothelial cells with tight junctions (zonula occludens), supported by pericytes and astrocyte end-feet",
+        "text": "Continuous capillary endothelial cells with tight junctions",
         "is_correct": true
       },
       {
@@ -2207,7 +2207,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "phys-sba-059",
-    "stem": "Which EEG wave pattern is characteristic of normal alert wakefulness with eyes OPEN, focusing on a mental task?",
+    "stem": "Which electroencephalogram wave pattern is characteristic of normal alert wakefulness with eyes open focusing on a mental task?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Physiology",
@@ -2218,27 +2218,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-059-a",
-        "text": "Beta waves (13–30 Hz, low voltage, desynchronized)",
+        "text": "Beta waves",
         "is_correct": true
       },
       {
         "id": "phys-sba-059-b",
-        "text": "Alpha waves (8–13 Hz, high voltage, synchronized over occiput)",
+        "text": "Alpha waves seen during relaxed wakefulness with eyes closed",
         "is_correct": false
       },
       {
         "id": "phys-sba-059-c",
-        "text": "Theta waves (4–7 Hz, prominent in stage 1 NREM sleep)",
+        "text": "Theta waves prominent during stage 1 non-rapid eye movement sleep",
         "is_correct": false
       },
       {
         "id": "phys-sba-059-d",
-        "text": "Delta waves (0.5–4 Hz, high amplitude, deep slow-wave sleep)",
+        "text": "Delta waves representing high amplitude deep slow-wave sleep",
         "is_correct": false
       },
       {
         "id": "phys-sba-059-e",
-        "text": "Sleep spindles and K-complexes",
+        "text": "Sleep spindles and complexes characteristic of stage 2 sleep",
         "is_correct": false
       }
     ]
@@ -2256,27 +2256,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-060-a",
-        "text": "Indirect pathway; dopamine inhibits the indirect pathway, thereby disinhibiting the thalamus and promoting movement",
+        "text": "Indirect pathway, which disinhibits the thalamus and promotes movement",
         "is_correct": true
       },
       {
         "id": "phys-sba-060-b",
-        "text": "Direct pathway; dopamine inhibits the direct pathway to terminate tremor",
+        "text": "Direct pathway, which inhibits movement to terminate resting tremor",
         "is_correct": false
       },
       {
         "id": "phys-sba-060-c",
-        "text": "Rubrospinal pathway; dopamine stimulates red nucleus output",
+        "text": "Rubrospinal pathway, which stimulates red nucleus motor output",
         "is_correct": false
       },
       {
         "id": "phys-sba-060-d",
-        "text": "Vestibulospinal pathway; dopamine blocks extensor postural tone",
+        "text": "Vestibulospinal pathway, which blocks extensor postural tone",
         "is_correct": false
       },
       {
         "id": "phys-sba-060-e",
-        "text": "Nigrostriatal pathway; dopamine stimulates GABAergic output from the striatum",
+        "text": "Nigrostriatal pathway, which stimulates gammaaminobutyric output",
         "is_correct": false
       }
     ]
@@ -2321,7 +2321,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "phys-sba-062",
-    "stem": "What is the primary action of Insulin on target tissues (adipose tissue and skeletal muscle)?",
+    "stem": "What is the primary action of insulin on target tissues such as adipose tissue and skeletal muscle?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Physiology",
@@ -2332,7 +2332,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-062-e",
-        "text": "Blocks amino acid uptake and accelerates gluconeogenesis",
+        "text": "Blocks amino acid uptake and accelerates hepatic gluconeogenesis",
         "is_correct": false
       },
       {
@@ -2347,19 +2347,19 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-062-b",
-        "text": "Directly stimulates glycogen phosphorylase in skeletal muscle",
+        "text": "Directly stimulates glycogen phosphorylase activity in skeletal muscle",
         "is_correct": false
       },
       {
         "id": "phys-sba-062-a",
-        "text": "Promotes translocation of GLUT4 glucose transporter vesicles to the plasma membrane, facilitating glucose uptake",
+        "text": "Promotes translocation of GLUT4 glucose transporter vesicles",
         "is_correct": true
       }
     ]
   },
   {
     "id": "phys-sba-063",
-    "stem": "How does Cortisol influence blood glucose levels during stress and fasting?",
+    "stem": "How does cortisol influence blood glucose levels during stress and fasting?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Physiology",
@@ -2370,7 +2370,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-063-a",
-        "text": "Stimulates hepatic gluconeogenesis, induces skeletal muscle protein catabolism, and decreases peripheral glucose uptake",
+        "text": "Stimulates gluconeogenesis and decreases peripheral glucose uptake",
         "is_correct": true
       },
       {
@@ -2380,12 +2380,12 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-063-d",
-        "text": "Increases GLUT4 expression in visceral adipose tissue",
+        "text": "Upregulates glucose transporter expression in visceral adipose tissue",
         "is_correct": false
       },
       {
         "id": "phys-sba-063-e",
-        "text": "Inhibits phosphoenolpyruvate carboxykinase (PEPCK) in the liver",
+        "text": "Inhibits phosphoenolpyruvate carboxykinase activity in the liver",
         "is_correct": false
       },
       {
@@ -2397,7 +2397,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "phys-sba-064",
-    "stem": "What is the principal biological action of Thyroid Hormones (T3 and T4) at the cellular level?",
+    "stem": "What is the principal biological action of thyroid hormones at the cellular level?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Physiology",
@@ -2408,12 +2408,12 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-064-e",
-        "text": "Promotes peripheral conversion of cholesterol into bile salts exclusively",
+        "text": "Promotes peripheral conversion of cholesterol into bile salts",
         "is_correct": false
       },
       {
         "id": "phys-sba-064-c",
-        "text": "Directly suppresses mitochondrial ATP synthase to generate futile heat",
+        "text": "Directly suppresses mitochondrial ATP synthase to generate heat",
         "is_correct": false
       },
       {
@@ -2423,19 +2423,19 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-064-a",
-        "text": "Binds nuclear thyroid receptors to stimulate Na+/K+-ATPase synthesis, increasing basal metabolic rate and oxygen consumption",
+        "text": "Binds nuclear receptors to stimulate sodium-potassium pump synthesis",
         "is_correct": true
       },
       {
         "id": "phys-sba-064-b",
-        "text": "Activates Gs-coupled cell surface receptors to stimulate calcitonin release",
+        "text": "Activates G-protein coupled cell surface receptors for calcitonin",
         "is_correct": false
       }
     ]
   },
   {
     "id": "phys-sba-065",
-    "stem": "What is the primary negative feedback signal that regulates Growth Hormone (GH) secretion from the anterior pituitary?",
+    "stem": "What is the primary negative feedback signal that regulates growth hormone secretion from the anterior pituitary?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Physiology",
@@ -2446,34 +2446,34 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-065-d",
-        "text": "Circulating plasma glucose drop below 3.0 mmol/L",
+        "text": "Circulating plasma glucose dropping below critical physiological thresholds",
         "is_correct": false
       },
       {
         "id": "phys-sba-065-c",
-        "text": "Dopamine released from the tuberoinfundibular pathway",
+        "text": "Dopamine released from neurons of the tuberoinfundibular pathway",
         "is_correct": false
       },
       {
         "id": "phys-sba-065-b",
-        "text": "Ghrelin secreted by the gastric fundus",
+        "text": "Ghrelin peptide secreted by endocrine cells of the gastric fundus",
         "is_correct": false
       },
       {
         "id": "phys-sba-065-a",
-        "text": "Insulin-like Growth Factor 1 (IGF-1 / Somatomedin C) produced in the liver",
+        "text": "Insulin-like growth factor 1 produced in the liver",
         "is_correct": true
       },
       {
         "id": "phys-sba-065-e",
-        "text": "Arginine and leucine in portal blood",
+        "text": "Elevated concentrations of arginine and leucine in hypophyseal portal blood",
         "is_correct": false
       }
     ]
   },
   {
     "id": "phys-sba-066",
-    "stem": "Which hypothalamic neurohormone tonically inhibits Prolactin secretion from the anterior pituitary?",
+    "stem": "Which hypothalamic neurohormone tonically inhibits prolactin secretion from the anterior pituitary?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Physiology",
@@ -2484,27 +2484,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-066-d",
-        "text": "Vasoactive Intestinal Peptide (VIP)",
+        "text": "Vasoactive intestinal peptide",
         "is_correct": false
       },
       {
         "id": "phys-sba-066-c",
-        "text": "Gonadotropin-Releasing Hormone (GnRH)",
+        "text": "Gonadotropin-releasing hormone",
         "is_correct": false
       },
       {
         "id": "phys-sba-066-b",
-        "text": "Thyrotropin-Releasing Hormone (TRH)",
+        "text": "Thyrotropin-releasing hormone",
         "is_correct": false
       },
       {
         "id": "phys-sba-066-a",
-        "text": "Dopamine (Prolactin-Inhibiting Hormone)",
+        "text": "Dopamine",
         "is_correct": true
       },
       {
         "id": "phys-sba-066-e",
-        "text": "Somatostatin (SS)",
+        "text": "Somatostatin",
         "is_correct": false
       }
     ]
@@ -2522,27 +2522,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-067-d",
-        "text": "Adrenal medulla; Phenylethanolamine N-methyltransferase (PNMT)",
+        "text": "Adrenal medulla and its associated phenylethanolamine N-methyltransferase enzyme",
         "is_correct": false
       },
       {
         "id": "phys-sba-067-c",
-        "text": "Zona reticularis; 21-hydroxylase (CYP21A2)",
+        "text": "Zona reticularis and the specific 21-hydroxylase enzyme complex",
         "is_correct": false
       },
       {
         "id": "phys-sba-067-b",
-        "text": "Zona fasciculata; 17-alpha-hydroxylase (CYP17A1)",
+        "text": "Zona fasciculata together with the 17-alpha-hydroxylase enzyme system",
         "is_correct": false
       },
       {
         "id": "phys-sba-067-e",
-        "text": "Zona fasciculata; 11-beta-hydroxylase (CYP11B1)",
+        "text": "Zona fasciculata and the specific 11-beta-hydroxylase enzyme activity",
         "is_correct": false
       },
       {
         "id": "phys-sba-067-a",
-        "text": "Zona glomerulosa; Aldosterone synthase (CYP11B2)",
+        "text": "Zona glomerulosa; Aldosterone synthase",
         "is_correct": true
       }
     ]
@@ -2570,12 +2570,12 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-068-e",
-        "text": "Negative feedback inhibition of follicle-stimulating hormone (FSH)",
+        "text": "Negative feedback inhibition of follicle-stimulating hormone",
         "is_correct": false
       },
       {
         "id": "phys-sba-068-a",
-        "text": "Sustained high levels of circulating 17-beta-oestradiol produced by the dominant Graafian follicle exerting POSITIVE feedback on the pituitary and hypothalamus",
+        "text": "Sustained high levels of circulating oestradiol",
         "is_correct": true
       },
       {
@@ -2587,7 +2587,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "phys-sba-069",
-    "stem": "What is the primary endocrine role of Parathyroid Hormone (PTH) in calcium homeostasis?",
+    "stem": "What is the primary endocrine role of Parathyroid Hormone in calcium homeostasis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Physiology",
@@ -2598,27 +2598,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-069-c",
-        "text": "Inhibits the activation of 25-hydroxyvitamin D3 in the renal tubule",
+        "text": "Inhibits the activation of 25-hydroxyvitamin D3 within the renal tubular epithelium",
         "is_correct": false
       },
       {
         "id": "phys-sba-069-b",
-        "text": "Lowers serum calcium by depositing calcium hydroxyapatite into osteoid",
+        "text": "Lowers serum calcium by depositing calcium hydroxyapatite directly into osteoid matrix",
         "is_correct": false
       },
       {
         "id": "phys-sba-069-a",
-        "text": "Increases serum calcium by stimulating osteoclast-mediated bone resorption, distal renal calcium reabsorption, and renal 1-alpha-hydroxylase",
+        "text": "Increases serum calcium levels",
         "is_correct": true
       },
       {
         "id": "phys-sba-069-d",
-        "text": "Increases renal tubular reabsorption of inorganic phosphate",
+        "text": "Increases renal tubular reabsorption of inorganic phosphate across the brush border",
         "is_correct": false
       },
       {
         "id": "phys-sba-069-e",
-        "text": "Directly binds enterocyte calcium channels without requiring vitamin D",
+        "text": "Directly binds enterocyte calcium channels without requiring active vitamin D metabolites",
         "is_correct": false
       }
     ]
@@ -2663,7 +2663,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "phys-sba-071",
-    "stem": "In the male reproductive system, which cells secrete Testosterone in response to Luteinizing Hormone (LH)?",
+    "stem": "In the male reproductive system, which cells secrete Testosterone in response to Luteinizing Hormone?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Physiology",
@@ -2674,27 +2674,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-071-c",
-        "text": "Primary spermatocytes",
+        "text": "Primary spermatocytes undergoing meiotic division",
         "is_correct": false
       },
       {
         "id": "phys-sba-071-e",
-        "text": "Prostatic acinar cells",
+        "text": "Prostatic acinar epithelial secretory cells",
         "is_correct": false
       },
       {
         "id": "phys-sba-071-b",
-        "text": "Sertoli (sustentacular) cells",
+        "text": "Sertoli sustentacular nurse cells of seminiferous tubules",
         "is_correct": false
       },
       {
         "id": "phys-sba-071-d",
-        "text": "Epididymal principal cells",
+        "text": "Epididymal principal absorptive and secretory cells",
         "is_correct": false
       },
       {
         "id": "phys-sba-071-a",
-        "text": "Leydig (interstitial) cells",
+        "text": "Leydig cells",
         "is_correct": true
       }
     ]
@@ -2712,27 +2712,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-072-e",
-        "text": "Inhibits hypothalamic GnRH pulsatility universally",
+        "text": "Inhibits hypothalamic GnRH pulsatility across all downstream pathways",
         "is_correct": false
       },
       {
         "id": "phys-sba-072-d",
-        "text": "Promotes testicular descent into the scrotum during development",
+        "text": "Promotes testicular descent into the scrotum during embryonic development",
         "is_correct": false
       },
       {
         "id": "phys-sba-072-c",
-        "text": "Blocks the peripheral conversion of testosterone to dihydrotestosterone (DHT)",
+        "text": "Blocks the peripheral conversion of testosterone to dihydrotestosterone",
         "is_correct": false
       },
       {
         "id": "phys-sba-072-b",
-        "text": "Stimulates Leydig cell testosterone production directly",
+        "text": "Stimulates Leydig cell testosterone production directly via paracrine signaling",
         "is_correct": false
       },
       {
         "id": "phys-sba-072-a",
-        "text": "Exerts selective negative feedback on anterior pituitary FSH secretion without altering LH",
+        "text": "Exerts selective negative feedback on FSH",
         "is_correct": true
       }
     ]
@@ -2750,27 +2750,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-073-c",
-        "text": "3 Na+ ions in, 3 K+ ions out",
+        "text": "Three sodium ions moving inward and three potassium ions moving outward",
         "is_correct": false
       },
       {
         "id": "phys-sba-073-d",
-        "text": "1 Na+ ion out, 1 K+ ion in, 1 Ca2+ ion out",
+        "text": "One sodium ion out, one potassium ion in, and one calcium ion out",
         "is_correct": false
       },
       {
         "id": "phys-sba-073-b",
-        "text": "2 Na+ ions out of the cell, 3 K+ ions into the cell",
+        "text": "Two sodium ions out of the cell and three potassium ions into the cell",
         "is_correct": false
       },
       {
         "id": "phys-sba-073-e",
-        "text": "2 Na+ ions in, 1 H+ ion out",
+        "text": "Two sodium ions moving inward alongside one hydrogen ion moving outward",
         "is_correct": false
       },
       {
         "id": "phys-sba-073-a",
-        "text": "3 Na+ ions out of the cell, 2 K+ ions into the cell",
+        "text": "3 Na+ out, 2 K+ in",
         "is_correct": true
       }
     ]
@@ -2788,34 +2788,34 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-074-d",
-        "text": "Desmosomes (macula adherens)",
+        "text": "Desmosomes functioning as macula adherens anchors",
         "is_correct": false
       },
       {
         "id": "phys-sba-074-b",
-        "text": "Tight junctions (zonula occludens)",
+        "text": "Tight junctions acting as zonula occludens barriers",
         "is_correct": false
       },
       {
         "id": "phys-sba-074-a",
-        "text": "Gap junctions (connexons composed of connexin proteins)",
+        "text": "Gap junctions",
         "is_correct": true
       },
       {
         "id": "phys-sba-074-e",
-        "text": "Hemidesmosomes",
+        "text": "Hemidesmosomes attaching cells to extracellular matrix",
         "is_correct": false
       },
       {
         "id": "phys-sba-074-c",
-        "text": "Adherens junctions (zonula adherens)",
+        "text": "Adherens junctions operating as zonula adherens bands",
         "is_correct": false
       }
     ]
   },
   {
     "id": "phys-sba-075",
-    "stem": "What happens to a normal human red blood cell placed in a 0.2% NaCl solution (hypotonic medium)?",
+    "stem": "What happens to a normal human red blood cell placed in a 0.2% NaCl solution?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Physiology",
@@ -2826,27 +2826,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-075-d",
-        "text": "Active extrusion of NaCl preserves cell volume",
+        "text": "Active extrusion of intracellular sodium chloride preserves normal cell volume",
         "is_correct": false
       },
       {
         "id": "phys-sba-075-a",
-        "text": "Water enters down its osmotic gradient, causing cellular swelling, membrane rupture, and haemolysis",
+        "text": "Water enters, causing lysis",
         "is_correct": true
       },
       {
         "id": "phys-sba-075-e",
-        "text": "Potassium rushes out, preventing osmotic water movement",
+        "text": "Potassium rushes out rapidly, preventing osmotic water movement across the membrane",
         "is_correct": false
       },
       {
         "id": "phys-sba-075-b",
-        "text": "Water exits the cell, causing cell shrinkage and crenation",
+        "text": "Water exits the intracellular space, causing cell shrinkage and crenation",
         "is_correct": false
       },
       {
         "id": "phys-sba-075-c",
-        "text": "The cell maintains normal biconcave disc shape indefinitely",
+        "text": "The cell maintains its normal biconcave disc shape indefinitely without changes",
         "is_correct": false
       }
     ]
@@ -2864,27 +2864,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-076-e",
-        "text": "Phosphatidylinositol 3,4,5-trisphosphate (PIP3) via PI3-Kinase",
+        "text": "Phosphatidylinositol 3,4,5-trisphosphate synthesized via PI3-Kinase activation",
         "is_correct": false
       },
       {
         "id": "phys-sba-076-a",
-        "text": "Inositol 1,4,5-trisphosphate (IP3) and Diacylglycerol (DAG) via Phospholipase C-beta",
+        "text": "IP3 and DAG",
         "is_correct": true
       },
       {
         "id": "phys-sba-076-b",
-        "text": "Cyclic Adenosine Monophosphate (cAMP) via Adenylyl Cyclase",
+        "text": "Cyclic Adenosine Monophosphate generated through Adenylyl Cyclase stimulation",
         "is_correct": false
       },
       {
         "id": "phys-sba-076-d",
-        "text": "Nitric Oxide (NO) via inducible NO synthase",
+        "text": "Nitric Oxide produced via inducible nitric oxide synthase upregulation",
         "is_correct": false
       },
       {
         "id": "phys-sba-076-c",
-        "text": "Cyclic Guanosine Monophosphate (cGMP) via Guanylyl Cyclase",
+        "text": "Cyclic Guanosine Monophosphate synthesized via receptor Guanylyl Cyclase",
         "is_correct": false
       }
     ]
@@ -2902,27 +2902,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-077-a",
-        "text": "The electrical potential across the membrane that exactly balances the chemical concentration gradient for that specific ion",
+        "text": "The electrical potential that balances the concentration gradient",
         "is_correct": true
       },
       {
         "id": "phys-sba-077-b",
-        "text": "The resting membrane potential when all ion channels are open simultaneously",
+        "text": "The resting membrane potential observed when all ion channels are open simultaneously",
         "is_correct": false
       },
       {
         "id": "phys-sba-077-e",
-        "text": "The potential where ATP hydrolysis by primary active transporters stops",
+        "text": "The membrane potential where ATP hydrolysis by primary active transporters stops completely",
         "is_correct": false
       },
       {
         "id": "phys-sba-077-c",
-        "text": "The threshold voltage required to fire an all-or-none action potential",
+        "text": "The critical threshold voltage required to fire an all-or-none action potential",
         "is_correct": false
       },
       {
         "id": "phys-sba-077-d",
-        "text": "The maximal overshoot potential during rapid sodium channel opening",
+        "text": "The maximal overshoot potential reached during rapid sodium channel opening",
         "is_correct": false
       }
     ]
@@ -2978,34 +2978,34 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-079-c",
-        "text": "Mitochondrial calcium uniporter",
+        "text": "Mitochondrial calcium uniporter complex located in the inner membrane",
         "is_correct": false
       },
       {
         "id": "phys-sba-079-d",
-        "text": "Ryanodine receptor type 1 (RyR1)",
+        "text": "Ryanodine receptor type 1 located in the terminal cisternae",
         "is_correct": false
       },
       {
         "id": "phys-sba-079-b",
-        "text": "Sodium-Calcium Exchanger (NCX) in the sarcolemma",
+        "text": "Sodium-Calcium Exchanger situated in the sarcolemma membrane",
         "is_correct": false
       },
       {
         "id": "phys-sba-079-e",
-        "text": "Voltage-gated L-type calcium channels (Cav1.1)",
+        "text": "Voltage-gated L-type calcium channels spanning the transverse tubules",
         "is_correct": false
       },
       {
         "id": "phys-sba-079-a",
-        "text": "Sarcoplasmic/Endoplasmic Reticulum Calcium-ATPase (SERCA) pumps",
+        "text": "SERCA pumps",
         "is_correct": true
       }
     ]
   },
   {
     "id": "phys-sba-080",
-    "stem": "Apoptosis (programmed cell death) is fundamentally distinguished from necrosis by which feature?",
+    "stem": "Apoptosis is fundamentally distinguished from necrosis by which feature?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Physiology",
@@ -3016,27 +3016,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-080-e",
-        "text": "Does not involve caspase enzymatic cascades",
+        "text": "Does not involve caspase enzymatic cascades during execution phases",
         "is_correct": false
       },
       {
         "id": "phys-sba-080-d",
-        "text": "Is entirely ATP-independent and initiated only by physical trauma",
+        "text": "Is entirely ATP-independent and initiated exclusively by severe physical trauma",
         "is_correct": false
       },
       {
         "id": "phys-sba-080-c",
-        "text": "Always leads to widespread neutrophilic tissue infiltration and liquefaction",
+        "text": "Always leads to widespread neutrophilic tissue infiltration and liquefactive breakdown",
         "is_correct": false
       },
       {
         "id": "phys-sba-080-b",
-        "text": "Causes early cell swelling and sudden rupture of the plasma membrane",
+        "text": "Causes early cell swelling and sudden catastrophic rupture of the plasma membrane",
         "is_correct": false
       },
       {
         "id": "phys-sba-080-a",
-        "text": "Maintains plasma membrane integrity without leakage of intracellular contents or inciting acute inflammation",
+        "text": "Maintains membrane integrity",
         "is_correct": true
       }
     ]
@@ -3092,27 +3092,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-082-d",
-        "text": "Occurs exclusively through the hydrophobic core of the phospholipid bilayer",
+        "text": "Occurs exclusively through the hydrophobic core of the lipid bilayer",
         "is_correct": false
       },
       {
         "id": "phys-sba-082-c",
-        "text": "Transports substances against their electrochemical gradient",
+        "text": "Transports solute substances against their established electrochemical gradient",
         "is_correct": false
       },
       {
         "id": "phys-sba-082-e",
-        "text": "Is non-specific and allows any molecule smaller than 500 Da to pass",
+        "text": "Is non-specific and allows any molecule smaller than 500 Da to pass freely",
         "is_correct": false
       },
       {
         "id": "phys-sba-082-a",
-        "text": "Is carrier-mediated, displays saturation kinetics (Vmax), and is subject to competitive inhibition",
+        "text": "Is carrier-mediated and saturable",
         "is_correct": true
       },
       {
         "id": "phys-sba-082-b",
-        "text": "Requires the direct hydrolysis of cellular ATP",
+        "text": "Requires the direct hydrolysis of cellular ATP molecules for transport",
         "is_correct": false
       }
     ]
@@ -3168,34 +3168,34 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-084-d",
-        "text": "Sequ視聴ers calcium within caveolae to induce rapid vasodilation",
+        "text": "Sequentially sequesters calcium within caveolae to induce rapid vasodilation",
         "is_correct": false
       },
       {
         "id": "phys-sba-084-c",
-        "text": "Hydrolyzes ATP to generate the mechanical power stroke",
+        "text": "Hydrolyzes ATP molecules directly to generate the mechanical power stroke",
         "is_correct": false
       },
       {
         "id": "phys-sba-084-e",
-        "text": "Inactivates myosin light chain phosphatase to prolong rigor",
+        "text": "Inactivates myosin light chain phosphatase to prolong sustained rigor state",
         "is_correct": false
       },
       {
         "id": "phys-sba-084-b",
-        "text": "Directly binds actin to shift tropomyosin away from myosin-binding sites",
+        "text": "Directly binds actin filaments to shift tropomyosin away from binding sites",
         "is_correct": false
       },
       {
         "id": "phys-sba-084-a",
-        "text": "Binds four calcium ions to form a Ca2+-calmodulin complex that activates Myosin Light Chain Kinase (MLCK)",
+        "text": "Activates MLCK",
         "is_correct": true
       }
     ]
   },
   {
     "id": "phys-sba-085",
-    "stem": "What is the primary physiological stimulus for Erythropoietin (EPO) secretion by renal interstitial peritubular fibroblasts?",
+    "stem": "What is the primary physiological stimulus for Erythropoietin secretion by renal interstitial peritubular fibroblasts?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Physiology",
@@ -3206,27 +3206,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-085-a",
-        "text": "Tissue hypoxia sensed via hypoxia-inducible factors (HIF-1alpha / HIF-2alpha)",
+        "text": "Tissue hypoxia",
         "is_correct": true
       },
       {
         "id": "phys-sba-085-b",
-        "text": "High circulating haematocrit and blood hyperviscosity",
+        "text": "High circulating haematocrit and associated blood hyperviscosity states",
         "is_correct": false
       },
       {
         "id": "phys-sba-085-c",
-        "text": "Elevated systemic arterial blood pressure",
+        "text": "Elevated systemic arterial blood pressure within the renal circulation",
         "is_correct": false
       },
       {
         "id": "phys-sba-085-d",
-        "text": "Alkalosis and hypercapnia",
+        "text": "Systemic metabolic alkalosis accompanied by chronic hypercapnia",
         "is_correct": false
       },
       {
         "id": "phys-sba-085-e",
-        "text": "Bacterial lipopolysaccharide entering the bloodstream",
+        "text": "Circulating bacterial lipopolysaccharide entering the systemic bloodstream",
         "is_correct": false
       }
     ]
@@ -3244,34 +3244,34 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-086-a",
-        "text": "Factor XI (activated to Factor XIa)",
+        "text": "Factor XI",
         "is_correct": true
       },
       {
         "id": "phys-sba-086-d",
-        "text": "Factor II (prothrombin)",
+        "text": "Factor II circulating in plasma as prothrombin precursor",
         "is_correct": false
       },
       {
         "id": "phys-sba-086-e",
-        "text": "Factor XIII",
+        "text": "Factor XIII functioning as fibrin stabilizing transglutaminase",
         "is_correct": false
       },
       {
         "id": "phys-sba-086-c",
-        "text": "Factor X",
+        "text": "Factor X acting at the convergence of coagulation cascades",
         "is_correct": false
       },
       {
         "id": "phys-sba-086-b",
-        "text": "Factor VII",
+        "text": "Factor VII operating within the extrinsic pathway mechanism",
         "is_correct": false
       }
     ]
   },
   {
     "id": "phys-sba-087",
-    "stem": "What is the primary role of von Willebrand Factor (vWF) in primary haemostasis?",
+    "stem": "What is the primary role of von Willebrand Factor in primary haemostasis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Physiology",
@@ -3282,27 +3282,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-087-a",
-        "text": "Binds exposed subendothelial collagen and platelet glycoprotein Ib (GPIb) receptors to mediate platelet adhesion under high shear stress",
+        "text": "Mediates platelet adhesion",
         "is_correct": true
       },
       {
         "id": "phys-sba-087-b",
-        "text": "Cross-links platelet GPIIb/IIIa receptors using soluble plasma fibrinogen",
+        "text": "Cross-links platelet GPIIb/IIIa receptors using soluble plasma fibrinogen bridges",
         "is_correct": false
       },
       {
         "id": "phys-sba-087-c",
-        "text": "Converts soluble fibrinogen into an insoluble fibrin meshwork",
+        "text": "Converts soluble plasma fibrinogen into an insoluble cross-linked fibrin meshwork",
         "is_correct": false
       },
       {
         "id": "phys-sba-087-d",
-        "text": "Directly hydrolyzes tissue factor pathway inhibitor (TFPI)",
+        "text": "Directly hydrolyzes tissue factor pathway inhibitor to accelerate clotting",
         "is_correct": false
       },
       {
         "id": "phys-sba-087-e",
-        "text": "Inactivates activated Factor Va and Factor VIIIa",
+        "text": "Inactivates activated Factor Va and Factor VIIIa via proteolytic cleavage",
         "is_correct": false
       }
     ]
@@ -3320,27 +3320,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-088-a",
-        "text": "Activated Protein C (APC) in conjunction with its cofactor, Protein S",
+        "text": "Activated Protein C and Protein S",
         "is_correct": true
       },
       {
         "id": "phys-sba-088-b",
-        "text": "Antithrombin III alone without heparin cofactor",
+        "text": "Antithrombin III alone acting independently without any heparin cofactor",
         "is_correct": false
       },
       {
         "id": "phys-sba-088-c",
-        "text": "Tissue Factor Pathway Inhibitor (TFPI) and Factor VIIa",
+        "text": "Tissue Factor Pathway Inhibitor operating alongside circulating Factor VIIa",
         "is_correct": false
       },
       {
         "id": "phys-sba-088-d",
-        "text": "Plasminogen activator inhibitor-1 (PAI-1)",
+        "text": "Plasminogen activator inhibitor-1 released from endothelial storage granules",
         "is_correct": false
       },
       {
         "id": "phys-sba-088-e",
-        "text": "Thromboxane A2 and prostacyclin",
+        "text": "Thromboxane A2 balanced against endothelial prostacyclin production",
         "is_correct": false
       }
     ]
@@ -3358,22 +3358,22 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-089-d",
-        "text": "IgE",
+        "text": "Immunoglobulin E involved in immediate hypersensitivity reactions",
         "is_correct": false
       },
       {
         "id": "phys-sba-089-e",
-        "text": "IgD",
+        "text": "Immunoglobulin D expressed primarily on naive B lymphocyte surfaces",
         "is_correct": false
       },
       {
         "id": "phys-sba-089-c",
-        "text": "IgA",
+        "text": "Immunoglobulin A secreted predominantly across mucosal epithelial barriers",
         "is_correct": false
       },
       {
         "id": "phys-sba-089-b",
-        "text": "IgG",
+        "text": "Immunoglobulin G representing the most abundant serum antibody class",
         "is_correct": false
       },
       {
@@ -3385,7 +3385,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "phys-sba-090",
-    "stem": "Which antibody isotype cross the human placenta to confer passive protective immunity to the neonate?",
+    "stem": "Which antibody isotype crosses the human placenta to confer passive protective immunity to the neonate?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Physiology",
@@ -3396,34 +3396,34 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-090-d",
-        "text": "IgE",
+        "text": "Immunoglobulin E participating in allergic and antiparasitic defenses",
         "is_correct": false
       },
       {
         "id": "phys-sba-090-c",
-        "text": "Secretory IgA",
+        "text": "Secretory Immunoglobulin A protecting mucosal surfaces of the newborn",
         "is_correct": false
       },
       {
         "id": "phys-sba-090-e",
-        "text": "IgD",
+        "text": "Immunoglobulin D functioning as an antigen receptor on immature B cells",
         "is_correct": false
       },
       {
         "id": "phys-sba-090-b",
-        "text": "IgM",
+        "text": "Immunoglobulin M forming large pentameric structures in circulation",
         "is_correct": false
       },
       {
         "id": "phys-sba-090-a",
-        "text": "IgG (specifically IgG1, IgG3, and IgG4 via neonatal Fc receptors, FcRn)",
+        "text": "IgG",
         "is_correct": true
       }
     ]
   },
   {
     "id": "phys-sba-091",
-    "stem": "The alternative pathway of complement activation is triggered by:",
+    "stem": "What triggers the alternative pathway of complement activation?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Physiology",
@@ -3434,34 +3434,34 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-091-a",
-        "text": "Spontaneous low-level hydrolysis of C3 ('tick-over') and binding to microbial surface carbohydrates lacking host regulatory proteins",
+        "text": "Spontaneous low-level hydrolysis of C3 and binding to microbial surface carbohydrates lacking host regulatory proteins",
         "is_correct": true
       },
       {
         "id": "phys-sba-091-d",
-        "text": "Direct cleavage of C5 by bacterial endotoxin",
+        "text": "Direct cleavage of C5 by bacterial endotoxin released during severe gram-negative systemic sepsis and bacteremia",
         "is_correct": false
       },
       {
         "id": "phys-sba-091-e",
-        "text": "Platelet factor 4 release during aggregation",
+        "text": "Platelet factor 4 release during acute microvascular thrombosis and widespread endothelial injury",
         "is_correct": false
       },
       {
         "id": "phys-sba-091-b",
-        "text": "Antigen-antibody complexes binding C1q",
+        "text": "Antigen-antibody immune complexes binding C1q molecules within the classical pathway cascade",
         "is_correct": false
       },
       {
         "id": "phys-sba-091-c",
-        "text": "Mannose-binding lectin binding microbial mannose residues",
+        "text": "Mannose-binding lectin binding microbial mannose residues on fungal and bacterial cell walls",
         "is_correct": false
       }
     ]
   },
   {
     "id": "phys-sba-092",
-    "stem": "What is the physiological function of the Membrane Attack Complex (MAC / C5b-9) in the complement cascade?",
+    "stem": "What is the physiological function of the Membrane Attack Complex in the complement cascade?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Physiology",
@@ -3477,7 +3477,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-092-b",
-        "text": "Opsonizes encapsulated bacteria for neutrophil phagocytosis (acting as C3b)",
+        "text": "Opsonizes encapsulated bacteria for neutrophil phagocytosis",
         "is_correct": false
       },
       {
@@ -3487,19 +3487,19 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-092-a",
-        "text": "Forms transmembrane pores in targeted cell membranes, causing osmotic cell lysis and death",
+        "text": "Forms transmembrane pores in targeted cell membranes",
         "is_correct": true
       },
       {
         "id": "phys-sba-092-c",
-        "text": "Functions as an anaphylatoxin inducing histamine release from mast cells",
+        "text": "Functions as an anaphylatoxin inducing histamine release from mast cells during allergic hypersensitivity reactions",
         "is_correct": false
       }
     ]
   },
   {
     "id": "phys-sba-093",
-    "stem": "Which cells express Major Histocompatibility Complex (MHC) Class II molecules on their surface?",
+    "stem": "Which cells express Major Histocompatibility Complex Class II molecules on their surface?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Physiology",
@@ -3515,7 +3515,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-093-b",
-        "text": "All nucleated human cells and platelets",
+        "text": "All nucleated human cells and circulating platelets",
         "is_correct": false
       },
       {
@@ -3525,19 +3525,19 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-093-a",
-        "text": "Professional Antigen-Presenting Cells (Dendritic cells, Macrophages, and B lymphocytes)",
+        "text": "Professional antigen-presenting cells",
         "is_correct": true
       },
       {
         "id": "phys-sba-093-c",
-        "text": "Mature erythrocytes and reticulocytes exclusively",
+        "text": "Mature erythrocytes and reticulocytes exclusively throughout their lifespan",
         "is_correct": false
       }
     ]
   },
   {
     "id": "phys-sba-094",
-    "stem": "What is the role of Natural Killer (NK) cells in innate immunity?",
+    "stem": "What is the role of Natural Killer cells in innate immunity?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Physiology",
@@ -3548,27 +3548,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-094-c",
-        "text": "Present intracellular viral antigens to CD8+ cytotoxic T lymphocytes",
+        "text": "Present intracellular viral antigens to CD8+ cytotoxic T lymphocytes within regional lymph nodes",
         "is_correct": false
       },
       {
         "id": "phys-sba-094-b",
-        "text": "Produce high-affinity antibodies following somatic hypermutation",
+        "text": "Produce high-affinity antibodies following somatic hypermutation in secondary lymphoid follicles",
         "is_correct": false
       },
       {
         "id": "phys-sba-094-e",
-        "text": "Phagocytose and digest opsonized extracellular pyogenic bacteria",
+        "text": "Phagocytose and digest opsonized extracellular pyogenic bacteria within peripheral tissues",
         "is_correct": false
       },
       {
         "id": "phys-sba-094-d",
-        "text": "Differentiate into long-lived memory plasma cells in bone marrow",
+        "text": "Differentiate into long-lived memory plasma cells residing within the bone marrow niches",
         "is_correct": false
       },
       {
         "id": "phys-sba-094-a",
-        "text": "Identify and induce apoptosis in virus-infected and neoplastic cells that have down-regulated surface MHC Class I expression ('missing self')",
+        "text": "Identify and induce apoptosis in cells with downregulated MHC Class I",
         "is_correct": true
       }
     ]
@@ -3586,27 +3586,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-095-a",
-        "text": "Interferon-gamma (IFN-gamma)",
+        "text": "Interferon-gamma",
         "is_correct": true
       },
       {
         "id": "phys-sba-095-b",
-        "text": "Interleukin-4 (IL-4)",
+        "text": "Interleukin-4 released by activated TH2 lymphocytes during parasitic and humoral allergic responses",
         "is_correct": false
       },
       {
         "id": "phys-sba-095-c",
-        "text": "Interleukin-10 (IL-10)",
+        "text": "Interleukin-10 produced by regulatory T cells to suppress excessive inflammatory tissue injury",
         "is_correct": false
       },
       {
         "id": "phys-sba-095-d",
-        "text": "Transforming Growth Factor-beta (TGF-beta)",
+        "text": "Transforming Growth Factor-beta involved in extracellular matrix remodeling and fibrosis",
         "is_correct": false
       },
       {
         "id": "phys-sba-095-e",
-        "text": "Interleukin-5 (IL-5)",
+        "text": "Interleukin-5 secreted by eosinophils and TH2 cells to stimulate eosinophil maturation and recruitment",
         "is_correct": false
       }
     ]
@@ -3644,7 +3644,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-096-a",
-        "text": "Approximately 120 days",
+        "text": "120 days",
         "is_correct": true
       }
     ]
@@ -3662,27 +3662,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-097-d",
-        "text": "Oestriol (E3)",
+        "text": "Oestriol synthesized primarily by the fetoplacental unit during the third trimester",
         "is_correct": false
       },
       {
         "id": "phys-sba-097-c",
-        "text": "Progesterone",
+        "text": "Progesterone produced continuously by the corpus luteum and later by the placenta",
         "is_correct": false
       },
       {
         "id": "phys-sba-097-a",
-        "text": "Human Chorionic Gonadotropin (hCG)",
+        "text": "Human Chorionic Gonadotropin",
         "is_correct": true
       },
       {
         "id": "phys-sba-097-e",
-        "text": "Prolactin",
+        "text": "Prolactin secreted by anterior pituitary lactotroph cells under hypothalamic dopaminergic control",
         "is_correct": false
       },
       {
         "id": "phys-sba-097-b",
-        "text": "Human Placental Lactogen (hPL)",
+        "text": "Human Placental Lactogen secreted to alter maternal metabolism and ensure fetal nutrition",
         "is_correct": false
       }
     ]
@@ -3700,27 +3700,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-098-b",
-        "text": "Systemic vascular resistance doubles, leading to high maternal blood pressure",
+        "text": "Systemic vascular resistance doubles, leading to high maternal blood pressure readings throughout gestation",
         "is_correct": false
       },
       {
         "id": "phys-sba-098-c",
-        "text": "Cardiac output drops by 20% to conserve metabolic reserves",
+        "text": "Cardiac output drops by 20% to conserve metabolic reserves for the developing fetoplacental unit",
         "is_correct": false
       },
       {
         "id": "phys-sba-098-d",
-        "text": "Stroke volume decreases while pulmonary vascular resistance increases dramatically",
+        "text": "Stroke volume decreases while pulmonary vascular resistance increases dramatically during the first trimester",
         "is_correct": false
       },
       {
         "id": "phys-sba-098-a",
-        "text": "Cardiac output increases by 30-50%, systemic vascular resistance decreases, and resting heart rate increases by 10-15 bpm",
+        "text": "Cardiac output increases, systemic vascular resistance decreases, and resting heart rate increases",
         "is_correct": true
       },
       {
         "id": "phys-sba-098-e",
-        "text": "Blood volume decreases due to rapid urinary salt wasting",
+        "text": "Blood volume decreases significantly due to rapid urinary salt wasting and renal tubular dysfunction",
         "is_correct": false
       }
     ]
@@ -3738,27 +3738,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-099-e",
-        "text": "Fusion of paternal and maternal polar bodies",
+        "text": "Fusion of paternal and maternal polar bodies within the perivitelline space",
         "is_correct": false
       },
       {
         "id": "phys-sba-099-d",
-        "text": "Immediate nuclear decondensation of maternal chromatin",
+        "text": "Immediate nuclear decondensation of maternal chromatin inside the secondary oocyte cytoplasm",
         "is_correct": false
       },
       {
         "id": "phys-sba-099-c",
-        "text": "Reorganization of sperm tail mitochondria to double swimming speed",
+        "text": "Reorganization of sperm tail mitochondria to double swimming speed through the female tract",
         "is_correct": false
       },
       {
         "id": "phys-sba-099-b",
-        "text": "Exocytosis of cortical granules to prevent polyspermy",
+        "text": "Exocytosis of cortical granules to prevent polyspermy across the oocyte plasma membrane",
         "is_correct": false
       },
       {
         "id": "phys-sba-099-a",
-        "text": "Release of acrosomal enzymes (hyaluronidase and acrosin) to penetrate the corona radiata and zona pellucida of the oocyte",
+        "text": "Release of acrosomal enzymes to penetrate the corona radiata and zona pellucida",
         "is_correct": true
       }
     ]
@@ -3776,34 +3776,34 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-100-a",
-        "text": "Cortical reaction (exocytosis of cortical granules releasing enzymes that harden the zona pellucida and inactivate ZP3 receptors)",
+        "text": "Cortical reaction releasing enzymes that harden the zona pellucida and inactivate ZP3 receptors",
         "is_correct": true
       },
       {
         "id": "phys-sba-100-d",
-        "text": "Immediate secretion of high-dose progesterone by the theca interna",
+        "text": "Immediate secretion of high-dose progesterone by the theca interna and surrounding granulosa cells",
         "is_correct": false
       },
       {
         "id": "phys-sba-100-b",
-        "text": "Instantaneous hyperpolarization of the oocyte membrane to -120 mV",
+        "text": "Instantaneous hyperpolarization of the oocyte membrane to negative one hundred twenty millivolts",
         "is_correct": false
       },
       {
         "id": "phys-sba-100-e",
-        "text": "Degradation of all sperm tail mitochondria within the corona radiata",
+        "text": "Degradation of all sperm tail mitochondria within the surrounding layers of the corona radiata",
         "is_correct": false
       },
       {
         "id": "phys-sba-100-c",
-        "text": "Rapid expulsion of paternal chromosomal material into the second polar body",
+        "text": "Rapid expulsion of paternal chromosomal material directly into the second polar body cytoplasm",
         "is_correct": false
       }
     ]
   },
   {
     "id": "phys-sba-101",
-    "stem": "Which hormone is primarily responsible for milk SYNTHESIS in alveolar epithelial cells, and which stimulates milk EJECTION (let-down)?",
+    "stem": "Which hormone is primarily responsible for milk synthesis in alveolar epithelial cells, and which stimulates milk ejection?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Physiology",
@@ -3814,34 +3814,34 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-101-a",
-        "text": "Prolactin stimulates milk synthesis; Oxytocin stimulates milk ejection via myoepithelial contraction",
+        "text": "Prolactin stimulates synthesis; Oxytocin stimulates ejection via myoepithelial contraction",
         "is_correct": true
       },
       {
         "id": "phys-sba-101-c",
-        "text": "Progesterone stimulates synthesis; Oestrogen stimulates ejection",
+        "text": "Progesterone stimulates synthesis; Oestrogen stimulates ejection through ductal smooth muscle tone",
         "is_correct": false
       },
       {
         "id": "phys-sba-101-b",
-        "text": "Oxytocin stimulates milk synthesis; Prolactin stimulates ejection",
+        "text": "Oxytocin stimulates milk synthesis; Prolactin stimulates ejection by alveolar pressure generation",
         "is_correct": false
       },
       {
         "id": "phys-sba-101-d",
-        "text": "Human Placental Lactogen stimulates synthesis; Dopamine stimulates ejection",
+        "text": "Human Placental Lactogen stimulates synthesis; Dopamine stimulates ejection via neural reflexes",
         "is_correct": false
       },
       {
         "id": "phys-sba-101-e",
-        "text": "Growth Hormone stimulates synthesis; Vasopressin stimulates ejection",
+        "text": "Growth Hormone stimulates synthesis; Vasopressin stimulates ejection via vascular constriction",
         "is_correct": false
       }
     ]
   },
   {
     "id": "phys-sba-102",
-    "stem": "In the male fetus, which hormone secreted by Sertoli cells causes the regression of the paramesonephric (Müllerian) ducts?",
+    "stem": "In the male fetus, which hormone secreted by Sertoli cells causes the regression of the paramesonephric ducts?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Physiology",
@@ -3852,27 +3852,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-102-a",
-        "text": "Anti-Müllerian Hormone (AMH / Müllerian-Inhibiting Substance)",
+        "text": "Anti-Müllerian Hormone",
         "is_correct": true
       },
       {
         "id": "phys-sba-102-b",
-        "text": "Dihydrotestosterone (DHT)",
+        "text": "Dihydrotestosterone produced by peripheral conversion via local tissue 5-alpha-reductase enzymes",
         "is_correct": false
       },
       {
         "id": "phys-sba-102-e",
-        "text": "Insulin-like factor 3 (INSL3)",
+        "text": "Insulin-like factor 3 synthesized by fetal Leydig cells to mediate gubernaculum development",
         "is_correct": false
       },
       {
         "id": "phys-sba-102-c",
-        "text": "Testosterone",
+        "text": "Testosterone secreted by fetal testicular Leydig cells to stimulate internal virilization",
         "is_correct": false
       },
       {
         "id": "phys-sba-102-d",
-        "text": "Inhibin B",
+        "text": "Inhibin B released into the tubular fluid to provide negative feedback on gonadotropin release",
         "is_correct": false
       }
     ]
@@ -3917,7 +3917,7 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "phys-sba-104",
-    "stem": "What causes the temperature increase (~0.5°C) observed immediately after ovulation in women tracking their basal body temperature?",
+    "stem": "What causes the temperature increase observed immediately after ovulation in women tracking their basal body temperature?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Physiology",
@@ -3928,27 +3928,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-104-d",
-        "text": "Increased resting metabolic rate induced by the LH surge",
+        "text": "Increased resting metabolic rate induced directly by the mid-cycle luteinizing hormone surge",
         "is_correct": false
       },
       {
         "id": "phys-sba-104-c",
-        "text": "Release of interleukin-1 from rupturing ovarian follicles",
+        "text": "Release of interleukin-1 from rupturing ovarian follicles during localized inflammatory follicular rupture",
         "is_correct": false
       },
       {
         "id": "phys-sba-104-b",
-        "text": "Oestrogen surge stimulating thyroid hormone synthesis",
+        "text": "Oestrogen surge stimulating thyroid hormone synthesis and increasing peripheral tissue calorigenesis",
         "is_correct": false
       },
       {
         "id": "phys-sba-104-e",
-        "text": "Transient increase in sympathetic tone during luteal transition",
+        "text": "Transient increase in sympathetic tone during the physiological transition into the luteal phase",
         "is_correct": false
       },
       {
         "id": "phys-sba-104-a",
-        "text": "Thermogenic effect of Progesterone acting on the hypothalamic thermoregulatory center",
+        "text": "Thermogenic effect of progesterone acting on the hypothalamus",
         "is_correct": true
       }
     ]
@@ -4004,27 +4004,27 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-106-a",
-        "text": "Decreases slightly (nadir around 20-24 weeks) due to profound reduction in systemic vascular resistance, then returns to baseline near term",
+        "text": "Decreases due to reduction in systemic vascular resistance, then rises near term",
         "is_correct": true
       },
       {
         "id": "phys-sba-106-b",
-        "text": "Progressively rises throughout all three trimesters to reach 150/90 mmHg",
+        "text": "Progressively rises throughout all three trimesters to reach 150/90 mmHg before spontaneous delivery",
         "is_correct": false
       },
       {
         "id": "phys-sba-106-c",
-        "text": "Remains absolutely identical to pre-pregnancy values without any change",
+        "text": "Remains absolutely identical to pre-pregnancy baseline values without any measurable clinical change",
         "is_correct": false
       },
       {
         "id": "phys-sba-106-d",
-        "text": "Drops precipitously causing continuous syncopal episodes throughout pregnancy",
+        "text": "Drops precipitously causing continuous syncopal episodes throughout the entire duration of gestation",
         "is_correct": false
       },
       {
         "id": "phys-sba-106-e",
-        "text": "Diastolic pressure doubles while systolic pressure halves",
+        "text": "Diastolic pressure doubles while systolic pressure halves due to massive placental fluid sequestration",
         "is_correct": false
       }
     ]
@@ -4042,12 +4042,12 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-107-c",
-        "text": "Ductus venosus",
+        "text": "Ductus venosus connecting the umbilical vein directly to the inferior vena cava",
         "is_correct": false
       },
       {
         "id": "phys-sba-107-b",
-        "text": "Foramen ovale",
+        "text": "Foramen ovale allowing blood shunting directly from the right atrium into the left atrium",
         "is_correct": false
       },
       {
@@ -4057,12 +4057,12 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "phys-sba-107-d",
-        "text": "Umbilical vein",
+        "text": "Umbilical vein carrying oxygenated nutrient-rich blood from the placenta to the fetus",
         "is_correct": false
       },
       {
         "id": "phys-sba-107-e",
-        "text": "Sinus venosus",
+        "text": "Sinus venosus representing the primitive embryonic cardiac chamber giving rise to the sinus venarum",
         "is_correct": false
       }
     ]
@@ -4080,27 +4080,407 @@ export const PHYSIOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "phys-sba-108-b",
-        "text": "Immediate surge of maternal oxytocin entering neonatal circulation",
+        "text": "Immediate surge of maternal oxytocin entering neonatal circulation during second stage labor",
         "is_correct": false
       },
       {
         "id": "phys-sba-108-c",
-        "text": "Reflex pulmonary vasoconstriction induced by cold ambient air",
+        "text": "Reflex pulmonary vasoconstriction induced by exposure to cold ambient delivery room air",
         "is_correct": false
       },
       {
         "id": "phys-sba-108-a",
-        "text": "Sudden rise in arterial oxygen tension (PaO2) and dramatic decline in circulating maternal/placental Prostaglandin E2 (PGE2)",
+        "text": "Sudden rise in arterial oxygen tension and decline in Prostaglandin E2",
         "is_correct": true
       },
       {
         "id": "phys-sba-108-d",
-        "text": "Complete cessation of blood flow through the umbilical arteries",
+        "text": "Complete cessation of blood flow through the umbilical arteries following placental delivery",
         "is_correct": false
       },
       {
         "id": "phys-sba-108-e",
-        "text": "Closure of the foramen ovale via left atrial volume overload",
+        "text": "Closure of the foramen ovale via left atrial volume overload and increased systemic resistance",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "phys-hy-109",
+    "stem": "A 45-year-old man with poorly controlled type 1 diabetes mellitus is brought to the emergency department with nausea, vomiting, and confusion. Arterial blood gas shows: pH 7.21, PaCO2 24 mmHg, PaO2 98 mmHg, HCO3- 9 mmol/L. Serum electrolytes show: Na+ 132 mmol/L, Cl- 96 mmol/L, K+ 5.2 mmol/L. What is the primary acid-base disturbance and compensatory response?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Physiology",
+    "section": "Renal Physiology",
+    "programme": "both",
+    "explanation": "The patient has a low pH (acidemia) with a low bicarbonate level, indicating a metabolic acidosis. Calculating the anion gap: Na - (Cl + HCO3) = 132 - (96 + 9) = 27 mEq/L, which indicates a high anion gap metabolic acidosis. Applying Winter's formula for expected PaCO2 in metabolic acidosis: (1.5 x HCO3) + 8 +/- 2 = (1.5 x 9) + 8 +/- 2 = 21.5 +/- 2 (19.5 - 23.5 mmHg). The measured PaCO2 of 24 mmHg falls within this expected range, indicating appropriate respiratory compensation.",
+    "reference": "Ganong's Review of Medical Physiology (26th Ed.)",
+    "options": [
+      {
+        "id": "phys-hy-109-a",
+        "text": "High anion gap metabolic acidosis with appropriate respiratory compensation",
+        "is_correct": true
+      },
+      {
+        "id": "phys-hy-109-b",
+        "text": "High anion gap metabolic acidosis with concomitant respiratory acidosis",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-109-c",
+        "text": "Normal anion gap metabolic acidosis with inadequate respiratory compensation",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-109-d",
+        "text": "High anion gap metabolic acidosis with inadequate respiratory alkalosis",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-109-e",
+        "text": "Metabolic alkalosis secondary to severe vomiting with volume depletion",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "phys-hy-110",
+    "stem": "A 58-year-old chronic alcoholic is brought to the hospital after being found unresponsive. Arterial blood gas reveals: pH 7.15, PaCO2 30 mmHg, HCO3- 10 mmol/L. Serum chemistry shows: Na+ 138 mmol/L, Cl- 100 mmol/L, K+ 4.0 mmol/L. Serum osmolality is significantly elevated with an osmolar gap of 35 mOsm/kg. Which of the following is the most likely cause of this patient's presentation?",
+    "question_type": "sba",
+    "difficulty": "hard",
+    "subject": "Physiology",
+    "section": "Renal Physiology",
+    "programme": "both",
+    "explanation": "The patient presents with a severe high anion gap metabolic acidosis (AG = 138 - (100 + 10) = 28 mEq/L) accompanied by a markedly elevated osmolar gap. An elevated osmolar gap in the presence of a high anion gap metabolic acidosis points directly to toxic alcohol ingestion, specifically methanol or ethylene glycol, which metabolize into organic acids and increase the osmolar gap before being fully converted.",
+    "reference": "Ganong's Review of Medical Physiology (26th Ed.)",
+    "options": [
+      {
+        "id": "phys-hy-110-a",
+        "text": "Ethylene glycol or methanol toxicity",
+        "is_correct": true
+      },
+      {
+        "id": "phys-hy-110-b",
+        "text": "Salicylate overdose with mixed respiratory alkalosis",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-110-c",
+        "text": "Uremic encephalopathy from chronic kidney disease",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-110-d",
+        "text": "Diabetic ketoacidosis with severe hyperosmolar dehydration",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-110-e",
+        "text": "Lactic acidosis secondary to systemic tissue hypoperfusion",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "phys-hy-111",
+    "stem": "A 62-year-old man with severe hypertension and generalized edema is started on a newly developed diuretic that specifically targets the thick ascending limb of the loop of Henle. Which of the following transporter proteins is the primary pharmacological target of this medication?",
+    "question_type": "sba",
+    "difficulty": "easy",
+    "subject": "Physiology",
+    "section": "Renal Physiology",
+    "programme": "both",
+    "explanation": "The thick ascending limb of the loop of Henle is the site of action for loop diuretics like furosemide. These agents inhibit the luminal Na+-K+-2Cl- cotransporter (NKCC2), which is responsible for reabsorbing sodium, potassium, and chloride, thereby disrupting the medullary concentration gradient and causing profound diuresis.",
+    "reference": "Ganong's Review of Medical Physiology (26th Ed.)",
+    "options": [
+      {
+        "id": "phys-hy-111-a",
+        "text": "Na+-K+-2Cl- cotransporter",
+        "is_correct": true
+      },
+      {
+        "id": "phys-hy-111-b",
+        "text": "Na+-Cl- cotransporter",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-111-c",
+        "text": "H+-K+-ATPase pump",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-111-d",
+        "text": "Epithelial sodium channel",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-111-e",
+        "text": "Na+-glucose cotransporter 2",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "phys-hy-112",
+    "stem": "A 32-year-old woman is evaluated for persistent hypokalemia, metabolic alkalosis, and normal blood pressure. She denies diuretic or laxative use. Genetic testing reveals a loss-of-function mutation in the gene encoding the primary sodium and chloride cotransporter of the distal convoluted tubule. What is her diagnosis?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Physiology",
+    "section": "Renal Physiology",
+    "programme": "both",
+    "explanation": "Gitelman syndrome is caused by inactivating mutations in the gene encoding the thiazide-sensitive Na+-Cl- cotransporter (NCC) in the distal convoluted tubule. It typically presents with hypokalemia, metabolic alkalosis, hypomagnesemia, and hypocalciuria, mimicking the chronic effects of thiazide diuretic use.",
+    "reference": "Ganong's Review of Medical Physiology (26th Ed.)",
+    "options": [
+      {
+        "id": "phys-hy-112-a",
+        "text": "Gitelman syndrome",
+        "is_correct": true
+      },
+      {
+        "id": "phys-hy-112-b",
+        "text": "Bartter syndrome",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-112-c",
+        "text": "Liddle syndrome",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-112-d",
+        "text": "Renal tubular acidosis type 1",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-112-e",
+        "text": "Pseudohypoaldosteronism type 1",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "phys-hy-113",
+    "stem": "A 67-year-old man with severe congestive heart failure has a declining glomerular filtration rate and avid salt retention. Renal hypoperfusion triggers the juxtaglomerular apparatus to release renin. Which specific cells within the kidney are primarily responsible for synthesizing, storing, and secreting renin?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Physiology",
+    "section": "Renal Physiology",
+    "programme": "both",
+    "explanation": "Juxtaglomerular (JG) cells are specialized smooth muscle cells located in the walls of the afferent arterioles as they approach the glomerulus. They act as baroreceptors and release renin in response to decreased renal perfusion pressure, sympathetic stimulation, and signals from the macula densa.",
+    "reference": "Ganong's Review of Medical Physiology (26th Ed.)",
+    "options": [
+      {
+        "id": "phys-hy-113-a",
+        "text": "Juxtaglomerular cells of the afferent arteriole",
+        "is_correct": true
+      },
+      {
+        "id": "phys-hy-113-b",
+        "text": "Macula densa cells of the distal convoluted tubule",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-113-c",
+        "text": "Mesangial cells located between glomerular capillaries",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-113-d",
+        "text": "Principal cells of the cortical collecting duct network",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-113-e",
+        "text": "Podocytes forming the visceral layer of Bowman capsule",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "phys-hy-114",
+    "stem": "A 54-year-old male is investigated for long-standing hypertension. Investigations show high plasma renin activity, high plasma aldosterone levels, and hypokalemic metabolic alkalosis. Renal duplex ultrasound reveals severe stenosis of the left renal artery. Which physiological feedback mechanism is primarily responsible for the contralateral un-stenosed kidney's response to this condition?",
+    "question_type": "sba",
+    "difficulty": "hard",
+    "subject": "Physiology",
+    "section": "Renal Physiology",
+    "programme": "both",
+    "explanation": "Renal artery stenosis leads to a decrease in perfusion pressure in the affected kidney, triggering massive renin release and activation of the renin-angiotensin-aldosterone system (RAAS). Angiotensin II causes systemic vasoconstriction and aldosterone release, leading to sodium and water retention. The high pressure and volume overload in the systemic circulation suppress renin release from the contralateral normal kidney via intrarenal baroreceptor mechanisms, but the overall systemic RAAS remains hyperactive.",
+    "reference": "Ganong's Review of Medical Physiology (26th Ed.)",
+    "options": [
+      {
+        "id": "phys-hy-114-a",
+        "text": "Pressure natriuresis and suppression of renin in the contralateral kidney",
+        "is_correct": true
+      },
+      {
+        "id": "phys-hy-114-b",
+        "text": "Enhanced tubuloglomerular feedback causing direct afferent arteriolar dilation",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-114-c",
+        "text": "Atrial natriuretic peptide mediated stimulation of distal sodium reabsorption",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-114-d",
+        "text": "Sympathetic nervous system withdrawal causing direct renal medullary vasodilation",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-114-e",
+        "text": "Upregulation of antidiuretic hormone receptors within the inner medullary collecting duct",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "phys-hy-115",
+    "stem": "A 28-year-old man is evaluated for recurrent kidney stones and mild generalized aminoaciduria. Further testing reveals a defect in proximal tubular reabsorption. Which percentage of filtered sodium and water is normally reabsorbed in the proximal convoluted tubule?",
+    "question_type": "sba",
+    "difficulty": "easy",
+    "subject": "Physiology",
+    "section": "Renal Physiology",
+    "programme": "both",
+    "explanation": "The proximal convoluted tubule is the major site of reabsorption in the nephron, reclaiming approximately 65% of filtered sodium, water, bicarbonate, and potassium, alongside nearly 100% of filtered glucose and amino acids under normal physiological conditions.",
+    "reference": "Ganong's Review of Medical Physiology (26th Ed.)",
+    "options": [
+      {
+        "id": "phys-hy-115-a",
+        "text": "65 percent",
+        "is_correct": true
+      },
+      {
+        "id": "phys-hy-115-b",
+        "text": "10 percent",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-115-c",
+        "text": "25 percent",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-115-d",
+        "text": "90 percent",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-115-e",
+        "text": "99 percent",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "phys-hy-116",
+    "stem": "A 70-year-old man presents with acute kidney injury following severe dehydration from gastroenteritis. Laboratory results show: serum Na+ 140 mmol/L, HCO3- 24 mmol/L, Cl- 105 mmol/L, BUN 56 mg/dL, and serum creatinine 2.8 mg/dL (baseline 1.0 mg/dL). Urinalysis reveals bland sediment with occasional hyaline casts. What is the calculated anion gap and the most accurate classification of his acid-base status?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Physiology",
+    "section": "Renal Physiology",
+    "programme": "both",
+    "explanation": "Calculating the anion gap: Na - (Cl + HCO3) = 140 - (105 + 24) = 11 mEq/L, which is within the normal range (8-12 mEq/L). The bicarbonate is normal, indicating no primary metabolic acidosis or alkalosis is present despite severe prerenal azotemia. The patient's primary derangement is purely prerenal azotemia without a concomitant high anion gap metabolic acidosis.",
+    "reference": "Ganong's Review of Medical Physiology (26th Ed.)",
+    "options": [
+      {
+        "id": "phys-hy-116-a",
+        "text": "Normal anion gap with normal acid-base status",
+        "is_correct": true
+      },
+      {
+        "id": "phys-hy-116-b",
+        "text": "High anion gap metabolic acidosis from uremia",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-116-c",
+        "text": "Normal anion gap metabolic acidosis from diarrhea losses",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-116-d",
+        "text": "High anion gap metabolic acidosis from lactic accumulation",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-116-e",
+        "text": "Combined high anion gap and normal anion gap acidosis",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "phys-hy-117",
+    "stem": "A 50-year-old female with persistent diarrhea for five days presents with lethargy. Arterial blood gas shows: pH 7.28, PaCO2 30 mmHg, HCO3- 14 mmol/L. Electrolytes show: Na+ 138 mmol/L, Cl- 112 mmol/L, K+ 3.1 mmol/L. What is the most appropriate interpretation of these findings?",
+    "question_type": "sba",
+    "difficulty": "easy",
+    "subject": "Physiology",
+    "section": "Renal Physiology",
+    "programme": "both",
+    "explanation": "Anion gap calculation: 138 - (112 + 14) = 12 mEq/L, which is normal. The patient has a normal anion gap metabolic acidosis (hyperchloremic metabolic acidosis), which is classic for gastrointestinal bicarbonate loss from severe diarrhea. The low PaCO2 represents appropriate respiratory compensation.",
+    "reference": "Ganong's Review of Medical Physiology (26th Ed.)",
+    "options": [
+      {
+        "id": "phys-hy-117-a",
+        "text": "Normal anion gap metabolic acidosis caused by gastrointestinal bicarbonate loss",
+        "is_correct": true
+      },
+      {
+        "id": "phys-hy-117-b",
+        "text": "High anion gap metabolic acidosis caused by ketoacid accumulation",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-117-c",
+        "text": "Respiratory acidosis with secondary metabolic compensation by the kidneys",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-117-d",
+        "text": "High anion gap metabolic acidosis secondary to acute renal failure",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-117-e",
+        "text": "Normal anion gap metabolic alkalosis secondary to mineralocorticoid excess",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "phys-hy-118",
+    "stem": "A clinical pharmacologist is reviewing the action of a newly developed potassium-sparing diuretic that acts independently of aldosterone receptors. In which specific nephron segment does this drug class exert its primary therapeutic action?",
+    "question_type": "sba",
+    "difficulty": "medium",
+    "subject": "Physiology",
+    "section": "Renal Physiology",
+    "programme": "both",
+    "explanation": "Potassium-sparing diuretics that act independently of aldosterone include amiloride and triamterene. These medications directly block epithelial sodium channels (ENaC) located in the luminal membrane of principal cells in the late distal convoluted tubule and cortical collecting duct, decreasing sodium reabsorption and secondarily reducing potassium excretion.",
+    "reference": "Ganong's Review of Medical Physiology (26th Ed.)",
+    "options": [
+      {
+        "id": "phys-hy-118-a",
+        "text": "Cortical collecting duct",
+        "is_correct": true
+      },
+      {
+        "id": "phys-hy-118-b",
+        "text": "Proximal convoluted tubule",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-118-c",
+        "text": "Thick ascending limb of loop of Henle",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-118-d",
+        "text": "Thin descending limb of loop of Henle",
+        "is_correct": false
+      },
+      {
+        "id": "phys-hy-118-e",
+        "text": "Medullary collecting duct system",
         "is_correct": false
       }
     ]

@@ -14,34 +14,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-001-a",
-        "text": "Blood volume increases by 40-50%, cardiac output increases by 30-50%, and systemic vascular resistance falls",
+        "text": "Blood volume increases, cardiac output increases, and systemic vascular resistance falls",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-001-d",
-        "text": "Resting heart rate falls by 20 beats per minute",
+        "text": "Resting heart rate falls significantly by twenty beats per minute throughout the entire gestation period",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-001-e",
-        "text": "Blood pressure rises linearly throughout all three trimesters",
+        "text": "Arterial blood pressure rises linearly and continuously throughout all three distinct trimesters of pregnancy",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-001-b",
-        "text": "Cardiac output decreases by 30% with high systemic vascular resistance",
+        "text": "Cardiac output decreases substantially accompanied by consistently elevated systemic vascular resistance parameters",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-001-c",
-        "text": "Hematocrit increases to 55% due to hemoconcentration",
+        "text": "Peripheral hematocrit increases dramatically due to severe hemoconcentration during the third trimester period",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-002",
-    "stem": "A woman with a regular 28-day menstrual cycle has her last menstrual period (LMP) starting on 10 March. Using Naegele's rule, what is her expected date of delivery (EDD)?",
+    "stem": "A woman with a regular 28-day menstrual cycle has her last menstrual period starting on 10 March. Using Naegele's rule, what is her expected date of delivery?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Obstetrics & Gynaecology",
@@ -52,27 +52,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-002-a",
-        "text": "17 December of the same year (add 7 days, subtract 3 months, add 1 year)",
+        "text": "17 December of the same year",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-002-b",
-        "text": "10 December of the same year",
+        "text": "10 December of the same calendar year without any month adjustments",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-002-e",
-        "text": "3 March of the following year",
+        "text": "3 March of the following calendar year based on standard calculations",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-002-c",
-        "text": "24 December of the same year",
+        "text": "24 December of the same calendar year using alternative clinical adjustments",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-002-d",
-        "text": "17 January of the following year",
+        "text": "17 January of the following calendar year incorporating prolonged gestational periods",
         "is_correct": false
       }
     ]
@@ -128,27 +128,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-004-d",
-        "text": "Prevents blood flow into the left ventricle",
+        "text": "Prevents any physiological blood flow from entering the left ventricular chamber",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-004-a",
-        "text": "Shunts highly oxygenated blood from the right atrium directly to the left atrium to preferentially supply the cerebral and coronary circulations",
+        "text": "Shunts highly oxygenated blood directly from the right atrium to the left atrium",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-004-b",
-        "text": "Shunts desaturated blood from the pulmonary trunk into the descending aorta",
+        "text": "Shunts desaturated blood from the pulmonary trunk directly into the descending aorta",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-004-c",
-        "text": "Connects the portal vein to the superior vena cava",
+        "text": "Connects the main portal vein directly to the superior vena cava circulation",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-004-e",
-        "text": "Supplies venous blood to the fetal pulmonary vascular bed",
+        "text": "Supplies systemic venous blood directly to the fetal pulmonary vascular bed network",
         "is_correct": false
       }
     ]
@@ -166,27 +166,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-005-e",
-        "text": "Relaxin",
+        "text": "Placental relaxin synthesized primarily by decidual tissues and corpus luteum",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-005-a",
-        "text": "Human Chorionic Gonadotropin (beta-hCG)",
+        "text": "Human chorionic gonadotropin",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-005-b",
-        "text": "Human Placental Lactogen (hPL)",
+        "text": "Human placental lactogen secreted predominantly during the second half of gestation",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-005-d",
-        "text": "Estriol",
+        "text": "Estriol derived from fetal adrenal precursor molecules and placental enzymes",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-005-c",
-        "text": "Placental Growth Hormone",
+        "text": "Placental growth hormone regulating maternal metabolic pathways and insulin resistance",
         "is_correct": false
       }
     ]
@@ -204,27 +204,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-006-e",
-        "text": "Renal amyloidosis",
+        "text": "Progressive renal amyloidosis secondary to chronic maternal inflammatory disease states",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-006-a",
-        "text": "Increased Glomerular Filtration Rate (GFR) exceeding the tubular maximum for glucose reabsorption",
+        "text": "Increased glomerular filtration rate exceeding the tubular maximum for glucose reabsorption",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-006-c",
-        "text": "Gestational diabetes with severe ketoacidosis",
+        "text": "Gestational diabetes mellitus complicated by acute severe metabolic ketoacidosis episodes",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-006-b",
-        "text": "Overt Type 1 Diabetes Mellitus",
+        "text": "Overt type 1 diabetes mellitus presenting with uncontrolled hyperglycemia and glucosuria",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-006-d",
-        "text": "Proximal renal tubular necrosis",
+        "text": "Proximal renal tubular necrosis caused by nephrotoxic medication exposure during pregnancy",
         "is_correct": false
       }
     ]
@@ -280,27 +280,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-008-e",
-        "text": "Severe metabolic alkalosis with hypoventilation",
+        "text": "Severe metabolic alkalosis developing concurrently with profound maternal hypoventilation states",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-008-a",
-        "text": "Minute ventilation increases (via progesterone-induced hyperventilation), producing a compensated respiratory alkalosis with mild renal bicarbonate excretion",
+        "text": "Minute ventilation increases, producing a compensated respiratory alkalosis",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-008-b",
-        "text": "Severe uncompensated metabolic acidosis",
+        "text": "Severe uncompensated metabolic acidosis resulting from increased tissue lactic acid accumulation",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-008-c",
-        "text": "Profound respiratory acidosis with high pCO2",
+        "text": "Profound respiratory acidosis characterized by markedly elevated arterial carbon dioxide tension",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-008-d",
-        "text": "Zero change in tidal volume or respiratory rate",
+        "text": "Zero discernible change in resting tidal volume or baseline respiratory rate parameters",
         "is_correct": false
       }
     ]
@@ -318,27 +318,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-009-e",
-        "text": "Compound footling breech presentation",
+        "text": "Compound footling breech presentation with multiple extremities prolapsing simultaneously",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-009-c",
-        "text": "Cephalic brow presentation with mentum posterior",
+        "text": "Cephalic brow presentation with the fetal mentum positioned in the posterior quadrant",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-009-d",
-        "text": "Shoulder presentation with transverse lie",
+        "text": "Shoulder presentation characterized by an abnormal transverse fetal lie configuration",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-009-a",
-        "text": "Cephalic vertex presentation with Left Occiput Anterior (LOA) position",
+        "text": "Cephalic vertex presentation with left occiput anterior position",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-009-b",
-        "text": "Frank breech presentation with sacrum anterior",
+        "text": "Frank breech presentation with the fetal sacrum directed toward the anterior pelvis",
         "is_correct": false
       }
     ]
@@ -383,7 +383,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "obgyn-sba-011",
-    "stem": "What are the three core components of Active Management of the Third Stage of Labour (AMTSL) recommended by WHO to prevent postpartum haemorrhage?",
+    "stem": "What are the three core components of Active Management of the Third Stage of Labour recommended by WHO to prevent postpartum haemorrhage?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Obstetrics & Gynaecology",
@@ -394,34 +394,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-011-a",
-        "text": "Administration of a prophylactic uterotonic (Oxytocin 10 IU), Controlled Cord Traction, and uterine massage/tone assessment",
+        "text": "Prophylactic uterotonic administration, controlled cord traction, and uterine massage",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-011-b",
-        "text": "Routine immediate manual removal of the placenta under general anaesthesia",
+        "text": "Routine immediate manual removal of the placenta performed under general anesthesia",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-011-e",
-        "text": "High-dose intravenous methylergometrine in all women",
+        "text": "High-dose intravenous methylergometrine administered routinely to all parturient women",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-011-d",
-        "text": "Early cord clamping before 5 seconds and fundal pressure",
+        "text": "Early umbilical cord clamping before five seconds coupled with aggressive fundal pressure",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-011-c",
-        "text": "Routine episiotomy and vaginal packing",
+        "text": "Routine prophylactic episiotomy combined with tight vaginal cavity packing procedures",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-012",
-    "stem": "What is the evidence-based rationale for delayed umbilical cord clamping (clamping after 1 to 3 minutes) in vigorous term and preterm infants?",
+    "stem": "What is the evidence-based rationale for delayed umbilical cord clamping in vigorous term and preterm infants?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -432,34 +432,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-012-a",
-        "text": "Transfers ~80-100 mL of placental blood, increasing neonatal hemoglobin and iron stores for up to 6 months without increasing maternal PPH",
+        "text": "Transfers placental blood, increasing neonatal hemoglobin and iron stores",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-012-b",
-        "text": "Prevents neonatal jaundice completely",
+        "text": "Prevents the development of neonatal physiological hyperbilirubinemia and clinical jaundice completely",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-012-d",
-        "text": "Prevents maternal rhesus isoimmunization",
+        "text": "Prevents maternal rhesus isoimmunization events during subsequent pregnancies and deliveries",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-012-e",
-        "text": "Guarantees complete prevention of infant asthma",
+        "text": "Guarantees complete lifelong prevention of infant asthma and allergic hypersensitivity disorders",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-012-c",
-        "text": "Replaces the need for all childhood vaccinations",
+        "text": "Replaces the absolute requirement for receiving all standard scheduled childhood vaccinations",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-013",
-    "stem": "What is the normal physiological sequence of postpartum vaginal discharge (lochia)?",
+    "stem": "What is the normal physiological sequence of postpartum vaginal discharge?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Obstetrics & Gynaecology",
@@ -470,34 +470,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-013-c",
-        "text": "Lochia serosa continuously for 6 months without change",
+        "text": "Lochia serosa persisting continuously for six months without any clinical transitions",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-013-e",
-        "text": "Absent vaginal discharge is normal",
+        "text": "Completely absent vaginal discharge throughout the entire puerperium period is normal",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-013-d",
-        "text": "Pure bright red bleeding for 8 weeks",
+        "text": "Pure bright red arterial bleeding persisting unabated for eight consecutive weeks",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-013-b",
-        "text": "Lochia alba -> Lochia serosa -> Lochia rubra",
+        "text": "Progression from lochia alba directly to lochia serosa and finally lochia rubra",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-013-a",
-        "text": "Lochia rubra (red, days 1-4) -> Lochia serosa (pinkish-brown, days 5-9) -> Lochia alba (yellowish-white, days 10-28)",
+        "text": "Lochia rubra, then lochia serosa, followed by lochia alba",
         "is_correct": true
       }
     ]
   },
   {
     "id": "obgyn-sba-014",
-    "stem": "Which hormone is primarily responsible for milk SYNTHESIS in alveolar epithelial cells, and which hormone mediates milk EJECTION (the let-down reflex)?",
+    "stem": "Which hormone is primarily responsible for milk synthesis in alveolar epithelial cells, and which hormone mediates milk ejection?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Obstetrics & Gynaecology",
@@ -508,34 +508,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-014-e",
-        "text": "Thyroxine stimulates synthesis; Insulin stimulates ejection",
+        "text": "Thyroxine stimulates milk synthesis while insulin actively stimulates milk ejection",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-014-d",
-        "text": "Human placental lactogen stimulates ejection; Cortisol stimulates synthesis",
+        "text": "Human placental lactogen stimulates ejection while cortisol stimulates milk synthesis",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-014-c",
-        "text": "Estrogen stimulates synthesis; Progesterone stimulates ejection",
+        "text": "Estrogen stimulates milk synthesis while progesterone actively stimulates milk ejection",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-014-b",
-        "text": "Oxytocin stimulates synthesis; Prolactin stimulates ejection",
+        "text": "Oxytocin stimulates milk synthesis while prolactin stimulates milk ejection reflexes",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-014-a",
-        "text": "Prolactin stimulates milk synthesis; Oxytocin stimulates myoepithelial contraction for milk ejection",
+        "text": "Prolactin stimulates milk synthesis and oxytocin stimulates milk ejection",
         "is_correct": true
       }
     ]
   },
   {
     "id": "obgyn-sba-015",
-    "stem": "How is a Second-Degree perineal tear classified according to international obstetric standards?",
+    "stem": "How is a second-degree perineal tear classified according to international obstetric standards?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -546,27 +546,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-015-e",
-        "text": "Isolated labial laceration without perineal involvement",
+        "text": "Isolated labial mucosal laceration occurring without any underlying perineal involvement",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-015-d",
-        "text": "Involves the anal sphincter complex and extends through the anorectal mucosa (Fourth-degree)",
+        "text": "Involves the anal sphincter complex and extends through the anorectal mucosa",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-015-c",
-        "text": "Involves the external and/or internal anal sphincter (Third-degree)",
+        "text": "Involves the external and internal anal sphincter complex without rectal mucosa",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-015-b",
-        "text": "Involves only the vaginal epithelium and superficial perineal skin (First-degree)",
+        "text": "Involves only the vaginal mucosal epithelium and superficial perineal skin tissues",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-015-a",
-        "text": "Involves the perineal muscles and perineal body without involving the anal sphincter complex",
+        "text": "Involves perineal muscles and body without anal sphincter involvement",
         "is_correct": true
       }
     ]
@@ -611,7 +611,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "obgyn-sba-017",
-    "stem": "What parameters are integrated in the first-trimester combined screening test for Down syndrome (Trisomy 21)?",
+    "stem": "What parameters are integrated in the first-trimester combined screening test for Down syndrome?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Obstetrics & Gynaecology",
@@ -622,27 +622,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-017-e",
-        "text": "Triple test ultrasound at 24 weeks",
+        "text": "Triple test ultrasound scan performed routinely at twenty-four weeks gestation",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-017-c",
-        "text": "Fetal femur length and maternal serum ferritin",
+        "text": "Fetal femur length measurements combined with maternal serum ferritin levels",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-017-b",
-        "text": "Alpha-fetoprotein, unconjugated estriol, and inhibin A alone",
+        "text": "Alpha-fetoprotein, unconjugated estriol, and serum inhibin A analyzed alone",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-017-d",
-        "text": "Maternal blood glucose and urine protein dipstick",
+        "text": "Maternal random blood glucose levels and routine urine protein dipstick results",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-017-a",
-        "text": "Maternal age, Fetal Nuchal Translucency (NT) thickness, free beta-hCG, and Pregnancy-Associated Plasma Protein-A (PAPP-A)",
+        "text": "Maternal age, nuchal translucency, free beta-hCG, and PAPP-A",
         "is_correct": true
       }
     ]
@@ -660,27 +660,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-018-a",
-        "text": "At 28 weeks of gestation (and within 72 hours of delivering an Rh-positive baby, or after any sensitizing event)",
+        "text": "At 28 weeks gestation and after sensitizing events or delivery",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-018-b",
-        "text": "At 12 weeks of gestation as single lifetime injection",
+        "text": "At 12 weeks of gestation administered as a single lifetime prophylactic injection",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-018-c",
-        "text": "Only after delivery if the baby is Rh-negative",
+        "text": "Only following delivery if the newborn infant is confirmed to be Rh-negative",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-018-d",
-        "text": "Every week throughout the third trimester",
+        "text": "Every week consistently throughout the duration of the entire third trimester",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-018-e",
-        "text": "Only if maternal indirect Coombs test is positive",
+        "text": "Only if the maternal indirect Coombs antibody screening test is positive",
         "is_correct": false
       }
     ]
@@ -698,27 +698,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-019-b",
-        "text": "5 milligrams daily for low-risk women",
+        "text": "Five milligrams daily administered routinely for all low-risk pregnant women",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-019-d",
-        "text": "Folic acid is only recommended after delivery",
+        "text": "Folic acid supplementation is only recommended starting immediately after delivery",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-019-e",
-        "text": "10 milligrams daily throughout lactation",
+        "text": "Ten milligrams daily continued throughout the entire duration of lactation",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-019-c",
-        "text": "100 micrograms daily after 20 weeks",
+        "text": "One hundred micrograms daily initiated strictly after twenty weeks of gestation",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-019-a",
-        "text": "400 micrograms (0.4 mg) daily from before conception through the 12th week of gestation",
+        "text": "400 micrograms daily from before conception through the 12th week",
         "is_correct": true
       }
     ]
@@ -774,27 +774,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-021-a",
-        "text": "Untreated asymptomatic bacteriuria progresses to acute pyelonephritis in up to 30-40% of pregnancies, increasing preterm birth risk",
+        "text": "Untreated bacteriuria progresses to pyelonephritis and preterm birth",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-021-b",
-        "text": "To prevent maternal pre-eclampsia",
+        "text": "To prevent the subsequent development of maternal pre-eclampsia and eclamptic seizures",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-021-c",
-        "text": "To prevent congenital heart disease in the fetus",
+        "text": "To prevent structural congenital heart disease anomalies in the developing fetus",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-021-d",
-        "text": "Because asymptomatic bacteriuria causes macrosomia",
+        "text": "Because asymptomatic urinary tract infection directly causes fetal macrosomia complications",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-021-e",
-        "text": "To eliminate the risk of gestational diabetes",
+        "text": "To completely eliminate the clinical risk of developing gestational diabetes mellitus",
         "is_correct": false
       }
     ]
@@ -926,27 +926,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-025-a",
-        "text": "Inactivated Influenza vaccine (at any stage) and Tdap (Tetanus, reduced diphtheria, acellular pertussis) between 27 and 36 weeks",
+        "text": "Inactivated influenza and Tdap vaccines during specific gestational windows",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-025-b",
-        "text": "Live-attenuated MMR and Varicella vaccines",
+        "text": "Live-attenuated measles, mumps, rubella, and varicella immunizations administered together",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-025-c",
-        "text": "Oral Polio Vaccine and Yellow Fever vaccine",
+        "text": "Oral polio vaccine combined with live yellow fever viral immunization agents",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-025-e",
-        "text": "No vaccines are ever permitted during pregnancy",
+        "text": "No immunizing vaccines are ever permitted under any circumstances during pregnancy",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-025-d",
-        "text": "BCG and Live typhoid vaccines",
+        "text": "Bacillus Calmette-Guerin and live oral typhoid fever vaccination formulations",
         "is_correct": false
       }
     ]
@@ -964,34 +964,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-026-d",
-        "text": "Femoral artery resistive index",
+        "text": "Femoral artery resistive index measurements obtained via targeted vascular interrogation",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-026-c",
-        "text": "Hepatic artery pulsatility index",
+        "text": "Hepatic artery pulsatility index evaluated during detailed anatomical scan sessions",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-026-e",
-        "text": "Subclavian artery waveform",
+        "text": "Subclavian artery waveform analysis performed during high-risk obstetric evaluations",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-026-b",
-        "text": "Renal vein velocity waveform",
+        "text": "Renal vein velocity waveform assessments measuring intrarenal vascular compliance parameters",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-026-a",
-        "text": "Umbilical Artery Doppler (assessing for absent or reversed end-diastolic velocity)",
+        "text": "Umbilical artery Doppler assessing end-diastolic velocity",
         "is_correct": true
       }
     ]
   },
   {
     "id": "obgyn-sba-027",
-    "stem": "What is the normal baseline fetal heart rate range on a Cardiotocograph (CTG) at term?",
+    "stem": "What is the normal baseline fetal heart rate range on a cardiotocograph at term?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -1007,29 +1007,29 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-027-b",
-        "text": "60 to 100 beats per minute",
+        "text": "60 to 100 beats per minute measured over a ten minute observation window",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-027-c",
-        "text": "160 to 200 beats per minute",
+        "text": "160 to 200 beats per minute indicating baseline fetal tachycardia episodes",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-027-d",
-        "text": "80 to 120 beats per minute",
+        "text": "80 to 120 beats per minute indicating baseline fetal bradycardia patterns",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-027-e",
-        "text": "180 to 220 beats per minute",
+        "text": "180 to 220 beats per minute reflecting severe intrauterine distress states",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-028",
-    "stem": "What pathophysiological mechanism underlies Early Decelerations that mirror uterine contractions on a cardiotocograph?",
+    "stem": "What pathophysiological mechanism underlies early decelerations that mirror uterine contractions on a cardiotocograph?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Obstetrics & Gynaecology",
@@ -1040,27 +1040,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-028-d",
-        "text": "Acute placental abruption with hypovolaemia",
+        "text": "Acute placental abruption leading to profound maternal and fetal hypovolemia",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-028-a",
-        "text": "Fetal head compression stimulating the vagus nerve (physiological and benign)",
+        "text": "Fetal head compression stimulating the vagus nerve",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-028-e",
-        "text": "Fetal cardiac conduction defect",
+        "text": "Intrinsic fetal cardiac conduction system defect causing intermittent heart block",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-028-c",
-        "text": "Umbilical cord compression (Variable decelerations)",
+        "text": "Umbilical cord compression producing classic variable deceleration pattern waveforms",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-028-b",
-        "text": "Uteroplacental insufficiency and fetal hypoxia (Late decelerations)",
+        "text": "Uteroplacental insufficiency resulting in progressive fetal hypoxia and acidosis",
         "is_correct": false
       }
     ]
@@ -1105,7 +1105,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "obgyn-sba-030",
-    "stem": "What do repetitive Late Decelerations (reaching nadir after the peak of uterine contraction) signify?",
+    "stem": "What do repetitive late decelerations on fetal monitoring signify?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -1126,17 +1126,17 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-030-e",
-        "text": "Maternal hyperventilation",
+        "text": "Maternal hyperventilation during contractions",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-030-b",
-        "text": "Physiological fetal sleep state",
+        "text": "Physiological fetal sleep state during labor",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-030-a",
-        "text": "Uteroplacental insufficiency with evolving fetal hypoxia and acidemia",
+        "text": "Uteroplacental insufficiency",
         "is_correct": true
       }
     ]
@@ -1169,7 +1169,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-031-a",
-        "text": "1 cm per hour (represented by the Alert Line)",
+        "text": "1 cm per hour",
         "is_correct": true
       },
       {
@@ -1181,7 +1181,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "obgyn-sba-032",
-    "stem": "When cervical dilatation on the partogram crosses to the right of the Action Line (4 hours of delay), what is the primary diagnosis and intervention?",
+    "stem": "When cervical dilatation on the partogram crosses to the right of the Action Line, what is the primary diagnosis and intervention?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Obstetrics & Gynaecology",
@@ -1212,7 +1212,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-032-a",
-        "text": "Prolonged labour / failure to progress due to inefficient uterine contractions; evaluate CPD, amniotomy (ARM), and IV Oxytocin titration",
+        "text": "Prolonged labour",
         "is_correct": true
       }
     ]
@@ -1235,7 +1235,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-033-a",
-        "text": "Frank (extended) breech (hips flexed, knees fully extended with feet near the head)",
+        "text": "Frank breech",
         "is_correct": true
       },
       {
@@ -1245,7 +1245,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-033-c",
-        "text": "Complete (flexed) breech with hips and knees flexed",
+        "text": "Complete breech with hips and knees flexed",
         "is_correct": false
       },
       {
@@ -1295,7 +1295,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "obgyn-sba-035",
-    "stem": "Immediately following spontaneous rupture of membranes, a loop of umbilical cord is seen protruding into the vagina with fetal bradycardia (70 bpm). What is the immediate management?",
+    "stem": "Immediately following spontaneous rupture of membranes, a loop of umbilical cord is seen protruding into the vagina with fetal bradycardia. What is the immediate management?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Obstetrics & Gynaecology",
@@ -1306,22 +1306,22 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-035-e",
-        "text": "Perform immediate destructive craniotomy",
+        "text": "Perform immediate destructive craniotomy and extraction",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-035-a",
-        "text": "Manually elevate the presenting part off the cord, place mother in knee-chest or steep Trendelenburg position, and proceed to emergency caesarean section",
+        "text": "Manual elevation",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-035-c",
-        "text": "Administer high-dose intravenous oxytocin infusion to accelerate delivery",
+        "text": "Administer high-dose intravenous oxytocin infusion",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-035-b",
-        "text": "Attempt to push the umbilical cord back into the uterine cavity above the fetus",
+        "text": "Attempt to push the umbilical cord back",
         "is_correct": false
       },
       {
@@ -1333,7 +1333,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "obgyn-sba-036",
-    "stem": "Following delivery of the fetal head, the chin retracts tightly against the perineum ('turtle sign'), and gentle traction fails to deliver the anterior shoulder. What is the FIRST maneuver?",
+    "stem": "Following delivery of the fetal head, the chin retracts tightly against the perineum, and gentle traction fails to deliver the anterior shoulder. What is the FIRST maneuver?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -1349,7 +1349,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-036-a",
-        "text": "McRoberts maneuver (hyperflexion and abduction of maternal thighs onto abdomen) combined with suprapubic pressure",
+        "text": "McRoberts maneuver",
         "is_correct": true
       },
       {
@@ -1371,7 +1371,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "obgyn-sba-037",
-    "stem": "Which of the following is an absolute prerequisite before applying obstetric forceps or vacuum (ventouse) extractor?",
+    "stem": "Which of the following is an absolute prerequisite before applying obstetric forceps or vacuum extractor?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Obstetrics & Gynaecology",
@@ -1387,7 +1387,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-037-d",
-        "text": "Estimated fetal weight exceeding 5 kg with cephalopelvic disproportion",
+        "text": "Estimated fetal weight exceeding 5 kg with disproportion",
         "is_correct": false
       },
       {
@@ -1402,14 +1402,14 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-037-a",
-        "text": "Cervix fully dilated (10 cm), membranes ruptured, vertex presentation with engaged head, and pelvis clinically adequate",
+        "text": "Fully dilated cervix",
         "is_correct": true
       }
     ]
   },
   {
     "id": "obgyn-sba-038",
-    "stem": "What constitutes the modern definition of a 'Failed Induction of Labour'?",
+    "stem": "What constitutes the modern definition of a failed induction of labour?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Obstetrics & Gynaecology",
@@ -1420,7 +1420,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-038-a",
-        "text": "Failure to establish regular contractions and cervical change after at least 24 hours of induction methods (e.g. cervical ripening followed by 12-18h of oxytocin and ARM)",
+        "text": "Failure to establish contractions",
         "is_correct": true
       },
       {
@@ -1463,7 +1463,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-039-a",
-        "text": "Cervical Dilatation, Effacement (length), Consistency, Position, and Fetal Station",
+        "text": "Dilatation, effacement, consistency, position, and station",
         "is_correct": true
       },
       {
@@ -1485,7 +1485,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "obgyn-sba-040",
-    "stem": "During an oxytocin infusion, the patient develops >5 contractions in 10 minutes accompanied by recurrent fetal late decelerations. What is the immediate action?",
+    "stem": "During an oxytocin infusion, the patient develops tachysystole accompanied by recurrent fetal late decelerations. What is the immediate action?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Obstetrics & Gynaecology",
@@ -1496,7 +1496,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-040-a",
-        "text": "Immediately stop the Oxytocin infusion, administer intravenous fluid bolus, left lateral positioning, O2, and consider a subcutaneous tocolytic (Terbutaline)",
+        "text": "Stop oxytocin infusion",
         "is_correct": true
       },
       {
@@ -1523,7 +1523,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "obgyn-sba-041",
-    "stem": "What is the primary life-threatening risk associated with a Trial of Labour After Caesarean (TOLAC/VBAC) in a woman with one prior low transverse uterine incision?",
+    "stem": "What is the primary life-threatening risk associated with a trial of labour after caesarean in a woman with one prior low transverse uterine incision?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Obstetrics & Gynaecology",
@@ -1549,7 +1549,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-041-a",
-        "text": "Uterine rupture (incidence approximately 0.5% to 0.7%)",
+        "text": "Uterine rupture",
         "is_correct": true
       },
       {
@@ -1561,7 +1561,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "obgyn-sba-042",
-    "stem": "A woman undergoing TOLAC develops sudden severe abdominal pain, loss of fetal station (presenting part recedes on vaginal exam), maternal hypotension, and sudden prolonged fetal bradycardia.",
+    "stem": "A woman undergoing trial of labour after caesarean develops sudden severe abdominal pain, loss of fetal station, maternal hypotension, and prolonged fetal bradycardia. What is the diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -1592,14 +1592,14 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-042-a",
-        "text": "Uterine Rupture; requires immediate emergency laparotomy for delivery and uterine repair or hysterectomy",
+        "text": "Uterine rupture requiring emergency laparotomy",
         "is_correct": true
       }
     ]
   },
   {
     "id": "obgyn-sba-043",
-    "stem": "When is an episiotomy (preferably mediolateral) selectively indicated during vaginal delivery?",
+    "stem": "When is an episiotomy selectively indicated during vaginal delivery?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Obstetrics & Gynaecology",
@@ -1625,7 +1625,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-043-a",
-        "text": "Complicated deliveries requiring operative vaginal extraction (forceps/ventouse), shoulder dystocia, or when severe perineal tearing is imminent",
+        "text": "Operative vaginal delivery",
         "is_correct": true
       },
       {
@@ -1653,7 +1653,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-044-a",
-        "text": "Twin A (leading twin) is in cephalic (vertex) presentation",
+        "text": "Cephalic presentation of twin A",
         "is_correct": true
       },
       {
@@ -1675,7 +1675,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "obgyn-sba-045",
-    "stem": "During labour at 41 weeks, amniotomy reveals thick particulate 'pea-soup' meconium-stained liquor with a normal CTG. What is the required monitoring?",
+    "stem": "During labour at 41 weeks, amniotomy reveals thick particulate meconium-stained liquor with a normal CTG. What is the required monitoring?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -1686,7 +1686,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-045-a",
-        "text": "Continuous electronic fetal monitoring (CTG) and presence of a resuscitation-skilled professional at birth",
+        "text": "Continuous electronic fetal monitoring",
         "is_correct": true
       },
       {
@@ -1713,7 +1713,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "obgyn-sba-046",
-    "stem": "What constitutes the classic diagnostic criteria for Pre-eclampsia at >=20 weeks of gestation?",
+    "stem": "What constitutes the classic diagnostic criteria for pre-eclampsia at >=20 weeks of gestation?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Obstetrics & Gynaecology",
@@ -1744,14 +1744,14 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-046-a",
-        "text": "New-onset hypertension (SBP >=140 or DBP >=90 mmHg) PLUS significant proteinuria (>=300 mg/24h or PCR >=30 mg/mmol) or end-organ dysfunction",
+        "text": "Hypertension and proteinuria",
         "is_correct": true
       }
     ]
   },
   {
     "id": "obgyn-sba-047",
-    "stem": "Which of the following clinical features indicates Severe Pre-eclampsia requiring urgent magnesium sulfate and delivery planning?",
+    "stem": "Which of the following clinical features indicates severe pre-eclampsia requiring urgent magnesium sulfate and delivery planning?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Obstetrics & Gynaecology",
@@ -1762,7 +1762,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-047-a",
-        "text": "Severe headache, visual scotomata, epigastric or right upper quadrant pain, platelets <100,000/uL, and BP >=160/110 mmHg",
+        "text": "Severe headache and visual disturbances",
         "is_correct": true
       },
       {
@@ -1820,14 +1820,14 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-048-a",
-        "text": "Intravenous Magnesium Sulfate (loading dose 4-6 g IV over 15-20 mins, then 1-2 g/h maintenance infusion)",
+        "text": "Magnesium sulfate",
         "is_correct": true
       }
     ]
   },
   {
     "id": "obgyn-sba-049",
-    "stem": "During magnesium sulfate infusion, what clinical sign is the EARLIEST indicator of impending magnesium toxicity?",
+    "stem": "During magnesium sulfate infusion, what clinical sign is the earliest indicator of impending magnesium toxicity?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Obstetrics & Gynaecology",
@@ -1838,7 +1838,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-049-a",
-        "text": "Loss of deep tendon reflexes (patellar knee-jerk reflex)",
+        "text": "Loss of reflexes",
         "is_correct": true
       },
       {
@@ -1865,7 +1865,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "obgyn-sba-050",
-    "stem": "A patient on magnesium sulfate develops absent knee reflexes, bradypnoea (RR 8/min), and lethargy. What is the immediate antidote?",
+    "stem": "A patient on magnesium sulfate develops absent knee reflexes, bradypnoea, and lethargy. What is the immediate antidote?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Obstetrics & Gynaecology",
@@ -1881,7 +1881,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-050-a",
-        "text": "Intravenous 10% Calcium Gluconate (10 mL administered slowly over 5-10 minutes)",
+        "text": "Calcium gluconate",
         "is_correct": true
       },
       {
@@ -1914,27 +1914,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-051-a",
-        "text": "HELLP Syndrome (Hemolysis, Elevated Liver enzymes, Low Platelets); initiate delivery planning regardless of gestational age",
+        "text": "HELLP syndrome requiring immediate delivery planning regardless of gestational age",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-051-b",
-        "text": "Acute fatty liver of pregnancy with severe hypoglycaemia",
+        "text": "Acute fatty liver of pregnancy presenting with severe hypoglycaemia",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-051-c",
-        "text": "Thrombotic thrombocytopenic purpura due to ADAMTS13 deficiency",
+        "text": "Thrombotic thrombocytopenic purpura due to primary ADAMTS13 deficiency",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-051-e",
-        "text": "Viral hepatitis A infection",
+        "text": "Fulminant viral hepatitis A infection causing acute hepatocellular injury",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-051-d",
-        "text": "Intrahepatic cholestasis of pregnancy",
+        "text": "Intrahepatic cholestasis of pregnancy presenting with intense pruritus",
         "is_correct": false
       }
     ]
@@ -1952,27 +1952,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-052-b",
-        "text": "Placenta Praevia (painless bright red bleeding with soft non-tender uterus)",
+        "text": "Placenta praevia presenting with painless bright red bleeding and a soft uterus",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-052-d",
-        "text": "Uterine fibroid torsion",
+        "text": "Acute uterine fibroid torsion causing localized lower abdominal tenderness",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-052-e",
-        "text": "Normal labour onset",
+        "text": "Normal labour onset characterized by intermittent regular uterine contractions",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-052-a",
-        "text": "Placental Abruption (Abruptio Placentae)",
+        "text": "Placental abruption",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-052-c",
-        "text": "Vasa Praevia with fetal bradycardia",
+        "text": "Vasa praevia associated with early fetal bradycardia and rupture of membranes",
         "is_correct": false
       }
     ]
@@ -1990,34 +1990,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-053-d",
-        "text": "Because it converts cephalic presentation to transverse",
+        "text": "Because it converts a normal cephalic fetal presentation into a transverse lie",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-053-c",
-        "text": "Because it permanently closes the cervix",
+        "text": "Because it can cause mechanical trauma and permanently close the cervix",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-053-b",
-        "text": "Because it causes immediate fetal cardiac arrest",
+        "text": "Because it directly stimulates vagal tone leading to immediate fetal arrest",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-053-a",
-        "text": "Digital examination can directly disrupt the placental bed over the cervical os, precipitating catastrophic life-threatening haemorrhage",
+        "text": "Digital examination can disrupt the placental bed over the cervical os",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-053-e",
-        "text": "Because vaginal exams are forbidden in pregnancy",
+        "text": "Because all routine vaginal examinations are forbidden throughout pregnancy",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-054",
-    "stem": "A woman with two prior caesarean sections has an anterior low-lying placenta praevia on ultrasound with loss of the retroplacental clear zone and bladder wall lacunae.",
+    "stem": "A woman with two prior caesarean sections has an anterior low-lying placenta praevia on ultrasound with loss of the retroplacental clear zone and bladder wall lacunae. What is the diagnosis and management?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -2028,27 +2028,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-054-d",
-        "text": "Placental abruption managed with tocolysis",
+        "text": "Placental abruption managed conservatively with intravenous tocolysis",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-054-b",
-        "text": "Placenta circumvallata managed expectantly",
+        "text": "Placenta circumvallata managed expectantly with serial fetal growth scans",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-054-c",
-        "text": "Succenturiate placental lobe managed with routine vaginal delivery",
+        "text": "Succenturiate placental lobe managed with routine trial of vaginal delivery",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-054-a",
-        "text": "Placenta Accreta Spectrum (PAS; Accreta, Increta, Percreta); high risk of massive PPH, managed with planned Caesarean Hysterectomy",
+        "text": "Placenta accreta spectrum managed with planned caesarean hysterectomy",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-054-e",
-        "text": "Normal implantation requiring zero preparation",
+        "text": "Normal placental implantation requiring zero special clinical preparation",
         "is_correct": false
       }
     ]
@@ -2066,27 +2066,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-055-a",
-        "text": "Vasa Praevia (fetal vessels running within the membranes across the internal os have ruptured; Apt test confirms fetal blood)",
+        "text": "Vasa praevia",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-055-b",
-        "text": "Maternal cervical tear with adult blood loss",
+        "text": "Maternal cervical tear accompanied by significant adult blood loss",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-055-c",
-        "text": "Placental abruption with retroplacental clot",
+        "text": "Placental abruption associated with a large retroplacental blood clot",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-055-d",
-        "text": "Uterine atony",
+        "text": "Primary uterine atony resulting in a soft and poorly contracted uterus",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-055-e",
-        "text": "Amniotic fluid embolism",
+        "text": "Amniotic fluid embolism presenting with sudden cardiovascular collapse",
         "is_correct": false
       }
     ]
@@ -2104,34 +2104,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-056-e",
-        "text": "Titer, Transfusion, Toxoid, and Tolerance",
+        "text": "Titer, Transfusion, Toxoid, and Tolerance parameters",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-056-d",
-        "text": "Tachycardia, Tachypnea, Tremor, and Thrombosis",
+        "text": "Tachycardia, Tachypnea, Tremor, and Thrombosis signs",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-056-c",
-        "text": "Toxemia, Tumor, Trauma, and Thyroid",
+        "text": "Toxemia, Tumor, Trauma, and Thyroid conditions",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-056-a",
-        "text": "Tone (uterine atony, ~70%), Trauma (lacerations, ~20%), Tissue (retained placenta, ~10%), and Thrombin (coagulopathy, ~1%)",
+        "text": "Tone, Trauma, Tissue, and Thrombin",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-056-b",
-        "text": "Time, Temperature, Tension, and Texture",
+        "text": "Time, Temperature, Tension, and Texture factors",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-057",
-    "stem": "In massive primary postpartum haemorrhage refractory to all medical uterotonics (oxytocin, ergometrine, carboprost, misoprostol) and intrauterine balloon tamponade (Bakri), what is the next step?",
+    "stem": "In massive primary postpartum haemorrhage refractory to all medical uterotonics and intrauterine balloon tamponade, what is the next step?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -2142,34 +2142,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-057-c",
-        "text": "Packing the vagina with ice packs",
+        "text": "Packing the vaginal canal tightly with sterile ice packs",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-057-b",
-        "text": "Continue observation and repeat oral misoprostol for 24 hours",
+        "text": "Continuing clinical observation and repeating oral misoprostol",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-057-d",
-        "text": "High-dose intravenous heparin infusion",
+        "text": "Administering a high-dose continuous intravenous heparin infusion",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-057-a",
-        "text": "Emergency laparotomy for compression sutures (B-Lynch stitch), uterine artery ligation, or subtotal hysterectomy",
+        "text": "Emergency surgical laparotomy for uterine compression sutures or hysterectomy",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-057-e",
-        "text": "Discharge to intensive care without laparotomy",
+        "text": "Discharging the patient to intensive care without performing surgery",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-058",
-    "stem": "A woman at 30 weeks presents with pooling of clear fluid in the posterior vaginal fornix confirmed by positive PAMG-1 (AmniSure). What is the evidence-based management?",
+    "stem": "A woman at 30 weeks presents with pooling of clear fluid in the posterior vaginal fornix confirmed by positive PAMG-1 test. What is the evidence-based management?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Obstetrics & Gynaecology",
@@ -2180,27 +2180,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-058-a",
-        "text": "Oral Erythromycin (antibiotic latency therapy), intramuscular Corticosteroids (betamethasone for lung maturation), and surveillance for chorioamnionitis",
+        "text": "Antibiotic latency therapy, corticosteroids, and surveillance for infection",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-058-c",
-        "text": "Immediate vaginal packing with sterile dry gauze",
+        "text": "Immediate vaginal packing using sterile dry cotton gauze",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-058-d",
-        "text": "High-dose oral tocolytic therapy for 6 weeks continuously",
+        "text": "High-dose oral tocolytic therapy maintained continuously for weeks",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-058-e",
-        "text": "Routine amnioinfusion",
+        "text": "Routine therapeutic amnioinfusion to restore amniotic fluid volume",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-058-b",
-        "text": "Immediate emergency caesarean delivery within 1 hour in all stable cases",
+        "text": "Immediate emergency caesarean delivery performed within one hour",
         "is_correct": false
       }
     ]
@@ -2218,34 +2218,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-059-e",
-        "text": "Normal fetal heart rate with clean liquor",
+        "text": "Normal reactive fetal heart rate tracing with clear amniotic fluid",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-059-d",
-        "text": "Mild ankle swelling and headache",
+        "text": "Mild bilateral ankle swelling accompanied by a tension headache",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-059-c",
-        "text": "Transient early decelerations on CTG with clear fluid",
+        "text": "Transient early decelerations on cardiotocography with clear liquor",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-059-b",
-        "text": "Isolated maternal glycosuria without fever",
+        "text": "Isolated maternal glycosuria detected on urinalysis without fever",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-059-a",
-        "text": "Maternal fever (>=38.0°C), maternal/fetal tachycardia, uterine fundal tenderness, and purulent, foul-smelling amniotic fluid",
+        "text": "Maternal fever, tachycardia, uterine tenderness, and purulent amniotic fluid",
         "is_correct": true
       }
     ]
   },
   {
     "id": "obgyn-sba-060",
-    "stem": "During labour, a multiparous woman suddenly gasps for air, collapses with cyanosis, profound shock, cardiac arrest, followed by catastrophic disseminated intravascular coagulation (DIC).",
+    "stem": "During labour, a multiparous woman suddenly gasps for air, collapses with cyanosis, profound shock, cardiac arrest, followed by catastrophic disseminated intravascular coagulation. What is the diagnosis and acute management?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -2256,34 +2256,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-060-c",
-        "text": "Myocardial infarction treated with primary PCI",
+        "text": "Acute myocardial infarction treated with primary percutaneous intervention",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-060-b",
-        "text": "Acute pulmonary embolism treated with thrombolysis alone",
+        "text": "Acute pulmonary thromboembolism treated with systemic thrombolysis alone",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-060-a",
-        "text": "Amniotic Fluid Embolism (Anaphylactoid Syndrome of Pregnancy); emergency high-quality cardiopulmonary resuscitation, perimortem C-section, and massive blood product replacement",
+        "text": "Amniotic fluid embolism managed with resuscitation and blood products",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-060-d",
-        "text": "Total spinal anaesthesia treated with ephedrine alone",
+        "text": "Total spinal anaesthesia toxicity treated with intravenous ephedrine",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-060-e",
-        "text": "Severe eclampsia treated with magnesium sulfate",
+        "text": "Severe postpartum eclampsia treated with intravenous magnesium sulfate",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-061",
-    "stem": "A 22-year-old female presents with bilateral lower abdominal pain, purulent cervical discharge, cervical motion tenderness ('chandelier sign'), and adnexal tenderness.",
+    "stem": "A 22-year-old female presents with bilateral lower abdominal pain, purulent cervical discharge, cervical motion tenderness ('chandelier sign'), and adnexal tenderness. What is the diagnosis and empirical treatment?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Obstetrics & Gynaecology",
@@ -2294,27 +2294,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-061-a",
-        "text": "Pelvic Inflammatory Disease (Chlamydia trachomatis / Neisseria gonorrhoeae); treat with Ceftriaxone, Doxycycline, and Metronidazole",
+        "text": "Pelvic inflammatory disease treated with ceftriaxone, doxycycline, and metronidazole",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-061-d",
-        "text": "Twisted ovarian dermoid cyst",
+        "text": "Twisted ovarian dermoid cyst requiring emergency surgical detorsion",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-061-b",
-        "text": "Acute appendicitis requiring emergency appendicectomy",
+        "text": "Acute appendicitis requiring an emergency open appendicectomy procedure",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-061-e",
-        "text": "Endometriosis requiring immediate laparotomy",
+        "text": "Severe symptomatic endometriosis requiring immediate exploratory laparotomy",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-061-c",
-        "text": "Ruptured ectopic pregnancy with massive hemoperitoneum",
+        "text": "Ruptured ectopic pregnancy presenting with massive hemoperitoneum",
         "is_correct": false
       }
     ]
@@ -2332,27 +2332,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-062-a",
-        "text": "Rotterdam Criteria (requiring 2 of 3: Oligo/anovulation, Clinical/biochemical hyperandrogenism, and Polycystic ovarian morphology)",
+        "text": "Rotterdam criteria",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-062-c",
-        "text": "Duke criteria",
+        "text": "Modified Duke diagnostic criteria for infective endocarditis",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-062-d",
-        "text": "Gurd criteria",
+        "text": "Gurd clinical criteria for fat embolism syndrome diagnosis",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-062-e",
-        "text": "Hinchey criteria",
+        "text": "Hinchey classification criteria for acute diverticular disease",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-062-b",
-        "text": "Jones criteria",
+        "text": "Jones clinical criteria for acute rheumatic fever diagnosis",
         "is_correct": false
       }
     ]
@@ -2370,34 +2370,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-063-c",
-        "text": "Plain pelvic radiography and barium meal",
+        "text": "Plain pelvic radiography combined with a contrast barium meal",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-063-e",
-        "text": "Cervical smear cytology",
+        "text": "Routine cervical smear cytology and human papillomavirus testing",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-063-a",
-        "text": "Diagnostic Laparoscopy with direct visualization and histological biopsy confirmation of endometriotic deposits",
+        "text": "Diagnostic laparoscopy with direct visualization and histological biopsy",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-063-d",
-        "text": "Transvaginal ultrasound alone without tissue sampling",
+        "text": "Transvaginal ultrasound examination performed without tissue sampling",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-063-b",
-        "text": "Serum CA-125 measurement alone",
+        "text": "Serum CA-125 tumor marker measurement performed in isolation",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-064",
-    "stem": "A 25-year-old female with an 8 cm benign ovarian dermoid cyst develops sudden-onset, severe, sharp unilateral pelvic pain with nausea and vomiting.",
+    "stem": "A 25-year-old female with an 8 cm benign ovarian dermoid cyst develops sudden-onset, severe, sharp unilateral pelvic pain with nausea and vomiting. What is the diagnosis and management?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Obstetrics & Gynaecology",
@@ -2408,34 +2408,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-064-a",
-        "text": "Ovarian Torsion; emergency diagnostic laparoscopy for detorsion and preservation of ovarian tissue / cystectomy",
+        "text": "Ovarian torsion managed with emergency diagnostic laparoscopy and detorsion",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-064-b",
-        "text": "Conservative outpatient management with oral paracetamol",
+        "text": "Conservative outpatient management utilizing oral paracetamol tablets",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-064-c",
-        "text": "Wait 72 hours for elective outpatient pelvic ultrasound",
+        "text": "Waiting seventy-two hours for an elective outpatient pelvic ultrasound",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-064-d",
-        "text": "Prescription of oral combined contraceptive pills",
+        "text": "Prescription of oral combined hormonal contraceptive pill therapy",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-064-e",
-        "text": "Immediate bilateral total oophorectomy and hysterectomy",
+        "text": "Immediate bilateral total oophorectomy and radical hysterectomy",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-065",
-    "stem": "A 38-year-old African woman presents with heavy prolonged menstrual bleeding (menorrhagia) and a hard, irregular, enlarged non-tender pelvic mass corresponding to 16 weeks gestation.",
+    "stem": "A 38-year-old African woman presents with heavy prolonged menstrual bleeding (menorrhagia) and a hard, irregular, enlarged non-tender pelvic mass corresponding to 16 weeks gestation. What is the diagnosis?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Obstetrics & Gynaecology",
@@ -2446,34 +2446,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-065-a",
-        "text": "Uterine Leiomyomas (Fibroids); benign monoclonal smooth muscle neoplasms of the myometrium",
+        "text": "Uterine leiomyomas",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-065-c",
-        "text": "Ovarian granulosa cell tumor",
+        "text": "Ovarian granulosa cell tumor producing excessive circulating estrogen",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-065-b",
-        "text": "Endometrial adenocarcinoma with myometrial invasion",
+        "text": "Endometrial adenocarcinoma complicated by deep myometrial invasion",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-065-d",
-        "text": "Adenomyosis without uterine enlargement",
+        "text": "Diffuse adenomyosis presenting without generalized uterine enlargement",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-065-e",
-        "text": "Choriocarcinoma",
+        "text": "Malignant gestational choriocarcinoma following a recent molar pregnancy",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-066",
-    "stem": "A 42-year-old multiparous woman presents with severe dysmenorrhoea, heavy menstrual bleeding, and a symmetrically enlarged, soft, globally 'boggy' tender uterus.",
+    "stem": "A 42-year-old multiparous woman presents with severe dysmenorrhoea, heavy menstrual bleeding, and a symmetrically enlarged, soft, globally 'boggy' tender uterus. What is the diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -2484,34 +2484,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-066-a",
-        "text": "Adenomyosis (presence of ectopic endometrial glands and stroma deep within the myometrium with reactive hypertrophy)",
+        "text": "Adenomyosis",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-066-b",
-        "text": "Uterine leiomyosarcoma with distant metastases",
+        "text": "Aggressive uterine leiomyosarcoma with widespread distant metastases",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-066-c",
-        "text": "Cervical intraepithelial neoplasia grade 3",
+        "text": "Cervical intraepithelial neoplasia grade 3 with stromal extension",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-066-e",
-        "text": "Pelvic congestion syndrome",
+        "text": "Pelvic congestion syndrome caused by dilated ovarian varicosities",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-066-d",
-        "text": "Endometrioma of the ovary (chocolate cyst)",
+        "text": "Endometrioma of the ovary presenting as a classic chocolate cyst",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-067",
-    "stem": "A 26-year-old woman presents with severe, throbbing unilateral vulval pain and a fluctuant, exquisitely tender 4 cm mass at the posterior introital labium majus.",
+    "stem": "A 26-year-old woman presents with severe, throbbing unilateral vulval pain and a fluctuant, exquisitely tender 4 cm mass at the posterior introital labium majus. What is the diagnosis and management?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Obstetrics & Gynaecology",
@@ -2522,34 +2522,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-067-b",
-        "text": "Simple needle aspiration alone with immediate discharge",
+        "text": "Simple needle aspiration alone followed by immediate hospital discharge",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-067-a",
-        "text": "Bartholin's Abscess; managed by Word catheter placement or Marsupialization to maintain ductal patency",
+        "text": "Bartholin's abscess managed by Word catheter placement or marsupialization",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-067-c",
-        "text": "Radical vulvectomy with groin lymphadenectomy",
+        "text": "Radical vulvectomy combined with complete inguinal lymphadenectomy",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-067-d",
-        "text": "Prescription of topical hydrocortisone cream",
+        "text": "Prescription of potent topical hydrocortisone anti-inflammatory cream",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-067-e",
-        "text": "Lifelong oral antiviral acyclovir",
+        "text": "Lifelong suppressive oral antiviral acyclovir therapy for herpes simplex",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-068",
-    "stem": "A 58-year-old postmenopausal woman complains of vaginal dryness, burning, dyspareunia, and recurrent urinary tract discomfort. Examination shows pale, shiny, dry, thinned vaginal epithelium.",
+    "stem": "A 58-year-old postmenopausal woman complains of vaginal dryness, burning, dyspareunia, and recurrent urinary tract discomfort. Examination shows pale, shiny, dry, thinned vaginal epithelium. What is the diagnosis and first-line treatment?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Obstetrics & Gynaecology",
@@ -2560,34 +2560,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-068-e",
-        "text": "Topical potent corticosteroid ointment",
+        "text": "Topical potent corticosteroid ointment applied to the vulva daily",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-068-d",
-        "text": "Surgical anterior and posterior colporrhaphy",
+        "text": "Surgical anterior and posterior vaginal wall colporrhaphy repair",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-068-c",
-        "text": "Oral broad-spectrum antibiotics for 6 months",
+        "text": "Oral broad-spectrum antibiotic prophylaxis prescribed for six months",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-068-b",
-        "text": "Systemic high-dose cytotoxic chemotherapy",
+        "text": "Systemic high-dose cytotoxic chemotherapy for atrophic dysplasia",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-068-a",
-        "text": "Genitourinary Syndrome of Menopause (Atrophic Vaginitis); first-line therapy is topical (vaginal) Estrogen cream / pessaries",
+        "text": "Genitourinary syndrome of menopause treated with topical estrogen cream",
         "is_correct": true
       }
     ]
   },
   {
     "id": "obgyn-sba-069",
-    "stem": "A 65-year-old multiparous woman presents with a feeling of 'something falling out of my vagina', lower back dragging ache, and a bulging anterior vaginal wall on straining (cystocele).",
+    "stem": "A 65-year-old multiparous woman presents with a feeling of 'something falling out of my vagina', lower back dragging ache, and a bulging anterior vaginal wall on straining. What is the diagnosis and management?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -2598,27 +2598,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-069-a",
-        "text": "Pelvic Organ Prolapse (Cystocele); initial non-surgical management with pelvic floor muscle exercises and a Vaginal Pessary (e.g. Ring pessary)",
+        "text": "Cystocele managed with pelvic floor exercises and a vaginal pessary",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-069-b",
-        "text": "Immediate radical pelvic exenteration",
+        "text": "Immediate radical pelvic exenteration surgery with urinary diversion",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-069-c",
-        "text": "Bed rest with absolute leg immobilization",
+        "text": "Strict bed rest combined with absolute lower limb immobilization",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-069-d",
-        "text": "High-dose oral steroid therapy",
+        "text": "High-dose oral systemic corticosteroid therapy to reduce swelling",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-069-e",
-        "text": "Total cystectomy with ileal conduit",
+        "text": "Total surgical cystectomy with formation of an ileal conduit",
         "is_correct": false
       }
     ]
@@ -2636,34 +2636,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-070-a",
-        "text": "Excessive endometrial synthesis and release of Prostaglandin F2-alpha (PGF2-alpha) during ovulatory menses",
+        "text": "Prostaglandin F2-alpha",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-070-c",
-        "text": "Profound deficiency of pelvic nitric oxide synthase",
+        "text": "Profound systemic deficiency of endothelial nitric oxide synthase",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-070-d",
-        "text": "Autoimmune destruction of myometrial oxytocin receptors",
+        "text": "Autoimmune destruction of myometrial oxytocin receptor proteins",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-070-b",
-        "text": "Excessive secretion of human chorionic gonadotropin",
+        "text": "Excessive ectopic secretion of human chorionic gonadotropin hormone",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-070-e",
-        "text": "Primary hypogonadotropic hypogonadism",
+        "text": "Primary congenital hypogonadotropic hypogonadism affecting ovaries",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-071",
-    "stem": "A 30-year-old female experiences severe irritability, depressed mood, affective lability, and bloating exclusively during the 7-10 days preceding menses, resolving completely upon onset of bleeding.",
+    "stem": "A 30-year-old female experiences severe irritability, depressed mood, affective lability, and bloating exclusively during the 7-10 days preceding menses, resolving completely upon onset of bleeding. What is the most appropriate management approach?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Obstetrics & Gynaecology",
@@ -2674,27 +2674,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-071-e",
-        "text": "Lifelong high-dose oral testosterone",
+        "text": "Lifelong administration of high-dose oral testosterone supplementation therapy",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-071-c",
-        "text": "Bipolar disorder manic episode",
+        "text": "Inpatient psychiatric admission and observation for an acute bipolar manic episode",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-071-d",
-        "text": "Immediate bilateral total oophorectomy without trial of medication",
+        "text": "Immediate bilateral total oophorectomy without a prior trial of medical treatment",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-071-b",
-        "text": "Major Depressive Disorder persisting continuously across all weeks",
+        "text": "Psychotherapy focusing on Major Depressive Disorder persisting continuously across all weeks",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-071-a",
-        "text": "Premenstrual Dysphoric Disorder (PMDD); first-line pharmacological treatment is a Selective Serotonin Reuptake Inhibitor (SSRI, e.g., Fluoxetine/Sertraline)",
+        "text": "Selective serotonin reuptake inhibitor therapy",
         "is_correct": true
       }
     ]
@@ -2712,27 +2712,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-072-a",
-        "text": "Transvaginal Ultrasound (TVUS) to assess endometrial thickness (>=4 mm threshold) followed by Endometrial Biopsy to rule out Endometrial Carcinoma",
+        "text": "Transvaginal ultrasound followed by endometrial biopsy",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-072-b",
-        "text": "Reassurance that occasional postmenopausal bleeding is normal and benign",
+        "text": "Reassurance that occasional postmenopausal bleeding is completely normal and benign",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-072-c",
-        "text": "Cervical smear alone without evaluating the endometrial cavity",
+        "text": "Cervical smear evaluation alone without investigating the endometrial cavity further",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-072-e",
-        "text": "Immediate vaginal packing with adrenaline gauze",
+        "text": "Immediate vaginal packing using sterile gauze soaked in concentrated adrenaline",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-072-d",
-        "text": "Pelvic X-ray series and barium swallow",
+        "text": "Diagnostic pelvic X-ray series combined with a routine diagnostic barium swallow",
         "is_correct": false
       }
     ]
@@ -2750,17 +2750,17 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-073-c",
-        "text": "When patient presents in hemorrhagic shock with hemoperitoneum",
+        "text": "When the patient presents in profound hemorrhagic shock with massive hemoperitoneum",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-073-b",
-        "text": "When serum beta-hCG exceeds 20,000 IU/L with live cardiac motion",
+        "text": "When serum beta-hCG exceeds 20,000 IU/L with documented live fetal cardiac motion",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-073-d",
-        "text": "When ectopic mass exceeds 8 cm",
+        "text": "When the measured dimensions of the ectopic adnexal mass exceed 8 centimeters",
         "is_correct": false
       },
       {
@@ -2770,14 +2770,14 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-073-e",
-        "text": "Methotrexate is contraindicated in all ectopic pregnancies",
+        "text": "Systemic methotrexate therapy is strictly contraindicated in all ectopic pregnancies",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-074",
-    "stem": "A 15-year-old girl presents with cyclical lower abdominal pain, primary amenorrhoea, normal breast development, and a bulging bluish membrane at the vaginal introitus (hematocolpos).",
+    "stem": "A 15-year-old girl presents with cyclical lower abdominal pain, primary amenorrhoea, normal breast development, and a bulging bluish membrane at the vaginal introitus. What is the underlying diagnosis?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Obstetrics & Gynaecology",
@@ -2788,34 +2788,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-074-d",
-        "text": "Turner syndrome with streak gonads",
+        "text": "Classic Turner syndrome with the presence of bilateral streak gonads",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-074-c",
-        "text": "Mayer-Rokitansky-Küster-Hauser (MRKH) syndrome with vaginal agenesis",
+        "text": "Mayer-Rokitansky-Küster-Hauser syndrome associated with complete vaginal agenesis",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-074-b",
-        "text": "Complete androgen insensitivity syndrome (testicular feminization)",
+        "text": "Complete androgen insensitivity syndrome presenting as congenital testicular feminization",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-074-a",
-        "text": "Imperforate Hymen; treated with surgical cruciate incision and hymenotomy",
+        "text": "Imperforate hymen",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-074-e",
-        "text": "Polycystic ovary syndrome",
+        "text": "Classic polycystic ovary syndrome with associated chronic anovulation",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-075",
-    "stem": "A 30-year-old woman develops secondary amenorrhoea and hypomenorrhoea following an aggressive dilatation and curettage (D&C) for retained products of conception.",
+    "stem": "A 30-year-old woman develops secondary amenorrhoea and hypomenorrhoea following an aggressive dilatation and curettage for retained products of conception. What is the likely diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -2826,34 +2826,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-075-e",
-        "text": "Cervical incompetence",
+        "text": "Acquired anatomical cervical incompetence following mechanical surgical trauma",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-075-b",
-        "text": "Premature ovarian insufficiency with elevated FSH",
+        "text": "Premature ovarian insufficiency characterized by persistently elevated follicle-stimulating hormone",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-075-a",
-        "text": "Asherman's Syndrome (intrauterine adhesions / synechiae); diagnosed and treated via Hysteroscopic Adhesiolysis followed by temporary estrogen therapy",
+        "text": "Asherman's syndrome",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-075-c",
-        "text": "Hypothalamic amenorrhea from intense exercise",
+        "text": "Functional hypothalamic amenorrhea resulting from excessive and intense physical exercise",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-075-d",
-        "text": "Pituitary microadenoma secreting prolactin",
+        "text": "Symptomatic functional pituitary microadenoma actively secreting excessive quantities of prolactin",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-076",
-    "stem": "What is the primary mechanism of action of Combined Oral Contraceptive Pills (containing estrogen and progestogen)?",
+    "stem": "What is the primary mechanism of action of combined oral contraceptive pills containing both estrogen and progestogen?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Obstetrics & Gynaecology",
@@ -2864,34 +2864,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-076-e",
-        "text": "Direct chemical neutralization of semen in the vagina",
+        "text": "Direct chemical neutralization of viable human spermatozoa within the vaginal vault",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-076-d",
-        "text": "Inhibition of sperm capacitation in the vas deferens",
+        "text": "Complete pharmacological inhibition of sperm capacitation within the human vas deferens",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-076-c",
-        "text": "Induction of endometrial atrophy without affecting ovulation",
+        "text": "Induction of profound endometrial atrophy without altering normal physiological ovulation",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-076-b",
-        "text": "Permanent mechanical destruction of ovarian follicles",
+        "text": "Permanent mechanical destruction and elimination of the entire reserve of ovarian follicles",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-076-a",
-        "text": "Inhibition of ovulation by suppressing pituitary gonadotropin secretion (FSH and LH)",
+        "text": "Inhibition of ovulation by suppressing pituitary gonadotropin secretion",
         "is_correct": true
       }
     ]
   },
   {
     "id": "obgyn-sba-077",
-    "stem": "Which of the following conditions represents an ABSOLUTE CONTRAINDICATION (UKMEC 4) to prescribing combined hormonal contraceptives?",
+    "stem": "Which of the following conditions represents an absolute contraindication to prescribing combined hormonal contraceptives?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Obstetrics & Gynaecology",
@@ -2902,17 +2902,17 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-077-c",
-        "text": "Mild primary dysmenorrhoea",
+        "text": "Mild and self-limiting primary dysmenorrhoea occurring during menstrual periods",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-077-e",
-        "text": "Age 20 years with regular menstrual cycles",
+        "text": "Chronological age of 20 years with documented regular and predictable menstrual cycles",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-077-b",
-        "text": "Family history of hypertension in grandparents",
+        "text": "Positive family history of essential hypertension diagnosed only in distant grandparents",
         "is_correct": false
       },
       {
@@ -2922,14 +2922,14 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-077-d",
-        "text": "Uncomplicated varicose veins without thrombosis",
+        "text": "Uncomplicated superficial varicose veins present in the legs without previous thrombosis",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-078",
-    "stem": "What is the licensed duration of contraceptive efficacy for the subdermal Etonogestrel implant (Nexplanon)?",
+    "stem": "What is the licensed duration of contraceptive efficacy for the subdermal Etonogestrel implant?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -2940,34 +2940,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-078-a",
-        "text": "3 years of continuous highly effective contraception (>99% efficacy)",
+        "text": "3 years",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-078-b",
-        "text": "6 months only",
+        "text": "Exactly 6 months only from the exact date of the initial subdermal insertion procedure",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-078-d",
-        "text": "10 years",
+        "text": "A total duration of 10 consecutive years of reliable and continuous contraceptive cover",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-078-c",
-        "text": "1 year only",
+        "text": "Exactly 1 year only before requiring immediate surgical removal and replacement",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-078-e",
-        "text": "Lifetime permanent contraception",
+        "text": "Lifetime permanent contraception lasting until the patient reaches natural menopause",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-079",
-    "stem": "What is the licensed duration and key non-contraceptive benefit of the 52 mg Levonorgestrel-releasing Intrauterine System (Mirena)?",
+    "stem": "What is the licensed duration and key non-contraceptive benefit of the 52 mg Levonorgestrel-releasing Intrauterine System?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Obstetrics & Gynaecology",
@@ -2983,29 +2983,29 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-079-d",
-        "text": "Permanent sterilization that cannot be reversed",
+        "text": "Permanent surgical sterilization procedure that is completely impossible to reverse later",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-079-b",
-        "text": "1 year only with guaranteed permanent amenorrhoea",
+        "text": "Exactly 1 year of use only with a medically guaranteed state of permanent amenorrhoea",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-079-c",
-        "text": "Complete protection against human papillomavirus and HIV",
+        "text": "Complete clinical protection against both human papillomavirus and human immunodeficiency virus",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-079-e",
-        "text": "Replaces the need for all hormonal therapy in breast cancer",
+        "text": "Replaces the absolute requirement for all systemic hormonal therapy in breast cancer cases",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-080",
-    "stem": "What is the primary contraceptive mechanism of the Copper Intrauterine Device (Cu-IUD)?",
+    "stem": "What is the primary contraceptive mechanism of the copper intrauterine device?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Obstetrics & Gynaecology",
@@ -3016,17 +3016,17 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-080-e",
-        "text": "Permanent thermal ablation of myometrium",
+        "text": "Permanent thermal surgical ablation of the inner muscular layers of the myometrium",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-080-b",
-        "text": "Complete hormonal suppression of ovulation in all cycles",
+        "text": "Complete hormonal suppression of normal ovarian ovulation across all menstrual cycles",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-080-c",
-        "text": "Systemic suppression of pituitary gonadotropins",
+        "text": "Systemic central suppression of normal pituitary gonadotropin hormone production",
         "is_correct": false
       },
       {
@@ -3036,14 +3036,14 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-080-d",
-        "text": "Mechanical obstruction of the internal os",
+        "text": "Mechanical physical obstruction of the internal uterine cervical os by device arms",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-081",
-    "stem": "What is the single MOST EFFECTIVE method of emergency contraception, offering >99% efficacy when inserted within 5 days (120 hours) of unprotected intercourse?",
+    "stem": "What is the single most effective method of emergency contraception, offering high efficacy when inserted within 5 days of unprotected intercourse?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -3054,34 +3054,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-081-c",
-        "text": "Oral Ulipristal acetate 30 mg single dose",
+        "text": "Oral ulipristal acetate administered as a single 30 milligram therapeutic dose",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-081-b",
-        "text": "Oral Levonorgestrel 1.5 mg single dose",
+        "text": "Oral levonorgestrel administered as a single 1.5 milligram therapeutic dose",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-081-e",
-        "text": "High-dose oral ascorbic acid",
+        "text": "High-dose oral ascorbic acid supplementation taken over three consecutive days",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-081-d",
-        "text": "Doubling the daily dose of combined oral contraceptive pills",
+        "text": "Doubling the standard daily intake dose of combined oral contraceptive pills",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-081-a",
-        "text": "Copper Intrauterine Device (Cu-IUD)",
+        "text": "Copper intrauterine device",
         "is_correct": true
       }
     ]
   },
   {
     "id": "obgyn-sba-082",
-    "stem": "What is the mechanism of action of Ulipristal Acetate (ellaOne) when used as oral emergency contraception up to 120 hours after intercourse?",
+    "stem": "What is the mechanism of action of Ulipristal Acetate when used as oral emergency contraception up to 120 hours after intercourse?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Obstetrics & Gynaecology",
@@ -3092,12 +3092,12 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-082-c",
-        "text": "Permanent chemical sterilization of the ovaries",
+        "text": "Permanent chemical destruction and surgical sterilization of both human ovaries",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-082-d",
-        "text": "Direct lysis of the fertilised blastocyst",
+        "text": "Direct biochemical lysis of the already fertilized human embryonic blastocyst",
         "is_correct": false
       },
       {
@@ -3107,19 +3107,19 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-082-b",
-        "text": "Induction of immediate endometrial abortion",
+        "text": "Induction of immediate clinical endometrial abortion of a newly implanted pregnancy",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-082-e",
-        "text": "Suppression of thyroid-stimulating hormone",
+        "text": "Significant suppression of circulating thyroid-stimulating hormone levels from the pituitary",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-083",
-    "stem": "What are the three essential criteria that MUST be satisfied for the Lactational Amenorrhoea Method (LAM) to provide 98% contraceptive efficacy?",
+    "stem": "What are the three essential criteria that must be satisfied for the Lactational Amenorrhoea Method to provide high contraceptive efficacy?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Obstetrics & Gynaecology",
@@ -3130,7 +3130,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-083-b",
-        "text": "Infant <12 months old with bottle feeding twice daily",
+        "text": "Infant under 12 months of age receiving supplementary bottle feeding twice daily",
         "is_correct": false
       },
       {
@@ -3140,24 +3140,24 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-083-c",
-        "text": "Infant any age as long as mother is not pregnant",
+        "text": "Infant of any chronological age provided the biological mother is not currently pregnant",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-083-e",
-        "text": "Introduction of cereal solids from 2 months of age",
+        "text": "Early introduction of blended cereal food solids starting from 2 months of infant age",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-083-d",
-        "text": "Formula feeding with occasional breast milk pumping",
+        "text": "Primary formula milk feeding supplemented by occasional mechanical breast milk pumping",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-084",
-    "stem": "What is a recognized reversible adverse effect of long-term Depot Medroxyprogesterone Acetate (DMPA) injections administered every 12 weeks?",
+    "stem": "What is a recognized reversible adverse effect of long-term depot medroxyprogesterone acetate injections administered every 12 weeks?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -3168,17 +3168,17 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-084-c",
-        "text": "Immediate bilateral ovarian cystadenoma formation",
+        "text": "Immediate bilateral development of benign functional ovarian cystadenoma formations",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-084-b",
-        "text": "Permanent irreversible hyperprolactinaemia",
+        "text": "Permanent and totally irreversible pathological elevation of serum prolactin levels",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-084-e",
-        "text": "Rapid development of insulin-dependent diabetes",
+        "text": "Rapid clinical development of severe autoimmune insulin-dependent diabetes mellitus",
         "is_correct": false
       },
       {
@@ -3188,7 +3188,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-084-d",
-        "text": "Permanent complete loss of hearing",
+        "text": "Permanent and profound complete loss of sensory and auditory hearing capacity",
         "is_correct": false
       }
     ]
@@ -3206,7 +3206,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-085-d",
-        "text": "After 1 week of wound healing without semen analysis",
+        "text": "After exactly 1 week of surgical wound healing without requiring any semen analysis",
         "is_correct": false
       },
       {
@@ -3216,17 +3216,17 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-085-b",
-        "text": "Immediately on the evening of the surgical procedure",
+        "text": "Immediately on the evening of the surgical procedure on the recommendation of the surgeon",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-085-e",
-        "text": "Vasectomy provides immediate instantaneous sterility",
+        "text": "Bilateral surgical vasectomy provides immediate instantaneous permanent sterility",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-085-c",
-        "text": "After exactly 3 ejaculations post-operatively",
+        "text": "After completing exactly 3 unprotected ejaculations following the surgical operation",
         "is_correct": false
       }
     ]
@@ -3244,22 +3244,22 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-086-e",
-        "text": "Insertion of a copper IUD under laparoscopic guidance",
+        "text": "Transcervical insertion of a medicated copper intrauterine device under direct visualization",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-086-d",
-        "text": "Cauterization of the external cervical os",
+        "text": "Thermal electrosurgical cauterization of the external uterine cervical os structures",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-086-c",
-        "text": "Subtotal abdominal hysterectomy",
+        "text": "Surgical performance of a total abdominal hysterectomy procedure via laparoscopy",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-086-b",
-        "text": "Complete bilateral total oophorectomy",
+        "text": "Complete surgical removal via bilateral total oophorectomy of both ovarian organs",
         "is_correct": false
       },
       {
@@ -3271,7 +3271,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "obgyn-sba-087",
-    "stem": "Which contraceptive method provides dual protection by simultaneously preventing unintended pregnancy and reducing transmission of Sexually Transmitted Infections (including HIV)?",
+    "stem": "Which contraceptive method provides dual protection by simultaneously preventing unintended pregnancy and reducing transmission of sexually transmitted infections including HIV?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -3282,34 +3282,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-087-d",
-        "text": "Etonogestrel subdermal implant",
+        "text": "Long-acting progestogen-releasing etonogestrel subdermal contraceptive implant",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-087-e",
-        "text": "Copper intrauterine device",
+        "text": "Intrauterine contraceptive device containing active copper wire wound on a frame",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-087-c",
-        "text": "Levonorgestrel intrauterine system",
+        "text": "Levonorgestrel-releasing intrauterine hormone system placed inside the uterine cavity",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-087-b",
-        "text": "Combined oral contraceptive pills",
+        "text": "Combined oral contraceptive hormone pills taken daily at consistent morning times",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-087-a",
-        "text": "Male and female condoms (latex or polyurethane barrier methods)",
+        "text": "Male and female condoms",
         "is_correct": true
       }
     ]
   },
   {
     "id": "obgyn-sba-088",
-    "stem": "What is the missed pill window for traditional levonorgestrel/norethisterone Progestogen-Only Pills (POP)?",
+    "stem": "What is the missed pill window for traditional levonorgestrel or norethisterone progestogen-only pills?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Obstetrics & Gynaecology",
@@ -3320,17 +3320,17 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-088-c",
-        "text": "More than 48 hours late",
+        "text": "Missing a scheduled daily pill dose by more than 48 hours late",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-088-d",
-        "text": "More than 7 days late",
+        "text": "Failing to take the prescribed medication by more than 7 full days late",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-088-b",
-        "text": "More than 24 hours late",
+        "text": "Delaying the ingestion of the daily contraceptive tablet by more than 24 hours",
         "is_correct": false
       },
       {
@@ -3340,7 +3340,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-088-e",
-        "text": "Pills can be taken anytime within a month",
+        "text": "Individual daily contraceptive pills can be taken anytime within a calendar month",
         "is_correct": false
       }
     ]
@@ -3358,22 +3358,22 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-089-d",
-        "text": "Carbamazepine stimulates massive multiple ovulations",
+        "text": "Therapeutic carbamazepine directly stimulates massive unpredictable multiple ovulations",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-089-c",
-        "text": "Carbamazepine causes immediate tubal patency enhancement",
+        "text": "Administered carbamazepine causes immediate pathological tubal patency enhancement",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-089-e",
-        "text": "Hormonal contraceptives neutralize carbamazepine anticonvulsant activity completely",
+        "text": "Hormonal contraceptives completely neutralize the therapeutic carbamazepine anticonvulsant activity",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-089-b",
-        "text": "Carbamazepine directly binds and destroys copper ions in the uterus",
+        "text": "Systemic carbamazepine directly binds and destroys active copper ions in the uterus",
         "is_correct": false
       },
       {
@@ -3385,7 +3385,7 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
   },
   {
     "id": "obgyn-sba-090",
-    "stem": "When can hormonal contraception (e.g., implant, injection, or oral pills) be safely initiated following medical or surgical uterine evacuation for first-trimester abortion?",
+    "stem": "When can hormonal contraception such as implants, injections, or oral pills be safely initiated following medical or surgical uterine evacuation for first-trimester abortion?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -3396,12 +3396,12 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-090-d",
-        "text": "Hormonal contraception is contraindicated for 1 year post-abortion",
+        "text": "Systemic hormonal contraception is strictly contraindicated for a full year post-abortion",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-090-c",
-        "text": "Exactly 6 weeks post-procedure after pelvic ultrasound",
+        "text": "Exactly 6 weeks post-procedure after completing a follow-up pelvic ultrasound scan",
         "is_correct": false
       },
       {
@@ -3411,19 +3411,19 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-090-e",
-        "text": "Only after the age of 40 years",
+        "text": "Only after the patient has attained the chronological age of 40 years",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-090-b",
-        "text": "Only after waiting 3 full menstrual cycles",
+        "text": "Only after waiting for 3 full consecutive natural menstrual cycles to pass",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-091",
-    "stem": "Which high-risk Human Papillomavirus (HPV) genotypes are responsible for >70% of all invasive Cervical Carcinomas worldwide?",
+    "stem": "Which high-risk Human Papillomavirus genotypes are responsible for over 70% of all invasive cervical carcinomas worldwide?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Obstetrics & Gynaecology",
@@ -3434,12 +3434,12 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-091-c",
-        "text": "HPV genotypes 1 and 2 (causing plantar and palmar warts)",
+        "text": "Human papillomavirus genotypes 1 and 2",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-091-b",
-        "text": "HPV genotypes 6 and 11 (which cause benign genital warts / condylomata acuminata)",
+        "text": "Human papillomavirus genotypes 6 and 11",
         "is_correct": false
       },
       {
@@ -3454,14 +3454,14 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
       },
       {
         "id": "obgyn-sba-091-a",
-        "text": "HPV genotypes 16 and 18 (producing oncoproteins E6 and E7 which degrade p53 and Rb)",
+        "text": "Human papillomavirus genotypes 16 and 18",
         "is_correct": true
       }
     ]
   },
   {
     "id": "obgyn-sba-092",
-    "stem": "A 32-year-old woman attends cervical screening. The sample is positive for high-risk HPV with high-grade squamous intraepithelial lesion (HSIL) on liquid-based cytology. What is the next step?",
+    "stem": "A 32-year-old woman attends cervical screening. The sample is positive for high-risk HPV with high-grade squamous intraepithelial lesion on liquid-based cytology. What is the most appropriate next step in management?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Obstetrics & Gynaecology",
@@ -3472,34 +3472,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-092-c",
-        "text": "Immediate total abdominal hysterectomy without colposcopy",
+        "text": "Immediate total abdominal hysterectomy without prior colposcopy",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-092-d",
-        "text": "Prescription of oral acyclovir for 3 months",
+        "text": "Prescription of oral acyclovir therapy for a duration of 3 months",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-092-e",
-        "text": "Empirical pelvic radiotherapy without tissue diagnosis",
+        "text": "Empirical administration of pelvic radiotherapy without tissue diagnosis",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-092-b",
-        "text": "Repeat cervical smear in 3 years",
+        "text": "Repeat cervical smear examination in approximately 3 years",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-092-a",
-        "text": "Urgent referral for Colposcopy and directed cervical punch biopsy / Large Loop Excision of the Transformation Zone (LLETZ)",
+        "text": "Urgent referral for colposcopy",
         "is_correct": true
       }
     ]
   },
   {
     "id": "obgyn-sba-093",
-    "stem": "Which of the following conditions represents the primary pathophysiological driver for Type 1 Endometrioid Adenocarcinoma of the endometrium?",
+    "stem": "Which of the following conditions represents the primary pathophysiological driver for type 1 endometrioid adenocarcinoma of the endometrium?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -3510,27 +3510,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-093-c",
-        "text": "Long-term use of combined oral contraceptive pills",
+        "text": "Long-term utilization of combined oral contraceptive pills",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-093-d",
-        "text": "Smoking 20 cigarettes daily",
+        "text": "Regular cigarette smoking of twenty cigarettes daily",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-093-b",
-        "text": "High parity with multiple term vaginal deliveries",
+        "text": "High parity associated with multiple term vaginal deliveries",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-093-e",
-        "text": "Intense athletic amenorrhoea",
+        "text": "Intense physical training leading to athletic amenorrhoea",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-093-a",
-        "text": "Unopposed estrogen stimulation (e.g. obesity, nulliparity, late menopause, tamoxifen, PCOS, estrogen-only HRT)",
+        "text": "Unopposed estrogen stimulation",
         "is_correct": true
       }
     ]
@@ -3548,27 +3548,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-094-c",
-        "text": "Serum alpha-fetoprotein and chest radiograph",
+        "text": "Serum alpha-fetoprotein level and erect chest radiograph",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-094-e",
-        "text": "Diagnostic laparoscopy without prior imaging",
+        "text": "Diagnostic laparoscopy performed without prior imaging modalities",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-094-b",
-        "text": "Urine pregnancy test and diagnostic colonoscopy alone",
+        "text": "Urine pregnancy test and diagnostic colonoscopy examination",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-094-a",
-        "text": "Serum CA-125 measurement and pelvic/abdominal Ultrasound (Risk of Malignancy Index / RMI)",
+        "text": "Serum CA-125 and pelvic ultrasound",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-094-d",
-        "text": "Urine cytology and cystoscopy",
+        "text": "Urine cytology analysis and diagnostic cystoscopy procedure",
         "is_correct": false
       }
     ]
@@ -3586,34 +3586,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-095-a",
-        "text": "Total abdominal hysterectomy, bilateral salpingo-oophorectomy, omentectomy, peritoneal washings, peritoneal biopsies, and maximal cytoreduction (debulking)",
+        "text": "Comprehensive surgical staging and maximal cytoreduction",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-095-b",
-        "text": "Simple unilateral ovarian cystectomy with ovary preservation",
+        "text": "Simple unilateral ovarian cystectomy with ovarian tissue preservation",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-095-d",
-        "text": "Exclusive external beam radiotherapy without surgical resection",
+        "text": "Exclusive external beam radiotherapy without surgical intervention",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-095-c",
-        "text": "Endometrial ablation under local anaesthesia",
+        "text": "Endometrial ablation performed under intravenous local anaesthesia",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-095-e",
-        "text": "Transvaginal aspiration of all pelvic cysts",
+        "text": "Transvaginal needle aspiration of all identified pelvic cysts",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-096",
-    "stem": "A 19-year-old woman presents with a rapidly growing 12 cm unilateral solid ovarian mass. Serum alpha-fetoprotein (AFP) and beta-hCG are markedly elevated. What is the category of tumor?",
+    "stem": "A 19-year-old woman presents with a rapidly growing 12 cm unilateral solid ovarian mass. Serum alpha-fetoprotein and beta-hCG are markedly elevated. What is the category of tumor?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -3624,34 +3624,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-096-e",
-        "text": "Fibroma causing Meigs syndrome",
+        "text": "Benign ovarian fibroma causing characteristic Meigs syndrome",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-096-d",
-        "text": "Brenner tumor with transitional epithelium",
+        "text": "Brenner tumor characterized by specialized transitional epithelium",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-096-c",
-        "text": "Granulosa cell stromal tumor",
+        "text": "Sex cord-stromal neoplasm classified as a granulosa cell tumor",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-096-b",
-        "text": "Serous cystadenocarcinoma of epithelial origin",
+        "text": "Malignant serous cystadenocarcinoma of primary epithelial origin",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-096-a",
-        "text": "Malignant Ovarian Germ Cell Tumour (e.g., Endodermal Sinus / Yolk Sac Tumour or Choriocarcinoma)",
+        "text": "Malignant ovarian germ cell tumor",
         "is_correct": true
       }
     ]
   },
   {
     "id": "obgyn-sba-097",
-    "stem": "A 55-year-old postmenopausal woman presents with postmenopausal bleeding and an 8 cm solid ovarian mass. Endometrial biopsy reveals endometrial hyperplasia. Pathology shows Call-Exner bodies.",
+    "stem": "A 55-year-old postmenopausal woman presents with postmenopausal bleeding and an 8 cm solid ovarian mass. Endometrial biopsy reveals endometrial hyperplasia. Pathology shows Call-Exner bodies. What is the underlying diagnosis?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Obstetrics & Gynaecology",
@@ -3662,34 +3662,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-097-c",
-        "text": "Mature cystic teratoma with teeth and hair",
+        "text": "Mature cystic teratoma containing differentiated hair structures",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-097-a",
-        "text": "Granulosa Cell Tumour of the ovary (sex cord-stromal tumour producing excessive Estriol / Estrogen and Inhibin B)",
+        "text": "Granulosa cell tumor",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-097-d",
-        "text": "Krukenberg tumor metastatic from gastric adenocarcinoma",
+        "text": "Krukenberg tumor metastatic from a primary gastric carcinoma",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-097-e",
-        "text": "Clear cell adenocarcinoma of the ovary",
+        "text": "Primary clear cell adenocarcinoma originating in the ovary",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-097-b",
-        "text": "Dysgerminoma producing alkaline phosphatase",
+        "text": "Malignant dysgerminoma producing high alkaline phosphatase",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-098",
-    "stem": "A 48-year-old woman is found to have bilateral enlarged solid ovarian masses. Histological biopsy reveals signet-ring adenocarcinoma cells with intracellular mucin displacing nuclei to the periphery.",
+    "stem": "A 48-year-old woman is found to have bilateral enlarged solid ovarian masses. Histological biopsy reveals signet-ring adenocarcinoma cells with intracellular mucin displacing nuclei to the periphery. What is the diagnosis?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Obstetrics & Gynaecology",
@@ -3700,34 +3700,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-098-a",
-        "text": "Krukenberg Tumour (metastatic adenocarcinoma to the ovaries, most commonly originating from the gastric mucosa)",
+        "text": "Krukenberg tumor",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-098-b",
-        "text": "Primary serous cystadenocarcinoma of the ovary",
+        "text": "Primary serous cystadenocarcinoma arising within the ovary",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-098-c",
-        "text": "Benign ovarian fibroma with hydrothorax",
+        "text": "Benign ovarian fibroma complicated by accompanying hydrothorax",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-098-d",
-        "text": "Immature teratoma with neural rosettes",
+        "text": "Immature teratoma containing distinctive primitive neural rosettes",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-098-e",
-        "text": "Primary mucinous borderline ovarian neoplasm",
+        "text": "Primary mucinous borderline neoplasm located in the ovary",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-099",
-    "stem": "A 26-year-old woman at 10 weeks gestation presents with vaginal bleeding, hyperemesis gravidarum, uterus larger than dates, and beta-hCG >200,000 IU/L. Ultrasound shows a 'snowstorm' pattern without a fetus.",
+    "stem": "A 26-year-old woman at 10 weeks gestation presents with vaginal bleeding, hyperemesis gravidarum, uterus larger than dates, and beta-hCG >200,000 IU/L. Ultrasound shows a 'snowstorm' pattern without a fetus. What is the diagnosis?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -3738,34 +3738,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-099-c",
-        "text": "Normal intrauterine twin gestation",
+        "text": "Normal uncomplicated intrauterine twin gestation with two fetuses",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-099-b",
-        "text": "Partial hydatidiform mole resulting from dispermic triploidy (69,XXY)",
+        "text": "Partial hydatidiform mole resulting from dispermic triploid fertilization",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-099-e",
-        "text": "Choriocarcinoma with lung metastases",
+        "text": "Metastatic gestational choriocarcinoma with documented lung lesions",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-099-d",
-        "text": "Missed miscarriage managed with oral misoprostol",
+        "text": "Missed first trimester miscarriage managed with oral misoprostol",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-099-a",
-        "text": "Complete Hydatidiform Mole (diploid 46,XX resulting from fertilisation of an enucleated egg by a single duplicated sperm); treat with Suction Curettage",
+        "text": "Complete hydatidiform mole",
         "is_correct": true
       }
     ]
   },
   {
     "id": "obgyn-sba-100",
-    "stem": "Six months after suction evacuation of a hydatidiform mole, a woman presents with persistent vaginal bleeding, cough, haemoptysis, and plateauing/rising serum beta-hCG. Chest X-ray reveals 'cannonball' lung metastases.",
+    "stem": "Six months after suction evacuation of a hydatidiform mole, a woman presents with persistent vaginal bleeding, cough, haemoptysis, and plateauing serum beta-hCG. Chest X-ray reveals 'cannonball' lung metastases. What is the diagnosis?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Obstetrics & Gynaecology",
@@ -3776,34 +3776,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-100-a",
-        "text": "Gestational Choriocarcinoma; highly chemosensitive malignancy treated with Methotrexate or multi-agent chemotherapy (EMA-CO)",
+        "text": "Gestational choriocarcinoma",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-100-b",
-        "text": "Primary bronchogenic adenocarcinoma of the lung",
+        "text": "Primary bronchogenic adenocarcinoma originating in the lung parenchyma",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-100-e",
-        "text": "Bacterial lung abscess requiring drainage",
+        "text": "Primary bacterial lung abscess requiring surgical drainage procedure",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-100-c",
-        "text": "Pulmonary tuberculosis requiring quadruple RIPE therapy",
+        "text": "Pulmonary tuberculosis requiring standard quadruple antibiotic therapy",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-100-d",
-        "text": "Atypical pneumonia requiring macrolide antibiotics",
+        "text": "Atypical community-acquired pneumonia requiring oral macrolides",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-101",
-    "stem": "A 70-year-old woman presents with longstanding unremitting vulval pruritus and a non-healing, indurated ulcerated lesion on the labium majus. Biopsy confirms Squamous Cell Carcinoma.",
+    "stem": "A 70-year-old woman presents with longstanding unremitting vulval pruritus and a non-healing, indurated ulcerated lesion on the labium majus. Biopsy confirms squamous cell carcinoma. What is the appropriate management?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Obstetrics & Gynaecology",
@@ -3814,34 +3814,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-101-c",
-        "text": "Candida vulvovaginitis treated with oral fluconazole",
+        "text": "Candida vulvovaginitis treated with a course of oral fluconazole",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-101-b",
-        "text": "Extramammary Paget's disease treated with topical imiquimod alone",
+        "text": "Extramammary Paget disease treated with topical imiquimod alone",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-101-d",
-        "text": "Bartholin gland retention cyst requiring marsupialization",
+        "text": "Bartholin gland retention cyst requiring surgical marsupialization",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-101-a",
-        "text": "Vulval Squamous Cell Carcinoma (most commonly arising on a background of Lichen Sclerosus or high-risk HPV); managed by Radical Local Excision and Sentinel/Groin Node Dissection",
+        "text": "Radical local excision and groin node assessment",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-101-e",
-        "text": "Genital herpes simplex treated with oral acyclovir",
+        "text": "Genital herpes simplex infection treated with oral acyclovir therapy",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-102",
-    "stem": "A 60-year-old woman presents with severe vulval itching, dyspareunia, and porcelain-white atrophic patches with architectural loss (fusion of labia minora) in a figure-of-8 distribution around vulva and anus.",
+    "stem": "A 60-year-old woman presents with severe vulval itching, dyspareunia, and porcelain-white atrophic patches with architectural loss in a figure-of-8 distribution around vulva and anus. What is the first-line treatment?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -3852,34 +3852,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-102-b",
-        "text": "Topical antifungal cream application for 6 months",
+        "text": "Topical antifungal cream application prescribed for 6 consecutive months",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-102-a",
-        "text": "Lichen Sclerosus; treated first-line with ultra-potent topical Corticosteroids (Clobetasol propionate 0.05%) to reduce symptoms and risk of vulval squamous carcinoma",
+        "text": "Ultra-potent topical corticosteroids",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-102-d",
-        "text": "Topical high-dose estrogen cream alone",
+        "text": "Topical high-dose estrogen hormone replacement cream applied locally",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-102-e",
-        "text": "Oral acyclovir tablets for 1 year",
+        "text": "Oral antiviral acyclovir tablets administered continuously for 1 year",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-102-c",
-        "text": "Immediate radical vulvectomy",
+        "text": "Immediate radical vulvectomy performed under general anesthesia",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-103",
-    "stem": "A 52-year-old postmenopausal woman presents with a solid, benign ovarian mass, right-sided pleural effusion (hydrothorax), and ascites that resolve completely following surgical removal of the tumor.",
+    "stem": "A 52-year-old postmenopausal woman presents with a solid, benign ovarian mass, right-sided pleural effusion, and ascites that resolve completely following surgical removal of the tumor. What is the diagnosis?",
     "question_type": "sba",
     "difficulty": "hard",
     "subject": "Obstetrics & Gynaecology",
@@ -3890,34 +3890,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-103-b",
-        "text": "Metastatic Stage IV ovarian adenocarcinoma",
+        "text": "Advanced metastatic stage IV primary epithelial ovarian adenocarcinoma",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-103-a",
-        "text": "Meigs Syndrome (associated with a benign Ovarian Fibroma or Thecoma)",
+        "text": "Meigs syndrome",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-103-c",
-        "text": "Tuberculous peritonitis and pleurisy",
+        "text": "Disseminated tuberculous peritonitis accompanied by active pleurisy",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-103-d",
-        "text": "Congestive heart failure secondary to cardiomyopathy",
+        "text": "Congestive heart failure secondary to chronic alcoholic cardiomyopathy",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-103-e",
-        "text": "Cirrhosis with portal hypertension and hepatic hydrothorax",
+        "text": "Advanced hepatic cirrhosis with portal hypertension and hydrothorax",
         "is_correct": false
       }
     ]
   },
   {
     "id": "obgyn-sba-104",
-    "stem": "A 38-year-old woman with a pathogenic germline BRCA1 mutation has completed her family. What prophylactic surgery is recommended to reduce ovarian and fallopian tube cancer risk by >90%?",
+    "stem": "A 38-year-old woman with a pathogenic germline BRCA1 mutation has completed her family. What prophylactic surgery is recommended to reduce ovarian and fallopian tube cancer risk by over 90%?",
     "question_type": "sba",
     "difficulty": "easy",
     "subject": "Obstetrics & Gynaecology",
@@ -3928,34 +3928,34 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-104-e",
-        "text": "Annual pelvic CT scans without surgery",
+        "text": "Annual surveillance pelvic CT scans performed without surgical intervention",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-104-d",
-        "text": "Endometrial ablation",
+        "text": "Surgical endometrial ablation to prevent abnormal uterine bleeding",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-104-c",
-        "text": "Unilateral salpingo-oophorectomy",
+        "text": "Prophylactic unilateral salpingo-oophorectomy removing one adnexa",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-104-b",
-        "text": "Hysterectomy with ovarian preservation",
+        "text": "Total abdominal hysterectomy with conservation of ovarian tissue",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-104-a",
-        "text": "Risk-Reducing Bilateral Salpingo-Oophorectomy (RRBSO) recommended between 35 and 40 years of age",
+        "text": "Risk-reducing bilateral salpingo-oophorectomy",
         "is_correct": true
       }
     ]
   },
   {
     "id": "obgyn-sba-105",
-    "stem": "A 35-year-old female with confirmed Lynch Syndrome (hereditary non-polyposis colorectal cancer) has high lifetime risk of which gynaecological malignancy?",
+    "stem": "A 35-year-old female with confirmed Lynch syndrome has a high lifetime risk of developing which specific gynaecological malignancy?",
     "question_type": "sba",
     "difficulty": "medium",
     "subject": "Obstetrics & Gynaecology",
@@ -3966,27 +3966,27 @@ export const OBSTETRICS_GYNAECOLOGY_QUESTIONS: MCQQuestion[] = [
     "options": [
       {
         "id": "obgyn-sba-105-a",
-        "text": "Endometrial Carcinoma (up to 40-60% lifetime risk) and Ovarian Carcinoma (up to 10-12% risk)",
+        "text": "Endometrial carcinoma",
         "is_correct": true
       },
       {
         "id": "obgyn-sba-105-b",
-        "text": "Cervical squamous cell carcinoma",
+        "text": "Primary cervical squamous cell carcinoma of the cervix",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-105-c",
-        "text": "Gestational choriocarcinoma",
+        "text": "Metastatic gestational choriocarcinoma following prior pregnancy",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-105-e",
-        "text": "Vaginal clear cell adenocarcinoma",
+        "text": "Primary vaginal clear cell adenocarcinoma associated with exposures",
         "is_correct": false
       },
       {
         "id": "obgyn-sba-105-d",
-        "text": "Vulval carcinoma",
+        "text": "Aggressive squamous cell carcinoma arising on the vulva",
         "is_correct": false
       }
     ]
