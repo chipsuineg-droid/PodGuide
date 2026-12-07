@@ -1,5 +1,7 @@
 import { NextRequest, NextResponse } from "next/server"
+import { z } from "zod"
 import { createClient } from "@/lib/supabase/server"
+import { checkRateLimit } from "@/lib/security/rate-limit"
 
 export const maxDuration = 60
 
@@ -45,14 +47,27 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: "Unauthorized. Please sign in." }, { status: 401 })
     }
 
-    const {
-      program_id = "medicine",
-      academic_level = "Year 4",
-      subject = "Internal Medicine",
-      topic = "Clinical Diagnosis & Management",
-      question_type = "sba",
-      count = 5
-    } = await req.json()
+    const rl = checkRateLimit(`ai_qgen_${user.id}`, 10, 60_000)
+    if (!rl.allowed) {
+      return NextResponse.json(
+        { error: "Rate limit reached. Please wait a minute before generating more questions." },
+        { status: 429, headers: { "Retry-After": String(rl.retryAfterSeconds) } }
+      )
+    }
+
+    const GenerateSchema = z.object({
+      program_id: z.string().min(1).max(60).default("medicine"),
+      academic_level: z.string().min(1).max(60).default("Year 4"),
+      subject: z.string().min(1).max(100).default("Internal Medicine"),
+      topic: z.string().min(1).max(160).default("Clinical Diagnosis & Management"),
+      question_type: z.enum(["sba", "true_false", "multiple_true_false"]).default("sba"),
+      count: z.number().int().min(1).max(10).default(5),
+    })
+    const parsed = GenerateSchema.safeParse(await req.json().catch(() => null))
+    if (!parsed.success) {
+      return NextResponse.json({ error: "Invalid generation parameters" }, { status: 400 })
+    }
+    const { program_id, academic_level, subject, topic, question_type, count } = parsed.data
 
     const textbook = TEXTBOOK_MAP[subject.toLowerCase()] || "Standard Medical Curriculum Reference"
 

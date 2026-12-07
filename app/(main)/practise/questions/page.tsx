@@ -795,17 +795,32 @@ function QuestionsContent() {
     }
   }, [revealed, questions, currentIndex, selectedOption, mtfAnswers, user, supabase])
 
-  // Move to next question or complete
+  // Move to next question or complete (server-verified grading & XP award)
   const handleNext = useCallback(() => {
     if (currentIndex + 1 >= questions.length) {
-      if (user && sessionIdRef.current) {
-        const totalCorrect = answers.filter(a => a.isCorrect).length
-        supabase.from("quiz_sessions").update({
-          is_completed: true,
-          completed_at: new Date().toISOString(),
-          score: totalCorrect,
-          current_index: questions.length,
-        }).eq("id", sessionIdRef.current).then(() => {})
+      if (user && config && answers.length > 0) {
+        fetch("/api/quiz/complete", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            sessionId: sessionIdRef.current,
+            mode: "practice",
+            courseId: config.courseId,
+            courseName: config.courseName,
+            section: config.section,
+            answers: answers.map(a => ({
+              questionId: a.questionId,
+              selectedOptionId: a.selectedOptionId,
+            })),
+          }),
+        })
+          .then(r => r.json())
+          .then(data => {
+            if (data?.earnedXp > 0) {
+              toast.success(`Session complete · +${data.earnedXp} XP`)
+            }
+          })
+          .catch(() => {})
       }
       setStep("results")
     } else {
@@ -814,7 +829,7 @@ function QuestionsContent() {
       setSelectedOption(null)
       setMtfAnswers({})
     }
-  }, [currentIndex, questions.length, answers, user, supabase])
+  }, [currentIndex, questions.length, answers, user, config])
 
   const handleDiscardProgress = async () => {
     if (!inProgressSession || !user) return

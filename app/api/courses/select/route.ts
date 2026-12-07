@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server'
+import { z } from 'zod'
 import { createClient } from '@/lib/supabase/server'
 
 export async function POST(request: Request) {
@@ -10,8 +11,14 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
     }
 
-    const body = await request.json()
-    const courseSlugs: string[] = Array.isArray(body.courseSlugs) ? body.courseSlugs : []
+    const SelectCoursesSchema = z.object({
+      courseSlugs: z.array(z.string().regex(/^[a-z0-9-]+$/).max(80)).max(50).default([]),
+    })
+    const parsed = SelectCoursesSchema.safeParse(await request.json().catch(() => null))
+    if (!parsed.success) {
+      return NextResponse.json({ error: 'Invalid course slugs' }, { status: 400 })
+    }
+    const courseSlugs = Array.from(new Set(parsed.data.courseSlugs))
 
     const now = new Date().toISOString()
 

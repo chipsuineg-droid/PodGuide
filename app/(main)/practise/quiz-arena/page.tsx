@@ -78,6 +78,7 @@ export default function QuizArenaPage() {
   const [currentIndex, setCurrentIndex] = useState(0)
   const [selectedOption, setSelectedOption] = useState<string | null>(null)
   const [revealed, setRevealed] = useState(false)
+  const [arenaAnswers, setArenaAnswers] = useState<{ questionId: string; selectedOptionId: string | null }[]>([])
   const [score, setScore] = useState(0)
   const [timeLeft, setTimeLeft] = useState(120)
   const [isFinished, setIsFinished] = useState(false)
@@ -150,6 +151,7 @@ export default function QuizArenaPage() {
     setSelectedOption(null)
     setRevealed(false)
     setScore(0)
+    setArenaAnswers([])
     setTimeLeft(challenge.timeLimit)
     setIsFinished(false)
     setIsPlaying(true)
@@ -184,6 +186,9 @@ export default function QuizArenaPage() {
     setSelectedOption(optId)
     setRevealed(true)
     const q = questions[currentIndex]
+    if (q) {
+      setArenaAnswers(prev => [...prev, { questionId: q.id, selectedOptionId: optId }])
+    }
     const opt = q?.options.find(o => o.id === optId)
     if (opt?.is_correct) {
       setScore(s => s + 1)
@@ -200,29 +205,31 @@ export default function QuizArenaPage() {
     }
   }
 
-  const handleFinishBattle = async (finalScore: number) => {
+  const handleFinishBattle = async (_finalScore: number) => {
     setIsFinished(true)
     if (timerRef.current) clearInterval(timerRef.current)
 
-    // Save earned XP to real database
-    if (activeChallenge && currentUserId && finalScore > 0) {
+    if (activeChallenge && currentUserId && arenaAnswers.length > 0) {
       try {
-        const earnedXP = Math.round((finalScore / activeChallenge.questionCount) * activeChallenge.rewardPoints)
-        const supabase = createClient()
-        const { data: profile } = await supabase
-          .from("student_profiles")
-          .select("xp")
-          .eq("user_id", currentUserId)
-          .maybeSingle()
-        const newXP = (profile?.xp || 0) + earnedXP
-        await supabase
-          .from("student_profiles")
-          .update({ xp: newXP })
-          .eq("user_id", currentUserId)
-        setCurrentUserXP(newXP)
-        toast.success(`Battle completed! +${earnedXP} XP awarded.`)
-      } catch (err) {
-        console.error("Failed to update user XP:", err)
+        const res = await fetch("/api/quiz/complete", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            mode: "arena",
+            courseId: activeChallenge.courseId,
+            courseName: activeChallenge.title,
+            answers: arenaAnswers,
+          }),
+        })
+        const data = await res.json().catch(() => null)
+        if (res.ok && data) {
+          if (typeof data.totalXp === "number") setCurrentUserXP(data.totalXp)
+          if (data.earnedXp > 0) {
+            toast.success(`Battle completed! +${data.earnedXp} XP awarded.`)
+          }
+        }
+      } catch {
+        // Non-fatal: battle UI remains visible
       }
     }
   }

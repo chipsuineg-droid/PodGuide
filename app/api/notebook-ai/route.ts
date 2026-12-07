@@ -1,5 +1,7 @@
 import { NextRequest, NextResponse } from "next/server"
+import { z } from "zod"
 import { createClient } from "@/lib/supabase/server"
+import { checkRateLimit } from "@/lib/security/rate-limit"
 
 // Allow up to 60 seconds for Gemini to respond (Vercel defaults to 10s which is too short)
 export const maxDuration = 60
@@ -64,7 +66,24 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: "Unauthorized. Please sign in to access Notebook AI." }, { status: 401 })
     }
 
-    const { messages, context, mode } = await req.json()
+    const rl = checkRateLimit(`ai_notebook_${user.id}`, 25, 60_000)
+    if (!rl.allowed) {
+      return NextResponse.json(
+        { error: "AI rate limit reached. Please wait a moment." },
+        { status: 429, headers: { "Retry-After": String(rl.retryAfterSeconds) } }
+      )
+    }
+
+    const NotebookAISchema = z.object({
+      messages: z.array(z.object({ role: z.string().max(20), content: z.string().max(12000) })).max(40).optional().default([]),
+      context: z.string().max(100_000).optional().default(""),
+      mode: z.string().max(40).optional().nullable(),
+    })
+    const parsed = NotebookAISchema.safeParse(await req.json().catch(() => null))
+    if (!parsed.success) {
+      return NextResponse.json({ error: "Invalid request payload" }, { status: 400 })
+    }
+    const { messages, context, mode } = parsed.data
     const lastUserMessage = messages?.[messages.length - 1]?.content || ""
     const textbooks = getRelevantTextbooks(context || "", lastUserMessage)
 

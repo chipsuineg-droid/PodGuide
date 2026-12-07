@@ -1,15 +1,27 @@
 import { NextRequest, NextResponse } from "next/server"
+import { z } from "zod"
 import { createClient } from "@/lib/supabase/server"
 import { INITIAL_PRODUCTS } from "@/lib/data/medstoreProducts"
 
 export async function POST(req: NextRequest) {
   try {
-    const body = await req.json().catch(() => ({}))
-    const { items } = body
-
-    if (!Array.isArray(items) || items.length === 0) {
+    const OrderSchema = z.object({
+      items: z.array(
+        z.object({
+          productId: z.string().max(120).optional(),
+          id: z.string().max(120).optional(),
+          name: z.string().max(200).optional(),
+          quantity: z.number().int().min(1).max(100).optional().default(1),
+          chosenColor: z.union([z.string().max(80), z.object({ name: z.string().max(80) })]).optional(),
+          chosenSize: z.string().max(40).optional(),
+        })
+      ).min(1).max(50),
+    })
+    const parsed = OrderSchema.safeParse(await req.json().catch(() => null))
+    if (!parsed.success) {
       return NextResponse.json({ error: "Cart is empty or invalid" }, { status: 400 })
     }
+    const { items } = parsed.data
 
     const supabase = await createClient()
 
@@ -77,7 +89,7 @@ export async function POST(req: NextRequest) {
         unit_price_zar: unitPriceZar,
         line_total_usd: lineTotalUsd,
         line_total_zar: lineTotalZar,
-        chosen_color: item.chosenColor?.name || item.chosenColor || "Default",
+        chosen_color: typeof item.chosenColor === "object" ? item.chosenColor.name : item.chosenColor || "Default",
         chosen_size: item.chosenSize || "Standard",
       })
     }

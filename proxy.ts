@@ -12,18 +12,16 @@ interface RateLimitRecord {
 
 const rateLimitMap = new Map<string, RateLimitRecord>()
 
-// Clean up stale entries every 5 minutes to prevent memory leaks
-setInterval(() => {
-  const now = Date.now()
-  for (const [key, record] of rateLimitMap.entries()) {
-    if (now > record.resetTime) {
-      rateLimitMap.delete(key)
-    }
-  }
-}, 5 * 60 * 1000)
-
 function checkRateLimit(ip: string, limit: number, windowMs: number): boolean {
   const now = Date.now()
+
+  // Lazy eviction so serverless/edge workers do not hold background intervals
+  if (rateLimitMap.size > 5000) {
+    for (const [key, rec] of rateLimitMap.entries()) {
+      if (now > rec.resetTime) rateLimitMap.delete(key)
+    }
+  }
+
   const record = rateLimitMap.get(ip)
 
   if (!record || now > record.resetTime) {
@@ -52,8 +50,8 @@ export async function proxy(request: NextRequest) {
     return NextResponse.redirect(httpsUrl, 301)
   }
 
-  // 2. Canonical Vercel preview redirect to official domain
-  if (host.includes('.vercel.app')) {
+  // 2. Canonical redirect only on production Vercel deployments (allow preview testing)
+  if (process.env.VERCEL_ENV === 'production' && host.includes('.vercel.app')) {
     const url = request.nextUrl.clone()
     url.host = 'www.podguide.org.zw'
     url.protocol = 'https'
@@ -67,6 +65,9 @@ export async function proxy(request: NextRequest) {
     const origin = request.headers.get('origin')
     const referer = request.headers.get('referer')
     const allowedHosts = ['podguide.org.zw', 'www.podguide.org.zw', 'localhost', '127.0.0.1']
+    if (process.env.VERCEL_ENV === 'preview') {
+      allowedHosts.push('vercel.app')
+    }
 
     if (origin) {
       try {
