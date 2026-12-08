@@ -1,11 +1,16 @@
 import type { Metadata, Viewport } from "next"
-import { Inter, Outfit } from "next/font/google"
+import { Inter, Poppins } from "next/font/google"
 import "./globals.css"
 import { Toaster } from "sonner"
 import { ThemeProvider } from "@/components/theme/ThemeProvider"
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" })
-const outfit = Outfit({ subsets: ["latin"], variable: "--font-outfit", display: "swap" })
+const poppins = Poppins({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
+  variable: "--font-poppins",
+  display: "swap",
+})
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://podguide.org.zw"
 
@@ -276,7 +281,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className={`${inter.variable} ${outfit.variable} antialiased transition-colors duration-150`}>
+      <body className={`${poppins.variable} ${inter.variable} antialiased transition-colors duration-150`}>
         <ThemeProvider>
           {children}
           <Toaster position="bottom-right" richColors />

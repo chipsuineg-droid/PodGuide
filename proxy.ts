@@ -196,19 +196,16 @@ export async function proxy(request: NextRequest) {
     return supabaseResponse
   }
 
-  // 7. General Protected Student Routes
+  // 7. Personal Student Workspaces (Practice, Library, Brainstorm, MedStore & Search stay open to explore)
   const protectedPaths = [
     '/dashboard',
     '/learn',
-    '/practise',
     '/campus',
     '/create',
     '/mentor',
     '/grow',
     '/profile',
     '/module',
-    '/library',
-    '/medstore',
   ]
   const isProtected = protectedPaths.some(p => pathname.startsWith(p))
   if (isProtected && !user) {

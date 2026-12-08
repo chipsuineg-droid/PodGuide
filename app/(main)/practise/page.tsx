@@ -84,6 +84,13 @@ export default function PractisePage() {
       desc: "Timed clinical sprints across core disciplines with campus rankings.",
       meta: "Timed mode",
     },
+    {
+      name: "Today's Case Round",
+      icon: Target,
+      href: "/practise/games",
+      desc: "Daily rapid diagnostic vignette paired with Zimbabwe EDLIZ management decisions.",
+      meta: "Daily game",
+    },
   ]
 
   return (

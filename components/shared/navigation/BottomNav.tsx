@@ -10,17 +10,18 @@ import { createClient } from "@/lib/supabase/client"
 
 const primaryItems = [
   { name: "Home", href: "/dashboard" },
-  { name: "Learn", href: "/learn" },
+  { name: "Brainstorm", href: "/brainstorm" },
+  { name: "Medliz", href: "/medicines" },
   { name: "Practise", href: "/practise" },
-  { name: "Med", href: "/medstore" },
 ]
 
 const menuItems = [
-  { name: "Network", href: "/campus", icon: Users, desc: "Campus feed & study groups" },
+  { name: "Today's Case Round", href: "/practise/games", icon: GraduationCap, desc: "Daily rapid diagnostic vignette" },
   { name: "Library", href: "/library", icon: Library, desc: "Textbooks, notes, slides & past papers" },
+  { name: "MedStore", href: "/medstore", icon: ShoppingBag, desc: "Clinical equipment & textbooks" },
+  { name: "Network", href: "/campus", icon: Users, desc: "Campus feed & study groups" },
   { name: "Create", href: "/create", icon: PenTool, desc: "Upload notes, questions & summaries" },
   { name: "Grow", href: "/grow", icon: TrendingUp, desc: "Progress stats & opportunities" },
-  { name: "Mentor", href: "/mentor", icon: GraduationCap, desc: "Coming soon · Clinical & peer mentorship" },
   { name: "Profile", href: "/profile", icon: User, desc: "Personal settings & level" },
 ]
 
