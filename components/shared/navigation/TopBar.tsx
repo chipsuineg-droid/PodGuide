@@ -72,7 +72,6 @@ export function TopBar() {
     }`
 
   const isMoreRouteActive =
-    isActive("/medstore") ||
     isActive("/campus") ||
     isActive("/grow") ||
     isActive("/create") ||
@@ -84,16 +83,15 @@ export function TopBar() {
       className="border-b border-white/[0.08] bg-black/95 backdrop-blur-md sticky top-0 z-[100]"
     >
       <div className="w-full h-[68px] px-4 sm:px-6 lg:px-10 flex items-center justify-between gap-4">
-        <div className="flex items-center gap-6 min-w-0">
-          <Link
-            href="/"
-            className="flex items-center shrink-0 min-h-[44px]"
-            aria-label="PodGuide Home"
-          >
-            <PodGuideLogo />
-          </Link>
+        <Link
+          href="/"
+          className="flex items-center shrink-0 min-h-[44px]"
+          aria-label="PodGuide Home"
+        >
+          <PodGuideLogo />
+        </Link>
 
-          <nav className="hidden lg:flex items-center gap-0.5" aria-label="Main navigation">
+        <nav className="hidden lg:flex items-center justify-center gap-1" aria-label="Main navigation">
             {isLoggedIn && (
               <>
                 <Link href="/dashboard" className={linkClass(isActive("/dashboard"))}>
@@ -178,6 +176,10 @@ export function TopBar() {
               simulations
             </Link>
 
+            <Link href="/medstore" className={linkClass(isActive("/medstore"))}>
+              medstore
+            </Link>
+
             <div
               className="relative"
               onMouseEnter={() => setOpenMenu("games")}
@@ -240,7 +242,6 @@ export function TopBar() {
               />
             </button>
           </nav>
-        </div>
 
         <div className="flex items-center gap-2.5 shrink-0">
           <Link
@@ -336,17 +337,8 @@ export function TopBar() {
       {moreOpen && (
         <div className="hidden lg:block border-t border-white/[0.08] bg-[#0C0C0D]">
           <div className="w-full px-4 sm:px-6 lg:px-10 h-12 flex items-center justify-between gap-4">
-            <nav className="flex items-center gap-2" aria-label="Secondary navigation">
-              <Link
-                href="/medstore"
-                className={`px-3 py-1.5 rounded-md text-[12.5px] font-medium transition-colors ${
-                  isActive("/medstore")
-                    ? "text-white bg-white/[0.08]"
-                    : "text-neutral-400 hover:text-white hover:bg-white/[0.04]"
-                }`}
-              >
-                medstore
-              </Link>
+            <div className="w-6" aria-hidden="true" />
+            <nav className="flex items-center justify-center gap-2" aria-label="Secondary navigation">
               <Link
                 href="/campus"
                 className={`px-3 py-1.5 rounded-md text-[12.5px] font-medium transition-colors ${

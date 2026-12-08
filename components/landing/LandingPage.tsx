@@ -187,6 +187,13 @@ export function LandingPage({ isLoggedIn = false }: { isLoggedIn?: boolean }) {
               </span>
             </Link>
 
+            <Link
+              href="/medstore"
+              className="text-zinc-400 hover:text-white hover:underline underline-offset-4 transition-colors"
+            >
+              medstore
+            </Link>
+
             {/* Daily Games Dropdown */}
             <div
               className="relative"
@@ -282,13 +289,8 @@ export function LandingPage({ isLoggedIn = false }: { isLoggedIn?: boolean }) {
         {moreOpen && (
           <div className="hidden lg:block border-t border-white/[0.08] bg-[#0C0C0D]">
             <div className="w-full px-4 sm:px-6 lg:px-10 h-12 flex items-center justify-between gap-4">
-              <nav className="flex items-center gap-2 text-[13px]" aria-label="Secondary navigation">
-                <Link
-                  href="/medstore"
-                  className="px-3 py-1.5 rounded-md text-zinc-400 hover:text-white hover:bg-white/[0.04] transition-colors"
-                >
-                  medstore
-                </Link>
+              <div className="w-6" aria-hidden="true" />
+              <nav className="flex items-center justify-center gap-2 text-[13px]" aria-label="Secondary navigation">
                 <Link
                   href="/campus"
                   className="px-3 py-1.5 rounded-md text-zinc-400 hover:text-white hover:bg-white/[0.04] transition-colors"
