@@ -647,27 +647,69 @@ function LibraryContent() {
   }
 
   return (
-    <div className="w-full space-y-6 pb-24">
+    <div className="w-full space-y-10 pb-24">
 
-      {/* ── SEARCH BAR (Global Search across all documents) ── */}
-      <div className="relative w-full">
-        <Search size={16} className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-500" />
-        <input
-          type="text"
-          placeholder="Search every document, book, slide, past paper or recording in PodGuide Library..."
-          value={searchQuery}
-          onChange={e => setSearchQuery(e.target.value)}
-          className="w-full bg-[#0d0d0d] border border-[#1f1f1f] focus:border-red-600 rounded-xl pl-11 pr-10 py-2.5 text-xs sm:text-sm text-white placeholder:text-gray-500 outline-none transition-all shadow-sm"
-        />
-        {searchQuery && (
-          <button
-            onClick={() => setSearchQuery("")}
-            className="absolute right-3.5 top-1/2 -translate-y-1/2 text-gray-500 hover:text-white p-1"
-          >
-            <X size={15} />
-          </button>
-        )}
-      </div>
+      {/* iatroX-inspired Knowledge Platform Hero */}
+      <section className="pt-8 sm:pt-12 pb-10 border-b border-white/[0.08] text-center space-y-6">
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/[0.1] bg-[#0C0C0D] text-[11px] font-medium uppercase tracking-widest text-neutral-300">
+          <span className="w-1.5 h-1.5 rounded-full bg-red-600" />
+          <span>The Knowledge Platform</span>
+        </div>
+
+        <h1 className="font-display text-4xl sm:text-5xl lg:text-[56px] font-semibold tracking-[-0.04em] leading-[1.08] text-white">
+          Find what you need next.
+        </h1>
+
+        <div className="w-10 h-px bg-white/30 mx-auto" />
+
+        <p className="text-[14px] sm:text-[15px] text-neutral-400 max-w-xl mx-auto leading-relaxed">
+          Curriculum textbooks, clinical guidelines, lecture slides, and past exam papers for
+          health science students.
+        </p>
+
+        <div className="max-w-xl mx-auto pt-3">
+          <div className="flex items-center gap-3 border-b border-white/[0.2] focus-within:border-red-600 transition-colors pb-3 text-left">
+            <Search size={18} className="text-neutral-400 shrink-0" />
+            <div className="flex-1 min-w-0">
+              <input
+                type="text"
+                placeholder="Search the whole PodGuide library"
+                value={searchQuery}
+                onChange={e => setSearchQuery(e.target.value)}
+                className="w-full bg-transparent text-[15px] font-medium text-white placeholder:text-neutral-300 outline-none"
+              />
+              <p className="text-[11px] text-neutral-500 truncate mt-0.5">
+                Topics, medicines, textbooks, slides, and past papers
+              </p>
+            </div>
+            {searchQuery ? (
+              <button
+                type="button"
+                onClick={() => setSearchQuery("")}
+                className="text-neutral-400 hover:text-white p-1.5 rounded-md"
+                aria-label="Clear search"
+              >
+                <X size={15} />
+              </button>
+            ) : (
+              <span className="hidden sm:inline-flex items-center px-2 py-1 rounded border border-white/[0.12] bg-[#0C0C0D] text-[11px] text-neutral-400 font-mono shrink-0">
+                Ctrl K
+              </span>
+            )}
+          </div>
+        </div>
+      </section>
+
+      {globalSearchResults === null && (
+        <div className="space-y-1">
+          <p className="text-[11px] uppercase tracking-widest text-neutral-500 font-semibold">
+            Choose your goal
+          </p>
+          <h2 className="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-white">
+            What are you here to do?
+          </h2>
+        </div>
+      )}
 
       {/* ═══════════════════════════════════════════════════════════════ */}
       {/* GLOBAL SEARCH RESULTS (Overrides navigation if searching)     */}

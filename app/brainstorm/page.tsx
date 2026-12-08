@@ -127,23 +127,34 @@ export default function BrainstormPage() {
 
       <main className="w-full px-4 sm:px-6 lg:px-10 py-10 sm:py-12 space-y-12">
         {/* Hero Split */}
-        <section className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <section className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center pt-4">
           <div className="lg:col-span-6 space-y-6">
             <div className="inline-flex items-center gap-2 text-xs font-medium uppercase tracking-wider text-zinc-400">
               <span className="w-1.5 h-1.5 rounded-full bg-brand" />
-              <span>brainstorm · clinical reasoning</span>
+              <span>clinical brainstorming</span>
             </div>
 
-            <h1 className="text-[32px] sm:text-[43px] leading-[1.16] tracking-[-0.04em] font-light text-zinc-300">
-              Move faster without <strong className="font-semibold text-white">sacrificing rigour.</strong>
+            <h1 className="text-[36px] sm:text-[48px] leading-[1.12] tracking-[-0.04em] font-light text-zinc-300">
+              brainstorm with{" "}
+              <strong className="font-semibold text-white block sm:inline">podguide</strong>
             </h1>
 
-            <p className="text-sm text-zinc-400 leading-[1.8] max-w-lg">
-              Enter a clinical presentation to structure differentials, red flags, and first-line investigations before your ward round or OSCE station.
+            <p className="text-sm sm:text-[15px] text-zinc-400 leading-[1.75] max-w-lg">
+              Bring the case, explore the reasoning and get a working synthesis at any point.
             </p>
 
+            <div>
+              <a
+                href="#brainstorm-input"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-white/[0.14] bg-[#141416] hover:border-white/[0.3] text-xs font-medium text-white transition-colors min-h-[42px]"
+              >
+                <span>get started</span>
+                <ChevronRight size={14} />
+              </a>
+            </div>
+
             {/* Bottom-ruled Prompt Input */}
-            <form onSubmit={handleSubmit} className="space-y-4 pt-2">
+            <form id="brainstorm-input" onSubmit={handleSubmit} className="space-y-4 pt-4">
               <div className="flex items-center gap-3 border-b-[1.5px] border-white/25 focus-within:border-brand pb-3 transition-colors">
                 <input
                   type="text"
