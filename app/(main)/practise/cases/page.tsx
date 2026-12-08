@@ -209,15 +209,34 @@ export default function OSCEPractisePage() {
   // ═══════════════════════════════════════════════════════════
   if (view === "hub") {
     return (
-      <div className="w-full pb-24 space-y-8">
-        {/* Header */}
-        <div className="bg-[#0e0e0e] border border-[#1f1f1f] rounded-2xl p-6 sm:p-8 space-y-2 shadow-xl">
-          <h1 className="text-3xl font-display font-bold text-white tracking-tight">Med OSCE</h1>
-          <p className="text-xs sm:text-sm text-gray-400 max-w-2xl leading-relaxed">
-            Virtual clinical simulation stations aligned with medical curriculum standards.
-            Select a station mode below to customize your clinical module, scenario topic, timing, and examiner marking rubric.
+      <div className="w-full pb-24 space-y-12">
+        {/* Centered Hero */}
+        <section className="pt-8 sm:pt-12 pb-10 border-b border-white/[0.08] text-center space-y-6">
+          <h1 className="font-display text-4xl sm:text-5xl lg:text-[56px] font-semibold tracking-[-0.04em] leading-[1.08] text-white">
+            Simulations, made practical.
+          </h1>
+          <div className="w-10 h-px bg-white/30 mx-auto" />
+          <p className="text-[14px] sm:text-[15px] text-neutral-400 max-w-2xl mx-auto leading-relaxed">
+            Virtual OSCE stations aligned with medical curriculum standards. Select a station mode
+            below to practise physical examination, structured history taking, or oral viva rounds.
           </p>
-        </div>
+          <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+            <button
+              type="button"
+              onClick={() => openStationConfig("exam")}
+              className="px-5 py-2.5 rounded-full bg-white text-black hover:bg-neutral-200 text-xs font-semibold transition-colors min-h-[40px]"
+            >
+              Start Physical Exam
+            </button>
+            <button
+              type="button"
+              onClick={() => openStationConfig("history")}
+              className="px-5 py-2.5 rounded-full border border-white/[0.14] bg-[#141416] hover:border-white/[0.3] text-xs font-medium text-white transition-colors min-h-[40px]"
+            >
+              Start History Taking
+            </button>
+          </div>
+        </section>
 
         {/* ONLY THE 3 PALETTE CARDS */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
@@ -255,7 +274,7 @@ export default function OSCEPractisePage() {
                 History Taking
               </h2>
               <p className="text-xs text-gray-400 leading-relaxed">
-                Virtual patient simulation — chat as the attending doctor using structured SOCRATES and systemic inquiry.
+                Virtual patient simulation: chat as the attending doctor using structured SOCRATES and systemic inquiry.
               </p>
             </div>
             <div className="pt-2 flex items-center text-xs font-semibold text-gray-400 group-hover:text-white">

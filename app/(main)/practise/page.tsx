@@ -119,7 +119,7 @@ export default function PractisePage() {
             { label: "Questions Answered", value: stats.totalQuestionsAnswered.toLocaleString(), icon: CheckCircle, accent: false },
             {
               label: "Overall Accuracy",
-              value: stats.totalQuestionsAnswered > 0 ? `${accuracy}%` : "—",
+              value: stats.totalQuestionsAnswered > 0 ? `${accuracy}%` : "-",
               icon: TrendingUp,
               accent: true,
             },

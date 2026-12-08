@@ -129,11 +129,6 @@ export default function BrainstormPage() {
         {/* Hero Split */}
         <section className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center pt-4">
           <div className="lg:col-span-6 space-y-6">
-            <div className="inline-flex items-center gap-2 text-xs font-medium uppercase tracking-wider text-zinc-400">
-              <span className="w-1.5 h-1.5 rounded-full bg-brand" />
-              <span>clinical brainstorming</span>
-            </div>
-
             <h1 className="text-[36px] sm:text-[48px] leading-[1.12] tracking-[-0.04em] font-light text-zinc-300">
               brainstorm with{" "}
               <strong className="font-semibold text-white block sm:inline">podguide</strong>

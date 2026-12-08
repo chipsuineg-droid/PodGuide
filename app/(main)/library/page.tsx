@@ -651,11 +651,6 @@ function LibraryContent() {
 
       {/* iatroX-inspired Knowledge Platform Hero */}
       <section className="pt-8 sm:pt-12 pb-10 border-b border-white/[0.08] text-center space-y-6">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/[0.1] bg-[#0C0C0D] text-[11px] font-medium uppercase tracking-widest text-neutral-300">
-          <span className="w-1.5 h-1.5 rounded-full bg-red-600" />
-          <span>The Knowledge Platform</span>
-        </div>
-
         <h1 className="font-display text-4xl sm:text-5xl lg:text-[56px] font-semibold tracking-[-0.04em] leading-[1.08] text-white">
           Find what you need next.
         </h1>

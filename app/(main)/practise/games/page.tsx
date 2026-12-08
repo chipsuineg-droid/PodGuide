@@ -75,31 +75,28 @@ export default function DailyGamesPage() {
   const isRoundFinished = selectedDiagnosis !== null && selectedManagement !== null
 
   return (
-    <div className="w-full space-y-8">
-      <div className="border-b border-white/[0.08] pb-6 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
-        <div>
-          <div className="flex items-center gap-2 text-[11px] uppercase tracking-widest text-neutral-500 font-medium mb-2">
-            <span>Daily Games</span>
-            <span>/</span>
-            <span className="text-red-500">{round.specialty}</span>
-          </div>
-          <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-white">
-            today&apos;s case round
-          </h1>
-          <p className="text-[14px] text-neutral-400 mt-1.5">
-            Rapid diagnostic vignette paired with Zimbabwe EDLIZ management decision making.
-          </p>
-        </div>
+    <div className="w-full space-y-10 pb-16">
+      <section className="pt-8 sm:pt-12 pb-8 border-b border-white/[0.08] text-center space-y-5">
+        <h1 className="font-display text-4xl sm:text-5xl lg:text-[56px] font-semibold tracking-[-0.04em] leading-[1.08] text-white">
+          Today&apos;s Case Round.
+        </h1>
+        <div className="w-10 h-px bg-white/30 mx-auto" />
+        <p className="text-[14px] sm:text-[15px] text-neutral-400 max-w-xl mx-auto leading-relaxed">
+          Rapid diagnostic vignette paired with Zimbabwe EDLIZ management decision making.
+        </p>
 
-        <div className="flex items-center gap-2.5 text-[12px]">
-          <div className="px-3 py-1.5 rounded-md border border-white/[0.08] bg-[#0C0C0D] text-neutral-300">
+        <div className="flex items-center justify-center gap-2.5 text-[12px] pt-1">
+          <div className="px-3.5 py-1.5 rounded-full border border-white/[0.08] bg-[#0C0C0D] text-neutral-300">
+            {round.specialty}
+          </div>
+          <div className="px-3.5 py-1.5 rounded-full border border-white/[0.08] bg-[#0C0C0D] text-neutral-300">
             Streak: <span className="text-white font-semibold">{streak}</span>
           </div>
-          <div className="px-3 py-1.5 rounded-md border border-white/[0.08] bg-[#0C0C0D] text-neutral-300">
+          <div className="px-3.5 py-1.5 rounded-full border border-white/[0.08] bg-[#0C0C0D] text-neutral-300">
             Round {roundIndex + 1} of {DAILY_CASE_ROUNDS.length}
           </div>
         </div>
-      </div>
+      </section>
 
       <div className="rounded-xl border border-white/[0.08] bg-[#0C0C0D] p-6 sm:p-8 space-y-6">
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/[0.08] pb-4">
