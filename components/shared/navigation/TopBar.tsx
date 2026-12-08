@@ -5,6 +5,7 @@ import Link from "next/link"
 import { usePathname, useRouter } from "next/navigation"
 import { useEffect, useRef, useState } from "react"
 import { createClient } from "@/lib/supabase/client"
+import { PodGuideLogo } from "@/components/shared/PodGuideLogo"
 
 type DropdownKey = "qbanks" | "games" | "notifications" | "account" | null
 
@@ -82,19 +83,14 @@ export function TopBar() {
       ref={navRef}
       className="border-b border-white/[0.08] bg-black/95 backdrop-blur-md sticky top-0 z-[100]"
     >
-      <div className="max-w-[1280px] mx-auto h-[68px] px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
-        <div className="flex items-center gap-5 min-w-0">
+      <div className="w-full h-[68px] px-4 sm:px-6 lg:px-10 flex items-center justify-between gap-4">
+        <div className="flex items-center gap-6 min-w-0">
           <Link
             href="/"
-            className="flex items-center gap-2.5 shrink-0 min-h-[44px]"
+            className="flex items-center shrink-0 min-h-[44px]"
             aria-label="PodGuide Home"
           >
-            <span className="w-7 h-7 rounded-md bg-red-600 flex items-center justify-center text-white font-semibold text-xs tracking-tight">
-              P
-            </span>
-            <span className="font-display font-semibold text-[16px] tracking-tight text-white">
-              podguide
-            </span>
+            <PodGuideLogo />
           </Link>
 
           <nav className="hidden lg:flex items-center gap-0.5" aria-label="Main navigation">
@@ -339,7 +335,7 @@ export function TopBar() {
 
       {moreOpen && (
         <div className="hidden lg:block border-t border-white/[0.08] bg-[#0C0C0D]">
-          <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 h-12 flex items-center justify-between gap-4">
+          <div className="w-full px-4 sm:px-6 lg:px-10 h-12 flex items-center justify-between gap-4">
             <nav className="flex items-center gap-2" aria-label="Secondary navigation">
               <Link
                 href="/medstore"

@@ -420,7 +420,7 @@ export default function QuizArenaPage() {
   // ARENA HUB VIEW (Solid dark theme, real leaderboard)
   // ═══════════════════════════════════════════════════════════
   return (
-    <div className="max-w-5xl mx-auto space-y-8 pb-24">
+    <div className="w-full space-y-8 pb-24">
       {/* Top Banner */}
       <div className="bg-[#0e0e0e] border border-[#1f1f1f] rounded-2xl p-6 sm:p-8 space-y-3 shadow-xl flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>

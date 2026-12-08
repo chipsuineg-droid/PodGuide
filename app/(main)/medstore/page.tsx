@@ -784,7 +784,7 @@ export default function MedStorePage({ isAdmin: initialIsAdmin = false }: MedSto
   }
 
   return (
-    <div className="max-w-7xl mx-auto pb-24 space-y-0">
+    <div className="w-full pb-24 space-y-0">
 
       {/* ── TANC MEGA NAV ── */}
       {(() => {

@@ -75,7 +75,7 @@ function SearchContent() {
     medicineMatches.length
 
   return (
-    <div className="max-w-3xl mx-auto space-y-8 pb-16 pt-2">
+    <div className="w-full space-y-8 pb-16 pt-2">
       <header className="space-y-1.5">
         <h1 className="text-3xl sm:text-4xl font-display font-semibold tracking-tight text-white">
           Search
@@ -214,7 +214,7 @@ function SearchContent() {
 
 export default function SearchPage() {
   return (
-    <Suspense fallback={<div className="max-w-3xl mx-auto py-12 text-sm text-zinc-500">Loading search...</div>}>
+    <Suspense fallback={<div className="w-full py-12 text-sm text-zinc-500">Loading search...</div>}>
       <SearchContent />
     </Suspense>
   )

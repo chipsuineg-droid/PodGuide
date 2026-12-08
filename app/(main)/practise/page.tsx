@@ -94,7 +94,7 @@ export default function PractisePage() {
   ]
 
   return (
-    <div className="max-w-5xl mx-auto space-y-10 pb-16">
+    <div className="w-full space-y-10 pb-16">
       {/* Header */}
       <header className="space-y-1.5 pt-2">
         <h1 className="text-3xl sm:text-4xl font-display font-semibold tracking-tight text-white">

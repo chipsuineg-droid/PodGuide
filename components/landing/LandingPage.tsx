@@ -16,6 +16,7 @@ import {
   Layers,
 } from "lucide-react"
 import { QUESTION_TOTAL_LABEL, QUESTION_STATS } from "@/lib/data/question-stats.generated"
+import { PodGuideLogo } from "@/components/shared/PodGuideLogo"
 
 const EXAMPLE_QUERIES = [
   "Brachial plexus roots, trunks, and Erb-Duchenne palsy",
@@ -84,13 +85,10 @@ export function LandingPage({ isLoggedIn = false }: { isLoggedIn?: boolean }) {
             : "bg-black border-white/[0.06]"
         }`}
       >
-        <div className="max-w-[1280px] mx-auto h-[68px] px-4 sm:px-8 flex items-center justify-between gap-4">
+        <div className="w-full h-[68px] px-4 sm:px-6 lg:px-10 flex items-center justify-between gap-4">
           {/* Wordmark */}
-          <Link href="/" className="flex items-center gap-2.5 text-lg tracking-tight flex-shrink-0">
-            <span className="w-2.5 h-2.5 rounded-full bg-brand inline-block" />
-            <span className="font-normal text-zinc-300">
-              pod<strong className="font-semibold text-white">guide</strong>
-            </span>
+          <Link href="/" className="flex items-center flex-shrink-0 min-h-[44px]" aria-label="PodGuide Home">
+            <PodGuideLogo />
           </Link>
 
           {/* Desktop Center Nav (opens directly without forced login) */}
@@ -283,7 +281,7 @@ export function LandingPage({ isLoggedIn = false }: { isLoggedIn?: boolean }) {
 
         {moreOpen && (
           <div className="hidden lg:block border-t border-white/[0.08] bg-[#0C0C0D]">
-            <div className="max-w-[1280px] mx-auto px-4 sm:px-8 h-12 flex items-center justify-between gap-4">
+            <div className="w-full px-4 sm:px-6 lg:px-10 h-12 flex items-center justify-between gap-4">
               <nav className="flex items-center gap-2 text-[13px]" aria-label="Secondary navigation">
                 <Link
                   href="/medstore"

@@ -75,7 +75,7 @@ export default function DailyGamesPage() {
   const isRoundFinished = selectedDiagnosis !== null && selectedManagement !== null
 
   return (
-    <div className="space-y-8 max-w-4xl mx-auto">
+    <div className="w-full space-y-8">
       <div className="border-b border-white/[0.08] pb-6 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
         <div>
           <div className="flex items-center gap-2 text-[11px] uppercase tracking-widest text-neutral-500 font-medium mb-2">

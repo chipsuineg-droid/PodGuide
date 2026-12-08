@@ -209,7 +209,7 @@ export default function OSCEPractisePage() {
   // ═══════════════════════════════════════════════════════════
   if (view === "hub") {
     return (
-      <div className="max-w-5xl mx-auto pb-24 space-y-8">
+      <div className="w-full pb-24 space-y-8">
         {/* Header */}
         <div className="bg-[#0e0e0e] border border-[#1f1f1f] rounded-2xl p-6 sm:p-8 space-y-2 shadow-xl">
           <h1 className="text-3xl font-display font-bold text-white tracking-tight">Med OSCE</h1>
@@ -293,7 +293,7 @@ export default function OSCEPractisePage() {
   // ═══════════════════════════════════════════════════════════
   if (view === "config") {
     return (
-      <div className="max-w-3xl mx-auto pb-24 space-y-6">
+      <div className="w-full pb-24 space-y-6">
         {/* Header */}
         <div className="flex items-center gap-3">
           <button
@@ -477,7 +477,7 @@ export default function OSCEPractisePage() {
   // ═══════════════════════════════════════════════════════════
   if (view === "briefing" && activeCase) {
     return (
-      <div className="max-w-4xl mx-auto pb-24 space-y-6">
+      <div className="w-full pb-24 space-y-6">
         {/* Top Header */}
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-3">
@@ -610,7 +610,7 @@ export default function OSCEPractisePage() {
       }
 
       return (
-        <div className="max-w-6xl mx-auto pb-24 space-y-4">
+        <div className="w-full pb-24 space-y-4">
           {/* Top Control Bar */}
           <div className="flex items-center justify-between gap-3 bg-[#0e0e0e] border border-[#1f1f1f] rounded-xl px-4 py-3">
             <div className="flex items-center gap-3">
@@ -826,7 +826,7 @@ export default function OSCEPractisePage() {
     // ─── ACTIVE PHYSICAL EXAMINATION ───
     if (stationType === "exam" && activeExam) {
       return (
-        <div className="max-w-4xl mx-auto pb-24 space-y-5">
+        <div className="w-full pb-24 space-y-5">
           <div className="flex items-center justify-between gap-3 bg-[#0e0e0e] border border-[#1f1f1f] rounded-xl px-4 py-3">
             <div className="flex items-center gap-3">
               <button
@@ -924,7 +924,7 @@ export default function OSCEPractisePage() {
     // ─── ACTIVE HISTORY TAKING ───
     if (stationType === "history" && activeHistory) {
       return (
-        <div className="max-w-4xl mx-auto pb-24 space-y-5">
+        <div className="w-full pb-24 space-y-5">
           <div className="flex items-center justify-between gap-3 bg-[#0e0e0e] border border-[#1f1f1f] rounded-xl px-4 py-3">
             <div className="flex items-center gap-3">
               <button

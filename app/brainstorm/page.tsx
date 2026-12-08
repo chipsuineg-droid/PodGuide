@@ -2,7 +2,8 @@
 
 import { useState } from "react"
 import Link from "next/link"
-import { ArrowLeft, ArrowUp, BookOpen, ChevronRight, Stethoscope, ClipboardList, Brain } from "lucide-react"
+import { ArrowUp, BookOpen, ChevronRight, Stethoscope, ClipboardList, Brain } from "lucide-react"
+import { TopBar } from "@/components/shared/navigation/TopBar"
 
 interface CaseSummary {
   title: string
@@ -121,44 +122,10 @@ export default function BrainstormPage() {
   }
 
   return (
-    <div className="min-h-screen bg-black text-white">
-      {/* Top Bar */}
-      <header className="border-b border-white/[0.08] bg-black/90 backdrop-blur-md sticky top-0 z-30">
-        <div className="max-w-[1120px] mx-auto h-[68px] px-5 sm:px-8 flex items-center justify-between gap-4">
-          <div className="flex items-center gap-4">
-            <Link
-              href="/"
-              className="min-w-[44px] min-h-[44px] rounded-[14px] bg-[#0C0C0D] border border-white/[0.08] hover:border-white/[0.2] flex items-center justify-center text-zinc-400 hover:text-white transition-colors"
-              aria-label="Back to home"
-            >
-              <ArrowLeft size={16} />
-            </Link>
-            <Link href="/" className="flex items-center gap-2 text-lg tracking-tight">
-              <span className="w-2.5 h-2.5 rounded-full bg-brand inline-block" />
-              <span className="font-normal text-zinc-300">
-                pod<strong className="font-semibold text-white">guide</strong>
-              </span>
-            </Link>
-          </div>
+    <div className="min-h-screen bg-black text-white flex flex-col">
+      <TopBar />
 
-          <div className="flex items-center gap-3">
-            <Link
-              href="/practise/questions"
-              className="text-xs font-medium text-zinc-400 hover:text-white transition-colors hidden sm:inline-flex items-center min-h-[44px]"
-            >
-              Question Bank
-            </Link>
-            <Link
-              href="/login?redirect=/learn"
-              className="bg-brand hover:bg-red-700 text-white text-xs font-semibold px-4 min-h-[40px] rounded-full inline-flex items-center transition-colors"
-            >
-              Save to Notebook
-            </Link>
-          </div>
-        </div>
-      </header>
-
-      <main className="max-w-[1120px] mx-auto px-5 sm:px-8 py-12 sm:py-16 space-y-16">
+      <main className="w-full px-4 sm:px-6 lg:px-10 py-10 sm:py-12 space-y-12">
         {/* Hero Split */}
         <section className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-6 space-y-6">

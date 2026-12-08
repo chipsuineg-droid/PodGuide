@@ -895,7 +895,7 @@ function QuestionsContent() {
   // ═══════════════════════════════════════════════════════════
   if (step === "courses") {
     return (
-      <div className="max-w-5xl mx-auto pb-24 space-y-6">
+      <div className="w-full pb-24 space-y-6">
         {/* Header */}
         <header className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pt-2 pb-2">
           <div className="space-y-1.5">
@@ -1313,7 +1313,7 @@ function QuestionsContent() {
     const isTF = q.question_type === "true_false"
 
     return (
-      <div className="max-w-3xl mx-auto pb-24 space-y-5">
+      <div className="w-full pb-24 space-y-5">
         {/* Top Quiz Header: Progress + Timer + Pause */}
         <div className="flex items-center justify-between gap-3">
           <button
@@ -1361,7 +1361,7 @@ function QuestionsContent() {
             </p>
             <button
               onClick={() => setPaused(false)}
-              className="bg-brand hover:bg-red-700 text-white px-8 py-2.5 rounded-xl text-xs font-bold transition-all shadow-lg shadow-brand/20"
+              className="bg-brand hover:bg-red-700 text-white px-8 py-2.5 rounded-xl text-xs font-semibold transition-colors"
             >
               Resume Quiz
             </button>
@@ -1443,7 +1443,7 @@ function QuestionsContent() {
                                   onClick={() => handleSetMtfAnswer(opt.id, "T")}
                                   className={`px-3.5 py-1.5 rounded-lg text-xs font-bold border transition-all ${
                                     userChoice === "T"
-                                      ? "bg-brand text-white border-brand shadow-sm shadow-brand/20"
+                                      ? "bg-brand text-white border-brand"
                                       : "bg-[#1a1a1a] text-gray-400 border-[#2a2a2a] hover:text-white"
                                   }`}
                                 >
@@ -1454,7 +1454,7 @@ function QuestionsContent() {
                                   onClick={() => handleSetMtfAnswer(opt.id, "F")}
                                   className={`px-3.5 py-1.5 rounded-lg text-xs font-bold border transition-all ${
                                     userChoice === "F"
-                                      ? "bg-brand text-white border-brand shadow-sm shadow-brand/20"
+                                      ? "bg-brand text-white border-brand"
                                       : "bg-[#1a1a1a] text-gray-400 border-[#2a2a2a] hover:text-white"
                                   }`}
                                 >
@@ -1527,7 +1527,7 @@ function QuestionsContent() {
                 <button
                   onClick={handleReveal}
                   disabled={isMTF ? Object.keys(mtfAnswers).length === 0 : !selectedOption}
-                  className="w-full bg-brand hover:bg-red-700 disabled:opacity-40 disabled:cursor-not-allowed text-white font-bold py-3.5 rounded-xl text-xs sm:text-sm transition-all shadow-md shadow-brand/20"
+                  className="w-full bg-brand hover:bg-red-700 disabled:opacity-40 disabled:cursor-not-allowed text-white font-semibold py-3.5 rounded-xl text-xs sm:text-sm transition-colors"
                 >
                   {isMTF ? "Submit MTF Judgements" : "Confirm Answer"}
                 </button>
@@ -1559,7 +1559,7 @@ function QuestionsContent() {
         {revealed && !paused && (
           <button
             onClick={handleNext}
-            className="w-full bg-brand hover:bg-red-700 text-white font-bold py-4 rounded-xl text-xs sm:text-sm transition-all shadow-lg shadow-brand/20 flex items-center justify-center gap-2"
+            className="w-full bg-brand hover:bg-red-700 text-white font-semibold py-4 rounded-xl text-xs sm:text-sm transition-colors flex items-center justify-center gap-2"
           >
             {currentIndex + 1 >= questions.length ? "View Final Assessment Score" : "Next Clinical Question"}
             <ChevronRight size={16} />
@@ -1621,7 +1621,7 @@ function QuestionsContent() {
                 setAnswers([])
                 setCurrentIndex(0)
               }}
-              className="flex-1 bg-brand hover:bg-red-700 text-white font-bold py-3 rounded-xl text-xs transition-colors flex items-center justify-center gap-2 shadow-md shadow-brand/20"
+              className="flex-1 bg-brand hover:bg-red-700 text-white font-semibold py-3 rounded-xl text-xs transition-colors flex items-center justify-center gap-2"
             >
               <RotateCcw size={14} /> New Session
             </button>
@@ -1754,7 +1754,7 @@ function SessionConfigView({ course, programme, initialSection, onBack, onStart 
   }
 
   return (
-    <div className="max-w-3xl mx-auto pb-24 space-y-6">
+    <div className="w-full pb-24 space-y-6">
       {/* Top Header with Back Arrow and Group Quiz Badge */}
       <div className="flex items-center justify-between gap-4">
         <div className="flex items-center gap-3">
@@ -1790,7 +1790,7 @@ function SessionConfigView({ course, programme, initialSection, onBack, onStart 
                 onClick={() => setQuestionType(opt.id as QuestionType)}
                 className={`p-3.5 rounded-xl border text-left transition-all relative ${
                   questionType === opt.id
-                    ? "bg-brand/10 border-brand/60 text-white shadow-sm shadow-brand/10"
+                    ? "bg-brand/10 border-brand/60 text-white"
                     : "bg-[#141414] border-[#222] text-gray-400 hover:border-[#333] hover:text-gray-200"
                 }`}
               >
@@ -1820,7 +1820,7 @@ function SessionConfigView({ course, programme, initialSection, onBack, onStart 
                 onClick={() => setDifficulty(opt.id as Difficulty)}
                 className={`p-3.5 rounded-xl border text-left transition-all ${
                   difficulty === opt.id
-                    ? "bg-brand/10 border-brand/60 text-white shadow-sm shadow-brand/10"
+                    ? "bg-brand/10 border-brand/60 text-white"
                     : "bg-[#141414] border-[#222] text-gray-400 hover:border-[#333]"
                 }`}
               >
@@ -1892,7 +1892,7 @@ function SessionConfigView({ course, programme, initialSection, onBack, onStart 
                 onClick={() => setCount(n)}
                 className={`py-3.5 rounded-xl border text-sm font-bold transition-all ${
                   count === n
-                    ? "bg-brand text-white border-brand shadow-sm shadow-brand/20"
+                    ? "bg-brand text-white border-brand"
                     : "bg-[#141414] border-[#222] text-gray-400 hover:text-white hover:border-[#333]"
                 }`}
               >
@@ -1918,7 +1918,7 @@ function SessionConfigView({ course, programme, initialSection, onBack, onStart 
                 onClick={() => setTimingMode(opt.id as TimingMode)}
                 className={`p-3.5 rounded-xl border text-left transition-all ${
                   timingMode === opt.id
-                    ? "bg-brand/10 border-brand/60 text-white shadow-sm shadow-brand/10"
+                    ? "bg-brand/10 border-brand/60 text-white"
                     : "bg-[#141414] border-[#222] text-gray-400 hover:border-[#333]"
                 }`}
               >
@@ -1970,7 +1970,7 @@ function SessionConfigView({ course, programme, initialSection, onBack, onStart 
       {/* Start Quiz Action CTA */}
       <button
         onClick={handleStart}
-        className="w-full bg-brand hover:bg-red-700 text-white font-bold py-4 rounded-xl text-sm transition-all shadow-xl shadow-brand/25 flex items-center justify-center gap-2"
+        className="w-full bg-brand hover:bg-red-700 text-white font-semibold py-4 rounded-xl text-sm transition-colors flex items-center justify-center gap-2"
       >
         <Play size={15} fill="currentColor" /> Start Quiz · {count} Questions
         <ChevronRight size={16} />
