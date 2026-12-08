@@ -25,6 +25,10 @@ export default function LoginPage() {
     const params = new URLSearchParams(window.location.search)
     if (params.get("error") === "auth_failed") {
       setError("Sign-in failed. Please try again.")
+    } else if (params.get("error") === "google_not_configured") {
+      setError(
+        "Google sign-in is not configured yet. Add GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET to your environment variables."
+      )
     }
   }, [])
 
@@ -123,23 +127,12 @@ export default function LoginPage() {
     }
   }
 
-  const handleGoogleLogin = async () => {
+  const handleGoogleLogin = () => {
     setGoogleLoading(true)
     setError("")
-    const isLocal = typeof window !== "undefined" && (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1")
-    const redirectUrl = isLocal
-      ? `${window.location.origin}/auth/callback`
-      : "https://www.podguide.org.zw/auth/callback"
-    const { error: err } = await supabase.auth.signInWithOAuth({
-      provider: "google",
-      options: {
-        redirectTo: redirectUrl,
-      },
-    })
-    if (err) {
-      setError("Google sign-in failed. Please try again.")
-      setGoogleLoading(false)
-    }
+    const params = new URLSearchParams(window.location.search)
+    const nextPath = params.get("redirect") || "/dashboard"
+    window.location.href = `/api/auth/google?next=${encodeURIComponent(nextPath)}`
   }
 
   return (

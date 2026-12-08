@@ -134,23 +134,10 @@ export default function RegisterPage() {
     }
   }
 
-  const handleGoogleSignup = async () => {
+  const handleGoogleSignup = () => {
     setGoogleLoading(true)
     setError("")
-    const isLocal = typeof window !== "undefined" && (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1")
-    const redirectUrl = isLocal
-      ? `${window.location.origin}/auth/callback`
-      : "https://www.podguide.org.zw/auth/callback"
-    const { error: err } = await supabase.auth.signInWithOAuth({
-      provider: "google",
-      options: {
-        redirectTo: redirectUrl,
-      },
-    })
-    if (err) {
-      setError("Google sign-in failed. Please try again.")
-      setGoogleLoading(false)
-    }
+    window.location.href = `/api/auth/google?next=${encodeURIComponent("/onboarding")}`
   }
 
   if (emailConfirmationRequired) {
