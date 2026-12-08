@@ -17,6 +17,7 @@ import {
 } from "lucide-react"
 import { QUESTION_TOTAL_LABEL, QUESTION_STATS } from "@/lib/data/question-stats.generated"
 import { PodGuideLogo } from "@/components/shared/PodGuideLogo"
+import { MobileAppCtaSection } from "@/components/landing/MobileAppCtaSection"
 
 const EXAMPLE_QUERIES = [
   "Brachial plexus roots, trunks, and Erb-Duchenne palsy",
@@ -481,6 +482,9 @@ export function LandingPage({ isLoggedIn = false }: { isLoggedIn?: boolean }) {
             </div>
           </div>
         </section>
+
+        {/* Mobile App Call-To-Action Showcase */}
+        <MobileAppCtaSection isLoggedIn={isLoggedIn} />
 
         {/* Brainstorm & Workflow Showcase */}
         <section className="border-t border-white/[0.08] py-20 px-5 sm:px-8">
