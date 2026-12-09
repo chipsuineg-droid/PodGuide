@@ -16,7 +16,7 @@ const primaryItems = [
 ]
 
 const menuItems = [
-  { name: "Today's Case Round", href: "/practise/games", icon: GraduationCap, desc: "Daily rapid diagnostic vignette" },
+  { name: "Rounds & Connections", href: "/practise/games", icon: GraduationCap, desc: "6-clue Rounds and 4x4 Connections" },
   { name: "Library", href: "/library", icon: Library, desc: "Textbooks, notes, slides & past papers" },
   { name: "MedStore", href: "/medstore", icon: ShoppingBag, desc: "Clinical equipment & textbooks" },
   { name: "Network", href: "/campus", icon: Users, desc: "Campus feed & study groups" },

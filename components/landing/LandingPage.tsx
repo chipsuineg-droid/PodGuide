@@ -214,9 +214,9 @@ export function LandingPage({ isLoggedIn = false }: { isLoggedIn?: boolean }) {
                 <div className="absolute left-0 top-full pt-2 z-[110]">
                   <div className="w-64 iatrox-surface rounded-[20px] p-2.5 space-y-1 shadow-2xl shadow-black">
                     {[
-                      { title: "Today's Case Round", desc: "Daily rapid diagnostic vignette", href: "/practise/games", Icon: Stethoscope },
-                      { title: "Quiz Arena", desc: "Timed clinical recall sprints", href: "/practise/quiz-arena", Icon: Trophy },
-                      { title: "Flashcards", desc: "Rapid active recall cards", href: "/practise/flashcards", Icon: Layers },
+                      { title: "Rounds", desc: "6-clue clinical diagnosis deduction", href: "/practise/games", Icon: Stethoscope },
+                      { title: "Connections", desc: "4x4 clinical term grouping", href: "/practise/games?tab=connections", Icon: Layers },
+                      { title: "Quiz Arena", desc: "Timed recall sprints & leaderboard", href: "/practise/quiz-arena", Icon: Trophy },
                       { title: "Question Bank", desc: "Filter by section and difficulty", href: "/practise/questions", Icon: Brain },
                     ].map((item) => (
                       <Link
@@ -340,7 +340,7 @@ export function LandingPage({ isLoggedIn = false }: { isLoggedIn?: boolean }) {
               { label: "Question Bank", href: "/practise/questions" },
               { label: "Digital Library", href: "/library" },
               { label: "Simulations (OSCE)", href: "/practise/cases" },
-              { label: "Today's Case Round", href: "/practise/games" },
+              { label: "Rounds & Connections", href: "/practise/games" },
               { label: "Quiz Arena", href: "/practise/quiz-arena" },
               { label: "MedStore", href: "/medstore" },
             ].map((item) => (

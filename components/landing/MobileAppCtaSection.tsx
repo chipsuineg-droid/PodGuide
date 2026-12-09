@@ -141,7 +141,7 @@ export function MobileAppCtaSection({ isLoggedIn = false }: { isLoggedIn?: boole
               >
                 <div className="flex items-center justify-between gap-2">
                   <span className="text-[8px] sm:text-[10px] font-semibold text-white">
-                    Today&apos;s Case Round
+                    Rounds &amp; Connections
                   </span>
                   <span className="text-[7px] sm:text-[9px] text-red-500 font-medium">
                     Play

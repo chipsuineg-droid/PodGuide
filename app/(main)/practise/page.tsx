@@ -85,11 +85,11 @@ export default function PractisePage() {
       meta: "Timed mode",
     },
     {
-      name: "Today's Case Round",
+      name: "Rounds & Connections",
       icon: Target,
       href: "/practise/games",
-      desc: "Daily rapid diagnostic vignette paired with Zimbabwe EDLIZ management decisions.",
-      meta: "Daily game",
+      desc: "6-clue clinical diagnosis deduction and 4x4 medical term connections paired with EDLIZ.",
+      meta: "Daily games",
     },
   ]
 

@@ -207,20 +207,27 @@ export function TopBar() {
                       href="/practise/games"
                       className="block px-3 py-2.5 rounded-md hover:bg-white/[0.06] transition-colors"
                     >
-                      <div className="text-[13px] font-medium text-white">
-                        Today&apos;s Case Round
-                      </div>
+                      <div className="text-[13px] font-medium text-white">rounds</div>
                       <div className="text-[11px] text-neutral-500 mt-0.5">
-                        Daily rapid diagnostic vignette
+                        6-clue clinical diagnosis deduction
+                      </div>
+                    </Link>
+                    <Link
+                      href="/practise/games?tab=connections"
+                      className="block px-3 py-2.5 rounded-md hover:bg-white/[0.06] transition-colors"
+                    >
+                      <div className="text-[13px] font-medium text-white">connections</div>
+                      <div className="text-[11px] text-neutral-500 mt-0.5">
+                        4x4 medical term grouping puzzle
                       </div>
                     </Link>
                     <Link
                       href="/practise/quiz-arena"
                       className="block px-3 py-2.5 rounded-md hover:bg-white/[0.06] transition-colors"
                     >
-                      <div className="text-[13px] font-medium text-white">Quiz Arena</div>
+                      <div className="text-[13px] font-medium text-white">quiz arena</div>
                       <div className="text-[11px] text-neutral-500 mt-0.5">
-                        Timed rapid-fire clinical drill
+                        Timed recall sprints &amp; leaderboard
                       </div>
                     </Link>
                   </div>
@@ -278,7 +285,7 @@ export function TopBar() {
                   </button>
                 </div>
                 <p className="text-[12px] text-neutral-500 pt-3">
-                  No new alerts. Today&apos;s Case Round is ready in Daily Games.
+                  No new alerts. Today&apos;s Rounds and Connections are ready in Daily Games.
                 </p>
               </div>
             )}

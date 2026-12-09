@@ -40,6 +40,13 @@ function normalizeDiagnosis(value: string): string {
 export default function DailyGamesPage() {
   const [activeTab, setActiveTab] = useState<"rounds" | "connections">("rounds")
 
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search)
+    if (params.get("tab") === "connections") {
+      setActiveTab("connections")
+    }
+  }, [])
+
   // ── ROUNDS STATE ────────────────────────────────────────────
   const [roundIndex, setRoundIndex] = useState<number>(() =>
     getTodayIndex(DAILY_CASE_ROUNDS.length)
