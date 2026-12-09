@@ -31,33 +31,33 @@ interface RealScholar {
 const ARENA_CHALLENGES: ArenaChallenge[] = [
   {
     id: "daily-challenge",
-    title: "Daily Clinical Challenge",
-    subject: "Internal Medicine & Surgery",
+    title: "Internal Medicine & Surgery Sprint",
+    subject: "Internal Medicine",
     courseId: "internal-medicine",
-    timeLimit: 120, // 2 minutes
+    timeLimit: 120,
     questionCount: 5,
     rewardPoints: 100,
-    description: "Rapid clinical recall. 5 high-yield clinical scenarios."
+    description: "5 high-yield clinical scenarios in 2 minutes."
   },
   {
     id: "battle-pharma",
-    title: "Pharmacology & Therapeutics Battle",
+    title: "Pharmacology & Therapeutics Sprint",
     subject: "Pharmacology",
     courseId: "pharmacology",
-    timeLimit: 180, // 3 minutes
+    timeLimit: 180,
     questionCount: 6,
     rewardPoints: 150,
     description: "Antimicrobials, cardiovascular agents, and autonomic pharmacology."
   },
   {
     id: "league-anatomy",
-    title: "Anatomy & Embryology Grand Prix",
+    title: "Anatomy & Embryology Sprint",
     subject: "Anatomy & Embryology",
     courseId: "anatomy",
-    timeLimit: 240, // 4 minutes
+    timeLimit: 240,
     questionCount: 8,
     rewardPoints: 250,
-    description: "Upper limb, head and neck, conotruncal cardiac anomalies from Snell & Langman."
+    description: "Upper limb, head and neck, and cardiac embryology."
   },
   {
     id: "battle-paeds",
@@ -67,7 +67,7 @@ const ARENA_CHALLENGES: ArenaChallenge[] = [
     timeLimit: 150,
     questionCount: 5,
     rewardPoints: 120,
-    description: "RDS, nutritional syndromes, and severe falciparum malaria from Coovadia."
+    description: "Neonatal distress, nutrition, and acute paediatric emergencies."
   }
 ]
 
@@ -106,7 +106,7 @@ export default function QuizArenaPage() {
           .from("student_profiles")
           .select("user_id, full_name, level, programme, xp")
           .order("xp", { ascending: false })
-          .limit(10)
+          .limit(25)
 
         if (!error && data) {
           const activeScholars = data.filter(s => (s.xp || 0) > 0)
@@ -420,133 +420,175 @@ export default function QuizArenaPage() {
   // ARENA HUB VIEW (Solid dark theme, real leaderboard)
   // ═══════════════════════════════════════════════════════════
   return (
-    <div className="w-full space-y-8 pb-24">
-      {/* Top Banner */}
-      <div className="bg-[#0e0e0e] border border-[#1f1f1f] rounded-2xl p-6 sm:p-8 space-y-3 shadow-xl flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div>
-          <h1 className="text-3xl font-display font-bold text-white tracking-tight">Quiz Arena</h1>
-          <p className="text-xs sm:text-sm text-gray-400 mt-1">
-            Timed clinical challenges and subject battles. Benchmark your recall and knowledge against peers.
-          </p>
-        </div>
-        <div className="flex items-center gap-3">
-          <div className="bg-[#141414] border border-[#222] px-4 py-2.5 rounded-xl text-xs font-semibold text-gray-300">
-            <span className="text-gray-500">Your Current Rank:</span>
-            <span className="font-bold text-white ml-1.5">
+    <div className="w-full space-y-12 pb-24">
+      {/* Centered Hero */}
+      <section className="pt-8 sm:pt-12 pb-10 border-b border-white/[0.08] text-center space-y-6">
+        <h1 className="font-display text-4xl sm:text-5xl lg:text-[56px] font-semibold tracking-[-0.04em] leading-[1.08] text-white">
+          Quiz Arena.
+        </h1>
+        <div className="w-10 h-px bg-white/30 mx-auto" />
+        <p className="text-[14px] sm:text-[15px] text-neutral-400 max-w-xl mx-auto leading-relaxed">
+          Timed clinical recall sprints across core disciplines, ranked on the live campus XP
+          leaderboard.
+        </p>
+
+        <div className="flex flex-wrap items-center justify-center gap-3 pt-1">
+          <div className="px-4 py-2 rounded-full border border-white/[0.1] bg-[#0C0C0D] text-[12px] text-neutral-300">
+            Rank:{" "}
+            <strong className="text-white font-semibold">
               {currentRank ? `#${currentRank}` : currentUserXP > 0 ? "Active" : "Unranked"}
-            </span>
-            <span className="text-brand ml-2 font-bold">{currentUserXP} XP</span>
+            </strong>
           </div>
+          <div className="px-4 py-2 rounded-full border border-white/[0.1] bg-[#0C0C0D] text-[12px] text-neutral-300">
+            Campus XP: <strong className="text-red-500 font-semibold">{currentUserXP} XP</strong>
+          </div>
+          {!currentUserId && (
+            <Link
+              href="/login?redirect=/practise/quiz-arena"
+              className="px-4 py-2 rounded-full bg-white text-black hover:bg-neutral-200 text-[12px] font-semibold transition-colors"
+            >
+              Sign in to save XP
+            </Link>
+          )}
         </div>
-      </div>
+      </section>
 
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-
-        {/* Left 2 Cols: Live Competitions */}
-        <div className="lg:col-span-2 space-y-4">
-          <div className="flex items-center justify-between pb-1">
-            <h2 className="text-sm font-bold uppercase tracking-wider text-gray-300 flex items-center gap-2">
-              <Swords size={16} className="text-brand" /> Live Competitions
-            </h2>
-            <span className="text-xs text-gray-500">{ARENA_CHALLENGES.length} Active Events</span>
-          </div>
-
-          <div className="space-y-3">
-            {ARENA_CHALLENGES.map(challenge => (
-              <div
-                key={challenge.id}
-                className="bg-[#0e0e0e] border border-[#1f1f1f] hover:border-[#333] rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition-all group"
-              >
-                <div className="space-y-1.5 flex-1">
-                  <div className="flex items-center gap-2 text-xs text-gray-500">
-                    <span className="bg-[#161616] text-gray-300 px-2.5 py-0.5 rounded-md font-medium text-[10px] uppercase border border-[#262626]">
-                      {challenge.subject}
-                    </span>
-                    <span className="flex items-center gap-1">
-                      <Clock size={11} /> {Math.floor(challenge.timeLimit / 60)} mins
-                    </span>
-                  </div>
-
-                  <h3 className="font-bold text-white text-base group-hover:text-brand transition-colors">
-                    {challenge.title}
-                  </h3>
-                  <p className="text-xs text-gray-400 leading-relaxed">
-                    {challenge.description}
-                  </p>
-                </div>
-
-                <div className="flex items-center gap-4 border-t sm:border-t-0 sm:border-l border-[#1a1a1a] pt-3 sm:pt-0 sm:pl-5 flex-shrink-0">
-                  <div className="text-left sm:text-right">
-                    <span className="text-[9px] uppercase font-bold text-gray-500 block">Reward</span>
-                    <span className="text-xs font-bold text-brand">+{challenge.rewardPoints} PTS</span>
-                  </div>
-                  <button
-                    onClick={() => startChallenge(challenge)}
-                    className="bg-brand hover:bg-red-700 text-white font-bold px-5 py-2.5 rounded-xl text-xs transition-all flex items-center gap-1.5"
-                  >
-                    Enter Battle <ChevronRight size={14} />
-                  </button>
-                </div>
-              </div>
-            ))}
-          </div>
+      {/* Timed Recall Sprints */}
+      <section className="space-y-4">
+        <div className="flex items-center justify-between">
+          <h2 className="text-xs font-semibold uppercase tracking-widest text-neutral-500">
+            Timed Recall Sprints
+          </h2>
+          <span className="text-xs text-neutral-500">
+            Select a subject to start a timed run
+          </span>
         </div>
 
-        {/* Right Col: Real Campus Leaderboard */}
-        <div className="space-y-4">
-          <div className="flex items-center justify-between pb-1">
-            <h2 className="text-sm font-bold uppercase tracking-wider text-gray-300 flex items-center gap-2">
-              <Trophy size={16} className="text-brand" /> Top Scholars
-            </h2>
-            <span className="text-xs text-gray-500">Live Campus XP</span>
-          </div>
-
-          <div className="bg-[#0e0e0e] border border-[#1f1f1f] rounded-2xl p-2 divide-y divide-[#161616]">
-            {loadingLeaderboard ? (
-              <div className="py-12 flex flex-col items-center justify-center space-y-2">
-                <Loader2 size={20} className="animate-spin text-brand" />
-                <span className="text-xs text-gray-500">Connecting to campus database...</span>
-              </div>
-            ) : scholars.length > 0 ? (
-              scholars.map((scholar, idx) => (
-                <div key={scholar.user_id} className="flex items-center justify-between p-3 rounded-xl hover:bg-[#121212] transition-colors">
-                  <div className="flex items-center gap-3">
-                    <span className={`w-5 text-center font-bold text-xs ${
-                      idx === 0 ? "text-brand" : idx === 1 ? "text-gray-300" : "text-gray-500"
-                    }`}>
-                      #{idx + 1}
-                    </span>
-                    <div className="w-7 h-7 rounded-lg bg-[#161616] border border-[#242424] flex items-center justify-center text-xs font-bold text-gray-300">
-                      {(scholar.full_name || "Scholar").charAt(0).toUpperCase()}
-                    </div>
-                    <div>
-                      <p className="text-xs font-bold text-white leading-tight">
-                        {scholar.full_name || "Medical Scholar"}
-                        {scholar.user_id === currentUserId && (
-                          <span className="ml-1.5 text-[9px] px-1.5 py-0.5 rounded bg-brand/10 text-brand border border-brand/20 font-semibold">
-                            You
-                          </span>
-                        )}
-                      </p>
-                      <p className="text-[10px] text-gray-500 mt-0.5">
-                        {scholar.level || "Part III"} · {scholar.programme || "MBChB"}
-                      </p>
-                    </div>
-                  </div>
-                  <span className="text-[11px] font-bold text-gray-300">{(scholar.xp || 0).toLocaleString()} XP</span>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          {ARENA_CHALLENGES.map((challenge) => (
+            <div
+              key={challenge.id}
+              className="bg-[#0C0C0D] border border-white/[0.08] hover:border-white/[0.2] rounded-xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition-colors"
+            >
+              <div className="space-y-1.5 flex-1">
+                <div className="flex items-center gap-2 text-[11px] text-neutral-500">
+                  <span className="px-2.5 py-0.5 rounded-full bg-white/[0.05] border border-white/[0.08] text-neutral-300 font-medium">
+                    {challenge.subject}
+                  </span>
+                  <span className="inline-flex items-center gap-1">
+                    <Clock size={11} />
+                    {challenge.questionCount} Qs · {Math.round(challenge.timeLimit / 60)} min
+                  </span>
                 </div>
-              ))
-            ) : (
-              <div className="p-6 text-center space-y-2">
-                <p className="text-xs font-semibold text-gray-300">No ranked scholars yet</p>
-                <p className="text-[11px] text-gray-500 leading-relaxed">
-                  Be the first to complete a quiz or challenge to claim the #1 spot on the campus leaderboard.
+
+                <h3 className="font-semibold text-white text-[15px]">{challenge.title}</h3>
+                <p className="text-[12.5px] text-neutral-400 leading-relaxed">
+                  {challenge.description}
                 </p>
               </div>
-            )}
-          </div>
+
+              <button
+                type="button"
+                onClick={() => startChallenge(challenge)}
+                className="px-5 py-2.5 rounded-full bg-red-600 hover:bg-red-700 text-white text-xs font-semibold transition-colors inline-flex items-center justify-center gap-1.5 shrink-0 min-h-[40px]"
+              >
+                Start Sprint
+                <ChevronRight size={14} />
+              </button>
+            </div>
+          ))}
         </div>
-      </div>
+      </section>
+
+      {/* Live Campus Leaderboard */}
+      <section className="space-y-4">
+        <div className="flex items-center justify-between">
+          <h2 className="text-xs font-semibold uppercase tracking-widest text-neutral-500 flex items-center gap-2">
+            <Trophy size={14} className="text-red-500" />
+            Campus Leaderboard
+          </h2>
+          <span className="text-xs text-neutral-500">
+            Live student XP rankings
+          </span>
+        </div>
+
+        <div className="bg-[#0C0C0D] border border-white/[0.08] rounded-xl overflow-hidden">
+          {loadingLeaderboard ? (
+            <div className="py-12 flex flex-col items-center justify-center space-y-2">
+              <Loader2 size={20} className="animate-spin text-red-500" />
+              <span className="text-xs text-neutral-500">Loading campus leaderboard...</span>
+            </div>
+          ) : scholars.length > 0 ? (
+            <div className="divide-y divide-white/[0.06]">
+              <div className="grid grid-cols-12 px-5 py-3 text-[11px] uppercase tracking-wider text-neutral-500 font-semibold">
+                <div className="col-span-2 sm:col-span-1">Rank</div>
+                <div className="col-span-7 sm:col-span-6">Scholar</div>
+                <div className="hidden sm:block sm:col-span-3">Programme</div>
+                <div className="col-span-3 sm:col-span-2 text-right">XP</div>
+              </div>
+
+              {scholars.map((scholar, idx) => {
+                const isSelf = scholar.user_id === currentUserId
+                return (
+                  <div
+                    key={scholar.user_id}
+                    className={`grid grid-cols-12 items-center px-5 py-3.5 text-sm transition-colors ${
+                      isSelf ? "bg-white/[0.04]" : "hover:bg-white/[0.02]"
+                    }`}
+                  >
+                    <div
+                      className={`col-span-2 sm:col-span-1 font-semibold tabular-nums ${
+                        idx === 0
+                          ? "text-red-500"
+                          : idx < 3
+                            ? "text-white"
+                            : "text-neutral-500"
+                      }`}
+                    >
+                      #{idx + 1}
+                    </div>
+
+                    <div className="col-span-7 sm:col-span-6 flex items-center gap-3 min-w-0">
+                      <div className="w-8 h-8 rounded-full bg-[#141416] border border-white/[0.08] flex items-center justify-center text-xs font-semibold text-neutral-200 shrink-0">
+                        {(scholar.full_name || "S").charAt(0).toUpperCase()}
+                      </div>
+                      <div className="min-w-0">
+                        <p className="text-[13px] font-medium text-white truncate">
+                          {scholar.full_name || "Medical Scholar"}
+                          {isSelf && (
+                            <span className="ml-2 text-[10px] px-2 py-0.5 rounded-full bg-red-600/15 text-red-400 border border-red-600/30 font-semibold">
+                              You
+                            </span>
+                          )}
+                        </p>
+                        <p className="text-[11px] text-neutral-500 sm:hidden truncate">
+                          {scholar.level || "Student"} · {scholar.programme || "Health Sciences"}
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="hidden sm:block sm:col-span-3 text-[12px] text-neutral-400 truncate">
+                      {scholar.level || "Student"} · {scholar.programme || "Health Sciences"}
+                    </div>
+
+                    <div className="col-span-3 sm:col-span-2 text-right text-[13px] font-semibold text-white tabular-nums">
+                      {(scholar.xp || 0).toLocaleString()} XP
+                    </div>
+                  </div>
+                )
+              })}
+            </div>
+          ) : (
+            <div className="p-8 text-center space-y-2">
+              <p className="text-sm font-medium text-white">No ranked scholars yet</p>
+              <p className="text-xs text-neutral-500 max-w-md mx-auto leading-relaxed">
+                Complete a timed sprint or Q-Bank session while signed in to appear on the live
+                campus leaderboard.
+              </p>
+            </div>
+          )}
+        </div>
+      </section>
     </div>
   )
 }
