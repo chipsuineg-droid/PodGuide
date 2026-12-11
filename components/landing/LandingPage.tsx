@@ -15,7 +15,6 @@ import {
   Trophy,
   Layers,
 } from "lucide-react"
-import { QUESTION_TOTAL_LABEL, QUESTION_STATS } from "@/lib/data/question-stats.generated"
 import { PodGuideLogo } from "@/components/shared/PodGuideLogo"
 import { MobileAppCtaSection } from "@/components/landing/MobileAppCtaSection"
 
@@ -27,12 +26,12 @@ const EXAMPLE_QUERIES = [
 ]
 
 const QBANK_PREVIEW = [
-  { id: "internal-medicine", name: "Internal Medicine", count: QUESTION_STATS.byCourse["internal-medicine"]?.count ?? 118 },
-  { id: "surgery", name: "Surgery", count: QUESTION_STATS.byCourse["surgery"]?.count ?? 109 },
-  { id: "paediatrics", name: "Paediatrics", count: QUESTION_STATS.byCourse["paediatrics"]?.count ?? 118 },
-  { id: "obstetrics-gynaecology", name: "Obs & Gynae", count: QUESTION_STATS.byCourse["obstetrics-gynaecology"]?.count ?? 105 },
-  { id: "anatomy", name: "Anatomy", count: QUESTION_STATS.byCourse["anatomy"]?.count ?? 113 },
-  { id: "pharmacology", name: "Pharmacology", count: QUESTION_STATS.byCourse["pharmacology"]?.count ?? 116 },
+  { id: "internal-medicine", name: "Internal Medicine", tag: "Clinical" },
+  { id: "surgery", name: "Surgery", tag: "Clinical" },
+  { id: "paediatrics", name: "Paediatrics", tag: "Clinical" },
+  { id: "obstetrics-gynaecology", name: "Obs & Gynae", tag: "Clinical" },
+  { id: "anatomy", name: "Anatomy", tag: "Pre-Clinical" },
+  { id: "pharmacology", name: "Pharmacology", tag: "Therapeutics" },
 ]
 
 const PROGRAMMES = [
@@ -134,7 +133,7 @@ export function LandingPage({ isLoggedIn = false }: { isLoggedIn?: boolean }) {
                         Curriculum Question Bank
                       </p>
                       <p className="text-xs text-zinc-500 mt-0.5 tabular-nums">
-                        {QUESTION_STATS.total.toLocaleString()} SBA questions across 13 subjects
+                        10,000+ SBA questions across 50+ subjects
                       </p>
                     </div>
                     <Link
@@ -155,7 +154,7 @@ export function LandingPage({ isLoggedIn = false }: { isLoggedIn?: boolean }) {
                         className="p-3 rounded-[14px] bg-white/[0.03] hover:bg-white/[0.07] border border-white/[0.07] flex items-center justify-between transition-colors"
                       >
                         <span className="text-xs font-medium text-white truncate">{c.name}</span>
-                        <span className="text-xs text-zinc-500 tabular-nums ml-2">{c.count}</span>
+                        <span className="text-[11px] text-zinc-500 ml-2">{c.tag}</span>
                       </Link>
                     ))}
                   </div>
@@ -388,8 +387,8 @@ export function LandingPage({ isLoggedIn = false }: { isLoggedIn?: boolean }) {
 
       {/* Hero Workspace */}
       <main className="flex-1 pt-[68px]">
-        <section className="min-h-[calc(100dvh-68px)] flex flex-col items-center justify-center px-5 py-16">
-          <div className="w-full max-w-[760px] mx-auto text-center space-y-8">
+        <section className="min-h-[calc(100dvh-68px)] flex flex-col items-center justify-center px-5 py-12 sm:py-16">
+          <div className="w-full max-w-[760px] mx-auto text-center space-y-7 sm:space-y-8">
             <div className="space-y-4">
               <h1 className="text-[36px] sm:text-[44px] leading-[1.15] tracking-[-0.04em] text-zinc-300 font-light">
                 ask <strong className="font-semibold text-white">podguide</strong>
@@ -413,7 +412,7 @@ export function LandingPage({ isLoggedIn = false }: { isLoggedIn?: boolean }) {
                   type="text"
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
-                  placeholder="Search a subject, clinical topic, or past paper..."
+                  placeholder="Search a subject, topic, or exam..."
                   className="flex-1 bg-transparent text-white text-base placeholder:text-zinc-500 outline-none px-1"
                 />
                 <button
@@ -446,9 +445,9 @@ export function LandingPage({ isLoggedIn = false }: { isLoggedIn?: boolean }) {
                 className="iatrox-surface rounded-[14px] p-4 hover:border-white/[0.2] transition-colors group flex items-center justify-between gap-3"
               >
                 <div className="min-w-0">
-                  <p className="text-xs font-medium text-zinc-400 tabular-nums">{QUESTION_TOTAL_LABEL} items</p>
+                  <p className="text-xs font-medium text-zinc-400 tabular-nums">10,000+ questions</p>
                   <p className="text-sm font-semibold text-white mt-0.5">Question Practice</p>
-                  <p className="text-xs text-zinc-500 mt-0.5 truncate">13 subjects with balanced options</p>
+                  <p className="text-xs text-zinc-500 mt-0.5 truncate">50+ subjects with balanced options</p>
                 </div>
                 <Brain size={17} strokeWidth={1.75} className="text-zinc-500 group-hover:text-brand transition-colors flex-shrink-0" />
               </Link>
@@ -478,6 +477,22 @@ export function LandingPage({ isLoggedIn = false }: { isLoggedIn?: boolean }) {
                     </button>
                   ))}
                 </div>
+              )}
+            </div>
+
+            {/* Executive Primary CTA */}
+            <div className="pt-2 flex flex-col items-center gap-2.5">
+              <Link
+                href={isLoggedIn ? "/dashboard" : "/register"}
+                className="bg-white text-black hover:bg-[#F5F5F7] active:scale-[0.98] text-[14px] font-semibold tracking-[-0.01em] px-8 min-h-[48px] rounded-full inline-flex items-center justify-center gap-2 transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+              >
+                <span>{isLoggedIn ? "Open Dashboard" : "Create Free Account"}</span>
+                <ChevronRight size={15} strokeWidth={2.25} aria-hidden="true" />
+              </Link>
+              {!isLoggedIn && (
+                <p className="text-[11.5px] text-zinc-500">
+                  Start free. Track your clerkings, MCQs, and revision progress.
+                </p>
               )}
             </div>
           </div>
@@ -565,7 +580,7 @@ export function LandingPage({ isLoggedIn = false }: { isLoggedIn?: boolean }) {
                 {
                   num: "02",
                   title: "Question Bank",
-                  desc: `${QUESTION_TOTAL_LABEL} exam-style MCQs with section filtering and textbook explanations.`,
+                  desc: "10,000+ exam-style MCQs across 50+ subjects with section filtering and textbook explanations.",
                   Icon: Brain,
                   href: "/practise/questions",
                 },
